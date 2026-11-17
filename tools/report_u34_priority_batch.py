@@ -247,6 +247,12 @@ def main() -> None:
             "unresolved": [
                 {
                     "page": 20,
+                    "connector_id": "34-50-012",
+                    "line_number": '12"-PG-3402003-FA21',
+                    "reason": "The partner sheet 012 is outside this priority-only report.",
+                },
+                {
+                    "page": 20,
                     "connector_id": "34-50-019",
                     "line_number": None,
                     "reason": "The unlabelled connector to 34-J-010 may correspond to the 4-inch outlet on sheet 019, but its line number and source description are not printed; the match remains unverified.",

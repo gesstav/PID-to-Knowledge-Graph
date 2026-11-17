@@ -624,6 +624,7 @@ REVIEWED = {
             "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
+            {"id": "OPC_34-50-012_PG3402003", "tag": "34-50-012", "name": "Recycle gas spillback to 34-EA-007", "direction": "out", "other_drawing": "34-50-012", "other_item": "34-EA-007", "line_number": '12"-PG-3402003-FA21', "notes": "Connector, destination and line number verified in source-render crop; local route remains untraced."},
             {"id": "OPC_34-50-019_UNDESCRIBED", "tag": "34-50-019", "name": "Undescribed continuation to 34-J-010", "direction": "in", "other_drawing": "34-50-019", "notes": "The incoming sheet 019 connector and its route to the ejector are visible, but no line number or source description is printed."},
             {
                 "id": "OPC_34-50-007_PG3402002",
