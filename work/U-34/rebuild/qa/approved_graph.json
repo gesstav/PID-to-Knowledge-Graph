@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_026.json",
-  "reconciliation_sha256": "7ae7934e7d93dc6612c5a8e9d1ff50a4fe0f86c7e96110220e3671e8e69aa154",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_027.json",
+  "reconciliation_sha256": "a38b94b142b2dc519fee14bd6af02f10f330a6da37c5d7554392ed8e80195205",
   "dispositions": {
-    "NEW_EXTRACTED": 15,
-    "REVIEW_REQUIRED": 190
+    "NEW_EXTRACTED": 16,
+    "REVIEW_REQUIRED": 189
   },
   "contributing_pages": [
     {
@@ -66,9 +66,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-005.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_005.json",
-      "extraction_sha256": "2d1698072965fdbb1561f337a12249124c10a727b190a1b7ab3eda3e0fa7e0f6",
+      "extraction_sha256": "7ebbf88b9b2ca2486d4076433a75244b15bba8917b7764b42b5c081e26c89725",
       "unresolved": [
-        "Only the sheet 008 recycle-gas connector is recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
+        "Only the sheet 008 and sheet 006 recycle-gas connectors are recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 6,
+      "drawing_number": "01990-34-50-006",
+      "source_pdf": "docs/P&IDs/222-34-50-006.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_006.json",
+      "extraction_sha256": "c011ea3e575c83ef236a1eed68cc2a9cfc8e5aee9eb94d9df77f253c5b489192",
+      "unresolved": [
+        "Only the reactor effluent outlet and four connector callouts are recorded. Reactor feed and quench routes, branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -77,9 +88,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-007.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_007.json",
-      "extraction_sha256": "ca4dd8d18aa2a2e4aaf4fff67009144092c9203770f296653c840871dbe8daa9",
+      "extraction_sha256": "4108d6edc6ab286737ed40aa9c58982a20ff820148ce9f1d144c5603371322b7",
       "unresolved": [
-        "Only the reactor effluent outlet and incoming recycle-gas callout are recorded. Reactor feed, quench branches, other connectors, instruments and signals remain untraced."
+        "The reactor effluent inlet and outlet and two recycle-gas callouts are recorded. Quench branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -100,9 +111,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_009.json",
-      "extraction_sha256": "4650a3ec18251769113ccf7f542953c263205d7bd184212ed6905b3c7014b173",
+      "extraction_sha256": "9d466f31a8d53c48c945f61f5360e7a6ded3a289c82e73a41cc5a6164ace8745",
       "unresolved": [
-        "Five sheet 008 connectors, one sheet 010 connector and one sheet 011 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Five sheet 008 connectors and connectors to sheets 006, 010 and 011 are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
       ]
     },
@@ -188,14 +199,14 @@
       ]
     }
   ],
-  "nodes": 131,
-  "edges": 105,
+  "nodes": 143,
+  "edges": 114,
   "edges_by_type": {
-    "FLOWS_TO": 86,
+    "FLOWS_TO": 94,
     "SIGNAL_TO": 4,
-    "PART_OF": 15
+    "PART_OF": 16
   },
-  "verified_connector_matches": 22,
+  "verified_connector_matches": 26,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -293,6 +304,24 @@
         "id": "OPC_34-50-004_PL3400304"
       }
     ],
+    "34-50-006": [
+      {
+        "page": 5,
+        "id": "OPC_34-50-006_PG3400509"
+      },
+      {
+        "page": 7,
+        "id": "OPC_34-50-006_PZ3400606"
+      },
+      {
+        "page": 7,
+        "id": "OPC_34-50-006_PG3402002"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-006_PZ3400904"
+      }
+    ],
     "34-50-008": [
       {
         "page": 5,
@@ -339,25 +368,29 @@
         "id": "OPC_34-50-008"
       }
     ],
-    "34-50-020": [
+    "34-50-007": [
       {
-        "page": 7,
-        "id": "OPC_34-50-020_PG3402002"
+        "page": 6,
+        "id": "OPC_34-50-007_PZ3400606"
+      },
+      {
+        "page": 6,
+        "id": "OPC_34-50-007_PG3402002"
       },
       {
         "page": 8,
-        "id": "OPC_34-50-020"
+        "id": "OPC_34-50-007_PZ3400707"
       },
       {
-        "page": 19,
-        "id": "OPC_34-50-020_PG3401901"
-      },
-      {
-        "page": 19,
-        "id": "OPC_34-50-020_PG3402004"
+        "page": 20,
+        "id": "OPC_34-50-007_PG3402002"
       }
     ],
     "34-50-009": [
+      {
+        "page": 6,
+        "id": "OPC_34-50-009_PZ3400904"
+      },
       {
         "page": 8,
         "id": "OPC_34-50-009_PZ3400807"
@@ -387,6 +420,34 @@
         "id": "OPC_34-50-009_PG3401114"
       }
     ],
+    "34-50-005": [
+      {
+        "page": 6,
+        "id": "OPC_34-50-005_PG3400509"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-005_PG3400804"
+      }
+    ],
+    "34-50-020": [
+      {
+        "page": 7,
+        "id": "OPC_34-50-020_PG3402002"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-020"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-020_PG3401901"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-020_PG3402004"
+      }
+    ],
     "34-50-010": [
       {
         "page": 8,
@@ -411,16 +472,6 @@
         "id": "OPC_34-50-011_PG3401114"
       }
     ],
-    "34-50-007": [
-      {
-        "page": 8,
-        "id": "OPC_34-50-007_PZ3400707"
-      },
-      {
-        "page": 20,
-        "id": "OPC_34-50-007_PG3402002"
-      }
-    ],
     "34-50-022": [
       {
         "page": 21,
@@ -440,9 +491,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 130,
-  "primitive_nodes": 130,
-  "edges_with_provenance": 105,
+  "nodes_with_provenance": 142,
+  "primitive_nodes": 142,
+  "edges_with_provenance": 114,
   "derived_edges": 0,
   "issues": [
     {

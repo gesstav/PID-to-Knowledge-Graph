@@ -15,6 +15,16 @@
   "signals": [],
   "off_page_connectors": [
     {
+      "id": "OPC_34-50-006_PZ3400904",
+      "tag": "34-50-006",
+      "name": "Feed to 34-R-005",
+      "direction": "out",
+      "other_drawing": "34-50-006",
+      "other_item": "34-R-005",
+      "line_number": "12\"-PZ-3400904-GL21",
+      "notes": "Connector, destination and line number verified in lower-left source-render crop."
+    },
+    {
       "id": "OPC_34-50-011_PG3401114",
       "tag": "34-50-011",
       "name": "Hot separator overhead from 34-V-023",
@@ -91,10 +101,11 @@
     "tiles/r6c9.png",
     "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))",
     "source_render_crop:right_connector_panel (page.png, crop=(6500,1700,8250,2600))",
-    "source_render_crop:upper_right_connector (page.png, crop=(6500,1000,8250,1800))"
+    "source_render_crop:upper_right_connector (page.png, crop=(6500,1000,8250,1800))",
+    "source_render_crop:lower_left_connector (page.png, normalized x=0.045..0.25 y=0.79..0.88)"
   ],
   "unreadable": [
-    "Five sheet 008 connectors, one sheet 010 connector and one sheet 011 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+    "Five sheet 008 connectors and connectors to sheets 006, 010 and 011 are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
     "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
   ]
 }

@@ -167,7 +167,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-005.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the sheet 008 recycle-gas connector is recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
+        "Only the sheet 008 and sheet 006 recycle-gas connectors are recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -187,21 +187,25 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_06.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_006.json",
       "legacy_placeholder_path": "work/U-34/extract/page_06.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-006",
         "revision": "6",
         "issue_status": "As Built R500272040001773",
-        "evidence_source": "work/U-34/extract/page_06.json"
+        "evidence_source": "docs/P&IDs/222-34-50-006.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The reactor sheet is visually dense with multiple distributor trays, tagged temperature/pressure/flow instruments, sample points and interleaved process/signal lines. Equipment inventory beyond 34-R-005, individual instrument tags, valve paths, physical line endpoints and signal destinations were not fully transcribed; no inferred topology is asserted.",
-        "REVIEW_REQUIRED: existing reactor evidence and previously reviewed tiles are retained, but the equipment/instrument inventory, process-line endpoints and signal paths remain unresolved as stated above."
+        "Only the reactor effluent outlet and four connector callouts are recorded. Reactor feed and quench routes, branches, other connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-007",
@@ -225,7 +229,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-007.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the reactor effluent outlet and incoming recycle-gas callout are recorded. Reactor feed, quench branches, other connectors, instruments and signals remain untraced."
+        "The reactor effluent inlet and outlet and two recycle-gas callouts are recorded. Quench branches, other connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -288,7 +292,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-009.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Five sheet 008 connectors, one sheet 010 connector and one sheet 011 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Five sheet 008 connectors and connectors to sheets 006, 010 and 011 are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
       ],
       "last_validation_result": {
