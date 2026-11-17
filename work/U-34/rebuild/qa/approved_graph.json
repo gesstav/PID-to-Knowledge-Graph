@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_023.json",
-  "reconciliation_sha256": "c8a45f97e64c9084c853fb2b22c98154952e872f9f888cd308de8e3bc942636c",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_024.json",
+  "reconciliation_sha256": "41ffcce428f85a6e3d16a837332c6d4278292972b1bcf4327792b6d86eae399e",
   "dispositions": {
-    "NEW_EXTRACTED": 11,
-    "REVIEW_REQUIRED": 194
+    "NEW_EXTRACTED": 12,
+    "REVIEW_REQUIRED": 193
   },
   "contributing_pages": [
     {
@@ -78,10 +78,22 @@
       "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_009.json",
-      "extraction_sha256": "d1b8aec1de7ea659cfecd4c62a6144ca75fd9574d75c64d2ac8ff6eee57fd0a1",
+      "extraction_sha256": "2730966d53bb90b5534a0e8faeccc08a6eed1cc52d8244bd9fcedd3f6077f34a",
       "unresolved": [
-        "Five sheet 008 connector callouts are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Five sheet 008 connectors and one sheet 010 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
+      ]
+    },
+    {
+      "page": 10,
+      "drawing_number": "01990-34-50-010",
+      "source_pdf": "docs/P&IDs/222-34-50-010.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_010.json",
+      "extraction_sha256": "cfce6506db9a172f4b4981fa2c8945f15a421cd39d6164f1bbed6b1729d89a97",
+      "unresolved": [
+        "Only the incoming overhead connections to E-017A and E-019 and three connector callouts are recorded. Exchanger outlets and other circuits, branches, other connectors, instruments and signals remain untraced.",
+        "Exchanger process circuits must remain separate; no paths between circuits are asserted."
       ]
     },
     {
@@ -143,14 +155,14 @@
       ]
     }
   ],
-  "nodes": 107,
-  "edges": 83,
+  "nodes": 116,
+  "edges": 91,
   "edges_by_type": {
-    "FLOWS_TO": 68,
+    "FLOWS_TO": 75,
     "SIGNAL_TO": 4,
-    "PART_OF": 11
+    "PART_OF": 12
   },
-  "verified_connector_matches": 14,
+  "verified_connector_matches": 17,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -160,21 +172,9 @@
     },
     {
       "page": 8,
-      "id": "OPC_34-50-010_PZ3401001",
-      "tag": "34-50-010",
-      "line_number": "18\"-PZ-3401001-FD21"
-    },
-    {
-      "page": 8,
       "id": "OPC_34-50-011_PZ3400809",
       "tag": "34-50-011",
       "line_number": "24\"-PZ-3400809-FE71"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-010_PZ3400810",
-      "tag": "34-50-010",
-      "line_number": "18\"-PZ-3400810-FD21"
     },
     {
       "page": 8,
@@ -312,6 +312,10 @@
       {
         "page": 8,
         "id": "OPC_34-50-009_PG3400806"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-009_PZ3400907"
       }
     ],
     "34-50-010": [
@@ -322,6 +326,10 @@
       {
         "page": 8,
         "id": "OPC_34-50-010_PZ3400810"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-010_PZ3400907"
       }
     ],
     "34-50-008": [
@@ -344,6 +352,14 @@
       {
         "page": 9,
         "id": "OPC_34-50-008_PG3400806"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-008_PZ3401001"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-008_PZ3400810"
       },
       {
         "page": 20,
@@ -369,9 +385,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 106,
-  "primitive_nodes": 106,
-  "edges_with_provenance": 83,
+  "nodes_with_provenance": 115,
+  "primitive_nodes": 115,
+  "edges_with_provenance": 91,
   "derived_edges": 0,
   "issues": [
     {

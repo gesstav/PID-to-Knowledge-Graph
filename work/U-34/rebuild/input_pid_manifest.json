@@ -280,7 +280,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-009.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Five sheet 008 connector callouts are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Five sheet 008 connectors and one sheet 010 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
       ],
       "last_validation_result": {
@@ -301,21 +301,26 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_10.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_010.json",
       "legacy_placeholder_path": "work/U-34/extract/page_10.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-010",
         "revision": "6",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_10.json"
+        "evidence_source": "docs/P&IDs/222-34-50-010.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 01990-34-50-010, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (3 of 3), Piping & Instrument Diagram, revision 6, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the incoming overhead connections to E-017A and E-019 and three connector callouts are recorded. Exchanger outlets and other circuits, branches, other connectors, instruments and signals remain untraced.",
+        "Exchanger process circuits must remain separate; no paths between circuits are asserted."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-011",
