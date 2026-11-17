@@ -19,9 +19,10 @@
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-133_PL3413301", "tag": "34-50-133", "name": "LPG from 34-V-062", "direction": "in", "other_drawing": "34-50-133", "other_item": "34-V-062", "line_number": "2\"-PL-3413301-BA21", "notes": "Connector, source, line number and 40°C-NI condition verified in source-render crop."},
-    {"id": "OPC_34-50-135_PL3413405", "tag": "34-50-135", "name": "LPG to 34-E-064", "direction": "out", "other_drawing": "34-50-135", "other_item": "34-E-064", "line_number": "2\"-PL-3413405-BA21", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
+    {"id": "OPC_34-50-135_PL3413405", "tag": "34-50-135", "name": "LPG to 34-E-064", "direction": "out", "other_drawing": "34-50-135", "other_item": "34-E-064", "line_number": "2\"-PL-3413405-BA21", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."},
+    {"id": "OPC_34-50-137_PL3413729", "tag": "34-50-137", "name": "Propane from 34-V-070", "direction": "in", "other_drawing": "34-50-137", "other_item": "34-V-070", "line_number": "2\"-PL-3413729-BB21", "notes": "Connector, source, line number and 38°C-NI condition verified in source-render crop; downstream splitter boundary is not emitted."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.68)", "source_render_crop:filter outlet (page.png, normalized x=0.35..0.82, y=0.35..0.87)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
-  "unreadable": ["The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.68)", "source_render_crop:filter outlet (page.png, normalized x=0.35..0.82, y=0.35..0.87)", "source_render_crop:propane (page.png, normalized x=0.45..0.82, y=0.50..0.96)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. The sheet 137 propane connector is recorded, but its downstream splitter boundary is not emitted. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."]
 }

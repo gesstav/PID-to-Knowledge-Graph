@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_060.json",
-  "reconciliation_sha256": "705e3b90687141d37f282a2f99ff79bebf1c55eaa7080e75e311e28c269e5942",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_061.json",
+  "reconciliation_sha256": "81ab32e656322aa2885ad3f2a34ea5ff70336a2e13625bfaf7d88702b73e40d9",
   "dispositions": {
     "NEW_EXTRACTED": 49,
     "REVIEW_REQUIRED": 156
@@ -510,9 +510,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-134.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_101.json",
-      "extraction_sha256": "9292798afacbda6eb039824283c9de35a19c473296be67b7e6cb3889031d5f92",
+      "extraction_sha256": "721c3a24d66a695d2b51b9bcaf16e0843d238f290849c1b302ed212ae842a9b3",
       "unresolved": [
-        "The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."
+        "The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. The sheet 137 propane connector is recorded, but its downstream splitter boundary is not emitted. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -543,9 +543,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-137.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_104.json",
-      "extraction_sha256": "4a4e3b94ad1f87ab1cd5b57d46f555c4dcb5ceaa724aaeb8ff74c2b4e2c2252a",
+      "extraction_sha256": "1032f826343f9778d2c240c69060d9cd912d7d96951a3eb7a698b551dfb0bd09",
       "unresolved": [
-        "Only the incoming propane through 34-F-114 to 34-V-070 is traced. The prefilter bypass, coalescer outlets, other connections and branches, instruments and signals remain untraced."
+        "The incoming propane through 34-F-114 to 34-V-070 and its outlet through FV-374 to sheet 134 are traced. The prefilter and valve bypasses, storage-boundary branch, other coalescer outlets, connections and branches, instruments and signals remain untraced."
       ]
     },
     {
@@ -560,14 +560,14 @@
       ]
     }
   ],
-  "nodes": 586,
-  "edges": 589,
+  "nodes": 591,
+  "edges": 594,
   "edges_by_type": {
-    "FLOWS_TO": 534,
+    "FLOWS_TO": 539,
     "SIGNAL_TO": 6,
     "PART_OF": 49
   },
-  "verified_connector_matches": 72,
+  "verified_connector_matches": 73,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1295,6 +1295,10 @@
       {
         "page": 102,
         "id": "OPC_34-50-134_PL3413405"
+      },
+      {
+        "page": 104,
+        "id": "OPC_34-50-134_PL3413729"
       }
     ],
     "34-50-135": [
@@ -1309,6 +1313,16 @@
       {
         "page": 103,
         "id": "OPC_34-50-135_PL3413605"
+      }
+    ],
+    "34-50-137": [
+      {
+        "page": 101,
+        "id": "OPC_34-50-137_PL3413729"
+      },
+      {
+        "page": 103,
+        "id": "OPC_34-50-137_PL3413607"
       }
     ],
     "34-50-136": [
@@ -1326,9 +1340,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 585,
-  "primitive_nodes": 585,
-  "edges_with_provenance": 589,
+  "nodes_with_provenance": 590,
+  "primitive_nodes": 590,
+  "edges_with_provenance": 594,
   "derived_edges": 0,
   "issues": [
     {
