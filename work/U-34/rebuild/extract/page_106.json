@@ -3,18 +3,28 @@
   "page": 106,
   "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-139", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Sponge Absorber, Piping & Instrument Diagram", "revision": "10", "issue_status": "As Built contract 4403025136-G.761 by 3K"},
   "equipment": [
-    {"id": "34-C-049", "tag": "34-C-049", "kind": "column", "name": "Sponge absorber", "notes": "Column tag, symbol and gas inlet verified in source render."}
+    {"id": "34-C-049", "tag": "34-C-049", "kind": "column", "name": "Sponge absorber", "notes": "Column tag, symbol, gas inlet and bottoms outlet verified in source render."},
+    {"id": "34-P-056A", "tag": "34-P-056A", "kind": "pump", "name": "Sponge absorber rich-oil pump A", "notes": "Pump tag and symbol verified in source-render crop."},
+    {"id": "34-P-056B", "tag": "34-P-056B", "kind": "pump", "name": "Sponge absorber rich-oil pump B", "notes": "Pump tag and symbol verified in source-render crop."}
   ],
-  "components": [],
+  "components": [
+    {"id": "LV-345", "tag": "LV-345", "kind": "control_valve", "fail_position": "FC", "notes": "Level control valve on the common rich-oil pump discharge; bypass excluded."}
+  ],
   "instruments": [],
   "lines": [
-    {"id": "L_PG3413801_TO_C049", "line_number": "8\"-PG-3413801-AA22", "size": "8\"", "service": "PG", "from": "OPC_34-50-138_PG3413801", "to": "34-C-049", "flow_direction": "shown", "notes": "Incoming fuel gas runs right into the sponge absorber."}
+    {"id": "L_PG3413801_TO_C049", "line_number": "8\"-PG-3413801-AA22", "size": "8\"", "service": "PG", "from": "OPC_34-50-138_PG3413801", "to": "34-C-049", "flow_direction": "shown", "notes": "Incoming fuel gas runs right into the sponge absorber."},
+    {"id": "L_C049_TO_P056A", "line_number": "8\"-PL-3413927-BA22", "size": "8\"", "service": "PL", "from": "34-C-049", "to": "34-P-056A", "flow_direction": "shown", "notes": "Column bottom 8\"-PL-3413907-AA22 feeds pump A suction branch."},
+    {"id": "L_C049_TO_P056B", "line_number": "8\"-PL-3413928-BA22", "size": "8\"", "service": "PL", "from": "34-C-049", "to": "34-P-056B", "flow_direction": "shown", "notes": "Column bottom 8\"-PL-3413907-AA22 feeds pump B suction branch."},
+    {"id": "L_P056A_TO_LV345", "service": "PL", "from": "34-P-056A", "to": "LV-345", "flow_direction": "shown", "notes": "Pump A discharge joins the common 6\"-PL-3413909-BA22 header to LV-345; minimum-flow branch excluded."},
+    {"id": "L_P056B_TO_LV345", "service": "PL", "from": "34-P-056B", "to": "LV-345", "flow_direction": "shown", "notes": "Pump B discharge joins the common 6\"-PL-3413909-BA22 header to LV-345; minimum-flow branch excluded."},
+    {"id": "L_LV345_TO_104", "line_number": "6\"-PL-3413909-BA22", "size": "6\"", "service": "PL", "from": "LV-345", "to": "OPC_34-50-104_PL3413909", "flow_direction": "shown", "notes": "LV-345 outlet runs left and down to the sheet 104 rich-oil connector."}
   ],
   "signals": [],
   "off_page_connectors": [
-    {"id": "OPC_34-50-138_PG3413801", "tag": "34-50-138", "name": "Fuel gas from 34-C-048", "direction": "in", "other_drawing": "34-50-138", "other_item": "34-C-048", "line_number": "8\"-PG-3413801-AA22", "notes": "Connector, source, line number and 48°C-NI condition verified in source-render crop."}
+    {"id": "OPC_34-50-138_PG3413801", "tag": "34-50-138", "name": "Fuel gas from 34-C-048", "direction": "in", "other_drawing": "34-50-138", "other_item": "34-C-048", "line_number": "8\"-PG-3413801-AA22", "notes": "Connector, source, line number and 48°C-NI condition verified in source-render crop."},
+    {"id": "OPC_34-50-104_PL3413909", "tag": "34-50-104", "name": "Rich oil to 34-E-071", "direction": "out", "other_drawing": "34-50-104", "other_item": "34-E-071", "line_number": "6\"-PL-3413909-BA22", "notes": "Connector, destination, line number and 57°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.72)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
-  "unreadable": ["Only the incoming fuel gas to 34-C-049 is traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.72)", "source_render_crop:rich_oil (page.png, normalized x=0.02..0.58, y=0.38..0.96)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["Incoming fuel gas and the column bottoms through pumps 34-P-056A/B and LV-345 to sheet 104 are traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."]
 }

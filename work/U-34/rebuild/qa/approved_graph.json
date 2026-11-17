@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_063.json",
-  "reconciliation_sha256": "88b56ad4b01ed7413a19b47ac41b09f54389a6b0f435e67d94f4f53c1f307a2e",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_064.json",
+  "reconciliation_sha256": "054f7eed015a13c173d8657e4aa8b65d997d1eb36410582992b68d36e35050f9",
   "dispositions": {
     "NEW_EXTRACTED": 51,
     "REVIEW_REQUIRED": 154
@@ -367,9 +367,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_071.json",
-      "extraction_sha256": "7707dfdda88c0908b170220934378db2aef1c18bedffb520223cf8b1567c6cdb",
+      "extraction_sha256": "40b2f004f26c40e2f82841b788dd45a2d020613140f7daa762e64efa7bf9d4d2",
       "unresolved": [
-        "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
+        "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Sheet 139 rich oil through E-071A/B is also traced, but its downstream E-044 rich-oil circuit is excluded to avoid merging it with the fractionator-bottoms circuit. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -565,9 +565,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-139.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_106.json",
-      "extraction_sha256": "fdc47d0c1d9fbf1128b5a73c10f8314316685b6830b2fcb0524e1efa872ea1c6",
+      "extraction_sha256": "e0e708a2e43287d223677283a062c7234906ce2d605373eb03ef6548d53dbfe8",
       "unresolved": [
-        "Only the incoming fuel gas to 34-C-049 is traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
+        "Incoming fuel gas and the column bottoms through pumps 34-P-056A/B and LV-345 to sheet 104 are traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
       ]
     },
     {
@@ -582,14 +582,14 @@
       ]
     }
   ],
-  "nodes": 607,
-  "edges": 609,
+  "nodes": 621,
+  "edges": 624,
   "edges_by_type": {
-    "FLOWS_TO": 552,
+    "FLOWS_TO": 567,
     "SIGNAL_TO": 6,
     "PART_OF": 51
   },
-  "verified_connector_matches": 74,
+  "verified_connector_matches": 75,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -745,6 +745,10 @@
       {
         "page": 88,
         "id": "OPC_34-50-104_PL3412105"
+      },
+      {
+        "page": 106,
+        "id": "OPC_34-50-104_PL3413909"
       }
     ],
     "34-50-006": [
@@ -1225,6 +1229,16 @@
         "id": "OPC_34-50-105_PL3410506"
       }
     ],
+    "34-50-139": [
+      {
+        "page": 71,
+        "id": "OPC_34-50-139_PL3413909"
+      },
+      {
+        "page": 105,
+        "id": "OPC_34-50-139_PG3413801"
+      }
+    ],
     "34-50-125": [
       {
         "page": 72,
@@ -1388,9 +1402,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 606,
-  "primitive_nodes": 606,
-  "edges_with_provenance": 609,
+  "nodes_with_provenance": 620,
+  "primitive_nodes": 620,
+  "edges_with_provenance": 624,
   "derived_edges": 0,
   "issues": [
     {
