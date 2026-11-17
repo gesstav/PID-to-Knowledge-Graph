@@ -1,0 +1,257 @@
+{
+  "batch": "priority_batch_011",
+  "matched": [
+    {
+      "connector_id": "34-50-022",
+      "line_number": "8\"-H-3402129-DA22",
+      "outgoing": {
+        "page": 21,
+        "to": "34-K-006A"
+      },
+      "incoming": {
+        "page": 23,
+        "from": "34-V-029"
+      },
+      "match_evidence": [
+        "same printed connector identifier",
+        "same printed line number",
+        "reciprocal makeup-gas endpoint descriptions"
+      ],
+      "status": "source_verified_match"
+    },
+    {
+      "connector_id": "34-50-008 / 34-50-020",
+      "line_number": "10\"-PG-3402001-FA21",
+      "outgoing": {
+        "page": 20,
+        "to": "34-E-018A/B/C"
+      },
+      "incoming": {
+        "page": 8,
+        "from": "34-K-005"
+      },
+      "match_evidence": [
+        "same printed line number",
+        "reciprocal recycle-gas endpoint descriptions",
+        "each connector references the other drawing"
+      ],
+      "status": "source_verified_match"
+    },
+    {
+      "connector_id": "34-50-020 / 34-50-019",
+      "line_number": "16\"-PG-3401901-FA21",
+      "outgoing": {
+        "page": 19,
+        "to": "34-K-005"
+      },
+      "incoming": {
+        "page": 20,
+        "from": "34-V-033"
+      },
+      "match_evidence": [
+        "same printed line number",
+        "reciprocal recycle-gas endpoint descriptions",
+        "each connector references the other drawing"
+      ],
+      "status": "source_verified_match"
+    },
+    {
+      "connector_id": "34-50-004 / 34-50-003",
+      "line_number": "8\"-PL-3400402-AA22",
+      "outgoing": {
+        "page": 4,
+        "to": "34-V-021"
+      },
+      "incoming": {
+        "page": 3,
+        "from": "34-P-012A/B"
+      },
+      "match_evidence": [
+        "same printed line number",
+        "reciprocal spillback descriptions",
+        "each connector references the other drawing"
+      ],
+      "status": "source_verified_match"
+    },
+    {
+      "connector_id": "34-50-004 / 34-50-003",
+      "line_number": "16\"-PL-3400304-GA21",
+      "outgoing": {
+        "page": 3,
+        "to": "34-P-012A/B"
+      },
+      "incoming": {
+        "page": 4,
+        "from": "34-V-021"
+      },
+      "match_evidence": [
+        "same printed line number",
+        "reciprocal feed descriptions",
+        "each connector references the other drawing"
+      ],
+      "status": "source_verified_match"
+    }
+  ],
+  "candidates": [
+    {
+      "connector_id": "34-50-003 / 34-50-029",
+      "line_number": "2\"-CH-3402904-AA22",
+      "outgoing": {
+        "page": 29,
+        "to": "34-P-012A/B"
+      },
+      "incoming": {
+        "page": 3,
+        "from": "34-P-015"
+      },
+      "status": "requires_review",
+      "reason": "Both current sheets show the same line number and reciprocal drawing references, but the line condition is 40°C-ND on page 029 and 40°C-NI on page 003."
+    }
+  ],
+  "unresolved": [
+    {
+      "page": 19,
+      "connector_id": "34-50-020",
+      "line_number": null,
+      "reason": "A second callout with this identifier is visible above the matched recycle-gas connector, but its line number, direction, and endpoint are unverified."
+    },
+    {
+      "page": 3,
+      "connector_id": "34-50-104",
+      "line_number": "8\"-PL-3410404-BA22",
+      "reason": "The referenced fractionation-sheet partner has not been reviewed."
+    },
+    {
+      "page": 3,
+      "connector_id": "34-50-002",
+      "line_number": "10\"-PL-3400203-AA22",
+      "reason": "The feed continuation to 34-F-005A/B references the sheet-002 partner, which has not been reviewed."
+    },
+    {
+      "page": 3,
+      "connector_id": "34-50-001",
+      "line_number": "2\"-PL-3400110-AA22",
+      "reason": "The hydrocracking continuation from 34-V-020 references the sheet-001 partner, which has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-009",
+      "line_number": "24\"-PZ-3408007-GL21",
+      "reason": "The effluent continuation to 34-E-012A/B has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-010",
+      "line_number": "18\"-PZ-3401001-FD21",
+      "reason": "The hot-separator overhead from 34-E-017 A/B has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-009",
+      "line_number": "24\"-PZ-3408008-GL21",
+      "reason": "The effluent continuation to 34-E-014A/B has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-011",
+      "line_number": "24\"-PZ-3408009-FE71",
+      "reason": "The effluent continuation to 34-V-023 has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-009",
+      "line_number": "24\"-PZ-3400906-EF91",
+      "reason": "The effluent source 34-E-014 A/B has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-009",
+      "line_number": "24\"-PZ-3400905-GL21",
+      "reason": "The effluent source 34-E-012 A/B has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-009",
+      "line_number": "4\"-PG-3400806-FA21",
+      "reason": "The recycle-gas continuation to 34-E-016 has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-010",
+      "line_number": "18\"-PZ-3408010-FD21",
+      "reason": "The hot-separator overhead continuation to 34-E-019 has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-007",
+      "line_number": "24\"-PZ-3400707-GL21",
+      "reason": "The effluent source 34-R-006 has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 8,
+      "connector_id": "34-50-005",
+      "line_number": "12\"-PG-3408004-GE21",
+      "reason": "The recycle-gas continuation to 34-H-005 has a verified callout, but its partner sheet has not been reviewed."
+    },
+    {
+      "page": 21,
+      "connector_id": "34-50-024",
+      "line_number": "8\"-H-3402114-DA22",
+      "reason": "The referenced makeup-gas compressor sheet has not been reviewed."
+    },
+    {
+      "page": 21,
+      "connector_id": "34-50-026",
+      "line_number": "8\"-H-3402115-DA22",
+      "reason": "The referenced makeup-gas compressor sheet has not been reviewed."
+    },
+    {
+      "page": 29,
+      "connector_id": "34-50-203",
+      "line_number": "1½\"-CH-3402908-AA22",
+      "reason": "The referenced distillate-unifining partner sheet has not been reviewed."
+    },
+    {
+      "page": 23,
+      "connector_id": "34-50-022",
+      "line_number": "6\"-H-3402220-DA22",
+      "reason": "The 34-V-031A source sheet has not been reviewed."
+    },
+    {
+      "page": 23,
+      "connector_id": "34-50-022",
+      "line_number": "6\"-H-3402222-EA21",
+      "reason": "The 34-V-032A source sheet has not been reviewed."
+    }
+  ],
+  "unresolved_signal_continuations": [
+    {
+      "page": 3,
+      "callouts": [
+        {
+          "id": "34-50-001",
+          "endpoint": "LY-152"
+        }
+      ],
+      "reason": "The visible signal continuation route and counterpart endpoint have not been traced."
+    },
+    {
+      "page": 21,
+      "callouts": [
+        {
+          "id": "34-50-026",
+          "endpoint": "PY-183C"
+        },
+        {
+          "id": "34-50-022",
+          "endpoint": "PY-177C"
+        },
+        {
+          "id": "34-50-024",
+          "endpoint": "PY-180C"
+        }
+      ],
+      "reason": "Signal routes and counterpart endpoints have not been traced."
+    }
+  ]
+}
