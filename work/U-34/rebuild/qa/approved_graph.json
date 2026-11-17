@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_062.json",
-  "reconciliation_sha256": "0ddfc2e7bb989f7a2c47794e831a816d4d150cc34a30ba5adb5d8ba5e98d5768",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_063.json",
+  "reconciliation_sha256": "88b56ad4b01ed7413a19b47ac41b09f54389a6b0f435e67d94f4f53c1f307a2e",
   "dispositions": {
     "NEW_EXTRACTED": 51,
     "REVIEW_REQUIRED": 154
@@ -466,9 +466,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-129.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_096.json",
-      "extraction_sha256": "bafa1087aca2b606a90945b6b2df573e8ac61b368539dc476d6d9aad429b5e05",
+      "extraction_sha256": "64b8f161b0e3b917ad29d12da86bd8f31dca7095b5a6a80c438f14a4e352cd27",
       "unresolved": [
-        "Incoming overhead through the condenser process circuit to 34-V-059 and receiver liquid through XV-319, pumps 34-P-053A/B and FV-362 to sheet 126 are traced. The candidate overhead continuation from sheet 126 has a 56°C versus 45°C condition discrepancy and remains unmatched; the cooling-water circuit, valve bypass, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The title block prints client number 222-32-50-129 and identifies replacement drawing 01990-34-50-129."
+        "Incoming overhead through the condenser process circuit to 34-V-059, receiver liquid through XV-319, pumps 34-P-053A/B and FV-362 to sheet 126, and receiver gas through PV-333A to sheet 138 are traced. The candidate overhead continuation from sheet 126 has a 56°C versus 45°C condition discrepancy and the candidate fuel-gas continuation on sheet 138 has a 38°C versus 40°C discrepancy; both remain unmatched. The cooling-water circuit, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The title block prints client number 222-32-50-129 and identifies replacement drawing 01990-34-50-129."
       ]
     },
     {
@@ -554,9 +554,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-138.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_105.json",
-      "extraction_sha256": "a3aae92216de039eedf6077bc9938903b664561492ab7c061bbcee550017e0f2",
+      "extraction_sha256": "4170c35a48374cbc8734c09487c3886e1b689b71fac6b5fa6732682e170c79d9",
       "unresolved": [
-        "The sheet 129 gas inlet to 34-V-047, drum overhead to 34-C-048 and scrubber overhead to sheet 139 are traced. The reciprocal sheet 129 gas route, other drum and column connections, branches, equipment, instruments and signals remain untraced. The title block identifies client drawing 222-34-50-138 but prints replacement drawing 01990-34-50-139."
+        "The sheet 129 gas inlet to 34-V-047, drum overhead to 34-C-048 and scrubber overhead to sheet 139 are traced. The candidate sheet 129 gas continuation has a 40°C versus 38°C condition discrepancy and remains unmatched. Other drum and column connections, branches, equipment, instruments and signals remain untraced. The title block identifies client drawing 222-34-50-138 but prints replacement drawing 01990-34-50-139."
       ]
     },
     {
@@ -582,10 +582,10 @@
       ]
     }
   ],
-  "nodes": 603,
-  "edges": 605,
+  "nodes": 607,
+  "edges": 609,
   "edges_by_type": {
-    "FLOWS_TO": 548,
+    "FLOWS_TO": 552,
     "SIGNAL_TO": 6,
     "PART_OF": 51
   },
@@ -638,6 +638,12 @@
       "id": "OPC_34-50-126_PG3412601",
       "tag": "34-50-126",
       "line_number": "6\"-PG-3412601-BB53"
+    },
+    {
+      "page": 96,
+      "id": "OPC_34-50-138_PG3412902",
+      "tag": "34-50-138",
+      "line_number": "3\"-PG-3412902-BA52"
     },
     {
       "page": 98,
@@ -1295,6 +1301,16 @@
         "id": "OPC_34-50-131_PL3413217"
       }
     ],
+    "34-50-138": [
+      {
+        "page": 96,
+        "id": "OPC_34-50-138_PG3412902"
+      },
+      {
+        "page": 106,
+        "id": "OPC_34-50-138_PG3413801"
+      }
+    ],
     "34-50-132": [
       {
         "page": 98,
@@ -1372,9 +1388,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 602,
-  "primitive_nodes": 602,
-  "edges_with_provenance": 605,
+  "nodes_with_provenance": 606,
+  "primitive_nodes": 606,
+  "edges_with_provenance": 609,
   "derived_edges": 0,
   "issues": [
     {
