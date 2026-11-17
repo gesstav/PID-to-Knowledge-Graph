@@ -236,21 +236,20 @@ def main() -> None:
                     ],
                     "status": "source_verified_match",
                 },
-            ],
-            "candidates": [
                 {
                     "connector_id": "34-50-003 / 34-50-029",
                     "line_number": '2"-CH-3402904-AA22',
                     "outgoing": {"page": 29, "to": "34-P-012A/B"},
                     "incoming": {"page": 3, "from": "34-P-015"},
-                    "status": "requires_review",
-                    "reason": (
-                        "Both current sheets show the same line number and reciprocal "
-                        "drawing references, but the line condition is 40°C-ND on page 029 "
-                        "and 40°C-NI on page 003."
-                    ),
-                }
+                    "match_evidence": [
+                        "same printed line number",
+                        "reciprocal drawing references and endpoint descriptions",
+                        "both source PDFs show 40°C-NI; the earlier 029 ND reading was incorrect",
+                    ],
+                    "status": "source_verified_match",
+                },
             ],
+            "candidates": [],
             "unresolved": [
                 {
                     "page": 19,

@@ -27,6 +27,7 @@ REVIEWED = {
             "tiles/r4c5.png",
             "tiles/r5c5.png",
             "tiles/r5c7.png",
+            "source_pdf_crop:sulfiding_connector_condition",
         ],
         "equipment": [
             {
@@ -66,7 +67,7 @@ REVIEWED = {
                 "other_item": "34-P-015",
                 "line_number": '2"-CH-3402904-AA22',
                 "confidence": 0.99,
-                "notes": "Connector and line number verified in source PDF crop; line condition differs on page 029.",
+                "notes": "Connector, line number and 40°C-NI condition verified in the source PDF; the sheet 029 partner has the same condition.",
             },
             {
                 "id": "OPC_34-50-004_PL3400402",
@@ -721,6 +722,13 @@ REVIEWED = {
             "tiles/r6c9.png",
             "source_pdf_crop:left_sulfiding_agent_continuation",
             "source_pdf_crop:right_lower_unifining_continuation",
+            "source_pdf_crop:sulfiding_connector_condition",
+            "tiles/r4c5.png",
+            "tiles/r5c2.png",
+            "tiles/r5c3.png",
+            "tiles/r5c4.png",
+            "tiles/r5c5.png",
+            "tiles/r6c4.png",
         ],
         "equipment": [
             {
@@ -728,15 +736,46 @@ REVIEWED = {
                 "tag": "34-P-015",
                 "kind": "centrifugal_pump",
                 "confidence": 0.9,
-                "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+                "notes": "Tag and pump symbol verified on the overview; the vessel suction and discharge to the sheet 003 connector are traced.",
             },
             {
                 "id": "34-V-036",
                 "tag": "34-V-036",
                 "kind": "vertical_vessel",
                 "confidence": 0.9,
-                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+                "notes": "Tag and vessel symbol verified on the overview; the bottom outlet to 34-P-015 is traced.",
             },
+        ],
+        "components": [
+            {
+                "id": "FV-199", "tag": "FV-199", "kind": "control_valve",
+                "fail_position": "FC", "confidence": 0.99,
+                "notes": "FV-199 is on the sheet 003 discharge route; a parallel bypass is shown.",
+            }
+        ],
+        "lines": [
+            {
+                "id": "L_CH3402903_TO_P015", "line_number": '2"-CH-3402903-AA22',
+                "size": '2"', "service": "CH", "from": "34-V-036", "to": "34-P-015",
+                "flow_direction": "shown", "confidence": 0.99,
+                "notes": 'The vessel bottom outlet runs left and down, then left into the pump suction; the inlet has a 3" x 2" reducer and other connections.',
+            },
+            {
+                "id": "L_P015_TO_FV199", "service": "CH", "from": "34-P-015",
+                "to": "FV-199", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "Pump discharge rises, runs left through the flow elements, and reaches FV-199; other branches and a valve bypass are present.",
+            },
+            {
+                "id": "L_CH3402904_TO_003", "line_number": '2"-CH-3402904-AA22',
+                "size": '2"', "service": "CH", "from": "FV-199",
+                "to": "OPC_34-50-003_CH3402904", "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": "The control-valve outlet runs left to the sheet 003 sulfiding connector; a bypass and other branches are also present.",
+            },
+        ],
+        "unreadable": [
+            "Partial source review only: the vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            'The 34-50-203 continuation on 1½\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed.',
         ],
         "connectors": [
             {
@@ -748,7 +787,7 @@ REVIEWED = {
                 "other_item": "34-P-012A/B",
                 "line_number": '2"-CH-3402904-AA22',
                 "confidence": 0.99,
-                "notes": "Connector and line number verified in source PDF crop; line condition differs on page 003.",
+                "notes": "Connector, line number and 40°C-NI condition verified in the source PDF; the sheet 003 partner has the same condition.",
             },
             {
                 "id": "OPC_34-50-203_CH3402908",
