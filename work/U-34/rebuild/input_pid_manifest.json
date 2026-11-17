@@ -355,7 +355,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-011.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming effluent and top overhead outlet are traced. Vessel bottom outlet, branches, other connectors, instruments and signals remain untraced."
+        "The incoming effluent, top overhead outlet and bottom liquid outlet to sheet 014 are traced. Individual control valve paths and signals, other branches, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -438,7 +438,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-014.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel inlet and liquid outlet, other branches, connectors, instruments and signals remain untraced."
+        "The sheet 011 hydrocarbon inlet, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },

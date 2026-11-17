@@ -39,7 +39,8 @@
       "to": "OPC_34-50-009_PG3401114",
       "flow_direction": "shown",
       "notes": "The vessel top outlet rises and runs left to the sheet 009 hot-separator overhead connector."
-    }
+    },
+    {"id": "L_PL3401101_TO_014", "line_number": "16\"-PL-3401101-FE71", "service": "PL", "from": "34-V-023", "to": "OPC_34-50-014_PZ3401105", "flow_direction": "shown", "notes": "The vessel bottom outlet runs right through parallel level-control paths which rejoin and continue as 10\"-PZ-3401105-BD71 to sheet 014."}
   ],
   "signals": [],
   "off_page_connectors": [
@@ -62,11 +63,12 @@
       "other_item": "34-E-016",
       "line_number": "18\"-PG-3401114-FE71",
       "notes": "Connector, destination and line number verified in tile r1c1."
-    }
+    },
+    {"id": "OPC_34-50-014_PZ3401105", "tag": "34-50-014", "name": "Hydrocarbon to 34-V-024", "direction": "out", "other_drawing": "34-50-014", "other_item": "34-V-024", "line_number": "10\"-PZ-3401105-BD71", "notes": "Connector, destination and line number verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "tiles/r1c1.png", "tiles/r2c1.png", "tiles/r3c4.png"],
+  "tiles_reviewed": ["overview.png", "tiles/r1c1.png", "tiles/r2c1.png", "tiles/r3c4.png", "source_render_crop:hot_separator (page.png, normalized x=0.015..0.84, y=0.13..0.93)"],
   "unreadable": [
-    "Only the incoming effluent and top overhead outlet are traced. Vessel bottom outlet, branches, other connectors, instruments and signals remain untraced."
+    "The incoming effluent, top overhead outlet and bottom liquid outlet to sheet 014 are traced. Individual control valve paths and signals, other branches, connectors, instruments and signals remain untraced."
   ]
 }

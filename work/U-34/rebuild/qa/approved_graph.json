@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_041.json",
-  "reconciliation_sha256": "887a0233bb7b62a49b0bd930d8c07be8dd83489493d0e721df5cd5686e839561",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_042.json",
+  "reconciliation_sha256": "152bfb840dabe83bbae677b8af363777aa6a302deec70049a0c48bd85950f854",
   "dispositions": {
     "NEW_EXTRACTED": 31,
     "REVIEW_REQUIRED": 174
@@ -134,9 +134,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-011.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_011.json",
-      "extraction_sha256": "229597df2b0153c5b5cf44d6ad38afdae833655810d6c5032252e4b2df8c7e80",
+      "extraction_sha256": "c6477ec502891fe066f47ab8b4d077e68c0dd10cc0a39bdbaf4418897bd6ac06",
       "unresolved": [
-        "Only the incoming effluent and top overhead outlet are traced. Vessel bottom outlet, branches, other connectors, instruments and signals remain untraced."
+        "The incoming effluent, top overhead outlet and bottom liquid outlet to sheet 014 are traced. Individual control valve paths and signals, other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -167,9 +167,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_014.json",
-      "extraction_sha256": "9b5f0bb228c9440cc395f92f027416e24215d9fe5147b9ec0055a1e503bd6f64",
+      "extraction_sha256": "ed41f29f3ba85999b1ad9767983f329807b12769dcae26af0a0c5faf82448d51",
       "unresolved": [
-        "The sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel inlet and liquid outlet, other branches, connectors, instruments and signals remain untraced."
+        "The sheet 011 hydrocarbon inlet, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -362,14 +362,14 @@
       ]
     }
   ],
-  "nodes": 315,
-  "edges": 295,
+  "nodes": 319,
+  "edges": 300,
   "edges_by_type": {
-    "FLOWS_TO": 258,
+    "FLOWS_TO": 263,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
-  "verified_connector_matches": 52,
+  "verified_connector_matches": 53,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -625,6 +625,10 @@
       {
         "page": 9,
         "id": "OPC_34-50-011_PG3401114"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-011_PZ3401105"
       }
     ],
     "34-50-012": [
@@ -647,6 +651,20 @@
       {
         "page": 20,
         "id": "OPC_34-50-012_PG3402003"
+      }
+    ],
+    "34-50-014": [
+      {
+        "page": 11,
+        "id": "OPC_34-50-014_PZ3401105"
+      },
+      {
+        "page": 13,
+        "id": "OPC_34-50-014_PZ3401304"
+      },
+      {
+        "page": 15,
+        "id": "OPC_34-50-014_PZ3401407"
       }
     ],
     "34-50-013": [
@@ -693,16 +711,6 @@
       {
         "page": 19,
         "id": "OPC_34-50-018_PG3401801"
-      }
-    ],
-    "34-50-014": [
-      {
-        "page": 13,
-        "id": "OPC_34-50-014_PZ3401304"
-      },
-      {
-        "page": 15,
-        "id": "OPC_34-50-014_PZ3401407"
       }
     ],
     "34-50-016": [
@@ -854,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 314,
-  "primitive_nodes": 314,
-  "edges_with_provenance": 295,
+  "nodes_with_provenance": 318,
+  "primitive_nodes": 318,
+  "edges_with_provenance": 300,
   "derived_edges": 0,
   "issues": [
     {
@@ -1106,14 +1114,6 @@
       "node": "34-E-013",
       "sheet": "SHEET:222-34-50-008",
       "page": 8
-    },
-    {
-      "severity": "warning",
-      "code": "equipment_not_connected",
-      "message": "equipment 34-V-024 has no process connections",
-      "node": "34-V-024",
-      "sheet": "SHEET:01990-34-50-014",
-      "page": 14
     },
     {
       "severity": "warning",
