@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_058.json",
-  "reconciliation_sha256": "163434ed60d7464fd2689a2fe0985fe2935ab50d999ce68cae80fb98d1ac859f",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_059.json",
+  "reconciliation_sha256": "7a12e5ab2811323911aab34804eeadd1a92dbb19aca715d60960fe1cacbbf5e3",
   "dispositions": {
     "NEW_EXTRACTED": 48,
     "REVIEW_REQUIRED": 157
@@ -521,9 +521,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-135.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_102.json",
-      "extraction_sha256": "049ebe02176fbb2f24f1c95960e8176dbff4836bc1937239061958e66106250f",
+      "extraction_sha256": "3d47540dc9437e05ccba3ef394bf177f2245c51a9518b63f7f1dcedf5003fe3f",
       "unresolved": [
-        "The incoming LPG through the feed circuit of 34-E-064 to 34-C-064 and its overhead to sheet 136 are traced. Exchanger bottoms circuit, other column connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved. The title block identifies replacement drawing 01990-34-50-135."
+        "The incoming LPG through the feed circuit of 34-E-064 to 34-C-064, its overhead to sheet 136, and incoming reflux are traced. Exchanger bottoms circuit, other column connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved. The title block identifies replacement drawing 01990-34-50-135."
       ]
     },
     {
@@ -532,9 +532,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-136.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_103.json",
-      "extraction_sha256": "fbaee2a4c084892d53668b621008e8efdb860a6037ecd92b6e0f61a13479824d",
+      "extraction_sha256": "73844f4d7f276ca271a26566c68bb605d78ca923a4b2816fc5bee74e0462b144",
       "unresolved": [
-        "Only the incoming depropanizer overhead through PV-346 and 34-E-067 to 34-V-065 is traced. Cooling-water circuit, valve bypasses, receiver outlets, other connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved."
+        "The incoming depropanizer overhead through PV-346 and 34-E-067 to 34-V-065, and receiver liquid through XV-323, pumps 34-P-055A/B and FV-373 to sheet 135 are traced. Cooling-water circuit, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved."
       ]
     },
     {
@@ -549,10 +549,10 @@
       ]
     }
   ],
-  "nodes": 561,
-  "edges": 563,
+  "nodes": 574,
+  "edges": 577,
   "edges_by_type": {
-    "FLOWS_TO": 509,
+    "FLOWS_TO": 523,
     "SIGNAL_TO": 6,
     "PART_OF": 48
   },
@@ -611,6 +611,18 @@
       "id": "OPC_34-50-126_PL3412610",
       "tag": "34-50-126",
       "line_number": "4\"-PL-3412610-AA22"
+    },
+    {
+      "page": 102,
+      "id": "OPC_34-50-136_PL3413605",
+      "tag": "34-50-136",
+      "line_number": "3\"-PL-3413605-BB21"
+    },
+    {
+      "page": 103,
+      "id": "OPC_34-50-135_PL3413605",
+      "tag": "34-50-135",
+      "line_number": "3\"-PL-3413605-BB21"
     }
   ],
   "duplicate_connector_tags": {
@@ -1282,12 +1294,26 @@
       {
         "page": 103,
         "id": "OPC_34-50-135_PG3413501"
+      },
+      {
+        "page": 103,
+        "id": "OPC_34-50-135_PL3413605"
+      }
+    ],
+    "34-50-136": [
+      {
+        "page": 102,
+        "id": "OPC_34-50-136_PG3413501"
+      },
+      {
+        "page": 102,
+        "id": "OPC_34-50-136_PL3413605"
       }
     ]
   },
-  "nodes_with_provenance": 560,
-  "primitive_nodes": 560,
-  "edges_with_provenance": 563,
+  "nodes_with_provenance": 573,
+  "primitive_nodes": 573,
+  "edges_with_provenance": 577,
   "derived_edges": 0,
   "issues": [
     {
