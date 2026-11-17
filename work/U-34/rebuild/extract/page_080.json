@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "page": 80,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-113", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Feed Heater, Piping & Instrument Diagram", "revision": "5", "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-H-040", "tag": "34-H-040", "kind": "heat_exchanger", "name": "Product fractionator feed heater", "attributes": {"verified_single_circuit_lines": ["L_H040_TO_116"]}, "notes": "Only the shown radiant coil outlet is represented; its inlet continues via sheet 114 and remains untraced."}
+  ],
+  "components": [
+    {"id": "FV-323A", "tag": "FV-323A", "kind": "control_valve", "notes": "Flow-control valve shown on heater pass 1; a bypass is also shown."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3411205_TO_FV323A", "line_number": "10\"-PL-3411205-BA55", "size": "10\"", "service": "PL", "from": "OPC_34-50-112_PL3411205", "to": "FV-323A", "flow_direction": "shown", "notes": "The incoming header branches to the shown 6-inch pass 1 flow-control valve."},
+    {"id": "L_FV323A_TO_114", "line_number": "6\"-PL-3411303-BA55", "size": "6\"", "service": "PL", "from": "FV-323A", "to": "OPC_34-50-114_PL3411303", "flow_direction": "shown", "notes": "The controlled pass 1 inlet runs right and down, continues across a drawing break, then runs down and right to sheet 114."},
+    {"id": "L_H040_TO_116", "line_number": "10\"-PZ-3411311-BA55", "size": "10\"", "service": "PZ", "from": "34-H-040", "to": "OPC_34-50-116_PZ3411302", "flow_direction": "shown", "notes": "The shown coil outlet joins the 24-inch common heated feed header, which runs right and down to sheet 116; other heater passes also join."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-112_PL3411205", "tag": "34-50-112", "name": "Preflash drum bottoms from 34-P-044A/B", "direction": "in", "other_drawing": "34-50-112", "other_item": "34-P-044A/B", "line_number": "10\"-PL-3411205-BA55", "notes": "Connector, source, line number and 256°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-116_PZ3411302", "tag": "34-50-116", "name": "Feed to 34-C-052", "direction": "out", "other_drawing": "34-50-116", "other_item": "34-C-052", "line_number": "24\"-PZ-3411302-BA55", "notes": "Connector, destination, line number and 384°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-114_PL3411303", "tag": "34-50-114", "name": "Preflash drum bottom - pass 1", "direction": "out", "other_drawing": "34-50-114", "line_number": "6\"-PL-3411303-BA55", "notes": "Connector, description, line number and 256°C-HC condition verified in source-render crop; no destination item printed."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:heater_inlet (page.png, normalized x=0.04..0.72, y=0.34..0.56)", "source_render_crop:heater_outlet (page.png, normalized x=0.42..0.82, y=0.34..0.83)", "source_render_crop:title (page.png, normalized x=0.81..0.99, y=0.78..0.995)", "source_render_crop:coil (page.png, normalized x=0.30..0.58, y=0.38..0.63)", "source_render_crop:pass1_connector (page.png, normalized x=0.69..0.83, y=0.84..0.93)"],
+  "unreadable": ["Incoming preflash bottoms through FV-323A to the sheet 114 pass 1 connector and the radiant coil outlet to sheet 116 are traced separately. The pass 1 route through sheet 114 and its connection to the radiant coil remain untraced; other heater passes, valve bypass, branches and connectors, instruments and signals remain untraced."]
+}
