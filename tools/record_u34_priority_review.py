@@ -319,7 +319,12 @@ REVIEWED = {
         ],
     },
     19: {
-        "tiles": ["overview.png", "tiles/r1c4.png", "tiles/r3c4.png"],
+        "tiles": [
+            "overview.png",
+            "tiles/r1c4.png",
+            "tiles/r3c4.png",
+            "source_pdf_crop:top_34-50-020_line",
+        ],
         "equipment": [
             {
                 "id": "34-V-033",
@@ -341,7 +346,20 @@ REVIEWED = {
                 "line_number": '16"-PG-3401901-FA21',
                 "confidence": 0.99,
                 "notes": "Connector, service, and line number verified in tile r1c4.",
+            },
+            {
+                "id": "OPC_34-50-020_PG3402004",
+                "tag": "34-50-020",
+                "name": "Undescribed PG continuation",
+                "direction": "out",
+                "line_number": '4"-PG-3402004-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and rightward flow arrow are visible; no destination description or equipment endpoint is printed.",
             }
+        ],
+        "unreadable": [
+            "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            'A second 34-50-020 callout is verified on 4"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed; no equipment endpoint or topology is asserted.',
         ],
     },
     20: {

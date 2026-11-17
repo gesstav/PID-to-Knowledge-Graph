@@ -42,6 +42,18 @@
       "other_drawing": "222-34-50-020",
       "other_item": "34-K-005",
       "line_number": "16\"-PG-3401901-FA21"
+    },
+    {
+      "id": "OPC_34-50-020_PG3402004",
+      "tag": "34-50-020",
+      "name": "Undescribed PG continuation",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, line number, and rightward flow arrow are visible; no destination description or equipment endpoint is printed.",
+      "attributes": {},
+      "direction": "out",
+      "line_number": "4\"-PG-3402004-AA22"
     }
   ],
   "boundaries": [],
@@ -49,10 +61,11 @@
     "overview.png",
     "overview.png",
     "tiles/r1c4.png",
-    "tiles/r3c4.png"
+    "tiles/r3c4.png",
+    "source_pdf_crop:top_34-50-020_line"
   ],
   "unreadable": [
     "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
-    "A second 34-50-020 callout is visible above the recycle-gas connector, but its line number, direction, and endpoint have not been verified; no connector record or topology is asserted for it."
+    "A second 34-50-020 callout is verified on 4\"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed; no equipment endpoint or topology is asserted."
   ]
 }

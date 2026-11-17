@@ -253,11 +253,10 @@ def main() -> None:
                 {
                     "page": 19,
                     "connector_id": "34-50-020",
-                    "line_number": None,
+                    "line_number": '4"-PG-3402004-AA22',
                     "reason": (
-                        "A second callout with this identifier is visible above the matched "
-                        "recycle-gas connector, but its line number, direction, and endpoint "
-                        "are unverified."
+                        "A second callout with this identifier and an outflow arrow is verified, "
+                        "but the destination description and partner endpoint are not printed."
                     ),
                 },
                 {
