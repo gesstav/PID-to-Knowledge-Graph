@@ -4,22 +4,33 @@
   "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-132", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Debutanizer Receiver, Piping & Instrument Diagram", "revision": "5", "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"},
   "equipment": [
     {"id": "34-EA-050", "tag": "34-EA-050", "kind": "heat_exchanger", "name": "Debutanizer condenser", "attributes": {"verified_single_circuit_lines": ["L_PV338_TO_EA050", "L_EA050_TO_V061"], "verified_service_transition": {"line_services": {"L_PV338_TO_EA050": "PG", "L_EA050_TO_V061": "PL"}, "evidence": "The source shows the overhead vapor entering the air condenser and its liquid outlet flowing to the receiver on the same shown process circuit."}}, "notes": "Only the shown debutanizer overhead process circuit is emitted."},
-    {"id": "34-V-061", "tag": "34-V-061", "kind": "horizontal_vessel", "name": "Debutanizer receiver", "notes": "Vessel tag, symbol and condenser inlet verified in source render."}
+    {"id": "34-V-061", "tag": "34-V-061", "kind": "horizontal_vessel", "name": "Debutanizer receiver", "notes": "Vessel tag, symbol and condenser inlet verified in source render."},
+    {"id": "34-P-054A", "tag": "34-P-054A", "kind": "pump", "name": "Debutanizer overhead pump A", "notes": "Pump tag, symbol and flow direction verified in source render."},
+    {"id": "34-P-054B", "tag": "34-P-054B", "kind": "pump", "name": "Debutanizer overhead pump B", "notes": "Pump tag, symbol and flow direction verified in source render."}
   ],
   "components": [
-    {"id": "PV-338", "tag": "PV-338", "kind": "control_valve", "fail_position": "FO", "notes": "Pressure-control valve shown on the condenser inlet; a bypass is also shown."}
+    {"id": "PV-338", "tag": "PV-338", "kind": "control_valve", "fail_position": "FO", "notes": "Pressure-control valve shown on the condenser inlet; a bypass is also shown."},
+    {"id": "XV-321", "tag": "XV-321", "kind": "on_off_valve", "notes": "Shutdown valve shown on the receiver liquid outlet."},
+    {"id": "FV-367", "tag": "FV-367", "kind": "control_valve", "fail_position": "FO", "notes": "Flow-control valve shown on the reflux line; a bypass is also shown."}
   ],
   "instruments": [],
   "lines": [
     {"id": "L_131_TO_PV338", "line_number": "6\"-PG-3413101-AA21", "size": "6\"", "service": "PG", "from": "OPC_34-50-131_PG3413101", "to": "PV-338", "flow_direction": "shown", "notes": "Incoming debutanizer overhead runs right and down through PV-338."},
     {"id": "L_PV338_TO_EA050", "line_number": "6\"-PG-3413101-AA21", "size": "6\"", "service": "PG", "from": "PV-338", "to": "34-EA-050", "flow_direction": "shown", "notes": "The line continues right and down to the air condenser; a valve bypass is shown."},
-    {"id": "L_EA050_TO_V061", "line_number": "4\"-PL-3413205-AA21", "size": "4\"", "service": "PL", "from": "34-EA-050", "to": "34-V-061", "flow_direction": "shown", "notes": "The condenser outlet runs down, left and down into the receiver."}
+    {"id": "L_EA050_TO_V061", "line_number": "4\"-PL-3413205-AA21", "size": "4\"", "service": "PL", "from": "34-EA-050", "to": "34-V-061", "flow_direction": "shown", "notes": "The condenser outlet runs down, left and down into the receiver."},
+    {"id": "L_V061_TO_XV321", "line_number": "6\"-PL-3413265-AA21", "size": "6\"", "service": "PL", "from": "34-V-061", "to": "XV-321", "flow_direction": "shown", "notes": "The receiver liquid outlet runs down through XV-321."},
+    {"id": "L_XV321_TO_P054A", "line_number": "6\"-PL-3413209-BA21", "size": "6\"", "service": "PL", "from": "XV-321", "to": "34-P-054A", "flow_direction": "shown", "notes": "The suction header runs down and left to pump A, with a branch to pump B; the pump A inlet is labelled 6\"-PL-3413211-BA21."},
+    {"id": "L_SUCTION_TO_P054B", "line_number": "6\"-PL-3413210-BA21", "size": "6\"", "service": "PL", "from": {"line": "L_XV321_TO_P054A"}, "to": "34-P-054B", "flow_direction": "shown", "notes": "The common suction header branches to pump B."},
+    {"id": "L_P054A_TO_FV367", "line_number": "3\"-PL-3413214-BA21", "size": "3\"", "service": "PL", "from": "34-P-054A", "to": "FV-367", "flow_direction": "shown", "notes": "Pump A discharge runs up and right to the common header, then up through FV-367; the reflux segment is labelled 3\"-PL-3413216-BA21."},
+    {"id": "L_P054B_TO_HEADER", "line_number": "3\"-PL-3413214-BA21", "size": "3\"", "service": "PL", "from": "34-P-054B", "to": {"line": "L_P054A_TO_FV367"}, "flow_direction": "shown", "notes": "Pump B discharge rises to join the common discharge header."},
+    {"id": "L_FV367_TO_131", "line_number": "3\"-PL-3413217-AA21", "size": "3\"", "service": "PL", "from": "FV-367", "to": "OPC_34-50-131_PL3413217", "flow_direction": "shown", "notes": "The controlled reflux continues up and left to sheet 131; a valve bypass is shown."}
   ],
   "signals": [],
   "off_page_connectors": [
-    {"id": "OPC_34-50-131_PG3413101", "tag": "34-50-131", "name": "Debutanizer overhead from 34-C-060", "direction": "in", "other_drawing": "34-50-131", "other_item": "34-C-060", "line_number": "6\"-PG-3413101-AA21", "notes": "Connector, source, line number and 70°C-PP condition verified in source-render crop."}
+    {"id": "OPC_34-50-131_PG3413101", "tag": "34-50-131", "name": "Debutanizer overhead from 34-C-060", "direction": "in", "other_drawing": "34-50-131", "other_item": "34-C-060", "line_number": "6\"-PG-3413101-AA21", "notes": "Connector, source, line number and 70°C-PP condition verified in source-render crop."},
+    {"id": "OPC_34-50-131_PL3413217", "tag": "34-50-131", "name": "Debutanizer reflux to 34-C-060", "direction": "out", "other_drawing": "34-50-131", "other_item": "34-C-060", "line_number": "3\"-PL-3413217-AA21", "notes": "Connector, destination, line number and 62°C-NI condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:condenser (page.png, normalized x=0.01..0.90, y=0.04..0.72)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
-  "unreadable": ["Only the incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061 is traced. Valve bypasses, receiver outlets, other connections and branches, equipment, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:condenser (page.png, normalized x=0.01..0.90, y=0.04..0.72)", "source_render_crop:pumps (page.png, normalized x=0.04..0.79, y=0.28..0.93)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061 and receiver liquid through XV-321, pumps 34-P-054A/B and FV-367 to sheet 131 are traced. Valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."]
 }
