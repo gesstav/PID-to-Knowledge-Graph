@@ -18,7 +18,7 @@
       "status": null,
       "confidence": 0.9,
       "bbox": null,
-      "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+      "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
       "attributes": {},
       "kind": "centrifugal_pump",
       "part_of": null
@@ -30,7 +30,7 @@
       "status": null,
       "confidence": 0.9,
       "bbox": null,
-      "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+      "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
       "attributes": {},
       "kind": "centrifugal_pump",
       "part_of": null
@@ -38,7 +38,30 @@
   ],
   "components": [],
   "instruments": [],
-  "lines": [],
+  "lines": [
+    {
+      "id": "L_PL3400304_TO_A",
+      "line_number": "16\"-PL-3400304-GA21",
+      "size": "16\"",
+      "service": "PL",
+      "from": "OPC_34-50-003_PL3400304",
+      "to": "34-P-012A",
+      "flow_direction": "shown",
+      "confidence": 0.99,
+      "notes": "The incoming suction header branches toward pump B before continuing through pump A's suction valve and 16\" x 10\" reducer."
+    },
+    {
+      "id": "L_PL3400304_TO_B",
+      "line_number": "16\"-PL-3400304-GA21",
+      "size": "16\"",
+      "service": "PL",
+      "from": {"line": "L_PL3400304_TO_A"},
+      "to": "34-P-012B",
+      "flow_direction": "shown",
+      "confidence": 0.99,
+      "notes": "The feed header branches before pump A's suction valve, runs right and down to pump B, and passes its suction valve and 16\" x 10\" reducer."
+    }
+  ],
   "signals": [],
   "off_page_connectors": [
     {
@@ -75,10 +98,11 @@
     "overview.png",
     "tiles/r6c9.png",
     "source_pdf_crop:left_spillback_feed_connector_panel",
-    "source_pdf_crop:pump_suction_header_and_discharge"
+    "source_pdf_crop:pump_suction_header_and_discharge",
+    "tiles/r5c3.png",
+    "tiles/r5c5.png"
   ],
   "unreadable": [
-    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
-    "The 16-inch feed from 34-50-003 and 8-inch spillback to 34-50-003 are visible across the pump area, but branch points, reducer/valve order, and the separate P-012A/B path endpoints have not been fully traced; no line edges are asserted."
+    "Partial source review only: the sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
   ]
 }

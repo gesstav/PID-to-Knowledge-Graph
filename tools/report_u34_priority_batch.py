@@ -77,6 +77,7 @@ def main() -> None:
                     }
                 )
         for line in extraction.lines:
+            serialized_line = line.model_dump(mode="json", by_alias=True)
             relationships.append(
                 {
                     "page": page,
@@ -86,8 +87,8 @@ def main() -> None:
                     "local_id": line.id,
                     "relationship_type": "physical_line",
                     "line_number": line.line_number,
-                    "from": line.from_,
-                    "to": line.to,
+                    "from": serialized_line["from"],
+                    "to": serialized_line["to"],
                     "path": line.path,
                     "flow_direction": line.flow_direction,
                 }

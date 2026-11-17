@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 
-def test_priority_report_records_signal_provenance(tmp_path, monkeypatch):
+def test_priority_report_records_signal_and_branch_provenance(tmp_path, monkeypatch):
     root = Path(__file__).resolve().parent.parent
     spec = importlib.util.spec_from_file_location(
         "u34_report", root / "tools" / "report_u34_priority_batch.py"
@@ -20,6 +20,11 @@ def test_priority_report_records_signal_provenance(tmp_path, monkeypatch):
             "page": page,
             "sheet": {"drawing_number": f"sheet-{page}"},
             "signals": [{"from": "IS-151", "to": "XV-165"}] if page == 3 else [],
+            "lines": [{
+                "id": "branch",
+                "from": {"line": "header"},
+                "to": "pump",
+            }] if page == 4 else [],
             "tiles_reviewed": ["tile.png"],
         }
         (tmp_path / f"page_{page}.json").write_text(json.dumps(extraction))
@@ -54,3 +59,4 @@ def test_priority_report_records_signal_provenance(tmp_path, monkeypatch):
     assert provenance["relationships"][0]["local_id"] == "signal_1"
     assert provenance["relationships"][0]["source_pdf"] == "source_3.pdf"
     assert provenance["items"][0]["local_id"] == "signal_1"
+    assert provenance["relationships"][1]["from"]["line"] == "header"
