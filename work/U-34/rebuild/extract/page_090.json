@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "page": 90,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-123", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Wash Water System, Piping & Instrument Diagram", "revision": "6", "issue_status": "As Built for 2014 Shutdown (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-V-056", "tag": "34-V-056", "kind": "vertical_vessel", "name": "Wash water tank", "notes": "Tank tag, symbol and bottom outlet verified in source-render crop."},
+    {"id": "34-P-065A", "tag": "34-P-065A", "kind": "pump", "name": "HC wash water pump A", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-065B", "tag": "34-P-065B", "kind": "pump", "name": "HC wash water pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."}
+  ],
+  "components": [
+    {"id": "XV-324", "tag": "XV-324", "kind": "valve", "fail_position": "FC", "notes": "Shutdown valve on the common HC wash-water discharge, shown TSD."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_V056_TO_P065A", "line_number": "4\"-PW-3412304-FA21", "size": "4\"", "service": "PW", "from": "34-V-056", "to": "34-P-065A", "flow_direction": "shown", "notes": "The tank bottom outlet 6\"-PW-3412313-AA22 feeds the common suction header and pump A."},
+    {"id": "L_V056_TO_P065B", "line_number": "4\"-PW-3412308-FA21", "size": "4\"", "service": "PW", "from": "34-V-056", "to": "34-P-065B", "flow_direction": "shown", "notes": "The tank bottom outlet 6\"-PW-3412313-AA22 feeds the common suction header and pump B."},
+    {"id": "L_P065A_TO_XV324", "line_number": "4\"-PW-3412302-FA21", "size": "4\"", "service": "PW", "from": "34-P-065A", "to": "XV-324", "flow_direction": "shown", "notes": "Pump A discharge runs up to the common header and left through XV-324; minimum-flow branches are excluded."},
+    {"id": "L_P065B_TO_XV324", "line_number": "4\"-PW-3412302-FA21", "size": "4\"", "service": "PW", "from": "34-P-065B", "to": "XV-324", "flow_direction": "shown", "notes": "Pump B discharge runs up to the common header and left through XV-324; minimum-flow branches are excluded."},
+    {"id": "L_XV324_TO_012", "line_number": "4\"-PW-3412302-FA21", "size": "4\"", "service": "PW", "from": "XV-324", "to": "OPC_34-50-012_PW3412302", "flow_direction": "shown", "notes": "The shutdown-valve outlet runs left, down and left to sheet 012."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-012_PW3412302", "tag": "34-50-012", "name": "Wash water to 34-EA-007 at reactor section", "direction": "out", "other_drawing": "34-50-012", "other_item": "34-EA-007", "line_number": "4\"-PW-3412302-FA21", "notes": "Connector, destination, line number and 52°C-W condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:water (page.png, normalized x=0.01..0.56, y=0.26..0.88)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)"],
+  "unreadable": ["Only the wash-water tank bottom through HC wash-water pumps P-065A/B and XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."]
+}

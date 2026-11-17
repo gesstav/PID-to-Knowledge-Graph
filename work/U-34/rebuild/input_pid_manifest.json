@@ -385,7 +385,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-012.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The hot-separator overhead and recycle-gas spillback to the condenser, its outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
+        "The hot-separator overhead, recycle-gas spillback and wash-water injection to the condenser inlet, its outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2610,18 +2610,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_90_title.png",
       "hints_path": "work/U-34/hints/page_90.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_090.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-123",
+        "revision": "6",
+        "issue_status": "As Built for 2014 Shutdown (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-123.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the wash-water tank bottom through HC wash-water pumps P-065A/B and XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-124",
