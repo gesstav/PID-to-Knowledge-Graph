@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_074.json",
-  "reconciliation_sha256": "c0910cf83ef35447aabcc42a65f9a60ac184c778993843476be5ef823aed93ef",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_075.json",
+  "reconciliation_sha256": "8a8dcae00b191024ee47134199072dfb3e695a098d3f0a7dc68b7153511b3795",
   "dispositions": {
     "NEW_EXTRACTED": 57,
     "REVIEW_REQUIRED": 148
@@ -432,9 +432,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-117.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_084.json",
-      "extraction_sha256": "2e704e40eafbc230bb5ba42db48839bd05cc4dd371ce6fb7fc8c1ef35562a9a7",
+      "extraction_sha256": "da30383bf132c15bd32b71a0a966da846922cb00c818c8b948b25f1a9b2e4525",
       "unresolved": [
-        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, and reboiler return from sheet 140 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
+        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, reboiler return from sheet 140, and feed branch through pumparound pumps to sheet 122 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -487,9 +487,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-122.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_089.json",
-      "extraction_sha256": "f4ff3bfa8b3a6ac1b6567dbd418e81c0e79a0daebf14ac4dbcfbe7dd1591013b",
+      "extraction_sha256": "fcb3c9695bc3d3378d28c4f7eb97c9044e332bf0e75df71f6f2f5c63d1ec1422",
       "unresolved": [
-        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The reboiler and diesel pumparound circuits, bypasses, other branches, connectors, instruments and signals remain untraced."
+        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -531,9 +531,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_098.json",
-      "extraction_sha256": "6a2d37243eb604bae026d4248e97b82fda8d872206a54b6fade498c0dcef1619",
+      "extraction_sha256": "2df23474538a5d5b5257606e0de8efcdbca899595df2b88631f666455dbc880c",
       "unresolved": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, and its overhead to sheet 132, are traced. The candidate sheet 126 continuation has a 114°C versus 125°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The sheet 126 pumparound continuation is unmodeled; the candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -647,14 +647,14 @@
       ]
     }
   ],
-  "nodes": 791,
-  "edges": 812,
+  "nodes": 814,
+  "edges": 836,
   "edges_by_type": {
-    "FLOWS_TO": 749,
+    "FLOWS_TO": 773,
     "SIGNAL_TO": 6,
     "PART_OF": 57
   },
-  "verified_connector_matches": 87,
+  "verified_connector_matches": 89,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -739,6 +739,12 @@
       "id": "OPC_34-50-126_PL3412610",
       "tag": "34-50-126",
       "line_number": "4\"-PL-3412610-AA22"
+    },
+    {
+      "page": 98,
+      "id": "OPC_34-50-126_PL3413105",
+      "tag": "34-50-126",
+      "line_number": "8\"-PL-3413105-BA22"
     },
     {
       "page": 102,
@@ -1428,6 +1434,10 @@
         "id": "OPC_34-50-117_PL3411714"
       },
       {
+        "page": 89,
+        "id": "OPC_34-50-117_PL3411707"
+      },
+      {
         "page": 107,
         "id": "OPC_34-50-117_PL3411715"
       },
@@ -1454,6 +1464,20 @@
       {
         "page": 84,
         "id": "OPC_34-50-140_PZ3414002"
+      }
+    ],
+    "34-50-122": [
+      {
+        "page": 84,
+        "id": "OPC_34-50-122_PL3411707"
+      },
+      {
+        "page": 92,
+        "id": "OPC_34-50-122_PL3412204"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-122_PL3412207"
       }
     ],
     "34-50-119": [
@@ -1484,6 +1508,24 @@
         "id": "OPC_34-50-115_PG3412201"
       }
     ],
+    "34-50-131": [
+      {
+        "page": 89,
+        "id": "OPC_34-50-131_PL3412207"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-131_PL3412610"
+      },
+      {
+        "page": 99,
+        "id": "OPC_34-50-131_PG3413101"
+      },
+      {
+        "page": 99,
+        "id": "OPC_34-50-131_PL3413217"
+      }
+    ],
     "34-50-126": [
       {
         "page": 92,
@@ -1500,6 +1542,10 @@
       {
         "page": 98,
         "id": "OPC_34-50-126_PL3412610"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-126_PL3413105"
       }
     ],
     "34-50-129": [
@@ -1514,20 +1560,6 @@
       {
         "page": 105,
         "id": "OPC_34-50-129_PG3412902"
-      }
-    ],
-    "34-50-131": [
-      {
-        "page": 93,
-        "id": "OPC_34-50-131_PL3412610"
-      },
-      {
-        "page": 99,
-        "id": "OPC_34-50-131_PG3413101"
-      },
-      {
-        "page": 99,
-        "id": "OPC_34-50-131_PL3413217"
       }
     ],
     "34-50-138": [
@@ -1617,9 +1649,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 790,
-  "primitive_nodes": 790,
-  "edges_with_provenance": 812,
+  "nodes_with_provenance": 813,
+  "primitive_nodes": 813,
+  "edges_with_provenance": 836,
   "derived_edges": 0,
   "issues": [
     {
@@ -1901,6 +1933,14 @@
       "sheet": "SHEET:01990-34-50-117",
       "page": 84,
       "node": "XV-314"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-117",
+      "page": 84,
+      "node": "XV-339"
     },
     {
       "severity": "info",

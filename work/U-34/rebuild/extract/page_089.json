@@ -5,11 +5,13 @@
   "equipment": [
     {"id": "34-C-055", "tag": "34-C-055", "kind": "column", "name": "Heavy naphtha stripper", "notes": "Tag, symbol, feed, overhead and bottom connections verified in source-render crop."},
     {"id": "34-P-050A", "tag": "34-P-050A", "kind": "pump", "name": "Heavy naphtha product pump A", "notes": "Tag, symbol, suction and discharge verified in source-render crop."},
-    {"id": "34-P-050B", "tag": "34-P-050B", "kind": "pump", "name": "Heavy naphtha product pump B", "notes": "Tag, symbol, suction and discharge verified in source-render crop."}
+    {"id": "34-P-050B", "tag": "34-P-050B", "kind": "pump", "name": "Heavy naphtha product pump B", "notes": "Tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-E-054", "tag": "34-E-054", "kind": "heat_exchanger", "name": "Heavy naphtha stripper reboiler", "attributes": {"verified_single_circuit_lines": ["L_PL3411707_TO_E054", "L_E054_TO_FV347"]}, "notes": "Only the diesel pumparound heating circuit is emitted; the heavy naphtha circuit is excluded."}
   ],
   "components": [
     {"id": "LV-324", "tag": "LV-324", "kind": "control_valve", "fail_position": "FC", "notes": "Level-control valve on the stripper feed; bypass excluded."},
-    {"id": "XV-342", "tag": "XV-342", "kind": "valve", "notes": "Shutdown valve on the pump suction header, shown TSD."}
+    {"id": "XV-342", "tag": "XV-342", "kind": "valve", "notes": "Shutdown valve on the pump suction header, shown TSD."},
+    {"id": "FV-347", "tag": "FV-347", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve on the E-054 diesel pumparound outlet; bypass excluded."}
   ],
   "instruments": [],
   "lines": [
@@ -20,15 +22,20 @@
     {"id": "L_XV342_TO_P050A", "line_number": "8\"-PL-3412203-BA22", "size": "8\"", "service": "PL", "from": "XV-342", "to": "34-P-050A", "flow_direction": "shown", "notes": "The common suction line branches to pump A."},
     {"id": "L_XV342_TO_P050B", "line_number": "8\"-PL-3412203-BA22", "size": "8\"", "service": "PL", "from": "XV-342", "to": "34-P-050B", "flow_direction": "shown", "notes": "The common suction line branches to pump B."},
     {"id": "L_P050A_TO_125", "line_number": "6\"-PL-3412204-BA22", "size": "6\"", "service": "PL", "from": "34-P-050A", "to": "OPC_34-50-125_PL3412204", "flow_direction": "shown", "notes": "Pump A discharge joins the common header and runs to sheet 125; recirculation is excluded."},
-    {"id": "L_P050B_TO_125", "line_number": "6\"-PL-3412204-BA22", "size": "6\"", "service": "PL", "from": "34-P-050B", "to": "OPC_34-50-125_PL3412204", "flow_direction": "shown", "notes": "Pump B discharge joins the common header and runs to sheet 125; recirculation is excluded."}
+    {"id": "L_P050B_TO_125", "line_number": "6\"-PL-3412204-BA22", "size": "6\"", "service": "PL", "from": "34-P-050B", "to": "OPC_34-50-125_PL3412204", "flow_direction": "shown", "notes": "Pump B discharge joins the common header and runs to sheet 125; recirculation is excluded."},
+    {"id": "L_PL3411707_TO_E054", "line_number": "8\"-PL-3411707-BA55", "size": "8\"", "service": "PL", "from": "OPC_34-50-117_PL3411707", "to": "34-E-054", "flow_direction": "shown", "notes": "Incoming diesel pumparound runs right and up into the reboiler lower right heating connection; bypass excluded."},
+    {"id": "L_E054_TO_FV347", "line_number": "8\"-PL-3412207-BA22", "size": "8\"", "service": "PL", "from": "34-E-054", "to": "FV-347", "flow_direction": "shown", "notes": "The upper right heating connection runs right and down to FV-347."},
+    {"id": "L_FV347_TO_131", "line_number": "8\"-PL-3412207-BA22", "size": "8\"", "service": "PL", "from": "FV-347", "to": "OPC_34-50-131_PL3412207", "flow_direction": "shown", "notes": "The valve outlet runs down and right to sheet 131; the bypass rejoins the route."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-115_PL3411504", "tag": "34-50-115", "name": "Heavy naphtha liquids from 34-C-052", "direction": "in", "other_drawing": "34-50-115", "other_item": "34-C-052", "line_number": "10\"-PL-3411504-AA22", "notes": "Connector, source, line number and 135°C-HC condition verified in source-render crop."},
     {"id": "OPC_34-50-115_PG3412201", "tag": "34-50-115", "name": "Heavy naphtha stripper vapors to 34-C-052", "direction": "out", "other_drawing": "34-50-115", "other_item": "34-C-052", "line_number": "14\"-PG-3412201-AA22", "notes": "Connector, destination, line number and 139°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-125_PL3412204", "tag": "34-50-125", "name": "Heavy naphtha product to 34-E-057", "direction": "out", "other_drawing": "34-50-125", "other_item": "34-E-057", "line_number": "6\"-PL-3412204-BA22", "notes": "Connector, destination, line number and 144°C-HC condition verified in source-render crop."}
+    {"id": "OPC_34-50-125_PL3412204", "tag": "34-50-125", "name": "Heavy naphtha product to 34-E-057", "direction": "out", "other_drawing": "34-50-125", "other_item": "34-E-057", "line_number": "6\"-PL-3412204-BA22", "notes": "Connector, destination, line number and 144°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-117_PL3411707", "tag": "34-50-117", "name": "Diesel pumparound from 34-P-046A/B", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-P-046A/B", "line_number": "8\"-PL-3411707-BA55", "notes": "Connector, source, line number and 253°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-131_PL3412207", "tag": "34-50-131", "name": "Diesel pumparound to 34-E-061", "direction": "out", "other_drawing": "34-50-131", "other_item": "34-E-061", "line_number": "8\"-PL-3412207-BA22", "notes": "Connector, destination, line number and 228°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
   "tiles_reviewed": ["overview.png", "source_render_crop:stripper (page.png, normalized x=0.02..0.82, y=0.08..0.59)", "source_render_crop:pumps (page.png, normalized x=0.22..0.82, y=0.42..0.96)", "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.78..0.995)"],
-  "unreadable": ["The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The reboiler and diesel pumparound circuits, bypasses, other branches, connectors, instruments and signals remain untraced."]
+  "unreadable": ["The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."]
 }

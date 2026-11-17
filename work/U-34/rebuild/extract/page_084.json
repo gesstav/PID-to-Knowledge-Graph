@@ -5,11 +5,14 @@
   "equipment": [
     {"id": "34-C-053", "tag": "34-C-053", "kind": "column", "name": "Diesel stripper", "notes": "Column tag, symbol, diesel inlet and outlets verified in source render."},
     {"id": "34-P-047A", "tag": "34-P-047A", "kind": "pump", "name": "Diesel product pump A", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
-    {"id": "34-P-047B", "tag": "34-P-047B", "kind": "pump", "name": "Diesel product pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."}
+    {"id": "34-P-047B", "tag": "34-P-047B", "kind": "pump", "name": "Diesel product pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-046A", "tag": "34-P-046A", "kind": "pump", "name": "Diesel pumparound pump A", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-046B", "tag": "34-P-046B", "kind": "pump", "name": "Diesel pumparound pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."}
   ],
   "components": [
     {"id": "LV-320", "tag": "LV-320", "kind": "control_valve", "fail_position": "FC", "notes": "Level control valve on the diesel inlet; bypass excluded."},
-    {"id": "XV-314", "tag": "XV-314", "kind": "valve", "notes": "Tagged shutdown valve on the stripper bottoms suction header."}
+    {"id": "XV-314", "tag": "XV-314", "kind": "valve", "notes": "Tagged shutdown valve on the stripper bottoms suction header."},
+    {"id": "XV-339", "tag": "XV-339", "kind": "valve", "notes": "Tagged shutdown valve on the diesel pumparound suction header, shown TSD."}
   ],
   "instruments": [],
   "lines": [
@@ -23,7 +26,12 @@
     {"id": "L_P047B_TO_118", "line_number": "8\"-PL-3411714-BA55", "size": "8\"", "service": "PL", "from": "34-P-047B", "to": "OPC_34-50-118_PL3411714", "flow_direction": "shown", "notes": "Pump B discharges into the common header and diesel product branch to sheet 118."},
     {"id": "L_P047A_TO_140", "line_number": "10\"-PL-3411715-BA55", "size": "10\"", "service": "PL", "from": "34-P-047A", "to": "OPC_34-50-140_PL3411715", "flow_direction": "shown", "notes": "Pump A discharges into the common header and reboiler feed branch to sheet 140."},
     {"id": "L_P047B_TO_140", "line_number": "10\"-PL-3411715-BA55", "size": "10\"", "service": "PL", "from": "34-P-047B", "to": "OPC_34-50-140_PL3411715", "flow_direction": "shown", "notes": "Pump B discharges into the common header and reboiler feed branch to sheet 140."},
-    {"id": "L_PZ3414002_TO_C053", "line_number": "12\"-PZ-3414002-BA55", "size": "12\"", "service": "PZ", "from": "OPC_34-50-140_PZ3414002", "to": "34-C-053", "flow_direction": "shown", "notes": "The reboiler return runs left, down and left to the column side connection."}
+    {"id": "L_PZ3414002_TO_C053", "line_number": "12\"-PZ-3414002-BA55", "size": "12\"", "service": "PZ", "from": "OPC_34-50-140_PZ3414002", "to": "34-C-053", "flow_direction": "shown", "notes": "The reboiler return runs left, down and left to the column side connection."},
+    {"id": "L_PL3411601_TO_XV339", "line_number": "12\"-PL-3411703-BA55", "size": "12\"", "service": "PL", "from": "OPC_34-50-116_PL3411601", "to": "XV-339", "flow_direction": "shown", "notes": "The incoming diesel line branches down to the pumparound suction shutdown valve before LV-320."},
+    {"id": "L_XV339_TO_P046A", "line_number": "12\"-PL-3411703-BA55", "size": "12\"", "service": "PL", "from": "XV-339", "to": "34-P-046A", "flow_direction": "shown", "notes": "The valve outlet feeds the common suction header and pump A."},
+    {"id": "L_XV339_TO_P046B", "line_number": "12\"-PL-3411703-BA55", "size": "12\"", "service": "PL", "from": "XV-339", "to": "34-P-046B", "flow_direction": "shown", "notes": "The valve outlet feeds the common suction header and pump B."},
+    {"id": "L_P046A_TO_122", "line_number": "8\"-PL-3411707-BA55", "size": "8\"", "service": "PL", "from": "34-P-046A", "to": "OPC_34-50-122_PL3411707", "flow_direction": "shown", "notes": "Pump A discharge joins the common header to sheet 122; minimum-flow branches are excluded."},
+    {"id": "L_P046B_TO_122", "line_number": "8\"-PL-3411707-BA55", "size": "8\"", "service": "PL", "from": "34-P-046B", "to": "OPC_34-50-122_PL3411707", "flow_direction": "shown", "notes": "Pump B discharge joins the common header to sheet 122; minimum-flow branches are excluded."}
   ],
   "signals": [],
   "off_page_connectors": [
@@ -31,9 +39,10 @@
     {"id": "OPC_34-50-116_PG3411701", "tag": "34-50-116", "name": "Diesel vapor to 34-C-052", "direction": "out", "other_drawing": "34-50-116", "other_item": "34-C-052", "line_number": "12\"-PG-3411701-AA55", "notes": "Connector, destination, line number and 266°C-HC condition verified in source-render crop."},
     {"id": "OPC_34-50-118_PL3411714", "tag": "34-50-118", "name": "Diesel product to 34-E-046", "direction": "out", "other_drawing": "34-50-118", "other_item": "34-E-046", "line_number": "8\"-PL-3411714-BA55", "notes": "Connector, destination, line number and 300°C-HC condition verified in source-render crop."},
     {"id": "OPC_34-50-140_PL3411715", "tag": "34-50-140", "name": "Diesel to 34-H-041", "direction": "out", "other_drawing": "34-50-140", "other_item": "34-H-041", "line_number": "10\"-PL-3411715-BA55", "notes": "Connector, destination, line number and 300°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-140_PZ3414002", "tag": "34-50-140", "name": "Diesel from 34-H-041", "direction": "in", "other_drawing": "34-50-140", "other_item": "34-H-041", "line_number": "12\"-PZ-3414002-BA55", "notes": "Connector, source, line number and 326°C-HC condition verified in source-render crop."}
+    {"id": "OPC_34-50-140_PZ3414002", "tag": "34-50-140", "name": "Diesel from 34-H-041", "direction": "in", "other_drawing": "34-50-140", "other_item": "34-H-041", "line_number": "12\"-PZ-3414002-BA55", "notes": "Connector, source, line number and 326°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-122_PL3411707", "tag": "34-50-122", "name": "Diesel pumparound to 34-E-054", "direction": "out", "other_drawing": "34-50-122", "other_item": "34-E-054", "line_number": "8\"-PL-3411707-BA55", "notes": "Connector, destination, line number and 253°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:diesel (page.png, normalized x=0.02..0.54, y=0.08..0.27)", "source_render_crop:product (page.png, normalized x=0.36..0.83, y=0.47..0.94)", "source_render_crop:reboiler (page.png, normalized x=0.40..0.83, y=0.10..0.50)", "source_render_crop:title (page.png, normalized x=0.79..0.995, y=0.75..0.995)"],
-  "unreadable": ["The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, and reboiler return from sheet 140 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:diesel (page.png, normalized x=0.02..0.54, y=0.08..0.27)", "source_render_crop:product (page.png, normalized x=0.36..0.83, y=0.47..0.94)", "source_render_crop:reboiler (page.png, normalized x=0.40..0.83, y=0.10..0.50)", "source_render_crop:pumparound (page.png, normalized x=0.02..0.82, y=0.16..0.96)", "source_render_crop:title (page.png, normalized x=0.79..0.995, y=0.75..0.995)"],
+  "unreadable": ["The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, reboiler return from sheet 140, and feed branch through pumparound pumps to sheet 122 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."]
 }

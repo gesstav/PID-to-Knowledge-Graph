@@ -2460,7 +2460,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-117.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, and reboiler return from sheet 140 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
+        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, reboiler return from sheet 140, and feed branch through pumparound pumps to sheet 122 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2595,7 +2595,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-122.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The reboiler and diesel pumparound circuits, bypasses, other branches, connectors, instruments and signals remain untraced."
+        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2834,7 +2834,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-131.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, and its overhead to sheet 132, are traced. The candidate sheet 126 continuation has a 114°C versus 125°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The sheet 126 pumparound continuation is unmodeled; the candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
