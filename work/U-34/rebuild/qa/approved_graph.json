@@ -87,9 +87,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-007.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_007.json",
-      "extraction_sha256": "4108d6edc6ab286737ed40aa9c58982a20ff820148ce9f1d144c5603371322b7",
+      "extraction_sha256": "bbf2d8aa58db644c902c6668c956070f4f1fddc968f81620d9844cddf8075fcf",
       "unresolved": [
-        "The reactor effluent inlet and outlet and two recycle-gas callouts are recorded. Quench branches, other connectors, instruments and signals remain untraced."
+        "The reactor effluent inlet and outlet, incoming quench through TV-180, and the quench continuation to sheet 006 are traced. The reactor inlet quench control branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -234,9 +234,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-020.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_020.json",
-      "extraction_sha256": "5d4bb0248995d78e2044c45275c1719acac8e35c46460fccef952cafe7b66616",
+      "extraction_sha256": "8cb92c007d2f1ab751de07dc089130923a7a7f8348ea9686d256962b041f9fcb",
       "unresolved": [
-        "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
+        "The 34-K-005 suction and discharge to sheets 008, 012 and 007, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -362,10 +362,10 @@
       ]
     }
   ],
-  "nodes": 330,
-  "edges": 318,
+  "nodes": 338,
+  "edges": 330,
   "edges_by_type": {
-    "FLOWS_TO": 281,
+    "FLOWS_TO": 293,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
@@ -862,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 329,
-  "primitive_nodes": 329,
-  "edges_with_provenance": 318,
+  "nodes_with_provenance": 337,
+  "primitive_nodes": 337,
+  "edges_with_provenance": 330,
   "derived_edges": 0,
   "issues": [
     {
