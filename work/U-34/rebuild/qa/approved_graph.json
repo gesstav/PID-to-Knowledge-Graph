@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_032.json",
-  "reconciliation_sha256": "c7f0319b672da49d906f1cd893bd93e825bb6651a380cf3efc2bdda2450aaf09",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_033.json",
+  "reconciliation_sha256": "90e4653341466370dbbb25dc56e3ec6a7d6f7dd2409d2176d7fa69de253c995d",
   "dispositions": {
-    "NEW_EXTRACTED": 21,
-    "REVIEW_REQUIRED": 184
+    "NEW_EXTRACTED": 23,
+    "REVIEW_REQUIRED": 182
   },
   "contributing_pages": [
     {
@@ -42,10 +42,10 @@
       "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_003.json",
-      "extraction_sha256": "40c10432c81722820d871c76c903025679dc5c2de222e4ec55c53f98bf4e1c54",
+      "extraction_sha256": "4f53050745e20d2cf19f814d77910e3fbe64ae65858bb605eabff8bf65d004c9",
       "unresolved": [
         "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
-        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
+        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 is matched to sheet 104; the local route remains untraced.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ]
     },
@@ -247,39 +247,49 @@
       "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_029.json",
-      "extraction_sha256": "b893072032370b20b593c92d9073a705e1d0abaa68df1e61bb0d644f49a799c2",
+      "extraction_sha256": "e02936e5472df7899292be9d6d5452a5d6c8dd73ef9750c3156817c476fc98a1",
       "unresolved": [
         "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-        "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed."
+        "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced."
+      ]
+    },
+    {
+      "page": 71,
+      "drawing_number": "01990-34-50-104",
+      "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_071.json",
+      "extraction_sha256": "d8e80d1c089323fbd81ade82a6727f0fb047cdbb9d819d490be297a48c35b701",
+      "unresolved": [
+        "Only the sheet 003 recycle-oil connector is recorded. Local route, exchanger circuits, other equipment, branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 122,
+      "drawing_number": "01990-34-50-203",
+      "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_122.json",
+      "extraction_sha256": "ed63e981875e500a11a2238d3114798e1f1bf01b44f6e51abb3d3ccd0a04b191",
+      "unresolved": [
+        "Only the sheet 029 sulfiding-agent connector is recorded. Local injection route, equipment, branches, other connectors, instruments and signals remain untraced."
       ]
     }
   ],
-  "nodes": 207,
-  "edges": 180,
+  "nodes": 211,
+  "edges": 184,
   "edges_by_type": {
-    "FLOWS_TO": 155,
+    "FLOWS_TO": 157,
     "SIGNAL_TO": 4,
-    "PART_OF": 21
+    "PART_OF": 23
   },
-  "verified_connector_matches": 37,
+  "verified_connector_matches": 39,
   "unresolved_connectors": [
-    {
-      "page": 3,
-      "id": "OPC_34-50-104_PL3410404",
-      "tag": "34-50-104",
-      "line_number": "8\"-PL-3410404-BA22"
-    },
     {
       "page": 19,
       "id": "OPC_34-50-020_PG3402004",
       "tag": "34-50-020",
       "line_number": "4\"-PG-3402004-AA22"
-    },
-    {
-      "page": 29,
-      "id": "OPC_34-50-203_CH3402908",
-      "tag": "34-50-203",
-      "line_number": "1½\"-CH-3402908-AA22"
     }
   ],
   "duplicate_connector_tags": {
@@ -313,6 +323,10 @@
       {
         "page": 29,
         "id": "OPC_34-50-003_CH3402904"
+      },
+      {
+        "page": 71,
+        "id": "OPC_34-50-003_PL3410404"
       }
     ],
     "34-50-001": [
@@ -323,6 +337,16 @@
       {
         "page": 3,
         "id": "OPC_34-50-001_PL3400110"
+      }
+    ],
+    "34-50-029": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-029_CH3402904"
+      },
+      {
+        "page": 122,
+        "id": "OPC_34-50-029_CH3402908"
       }
     ],
     "34-50-004": [
@@ -614,9 +638,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 206,
-  "primitive_nodes": 206,
-  "edges_with_provenance": 180,
+  "nodes_with_provenance": 210,
+  "primitive_nodes": 210,
+  "edges_with_provenance": 184,
   "derived_edges": 0,
   "issues": [
     {

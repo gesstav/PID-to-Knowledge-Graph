@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generator": "pid-to-kg 0.1.0",
-  "generated_at": "2026-11-17T20:55:25+00:00",
+  "generated_at": "2026-11-17T20:59:12+00:00",
   "plant": {
     "id": "u-34",
     "name": "U-34",
@@ -26,7 +26,9 @@
       "SHEET:01990-34-50-025",
       "SHEET:01990-34-50-026",
       "SHEET:01990-34-50-027",
-      "SHEET:01990-34-50-029"
+      "SHEET:01990-34-50-029",
+      "SHEET:01990-34-50-104",
+      "SHEET:01990-34-50-203"
     ]
   },
   "nodes": [
@@ -340,7 +342,7 @@
         ],
         "unreadable": [
           "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
-          "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
+          "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 is matched to sheet 104; the local route remains untraced.",
           "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
         ],
         "source_pdfs": [
@@ -4218,7 +4220,7 @@
         ],
         "unreadable": [
           "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-          "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed."
+          "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced."
         ],
         "source_pdfs": [
           "docs/P&IDs/222-34-50-029.pdf"
@@ -4366,6 +4368,138 @@
           "page": 29,
           "source": "vision",
           "local_id": "OPC_34-50-203_CH3402908"
+        }
+      ]
+    },
+    {
+      "id": "SHEET:01990-34-50-104",
+      "type": "Sheet",
+      "label": "01990-34-50-104",
+      "name": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Bottoms Cooling, Piping & Instrument Diagram",
+      "sheets": [
+        "SHEET:01990-34-50-104"
+      ],
+      "confidence": 1.0,
+      "attributes": {
+        "page": 71,
+        "drawing_number": "01990-34-50-104",
+        "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Bottoms Cooling, Piping & Instrument Diagram",
+        "revision": "6",
+        "drawing_type": "pid",
+        "issue_status": "As Built G/703 by Metron (revision history; title-block approval box states Approved for Construction)",
+        "notes": [],
+        "tiles_reviewed": [
+          "overview.png",
+          "source_render_crop:connector (page.png, normalized x=0.02..0.45, y=0.77..0.91)",
+          "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+        ],
+        "unreadable": [
+          "Only the sheet 003 recycle-oil connector is recorded. Local route, exchanger circuits, other equipment, branches, connectors, instruments and signals remain untraced."
+        ],
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-104.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-104",
+          "page": 71,
+          "source": "vision",
+          "local_id": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "P71.OPC_34-50-003_PL3410404",
+      "type": "OffPageConnector",
+      "label": "Recycle oil to 34-V-021",
+      "tag": "34-50-003",
+      "name": "Recycle oil to 34-V-021",
+      "sheets": [
+        "SHEET:01990-34-50-104"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "out",
+        "other_drawing": "34-50-003",
+        "other_item": "34-V-021",
+        "line_number": "8\"-PL-3410404-BA22",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-104.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-104",
+          "page": 71,
+          "source": "vision",
+          "local_id": "OPC_34-50-003_PL3410404"
+        }
+      ]
+    },
+    {
+      "id": "SHEET:01990-34-50-203",
+      "type": "Sheet",
+      "label": "01990-34-50-203",
+      "name": "Unit 34-Hydrocracker Unit, Distillate Unionfining Reactor Section, HT Feed Surge Drum, Piping & Instrument Diagram",
+      "sheets": [
+        "SHEET:01990-34-50-203"
+      ],
+      "confidence": 1.0,
+      "attributes": {
+        "page": 122,
+        "drawing_number": "01990-34-50-203",
+        "title": "Unit 34-Hydrocracker Unit, Distillate Unionfining Reactor Section, HT Feed Surge Drum, Piping & Instrument Diagram",
+        "revision": "7",
+        "drawing_type": "pid",
+        "issue_status": "As Built by Sanik Metal Ltd R.3806 (revision history; title-block approval box states Approved for Construction)",
+        "notes": [],
+        "tiles_reviewed": [
+          "overview.png",
+          "source_render_crop:connector (page.png, normalized x=0.025..0.47, y=0.75..0.86)",
+          "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+        ],
+        "unreadable": [
+          "Only the sheet 029 sulfiding-agent connector is recorded. Local injection route, equipment, branches, other connectors, instruments and signals remain untraced."
+        ],
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-203.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-203",
+          "page": 122,
+          "source": "vision",
+          "local_id": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "P122.OPC_34-50-029_CH3402908",
+      "type": "OffPageConnector",
+      "label": "Sulfiding agent from 34-P-015 at unicracking reactor section",
+      "tag": "34-50-029",
+      "name": "Sulfiding agent from 34-P-015 at unicracking reactor section",
+      "sheets": [
+        "SHEET:01990-34-50-203"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "in",
+        "other_drawing": "34-50-029",
+        "other_item": "34-P-015",
+        "line_number": "1½\"-CH-3402908-AA22",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-203.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-203",
+          "page": 122,
+          "source": "vision",
+          "local_id": "OPC_34-50-029_CH3402908"
         }
       ]
     },
@@ -9602,6 +9736,99 @@
     },
     {
       "id": "E00123",
+      "source": "P71.OPC_34-50-003_PL3410404",
+      "target": "P03.OPC_34-50-104_PL3410404",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "8\"-PL-3410404-BA22",
+        "match_evidence": [
+          "matching printed line number, reciprocal drawing references and recycle-oil endpoint descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 71,
+            "drawing_number": "01990-34-50-104",
+            "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "source_render_crop:connector (page.png, normalized x=0.02..0.45, y=0.77..0.91)",
+              "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+            ],
+            "local_id": "OPC_34-50-003_PL3410404"
+          },
+          {
+            "page": 3,
+            "drawing_number": "01990-34-50-003",
+            "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_pdf_crop:lower_right_connector_panel",
+              "source_pdf_crop:lower_left_hydrocracking_continuation",
+              "source_pdf_crop:upper_left_feed_continuation",
+              "source_pdf_crop:feed_connector_to_34-V-021",
+              "tiles/r4c5.png",
+              "tiles/r5c5.png",
+              "tiles/r5c7.png",
+              "source_pdf_crop:sulfiding_connector_condition (scale=3, crop=(1600,430,380,1100))"
+            ],
+            "local_id": "OPC_34-50-104_PL3410404"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00124",
+      "source": "P29.OPC_34-50-203_CH3402908",
+      "target": "P122.OPC_34-50-029_CH3402908",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "1½\"-CH-3402908-AA22",
+        "match_evidence": [
+          "matching printed line number, reciprocal drawing references and sulfiding-agent endpoint descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 29,
+            "drawing_number": "01990-34-50-029",
+            "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_pdf_crop:left_sulfiding_agent_continuation",
+              "source_pdf_crop:right_lower_unifining_continuation",
+              "source_pdf_crop:sulfiding_connector_condition (scale=3, crop=(95,438,1668,1111))",
+              "tiles/r4c5.png",
+              "tiles/r5c2.png",
+              "tiles/r5c3.png",
+              "tiles/r5c4.png",
+              "tiles/r5c5.png",
+              "tiles/r6c4.png"
+            ],
+            "local_id": "OPC_34-50-203_CH3402908"
+          },
+          {
+            "page": 122,
+            "drawing_number": "01990-34-50-203",
+            "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "source_render_crop:connector (page.png, normalized x=0.025..0.47, y=0.75..0.86)",
+              "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+            ],
+            "local_id": "OPC_34-50-029_CH3402908"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00125",
       "source": "P24.OPC_34-50-025_H3402420",
       "target": "P25.OPC_34-50-024_H3402420",
       "type": "FLOWS_TO",
@@ -9641,7 +9868,7 @@
       }
     },
     {
-      "id": "E00124",
+      "id": "E00126",
       "source": "P24.OPC_34-50-025_H3402422",
       "target": "P25.OPC_34-50-024_H3402422",
       "type": "FLOWS_TO",
@@ -9681,7 +9908,7 @@
       }
     },
     {
-      "id": "E00125",
+      "id": "E00127",
       "source": "P26.OPC_34-50-027_H3402620",
       "target": "P27.OPC_34-50-026_H3402620",
       "type": "FLOWS_TO",
@@ -9721,7 +9948,7 @@
       }
     },
     {
-      "id": "E00126",
+      "id": "E00128",
       "source": "P26.OPC_34-50-027_H3402622",
       "target": "P27.OPC_34-50-026_H3402622",
       "type": "FLOWS_TO",
@@ -9761,7 +9988,7 @@
       }
     },
     {
-      "id": "E00127",
+      "id": "E00129",
       "source": "P22.OPC_34-50-023_H3402220",
       "target": "P23.OPC_34-50-022_H3402220",
       "type": "FLOWS_TO",
@@ -9806,7 +10033,7 @@
       }
     },
     {
-      "id": "E00128",
+      "id": "E00130",
       "source": "P22.OPC_34-50-023_H3402222",
       "target": "P23.OPC_34-50-022_H3402222",
       "type": "FLOWS_TO",
@@ -9851,7 +10078,7 @@
       }
     },
     {
-      "id": "E00129",
+      "id": "E00131",
       "source": "P21.OPC_34-50-022",
       "target": "P22.OPC_34-50-021_H3402129",
       "type": "FLOWS_TO",
@@ -9895,7 +10122,7 @@
       }
     },
     {
-      "id": "E00130",
+      "id": "E00132",
       "source": "P22.OPC_34-50-023_H3402129",
       "target": "P23.OPC_34-50-022",
       "type": "FLOWS_TO",
@@ -9940,7 +10167,7 @@
       }
     },
     {
-      "id": "E00131",
+      "id": "E00133",
       "source": "P24.OPC_34-50-025_H3402114",
       "target": "P25.OPC_34-50-024_H3402114",
       "type": "FLOWS_TO",
@@ -9980,7 +10207,7 @@
       }
     },
     {
-      "id": "E00132",
+      "id": "E00134",
       "source": "P26.OPC_34-50-027_H3402115",
       "target": "P27.OPC_34-50-026_H3402115",
       "type": "FLOWS_TO",
@@ -10020,7 +10247,7 @@
       }
     },
     {
-      "id": "E00133",
+      "id": "E00135",
       "source": "P21.OPC_34-50-024_H3402114",
       "target": "P24.OPC_34-50-021_H3402114",
       "type": "FLOWS_TO",
@@ -10062,7 +10289,7 @@
       }
     },
     {
-      "id": "E00134",
+      "id": "E00136",
       "source": "P21.OPC_34-50-026_H3402115",
       "target": "P26.OPC_34-50-021_H3402115",
       "type": "FLOWS_TO",
@@ -10104,7 +10331,7 @@
       }
     },
     {
-      "id": "E00135",
+      "id": "E00137",
       "source": "P06.OPC_34-50-007_PZ3400606",
       "target": "P07.OPC_34-50-006_PZ3400606",
       "type": "FLOWS_TO",
@@ -10147,7 +10374,7 @@
       }
     },
     {
-      "id": "E00136",
+      "id": "E00138",
       "source": "P07.OPC_34-50-006_PG3402002",
       "target": "P06.OPC_34-50-007_PG3402002",
       "type": "FLOWS_TO",
@@ -10190,7 +10417,7 @@
       }
     },
     {
-      "id": "E00137",
+      "id": "E00139",
       "source": "P05.OPC_34-50-006_PG3400509",
       "target": "P06.OPC_34-50-005_PG3400509",
       "type": "FLOWS_TO",
@@ -10230,7 +10457,7 @@
       }
     },
     {
-      "id": "E00138",
+      "id": "E00140",
       "source": "P09.OPC_34-50-006_PZ3400904",
       "target": "P06.OPC_34-50-009_PZ3400904",
       "type": "FLOWS_TO",
@@ -10272,7 +10499,7 @@
       }
     },
     {
-      "id": "E00139",
+      "id": "E00141",
       "source": "P07.OPC_34-50-008_PZ3400707",
       "target": "P08.OPC_34-50-007_PZ3400707",
       "type": "FLOWS_TO",
@@ -10319,7 +10546,7 @@
       }
     },
     {
-      "id": "E00140",
+      "id": "E00142",
       "source": "P08.OPC_34-50-005_PG3400804",
       "target": "P05.OPC_34-50-008_PG3400804",
       "type": "FLOWS_TO",
@@ -10363,7 +10590,7 @@
       }
     },
     {
-      "id": "E00141",
+      "id": "E00143",
       "source": "P20.OPC_34-50-007_PG3402002",
       "target": "P07.OPC_34-50-020_PG3402002",
       "type": "FLOWS_TO",
@@ -10413,7 +10640,7 @@
       }
     },
     {
-      "id": "E00142",
+      "id": "E00144",
       "source": "P08.OPC_34-50-011_PZ3400809",
       "target": "P11.OPC_34-50-008_PZ3400809",
       "type": "FLOWS_TO",
@@ -10457,7 +10684,7 @@
       }
     },
     {
-      "id": "E00143",
+      "id": "E00145",
       "source": "P11.OPC_34-50-009_PG3401114",
       "target": "P09.OPC_34-50-011_PG3401114",
       "type": "FLOWS_TO",
@@ -10500,7 +10727,7 @@
       }
     },
     {
-      "id": "E00144",
+      "id": "E00146",
       "source": "P10.OPC_34-50-008_PZ3401001",
       "target": "P08.OPC_34-50-010_PZ3401001",
       "type": "FLOWS_TO",
@@ -10546,7 +10773,7 @@
       }
     },
     {
-      "id": "E00145",
+      "id": "E00147",
       "source": "P08.OPC_34-50-010_PZ3400810",
       "target": "P10.OPC_34-50-008_PZ3400810",
       "type": "FLOWS_TO",
@@ -10592,7 +10819,7 @@
       }
     },
     {
-      "id": "E00146",
+      "id": "E00148",
       "source": "P09.OPC_34-50-010_PZ3400907",
       "target": "P10.OPC_34-50-009_PZ3400907",
       "type": "FLOWS_TO",
@@ -10637,7 +10864,7 @@
       }
     },
     {
-      "id": "E00147",
+      "id": "E00149",
       "source": "P08.OPC_34-50-009_PZ3400807",
       "target": "P09.OPC_34-50-008_PZ3400807",
       "type": "FLOWS_TO",
@@ -10683,7 +10910,7 @@
       }
     },
     {
-      "id": "E00148",
+      "id": "E00150",
       "source": "P08.OPC_34-50-009_PZ3400808",
       "target": "P09.OPC_34-50-008_PZ3400808",
       "type": "FLOWS_TO",
@@ -10729,7 +10956,7 @@
       }
     },
     {
-      "id": "E00149",
+      "id": "E00151",
       "source": "P09.OPC_34-50-008_PZ3400906",
       "target": "P08.OPC_34-50-009_PZ3400906",
       "type": "FLOWS_TO",
@@ -10775,7 +11002,7 @@
       }
     },
     {
-      "id": "E00150",
+      "id": "E00152",
       "source": "P09.OPC_34-50-008_PZ3400905",
       "target": "P08.OPC_34-50-009_PZ3400905",
       "type": "FLOWS_TO",
@@ -10821,7 +11048,7 @@
       }
     },
     {
-      "id": "E00151",
+      "id": "E00153",
       "source": "P08.OPC_34-50-009_PG3400806",
       "target": "P09.OPC_34-50-008_PG3400806",
       "type": "FLOWS_TO",
@@ -10867,7 +11094,7 @@
       }
     },
     {
-      "id": "E00152",
+      "id": "E00154",
       "source": "P01.OPC_34-50-002",
       "target": "P02.OPC_34-50-001",
       "type": "FLOWS_TO",
@@ -10913,7 +11140,7 @@
       }
     },
     {
-      "id": "E00153",
+      "id": "E00155",
       "source": "P01.OPC_34-50-003",
       "target": "P03.OPC_34-50-001_PL3400110",
       "type": "FLOWS_TO",
@@ -10963,7 +11190,7 @@
       }
     },
     {
-      "id": "E00154",
+      "id": "E00156",
       "source": "P02.OPC_34-50-003_PL3400203",
       "target": "P03.OPC_34-50-002_PL3400203",
       "type": "FLOWS_TO",
@@ -11014,7 +11241,7 @@
       }
     },
     {
-      "id": "E00155",
+      "id": "E00157",
       "source": "P20.OPC_34-50-008",
       "target": "P08.OPC_34-50-020",
       "type": "FLOWS_TO",
@@ -11066,7 +11293,7 @@
       }
     },
     {
-      "id": "E00156",
+      "id": "E00158",
       "source": "P19.OPC_34-50-020_PG3401901",
       "target": "P20.OPC_34-50-019",
       "type": "FLOWS_TO",
@@ -11118,7 +11345,7 @@
       }
     },
     {
-      "id": "E00157",
+      "id": "E00159",
       "source": "P04.OPC_34-50-003_PL3400402",
       "target": "P03.OPC_34-50-004_PL3400402",
       "type": "FLOWS_TO",
@@ -11169,7 +11396,7 @@
       }
     },
     {
-      "id": "E00158",
+      "id": "E00160",
       "source": "P03.OPC_34-50-004_PL3400304",
       "target": "P04.OPC_34-50-003_PL3400304",
       "type": "FLOWS_TO",
@@ -11220,7 +11447,7 @@
       }
     },
     {
-      "id": "E00159",
+      "id": "E00161",
       "source": "P29.OPC_34-50-003_CH3402904",
       "target": "P03.OPC_34-50-029_CH3402904",
       "type": "FLOWS_TO",
@@ -11276,7 +11503,7 @@
       }
     },
     {
-      "id": "E00160",
+      "id": "E00162",
       "source": "SHEET:222-34-50-001",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11301,7 +11528,7 @@
       }
     },
     {
-      "id": "E00161",
+      "id": "E00163",
       "source": "SHEET:222-34-50-002",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11327,7 +11554,7 @@
       }
     },
     {
-      "id": "E00162",
+      "id": "E00164",
       "source": "SHEET:01990-34-50-003",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11357,7 +11584,7 @@
       }
     },
     {
-      "id": "E00163",
+      "id": "E00165",
       "source": "SHEET:01990-34-50-004",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11383,7 +11610,7 @@
       }
     },
     {
-      "id": "E00164",
+      "id": "E00166",
       "source": "SHEET:01990-34-50-005",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11407,7 +11634,7 @@
       }
     },
     {
-      "id": "E00165",
+      "id": "E00167",
       "source": "SHEET:01990-34-50-006",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11430,7 +11657,7 @@
       }
     },
     {
-      "id": "E00166",
+      "id": "E00168",
       "source": "SHEET:01990-34-50-007",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11457,7 +11684,7 @@
       }
     },
     {
-      "id": "E00167",
+      "id": "E00169",
       "source": "SHEET:222-34-50-008",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11484,7 +11711,7 @@
       }
     },
     {
-      "id": "E00168",
+      "id": "E00170",
       "source": "SHEET:01990-34-50-009",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11510,7 +11737,7 @@
       }
     },
     {
-      "id": "E00169",
+      "id": "E00171",
       "source": "SHEET:01990-34-50-010",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11536,7 +11763,7 @@
       }
     },
     {
-      "id": "E00170",
+      "id": "E00172",
       "source": "SHEET:222-34-50-011",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11560,7 +11787,7 @@
       }
     },
     {
-      "id": "E00171",
+      "id": "E00173",
       "source": "SHEET:222-34-50-019",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11587,7 +11814,7 @@
       }
     },
     {
-      "id": "E00172",
+      "id": "E00174",
       "source": "SHEET:222-34-50-020",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11617,7 +11844,7 @@
       }
     },
     {
-      "id": "E00173",
+      "id": "E00175",
       "source": "SHEET:222-34-50-021",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11642,7 +11869,7 @@
       }
     },
     {
-      "id": "E00174",
+      "id": "E00176",
       "source": "SHEET:01990-34-50-022",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11668,7 +11895,7 @@
       }
     },
     {
-      "id": "E00175",
+      "id": "E00177",
       "source": "SHEET:01990-34-50-023",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11694,7 +11921,7 @@
       }
     },
     {
-      "id": "E00176",
+      "id": "E00178",
       "source": "SHEET:01990-34-50-024",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11718,7 +11945,7 @@
       }
     },
     {
-      "id": "E00177",
+      "id": "E00179",
       "source": "SHEET:01990-34-50-025",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11741,7 +11968,7 @@
       }
     },
     {
-      "id": "E00178",
+      "id": "E00180",
       "source": "SHEET:01990-34-50-026",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11765,7 +11992,7 @@
       }
     },
     {
-      "id": "E00179",
+      "id": "E00181",
       "source": "SHEET:01990-34-50-027",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11788,7 +12015,7 @@
       }
     },
     {
-      "id": "E00180",
+      "id": "E00182",
       "source": "SHEET:01990-34-50-029",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -11817,23 +12044,69 @@
           }
         ]
       }
+    },
+    {
+      "id": "E00183",
+      "source": "SHEET:01990-34-50-104",
+      "target": "PLANT:u-34",
+      "type": "PART_OF",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "source_evidence": [
+          {
+            "page": 71,
+            "drawing_number": "01990-34-50-104",
+            "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "source_render_crop:connector (page.png, normalized x=0.02..0.45, y=0.77..0.91)",
+              "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+            ],
+            "local_id": "sheet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00184",
+      "source": "SHEET:01990-34-50-203",
+      "target": "PLANT:u-34",
+      "type": "PART_OF",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "source_evidence": [
+          {
+            "page": 122,
+            "drawing_number": "01990-34-50-203",
+            "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "source_render_crop:connector (page.png, normalized x=0.025..0.47, y=0.75..0.86)",
+              "source_render_crop:title (page.png, normalized x=0.82..0.99, y=0.80..0.995)"
+            ],
+            "local_id": "sheet"
+          }
+        ]
+      }
     }
   ],
   "stats": {
-    "nodes": 207,
-    "edges": 180,
+    "nodes": 211,
+    "edges": 184,
     "nodes_by_type": {
       "Component": 6,
       "Equipment": 40,
       "Instrument": 3,
-      "OffPageConnector": 77,
+      "OffPageConnector": 79,
       "PipeSegment": 59,
       "Plant": 1,
-      "Sheet": 21
+      "Sheet": 23
     },
     "edges_by_type": {
-      "FLOWS_TO": 155,
-      "PART_OF": 21,
+      "FLOWS_TO": 157,
+      "PART_OF": 23,
       "SIGNAL_TO": 4
     },
     "loops_by_type": {},

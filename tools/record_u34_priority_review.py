@@ -174,6 +174,7 @@ REVIEWED = {
         ],
         "unreadable": [
             "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
+            'Connector 34-50-104 on 8\\"-PL-3410404-BA22 is matched to sheet 104; the local route remains untraced.',
             "The 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced.",
         ],
     },
@@ -884,7 +885,7 @@ REVIEWED = {
         ],
         "unreadable": [
             "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-            'The 34-50-203 continuation on 1½\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed.',
+            'The 34-50-203 continuation on 1½\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced.',
         ],
         "connectors": [
             {

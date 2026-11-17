@@ -104,7 +104,7 @@
       },
       "unreadable_unresolved_items": [
         "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
-        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
+        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 is matched to sheet 104; the local route remains untraced.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ],
       "last_validation_result": {
@@ -885,7 +885,7 @@
       },
       "unreadable_unresolved_items": [
         "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-        "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed."
+        "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2070,23 +2070,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_71.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_071.json",
       "legacy_placeholder_path": "work/U-34/extract/page_71.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_71.json"
+        "drawing_number": "01990-34-50-104",
+        "revision": "6",
+        "issue_status": "As Built G/703 by Metron (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-104.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was left-lower exchanger pair.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the sheet 003 recycle-oil connector is recorded. Local route, exchanger circuits, other equipment, branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-105",
@@ -3354,18 +3351,18 @@
       "title_crop_path": "work/U-34/extract/.review/page_122_title.png",
       "hints_path": "work/U-34/hints/page_122.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_122.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-203",
+        "revision": "7",
+        "issue_status": "As Built by Sanik Metal Ltd R.3806 (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-203.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": ["Only the sheet 029 sulfiding-agent connector is recorded. Local injection route, equipment, branches, other connectors, instruments and signals remain untraced."],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-204",
