@@ -8,12 +8,42 @@
     "revision": "10",
     "issue_status": "As Built"
   },
-  "equipment": [],
+  "equipment": [
+    {
+      "id": "34-E-023C",
+      "tag": "34-E-023C",
+      "kind": "heat_exchanger",
+      "name": "HC feed preheater",
+      "attributes": {"verified_single_circuit_lines": ["L_PL3400104"]},
+      "notes": "Tag, exchanger symbol and feed connection verified in tile r2c1."
+    }
+  ],
   "components": [],
   "instruments": [],
-  "lines": [],
+  "lines": [
+    {
+      "id": "L_PL3400104",
+      "line_number": "10\"-PL-3400104-BA22",
+      "size": "10\"",
+      "service": "PL",
+      "from": "OPC_34-50-001",
+      "to": "34-E-023C",
+      "flow_direction": "shown",
+      "notes": "The incoming feed line descends to the left-hand connection of 34-E-023C; a bypass branches from the same line."
+    }
+  ],
   "signals": [],
   "off_page_connectors": [
+    {
+      "id": "OPC_34-50-001",
+      "tag": "34-50-001",
+      "name": "Feed from 34-V-020",
+      "direction": "in",
+      "other_drawing": "34-50-001",
+      "other_item": "34-V-020",
+      "line_number": "10\"-PL-3400104-BA22",
+      "notes": "Connector, source and line number verified in tile r1c1."
+    },
     {
       "id": "OPC_34-50-003_PL3400203",
       "tag": "34-50-003",
@@ -27,9 +57,9 @@
     }
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "tiles/r2c3.png", "tiles/r2c4.png", "tiles/r3c4.png"],
+  "tiles_reviewed": ["overview.png", "tiles/r1c1.png", "tiles/r2c1.png", "tiles/r2c3.png", "tiles/r2c4.png", "tiles/r3c4.png"],
   "unreadable": [
-    "Only the sheet 003 feed connector is recorded. Filter connections, branches, other connectors, instruments and signal routes remain untraced.",
+    "The incoming feed to 34-E-023C and the sheet 003 feed connector are recorded. Other exchanger circuits, filter connections, branches, other connectors, instruments and signal routes remain untraced.",
     "Do not assert a filter-to-connector edge: arrows at the filter's two right-hand 8-inch connections appear to point into the filter, while the sheet 003 connector is labelled feed to 34-V-021; this apparent direction conflict requires further review."
   ]
 }

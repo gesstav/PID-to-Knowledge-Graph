@@ -28,22 +28,26 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_01.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_001.json",
       "legacy_placeholder_path": "work/U-34/extract/page_01.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-001",
         "revision": "7",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_01.json"
+        "evidence_source": "docs/P&IDs/222-34-50-001.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Page-level topology is not complete: the dense process lines and cross-tile continuations among 34-V-020, 34-P-019, off-page flags and inline valves were not fully traced, so no FLOWS_TO runs or SIGNAL_TO edges are asserted.",
-        "34-XV-171 is visible and identified, but its exact physical line endpoints and ordered inline path are not confidently resolved from this pass; title-block note 5 describes a level/pump sequence and was not used as topology.",
-        "REVIEW_REQUIRED: existing partial equipment/component evidence and previously reviewed tiles are retained, but process topology and signal paths remain unresolved as stated above."
+        "Only the vessel outlets to sheets 002 and 003 are traced; other equipment, branches, physical lines and signals remain untraced.",
+        "The sheet 003 signal continuation from LC-152 is visible, but its local route and counterpart endpoint are not traced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-002",
@@ -67,7 +71,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-002.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the sheet 003 feed connector is recorded. Filter connections, branches, other connectors, instruments and signal routes remain untraced.",
+        "The incoming feed to 34-E-023C and the sheet 003 feed connector are recorded. Other exchanger circuits, filter connections, branches, other connectors, instruments and signal routes remain untraced.",
         "Do not assert a filter-to-connector edge: arrows at the filter's two right-hand 8-inch connections appear to point into the filter, while the sheet 003 connector is labelled feed to 34-V-021; this apparent direction conflict requires further review."
       ],
       "last_validation_result": {
@@ -101,7 +105,6 @@
       "unreadable_unresolved_items": [
         "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
         "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
-        "Connector 34-50-001 on 2\\\"-PL-3400110-AA22 is a verified callout, but its partner sheet has not been reviewed.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ],
       "last_validation_result": {
