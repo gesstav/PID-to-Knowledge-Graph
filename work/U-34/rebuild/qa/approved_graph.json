@@ -65,9 +65,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-005.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_005.json",
-      "extraction_sha256": "7ebbf88b9b2ca2486d4076433a75244b15bba8917b7764b42b5c081e26c89725",
+      "extraction_sha256": "23722b060f986fb87b6f524f4e5ce5ace6934ab30e8c41a14ec88c5b43e045e3",
       "unresolved": [
-        "Only the sheet 008 and sheet 006 recycle-gas connectors are recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
+        "The sheet 008 recycle-gas inlet through FV-160A and heater pass A to sheet 006 is traced. Other heater passes, branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -76,9 +76,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-006.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_006.json",
-      "extraction_sha256": "c011ea3e575c83ef236a1eed68cc2a9cfc8e5aee9eb94d9df77f253c5b489192",
+      "extraction_sha256": "34e393e1da2001d8734e4aa8d1f20cfa37c01e4c5bbec73035634c48f3a8eb9e",
       "unresolved": [
-        "Only the reactor effluent outlet and four connector callouts are recorded. Reactor feed and quench routes, branches, other connectors, instruments and signals remain untraced."
+        "The sheet 005 recycle gas and sheet 009 feed join at the reactor top inlet; the reactor effluent outlet is traced. Quench routes, branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -98,9 +98,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_008.json",
-      "extraction_sha256": "f2a6e461872f1cfbc5df16ef32ac10f8f23519cf6fb7a7d52a0d074ba2951d62",
+      "extraction_sha256": "7fab37a76a4dae59fd34b10d75b03240bd822823400c8e131eee6fec7e9653c3",
       "unresolved": [
-        "The incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
+        "The incoming recycle-gas path through E-018C/B/A and E-015/013/011 to sheet 005 and the branch to the E-016 connector are traced. The controlled bypass, other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
         "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node."
       ]
     },
@@ -362,10 +362,10 @@
       ]
     }
   ],
-  "nodes": 320,
-  "edges": 302,
+  "nodes": 330,
+  "edges": 318,
   "edges_by_type": {
-    "FLOWS_TO": 265,
+    "FLOWS_TO": 281,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
@@ -862,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 319,
-  "primitive_nodes": 319,
-  "edges_with_provenance": 302,
+  "nodes_with_provenance": 329,
+  "primitive_nodes": 329,
+  "edges_with_provenance": 318,
   "derived_edges": 0,
   "issues": [
     {
@@ -1102,22 +1102,6 @@
     {
       "severity": "warning",
       "code": "equipment_not_connected",
-      "message": "equipment 34-E-011 has no process connections",
-      "node": "34-E-011",
-      "sheet": "SHEET:222-34-50-008",
-      "page": 8
-    },
-    {
-      "severity": "warning",
-      "code": "equipment_not_connected",
-      "message": "equipment 34-E-013 has no process connections",
-      "node": "34-E-013",
-      "sheet": "SHEET:222-34-50-008",
-      "page": 8
-    },
-    {
-      "severity": "warning",
-      "code": "equipment_not_connected",
       "message": "equipment 34-KT-005 has no process connections",
       "node": "34-KT-005",
       "sheet": "SHEET:222-34-50-020",
@@ -1158,7 +1142,7 @@
     {
       "severity": "info",
       "code": "inferred_flow_direction",
-      "message": "24 flow edges have inferred (not drawn) direction"
+      "message": "28 flow edges have inferred (not drawn) direction"
     }
   ]
 }
