@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 129,
+  "sheet": {
+    "drawing_number": "01990-34-50-210",
+    "title": "HT effluent stripper feed exchanger and water circulation pumps piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-V-003",
+      "tag": "34-V-003",
+      "kind": "vessel",
+      "confidence": 0.88,
+      "bbox": [
+        0.38,
+        0.34,
+        0.55,
+        0.69
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r2c2"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A tagged vessel (34-V-003) and connected process piping are visible; broader connectivity is unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}

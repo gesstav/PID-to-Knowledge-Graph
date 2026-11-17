@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "page": 161,
+  "sheet": {
+    "drawing_number": "01990-34-50-321",
+    "title": "Hydrocracker unit refinery pumps details instrument diagram",
+    "revision": "2",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-P-045A",
+      "tag": "34-P-045A",
+      "kind": "pump",
+      "attributes": {
+        "referenced_pid": "34-50-117"
+      },
+      "confidence": 0.9,
+      "bbox": [
+        0.55,
+        0.65,
+        0.7,
+        0.82
+      ]
+    },
+    {
+      "id": "34-P-045B",
+      "tag": "34-P-045B",
+      "kind": "pump",
+      "attributes": {
+        "referenced_pid": "34-50-117"
+      },
+      "confidence": 0.9,
+      "bbox": [
+        0.7,
+        0.65,
+        0.85,
+        0.82
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r6c9",
+    "r3c2"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Pump schedule identifies 34-P-045A/B with P&ID reference 34-50-117; the selected detail region does not establish process-line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}

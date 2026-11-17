@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "page": 125,
+  "sheet": {
+    "drawing_number": "01990-34-50-206",
+    "title": "Diolefin reactor and HT hot combined feed exchanger piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-R-001",
+      "tag": "34-R-001",
+      "kind": "reactor",
+      "name": "Diolefin reactor",
+      "confidence": 0.9,
+      "bbox": [
+        0.38,
+        0.32,
+        0.57,
+        0.69
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r2c2"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Reactor 34-R-001 and adjacent process piping are visible; line endpoints leave the inspected region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}

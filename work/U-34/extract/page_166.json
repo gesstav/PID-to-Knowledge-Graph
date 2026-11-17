@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "page": 166,
+  "sheet": {
+    "drawing_number": "01990-34-50-326",
+    "title": "Hydrocracker unit auxiliary pumps details instrument diagram",
+    "revision": "2",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c5",
+    "r6c9"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a pump-detail instrument/component schedule (including PSV and TE entries), but not enough of the associated piping to establish component order or physical line endpoints. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+  ]
+}

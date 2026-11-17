@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 127,
+  "sheet": {
+    "drawing_number": "01990-34-50-208",
+    "title": "Hydrotreating reactor section piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-R-002",
+      "tag": "34-R-002",
+      "kind": "reactor",
+      "confidence": 0.9,
+      "bbox": [
+        0.41,
+        0.3,
+        0.61,
+        0.68
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r2c2"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: The reactor section and tagged process runs are visible, including 34-R-002; joins and inline-item order continue beyond this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}

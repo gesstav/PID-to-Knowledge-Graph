@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "page": 6,
+  "sheet": {
+    "drawing_number": "01990-34-50-006",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Reactor No 1, Piping & Instrument Diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "As Built R500272040001773"
+  },
+  "equipment": [
+    {
+      "id": "34-R-005",
+      "tag": "34-R-005",
+      "kind": "reactor",
+      "name": "HC REACTOR NO 1",
+      "confidence": 0.95,
+      "bbox": [
+        0.46,
+        0.28,
+        0.56,
+        0.66
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r1c1",
+    "r1c2",
+    "r1c3",
+    "r1c4",
+    "r2c1",
+    "r2c2",
+    "r2c3",
+    "r2c4",
+    "r3c1",
+    "r3c2",
+    "r3c3",
+    "r3c4"
+  ],
+  "unreadable": [
+    "The reactor sheet is visually dense with multiple distributor trays, tagged temperature/pressure/flow instruments, sample points and interleaved process/signal lines. Equipment inventory beyond 34-R-005, individual instrument tags, valve paths, physical line endpoints and signal destinations were not fully transcribed; no inferred topology is asserted.",
+    "REVIEW_REQUIRED: existing reactor evidence and previously reviewed tiles are retained, but the equipment/instrument inventory, process-line endpoints and signal paths remain unresolved as stated above."
+  ]
+}

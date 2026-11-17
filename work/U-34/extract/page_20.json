@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "page": 20,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "222-34-50-020",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Compressor, Piping & Instrument Diagram",
+    "revision": "6",
+    "issue_status": "As Built"
+  },
+  "equipment": [],
+  "components": [
+    {
+      "id": "XV-163",
+      "tag": "XV-163",
+      "kind": "on_off_valve",
+      "confidence": 0.9,
+      "bbox": [
+        0.385,
+        0.47,
+        0.417,
+        0.5
+      ],
+      "notes": "XV-163 is visibly tagged at a valve symbol on a vertical connection meeting the 12\"-PG-3402001-FA21 run. The drawing does not establish a complete endpoint-to-endpoint route and direction from the inspected regions, so the component is not assigned to a line path."
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r1c2",
+    "r2c1",
+    "r2c2",
+    "r2c3"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED: title block identifies sheet 222-34-50-020, HC Recycle Gas Compressor, revision 6, As Built. The overview, title tile r3c4, and engineering tiles r1c2, r2c1-r2c3 were visually inspected.",
+    "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
+    "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "page": 124,
+  "sheet": {
+    "drawing_number": "01990-34-50-205",
+    "title": "Backwash surge drum piping and instrument diagram",
+    "revision": "7",
+    "drawing_type": "pid",
+    "issue_status": "as-built",
+    "legend_notes": [
+      "All instrument tags shown on this P&ID are prefixed with the 34 unit identification code.",
+      "Refer to P&IDs 01990-00-50-001 to 005 for drawing legend, control details, and general notes."
+    ]
+  },
+  "equipment": [
+    {
+      "id": "34-V-010",
+      "tag": "34-V-010",
+      "kind": "vessel",
+      "name": "HT BACKWASH SURGE DRUM",
+      "attributes": {
+        "size": "1100 x 3700 mm",
+        "design_pressure": "4.5 kg/cm²(g)",
+        "design_temperature": "240 °C",
+        "insulation": "PP(40)"
+      },
+      "confidence": 0.95,
+      "bbox": [
+        0.44,
+        0.35,
+        0.55,
+        0.67
+      ]
+    },
+    {
+      "id": "34-P-004A",
+      "tag": "34-P-004A",
+      "kind": "centrifugal_pump",
+      "name": "HT BACKWASH PUMP A",
+      "attributes": {
+        "rated_capacity": "12 m³/h",
+        "differential_head": "104.8 m",
+        "shutoff_pressure": "14.71 kg/cm²(g)",
+        "specific_gravity": "0.774"
+      },
+      "confidence": 0.9,
+      "bbox": [
+        0.63,
+        0.59,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "34-P-004B",
+      "tag": "34-P-004B",
+      "kind": "centrifugal_pump",
+      "name": "HT BACKWASH PUMP B",
+      "attributes": {
+        "rated_capacity": "12 m³/h",
+        "differential_head": "104.8 m",
+        "shutoff_pressure": "14.71 kg/cm²(g)",
+        "specific_gravity": "0.774"
+      },
+      "confidence": 0.9,
+      "bbox": [
+        0.75,
+        0.59,
+        0.84,
+        0.72
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r3c2",
+    "r2c1"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and title block read; overview visibly shows surge drum 34-V-010 and paired backwash pumps 34-P-004A/B. Selected engineering regions r2c1 and r3c2 checked. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}

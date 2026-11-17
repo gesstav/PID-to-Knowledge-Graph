@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "page": 167,
+  "sheet": {
+    "drawing_number": "222-34-50-327",
+    "title": "Unit 34 - Hydrocracker unit auxiliary pumps details piping and instrument diagram",
+    "revision": "3",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r2c2",
+    "r3c4"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows pump/detail references and a table, not a fully traceable process path; table associations are not treated as physical connections. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+  ]
+}

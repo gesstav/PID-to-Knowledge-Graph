@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "page": 71,
+  "sheet": {
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "34-E-071A",
+      "tag": "34-E-071A",
+      "name": "rich oil-to-fractionator bottoms exchanger",
+      "kind": "heat_exchanger",
+      "confidence": 0.82,
+      "bbox": [
+        0.1,
+        0.54,
+        0.17,
+        0.66
+      ],
+      "notes": "Visibly labeled on the overview grid; no connectivity inferred."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r1c1",
+    "r1c2",
+    "r1c3",
+    "r1c4",
+    "r2c1",
+    "r2c2",
+    "r2c3",
+    "r2c4",
+    "r3c1",
+    "r3c2",
+    "r3c3",
+    "r3c4"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was left-lower exchanger pair.",
+    "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
+    "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
+    "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+  ]
+}

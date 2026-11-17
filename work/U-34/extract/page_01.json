@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "page": 1,
+  "sheet": {
+    "drawing_number": "222-34-50-001",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Feed Coalescer, Piping & Instrument Diagram",
+    "revision": "7",
+    "drawing_type": "pid",
+    "issue_status": "As Built"
+  },
+  "equipment": [
+    {
+      "id": "34-V-020",
+      "tag": "34-V-020",
+      "kind": "vessel",
+      "name": "HC FEED COALESCER",
+      "confidence": 0.95,
+      "bbox": [
+        0.47,
+        0.43,
+        0.65,
+        0.61
+      ]
+    },
+    {
+      "id": "34-P-019",
+      "tag": "34-P-019",
+      "kind": "centrifugal_pump",
+      "name": "HC FEED COALESCER WATER PUMP",
+      "confidence": 0.95,
+      "bbox": [
+        0.66,
+        0.82,
+        0.7,
+        0.86
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "XV-171",
+      "tag": "XV-171",
+      "kind": "on_off_valve",
+      "confidence": 0.85,
+      "bbox": [
+        0.67,
+        0.67,
+        0.7,
+        0.72
+      ],
+      "notes": "Shown in the pump/coalescer circuit; not assigned to a line path because the complete physical run was not traced confidently."
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r1c1",
+    "r1c2",
+    "r1c3",
+    "r1c4",
+    "r2c1",
+    "r2c2",
+    "r2c3",
+    "r2c4",
+    "r3c1",
+    "r3c2",
+    "r3c3",
+    "r3c4"
+  ],
+  "unreadable": [
+    "Page-level topology is not complete: the dense process lines and cross-tile continuations among 34-V-020, 34-P-019, off-page flags and inline valves were not fully traced, so no FLOWS_TO runs or SIGNAL_TO edges are asserted.",
+    "34-XV-171 is visible and identified, but its exact physical line endpoints and ordered inline path are not confidently resolved from this pass; title-block note 5 describes a level/pump sequence and was not used as topology.",
+    "REVIEW_REQUIRED: existing partial equipment/component evidence and previously reviewed tiles are retained, but process topology and signal paths remain unresolved as stated above."
+  ]
+}

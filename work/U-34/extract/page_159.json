@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 159,
+  "sheet": {
+    "drawing_number": "01990-34-50-311",
+    "title": "Nitrogen seal gas package 34-PK-106 piping and instrument diagram",
+    "revision": "4",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-P-122",
+      "tag": "34-P-122",
+      "kind": "pump",
+      "confidence": 0.9,
+      "bbox": [
+        0.5,
+        0.62,
+        0.76,
+        0.83
+      ]
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "r3c4",
+    "r2c2"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A package piping region includes pump 34-P-122 and pressure-protection details; complete line-numbered endpoints and valve order are not traced. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+  ]
+}
