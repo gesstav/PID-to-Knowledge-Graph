@@ -14,9 +14,9 @@
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-116_LS3411411", "tag": "34-50-116", "name": "LP steam to 34-C-052", "direction": "out", "other_drawing": "34-50-116", "other_item": "34-C-052", "line_number": "6\"-LS-3411411-AA22", "notes": "Connector, destination, line number and 240°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-107_LS3411410", "tag": "34-50-107", "name": "LP steam to 34-C-042", "direction": "out", "other_drawing": "34-50-107", "other_item": "34-C-042", "line_number": "3\"-LS-3411410-AA22", "notes": "Connector, destination, line number and 240°C-HC condition verified in source-render crop; reciprocal sheet is not reviewed."}
+    {"id": "OPC_34-50-107_LS3411410", "tag": "34-50-107", "name": "LP steam to 34-C-042", "direction": "out", "other_drawing": "34-50-107", "other_item": "34-C-042", "line_number": "3\"-LS-3411410-AA22", "notes": "Connector, destination, line number and 240°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
   "tiles_reviewed": ["overview.png", "source_render_crop:steam (page.png, normalized x=0.02..0.68, y=0.27..0.98)", "source_render_crop:heater (page.png, normalized x=0.40..0.84, y=0.26..0.96)", "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.78..0.995)"],
-  "unreadable": ["Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode; sheet 107 remains unmatched. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."]
+  "unreadable": ["Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."]
 }

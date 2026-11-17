@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_082.json",
-  "reconciliation_sha256": "e2cb6d713e01adf322d87188aa19eee16b3badc2607ad913bc2e811aa416fce3",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_083.json",
+  "reconciliation_sha256": "a2cc435a1ed362eac6a222987d26b9df6299f5f8e002239ed8e1ea9dde5a393e",
   "dispositions": {
-    "NEW_EXTRACTED": 62,
-    "REVIEW_REQUIRED": 143
+    "NEW_EXTRACTED": 63,
+    "REVIEW_REQUIRED": 142
   },
   "contributing_pages": [
     {
@@ -394,6 +394,17 @@
       ]
     },
     {
+      "page": 74,
+      "drawing_number": "01990-34-50-107",
+      "source_pdf": "docs/P&IDs/222-34-50-107.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_074.json",
+      "extraction_sha256": "dc0a7f36355341435eea1762e496448d66b6e03e6bde5bd6ae62ccb35e8feeb3",
+      "unresolved": [
+        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101, 108 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 79,
       "drawing_number": "01990-34-50-112",
       "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
@@ -421,9 +432,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-114.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_081.json",
-      "extraction_sha256": "92f2c8cb2a3d58915f5c0b9566142a6da8ffac8fcda7bde3c010a27ee51fa7ee",
+      "extraction_sha256": "c8684c4eb2f408f2cf180d68c127e047bfb55de95d9897ec1e8755983682d28a",
       "unresolved": [
-        "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode; sheet 107 remains unmatched. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
+        "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -702,14 +713,14 @@
       ]
     }
   ],
-  "nodes": 907,
-  "edges": 936,
+  "nodes": 928,
+  "edges": 958,
   "edges_by_type": {
-    "FLOWS_TO": 868,
+    "FLOWS_TO": 889,
     "SIGNAL_TO": 6,
-    "PART_OF": 62
+    "PART_OF": 63
   },
-  "verified_connector_matches": 98,
+  "verified_connector_matches": 99,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -730,16 +741,34 @@
       "line_number": "10\"-PZ-3401004-FA52"
     },
     {
+      "page": 74,
+      "id": "OPC_34-50-101_PZ3410112",
+      "tag": "34-50-101",
+      "line_number": "8\"-PZ-3410112-AA55"
+    },
+    {
+      "page": 74,
+      "id": "OPC_34-50-108_PG3410701",
+      "tag": "34-50-108",
+      "line_number": "12\"-PG-3410701-AA22"
+    },
+    {
+      "page": 74,
+      "id": "OPC_34-50-108_PL3410806",
+      "tag": "34-50-108",
+      "line_number": "3\"-PL-3410806-AA22"
+    },
+    {
+      "page": 74,
+      "id": "OPC_34-50-202_PL3410720",
+      "tag": "34-50-202",
+      "line_number": "6\"-PL-3410720-BA22"
+    },
+    {
       "page": 80,
       "id": "OPC_34-50-114_PL3411303",
       "tag": "34-50-114",
       "line_number": "6\"-PL-3411303-BA55"
-    },
-    {
-      "page": 81,
-      "id": "OPC_34-50-107_LS3411410",
-      "tag": "34-50-107",
-      "line_number": "3\"-LS-3411410-AA22"
     },
     {
       "page": 88,
@@ -1475,6 +1504,30 @@
         "id": "OPC_34-50-125_PL3412505"
       }
     ],
+    "34-50-114": [
+      {
+        "page": 74,
+        "id": "OPC_34-50-114_LS3411410"
+      },
+      {
+        "page": 80,
+        "id": "OPC_34-50-114_PL3411303"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-114_LS3411411"
+      }
+    ],
+    "34-50-108": [
+      {
+        "page": 74,
+        "id": "OPC_34-50-108_PG3410701"
+      },
+      {
+        "page": 74,
+        "id": "OPC_34-50-108_PL3410806"
+      }
+    ],
     "34-50-116": [
       {
         "page": 79,
@@ -1509,16 +1562,6 @@
       {
         "page": 83,
         "id": "OPC_34-50-113_PZ3411302"
-      }
-    ],
-    "34-50-114": [
-      {
-        "page": 80,
-        "id": "OPC_34-50-114_PL3411303"
-      },
-      {
-        "page": 83,
-        "id": "OPC_34-50-114_LS3411411"
       }
     ],
     "34-50-117": [
@@ -1796,9 +1839,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 906,
-  "primitive_nodes": 906,
-  "edges_with_provenance": 936,
+  "nodes_with_provenance": 927,
+  "primitive_nodes": 927,
+  "edges_with_provenance": 958,
   "derived_edges": 0,
   "issues": [
     {
@@ -2064,6 +2107,14 @@
       "sheet": "SHEET:222-34-50-106",
       "page": 73,
       "node": "34-V-046"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-107",
+      "page": 74,
+      "node": "XV-338"
     },
     {
       "severity": "info",

@@ -2153,23 +2153,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_74.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_074.json",
       "legacy_placeholder_path": "work/U-34/extract/page_74.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_74.json"
+        "drawing_number": "01990-34-50-107",
+        "revision": "5",
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-107.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was center-left vertical vessel.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101, 108 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-108",
@@ -2371,7 +2368,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-114.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode; sheet 107 remains unmatched. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
+        "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },

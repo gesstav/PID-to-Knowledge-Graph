@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 74,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-107", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, HT LP Stripper, Piping & Instrument Diagram", "revision": "5", "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-C-042", "tag": "34-C-042", "kind": "column", "name": "HT LP stripper", "notes": "Column tag, symbol, feed, steam, overhead, reflux and bottom connections verified in source-render crops."},
+    {"id": "34-P-041A", "tag": "34-P-041A", "kind": "pump", "name": "HT diesel product pump A", "notes": "Tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-041B", "tag": "34-P-041B", "kind": "pump", "name": "HT diesel product pump B", "notes": "Tag, symbol, suction and discharge verified in source-render crop."}
+  ],
+  "components": [
+    {"id": "FV-315", "tag": "FV-315", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve on the LP steam inlet; bypass excluded."},
+    {"id": "XV-338", "tag": "XV-338", "kind": "valve", "notes": "Shutdown valve on stripper bottom outlet, shown TSD."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PZ3410112_TO_C042", "line_number": "8\"-PZ-3410112-AA55", "size": "8\"", "service": "PZ", "from": "OPC_34-50-101_PZ3410112", "to": "34-C-042", "flow_direction": "shown", "notes": "Incoming HT HP stripper bottoms run right, up and right into the column."},
+    {"id": "L_LS3411410_TO_FV315", "line_number": "3\"-LS-3411410-AA22", "size": "3\"", "service": "LS", "from": "OPC_34-50-114_LS3411410", "to": "FV-315", "flow_direction": "shown", "notes": "Incoming LP steam runs left, up and left to FV-315; bypass excluded."},
+    {"id": "L_FV315_TO_C042", "line_number": "4\"-LS-3411410-AA22", "size": "4\"", "service": "LS", "from": "FV-315", "to": "34-C-042", "flow_direction": "shown", "notes": "The valve outlet runs left into the stripper."},
+    {"id": "L_C042_TO_108", "line_number": "12\"-PG-3410701-AA22", "size": "12\"", "service": "PG", "from": "34-C-042", "to": "OPC_34-50-108_PG3410701", "flow_direction": "shown", "notes": "The column overhead runs right to sheet 108."},
+    {"id": "L_PL3410806_TO_C042", "line_number": "3\"-PL-3410806-AA22", "size": "3\"", "service": "PL", "from": "OPC_34-50-108_PL3410806", "to": "34-C-042", "flow_direction": "shown", "notes": "Incoming overhead liquid runs left into the column."},
+    {"id": "L_C042_TO_XV338", "line_number": "8\"-PL-3410703-AA22", "size": "8\"", "service": "PL", "from": "34-C-042", "to": "XV-338", "flow_direction": "shown", "notes": "The column bottom outlet runs down and right through the shutdown valve."},
+    {"id": "L_XV338_TO_P041A", "line_number": "8\"-PL-3410703-AA22", "size": "8\"", "service": "PL", "from": "XV-338", "to": "34-P-041A", "flow_direction": "shown", "notes": "The common suction header branches right to pump A."},
+    {"id": "L_XV338_TO_P041B", "line_number": "8\"-PL-3410703-AA22", "size": "8\"", "service": "PL", "from": "XV-338", "to": "34-P-041B", "flow_direction": "shown", "notes": "The common suction header branches right to pump B."},
+    {"id": "L_P041A_TO_202", "line_number": "6\"-PL-3410720-BA22", "size": "6\"", "service": "PL", "from": "34-P-041A", "to": "OPC_34-50-202_PL3410720", "flow_direction": "shown", "notes": "Pump A discharge 6\"-PL-3410704-AA22 joins the common header and runs right to sheet 202; recirculation is excluded."},
+    {"id": "L_P041B_TO_202", "line_number": "6\"-PL-3410720-BA22", "size": "6\"", "service": "PL", "from": "34-P-041B", "to": "OPC_34-50-202_PL3410720", "flow_direction": "shown", "notes": "Pump B discharge 6\"-PL-3410721-AA22 joins the common header and runs right to sheet 202; recirculation is excluded."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-101_PZ3410112", "tag": "34-50-101", "name": "HT HP stripper bottoms from 34-C-040", "direction": "in", "other_drawing": "34-50-101", "other_item": "34-C-040", "line_number": "8\"-PZ-3410112-AA55", "notes": "Connector, source, line number and 235°C-HC condition verified in source-render crop; reciprocal sheet is not reviewed."},
+    {"id": "OPC_34-50-114_LS3411410", "tag": "34-50-114", "name": "LP steam from 34-DS-040", "direction": "in", "other_drawing": "34-50-114", "other_item": "34-DS-040", "line_number": "3\"-LS-3411410-AA22", "notes": "Connector, source, line number and 240°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-108_PG3410701", "tag": "34-50-108", "name": "HT LP stripper overhead to 34-EA-042", "direction": "out", "other_drawing": "34-50-108", "other_item": "34-EA-042", "line_number": "12\"-PG-3410701-AA22", "notes": "Connector, destination, line number and 161°C-PP condition verified in source-render crop; reciprocal sheet is not reviewed."},
+    {"id": "OPC_34-50-108_PL3410806", "tag": "34-50-108", "name": "HT LP stripper overhead liquid from 34-P-042A/B", "direction": "in", "other_drawing": "34-50-108", "other_item": "34-P-042A/B", "line_number": "3\"-PL-3410806-AA22", "notes": "Connector, source, line number and 92°C-PP condition verified in source-render crop; reciprocal sheet is not reviewed."},
+    {"id": "OPC_34-50-202_PL3410720", "tag": "34-50-202", "name": "HT diesel to 34-E-008", "direction": "out", "other_drawing": "34-50-202", "other_item": "34-E-008", "line_number": "6\"-PL-3410720-BA22", "notes": "Connector, destination, line number and 210°C-HC condition verified in source-render crop; reciprocal sheet is not reviewed."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:column (page.png, normalized x=0.25..0.82, y=0.04..0.59)", "source_render_crop:pumps (page.png, normalized x=0.25..0.82, y=0.45..0.97)", "source_render_crop:feed (page.png, normalized x=0.02..0.40, y=0.25..0.75)", "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.78..0.995)"],
+  "unreadable": ["The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101, 108 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."]
+}
