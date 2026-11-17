@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "page": 23,
+  "sheet": {
+    "drawing_number": "01990-34-50-023",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor A, Piping & Instrument Diagram",
+    "revision": "5",
+    "drawing_type": "pid",
+    "issue_status": "Approved for Construction (title block); revision 6 entry reads R/50027204/0000351",
+    "rotation": null,
+    "legend_notes": []
+  },
+  "equipment": [
+    {
+      "id": "34-K-006A",
+      "tag": "34-K-006A",
+      "name": "HC makeup gas compressor A",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": null,
+      "notes": "Tag and service verified on the page overview/title block.",
+      "attributes": {},
+      "kind": "compressor",
+      "part_of": null
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-50-022",
+      "tag": "34-50-022",
+      "name": "Makeup gas from 34-V-029",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Callout and line number verified in tile r1c1; reciprocal outgoing connector is on page 021.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "222-34-50-021",
+      "other_item": "34-V-029",
+      "line_number": "8\"-H-3402129-DA22"
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r1c1.png",
+    "tiles/r3c4.png"
+  ],
+  "unreadable": [
+    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+  ]
+}

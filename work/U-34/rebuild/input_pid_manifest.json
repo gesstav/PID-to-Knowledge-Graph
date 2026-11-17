@@ -84,20 +84,26 @@
       "hints_path": "work/U-34/hints/page_03.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_003.json",
       "legacy_placeholder_path": "work/U-34/extract/page_03.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-003",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_03.json"
+        "evidence_source": "docs/P&IDs/222-34-50-003.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-003, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Feed Surge Drum, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-004",
@@ -111,20 +117,26 @@
       "hints_path": "work/U-34/hints/page_04.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_004.json",
       "legacy_placeholder_path": "work/U-34/extract/page_04.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-004",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_04.json"
+        "evidence_source": "docs/P&IDs/222-34-50-004.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-004, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Heater, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-005",
@@ -219,20 +231,26 @@
       "hints_path": "work/U-34/hints/page_08.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_008.json",
       "legacy_placeholder_path": "work/U-34/extract/page_08.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-008",
         "revision": "5",
         "issue_status": "As Built (revision history)",
-        "evidence_source": "work/U-34/extract/page_08.json"
+        "evidence_source": "docs/P&IDs/222-34-50-008.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r11c16 were inspected; title block records 222-34-50-008, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (1 of 3), Piping & Instrument Diagram, revision 5, status: As Built (revision history).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-009",
@@ -516,20 +534,26 @@
       "hints_path": "work/U-34/hints/page_19.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_019.json",
       "legacy_placeholder_path": "work/U-34/extract/page_19.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-019",
         "revision": "6",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_19.json"
+        "evidence_source": "docs/P&IDs/222-34-50-019.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-019, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Compressor Knockout Drum, Piping & Instrument Diagram, revision 6, status: As Built.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-020",
@@ -543,21 +567,27 @@
       "hints_path": "work/U-34/hints/page_20.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_020.json",
       "legacy_placeholder_path": "work/U-34/extract/page_20.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-020",
         "revision": "6",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_20.json"
+        "evidence_source": "docs/P&IDs/222-34-50-020.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: title block identifies sheet 222-34-50-020, HC Recycle Gas Compressor, revision 6, As Built. The overview, title tile r3c4, and engineering tiles r1c2, r2c1-r2c3 were visually inspected.",
         "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
-        "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction."
+        "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-021",
@@ -571,20 +601,26 @@
       "hints_path": "work/U-34/hints/page_21.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_021.json",
       "legacy_placeholder_path": "work/U-34/extract/page_21.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-021",
         "revision": "6",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_21.json"
+        "evidence_source": "docs/P&IDs/222-34-50-021.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-021, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC First Stage Suction Drum, Piping & Instrument Diagram, revision 6, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-022",
@@ -625,20 +661,26 @@
       "hints_path": "work/U-34/hints/page_23.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_023.json",
       "legacy_placeholder_path": "work/U-34/extract/page_23.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-023",
         "revision": "5",
         "issue_status": "Approved for Construction (title block); revision 6 entry reads R/50027204/0000351",
-        "evidence_source": "work/U-34/extract/page_23.json"
+        "evidence_source": "docs/P&IDs/222-34-50-023.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 01990-34-50-023, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor A, Piping & Instrument Diagram, revision 5, status: Approved for Construction (title block); revision 6 entry reads R/50027204/0000351.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-024",
@@ -787,20 +829,26 @@
       "hints_path": "work/U-34/hints/page_29.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "partial_review",
       "extraction_json_path": "work/U-34/rebuild/extract/page_029.json",
       "legacy_placeholder_path": "work/U-34/extract/page_29.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-029",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_29.json"
+        "evidence_source": "docs/P&IDs/222-34-50-029.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-029, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Sulfide Injection, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
+        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "partial_review",
+        "graph_approved": false,
+        "notes": "PageExtraction schema validation passed; topology review is incomplete."
+      }
     },
     {
       "pid_identifier": "222-34-50-030",
@@ -3321,7 +3369,7 @@
         "evidence_source": "work/U-34/extract/page_124.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and title block read; overview visibly shows surge drum 34-V-010 and paired backwash pumps 34-P-004A/B. Selected engineering regions r2c1 and r3c2 checked. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and title block read; overview visibly shows surge drum 34-V-010 and paired backwash pumps 34-P-004A/B. Selected engineering regions r2c1 and r3c2 checked. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3347,7 +3395,7 @@
         "evidence_source": "work/U-34/extract/page_125.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Reactor 34-R-001 and adjacent process piping are visible; line endpoints leave the inspected region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Reactor 34-R-001 and adjacent process piping are visible; line endpoints leave the inspected region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3373,7 +3421,7 @@
         "evidence_source": "work/U-34/extract/page_126.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: A reactor-outlet run with line identifier 12\"-PZ-3420602-EL21 and direction arrow is visible; its endpoints are outside this crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: A reactor-outlet run with line identifier 12\"-PZ-3420602-EL21 and direction arrow is visible; its endpoints are outside this crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3399,7 +3447,7 @@
         "evidence_source": "work/U-34/extract/page_127.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: The reactor section and tagged process runs are visible, including 34-R-002; joins and inline-item order continue beyond this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: The reactor section and tagged process runs are visible, including 34-R-002; joins and inline-item order continue beyond this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3425,7 +3473,7 @@
         "evidence_source": "work/U-34/extract/page_128.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Reactor instrumentation and process runs are visible; overlapping control/piping paths are not fully followed. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Reactor instrumentation and process runs are visible; overlapping control/piping paths are not fully followed. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3451,7 +3499,7 @@
         "evidence_source": "work/U-34/extract/page_129.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A tagged vessel (34-V-003) and connected process piping are visible; broader connectivity is unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A tagged vessel (34-V-003) and connected process piping are visible; broader connectivity is unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3477,7 +3525,7 @@
         "evidence_source": "work/U-34/extract/page_130.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A dense equipment/instrument area with pressure-protection and process piping is visible; endpoints and component sequence remain unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A dense equipment/instrument area with pressure-protection and process piping is visible; endpoints and component sequence remain unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3503,7 +3551,7 @@
         "evidence_source": "work/U-34/extract/page_131.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: A process valve and signal/control arrangement are visible; control edges are not treated as physical lines. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: A process valve and signal/control arrangement are visible; control edges are not treated as physical lines. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3529,7 +3577,7 @@
         "evidence_source": "work/U-34/extract/page_132.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A pressure-safety-valve schedule and visible piping are present; connected line identity and both endpoints are not established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A pressure-safety-valve schedule and visible piping are present; connected line identity and both endpoints are not established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3555,7 +3603,7 @@
         "evidence_source": "work/U-34/extract/page_133.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A vessel and instrumentation/pipe connections are visible; line numbering and path order cannot be followed across tile joins. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A vessel and instrumentation/pipe connections are visible; line numbering and path order cannot be followed across tile joins. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3581,7 +3629,7 @@
         "evidence_source": "work/U-34/extract/page_134.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Lube-oil/process valve piping and instrument/signal marks are visible; run endpoints and line numbers are not all legible. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Lube-oil/process valve piping and instrument/signal marks are visible; run endpoints and line numbers are not all legible. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3607,7 +3655,7 @@
         "evidence_source": "work/U-34/extract/page_135.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A process run marked from 34-E-005 and a 24-inch line identifier are visible; complete continuation and ordered path are outside this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A process run marked from 34-E-005 and a 24-inch line identifier are visible; complete continuation and ordered path are outside this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3633,7 +3681,7 @@
         "evidence_source": "work/U-34/extract/page_136.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A tagged vessel and connected process runs are visible; line numbers, endpoints and inline valve order are incomplete. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A tagged vessel and connected process runs are visible; line numbers, endpoints and inline valve order are incomplete. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3659,7 +3707,7 @@
         "evidence_source": "work/U-34/extract/page_137.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Seal-gas runs, valves and off-sheet continuation markers are visible; connector identities and continuity need further tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Seal-gas runs, valves and off-sheet continuation markers are visible; connector identities and continuity need further tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3685,7 +3733,7 @@
         "evidence_source": "work/U-34/extract/page_138.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Lube-oil linework, exchanger/pump-related instruments and valves are visible; several branches cross the crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Lube-oil linework, exchanger/pump-related instruments and valves are visible; several branches cross the crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3711,7 +3759,7 @@
         "evidence_source": "work/U-34/extract/page_139.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Instrumented oil-system branches and equipment connections are visible; label-to-run relationships are not fully legible. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Instrumented oil-system branches and equipment connections are visible; label-to-run relationships are not fully legible. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3737,7 +3785,7 @@
         "evidence_source": "work/U-34/extract/page_140.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: A process-line section with tagged instruments/valves and line continuation is visible; direction and endpoints across sheet joins are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: A process-line section with tagged instruments/valves and line continuation is visible; direction and endpoints across sheet joins are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3763,7 +3811,7 @@
         "evidence_source": "work/U-34/extract/page_141.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Vibration/temperature instrument symbols and their signal/wire paths are visible; these are not physical process lines. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Vibration/temperature instrument symbols and their signal/wire paths are visible; these are not physical process lines. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3789,7 +3837,7 @@
         "evidence_source": "work/U-34/extract/page_142.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical sample-connection details are visible; LINE 1/2/3 are generic detail references, not identified plant line numbers. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical sample-connection details are visible; LINE 1/2/3 are generic detail references, not identified plant line numbers. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3815,7 +3863,7 @@
         "evidence_source": "work/U-34/extract/page_143.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Sample connection examples and pressure-gauge schedules are visible; generic example details are not safely attributable to live process paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Sample connection examples and pressure-gauge schedules are visible; generic example details are not safely attributable to live process paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3841,7 +3889,7 @@
         "evidence_source": "work/U-34/extract/page_144.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A typical sample connection and instrument schedule are visible; generic LINE references do not establish actual endpoints or installed scope. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A typical sample connection and instrument schedule are visible; generic LINE references do not establish actual endpoints or installed scope. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3867,7 +3915,7 @@
         "evidence_source": "work/U-34/extract/page_145.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical motorized-pump control diagrams show signal/control wiring and pump symbols; actual tagged equipment and physical line endpoints are not identified here. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical motorized-pump control diagrams show signal/control wiring and pump symbols; actual tagged equipment and physical line endpoints are not identified here. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3893,7 +3941,7 @@
         "evidence_source": "work/U-34/extract/page_146.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c3 inspected. Visible evidence: Pump-control detail with motor, interlock and status signals is visible; control edges are distinct from process piping and require separate tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c3 inspected. Visible evidence: Pump-control detail with motor, interlock and status signals is visible; control edges are distinct from process piping and require separate tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3919,7 +3967,7 @@
         "evidence_source": "work/U-34/extract/page_147.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Typical isolation-valve/control symbols and signal wiring are visible; generic details do not identify a live tagged process run. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Typical isolation-valve/control symbols and signal wiring are visible; generic details do not identify a live tagged process run. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3945,7 +3993,7 @@
         "evidence_source": "work/U-34/extract/page_148.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c3 inspected. Visible evidence: Typical pump start/stop and status/control arrangements are visible; signals are not physical process lines and no site-specific line number is confirmed. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c3 inspected. Visible evidence: Typical pump start/stop and status/control arrangements are visible; signals are not physical process lines and no site-specific line number is confirmed. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3971,7 +4019,7 @@
         "evidence_source": "work/U-34/extract/page_149.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Typical valve and limit-switch arrangement is visible; no site-specific valve tag or process-line endpoint is shown in this detail region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Typical valve and limit-switch arrangement is visible; no site-specific valve tag or process-line endpoint is shown in this detail region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -3997,7 +4045,7 @@
         "evidence_source": "work/U-34/extract/page_150.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical motorized-valve actuator/control detail is visible; generic signal and valve symbols are not tied to a confirmed installed line. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical motorized-valve actuator/control detail is visible; generic signal and valve symbols are not tied to a confirmed installed line. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4023,7 +4071,7 @@
         "evidence_source": "work/U-34/extract/page_151.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown on/off valve control/interlock detail is visible; signal wiring is separate and no full physical path is established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown on/off valve control/interlock detail is visible; signal wiring is separate and no full physical path is established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4049,7 +4097,7 @@
         "evidence_source": "work/U-34/extract/page_152.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown-valve details and signal lines are visible; example symbols cannot be assigned to actual equipment or line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown-valve details and signal lines are visible; example symbols cannot be assigned to actual equipment or line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4075,7 +4123,7 @@
         "evidence_source": "work/U-34/extract/page_153.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical air-cooler piping/instrument detail is visible; repeated cooler connections and generic line ends are not uniquely traceable from this tile. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical air-cooler piping/instrument detail is visible; repeated cooler connections and generic line ends are not uniquely traceable from this tile. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4101,7 +4149,7 @@
         "evidence_source": "work/U-34/extract/page_154.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Reactor-section instrument connection/schematic detail is visible, including paired temperature elements; wiring/connector references are not process endpoints. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Reactor-section instrument connection/schematic detail is visible, including paired temperature elements; wiring/connector references are not process endpoints. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4127,7 +4175,7 @@
         "evidence_source": "work/U-34/extract/page_155.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument junction-box and signal connection detail is visible; signal destinations and cable references are not fully traceable across the sheet. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument junction-box and signal connection detail is visible; signal destinations and cable references are not fully traceable across the sheet. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4153,7 +4201,7 @@
         "evidence_source": "work/U-34/extract/page_156.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument interconnection detail with paired temperature-element tags is visible; wiring edges are separate from physical process piping. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument interconnection detail with paired temperature-element tags is visible; wiring edges are separate from physical process piping. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4179,7 +4227,7 @@
         "evidence_source": "work/U-34/extract/page_157.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument connection and terminal details are visible; complete signal endpoints and tag mappings remain unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument connection and terminal details are visible; complete signal endpoints and tag mappings remain unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4205,7 +4253,7 @@
         "evidence_source": "work/U-34/extract/page_158.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: PSA logic/control diagram shows pressure-selection and PLC control/signal blocks; these are not physical pipe connections. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: PSA logic/control diagram shows pressure-selection and PLC control/signal blocks; these are not physical pipe connections. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4231,7 +4279,7 @@
         "evidence_source": "work/U-34/extract/page_159.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A package piping region includes pump 34-P-122 and pressure-protection details; complete line-numbered endpoints and valve order are not traced. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A package piping region includes pump 34-P-122 and pressure-protection details; complete line-numbered endpoints and valve order are not traced. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4257,7 +4305,7 @@
         "evidence_source": "work/U-34/extract/page_160.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r6c4 inspected. Visible evidence: Pump-detail line schedule and continuation marks are visible; equipment identities and line endpoints are distributed across uninspected regions. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r6c4 inspected. Visible evidence: Pump-detail line schedule and continuation marks are visible; equipment identities and line endpoints are distributed across uninspected regions. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4283,7 +4331,7 @@
         "evidence_source": "work/U-34/extract/page_161.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Pump schedule identifies 34-P-045A/B with P&ID reference 34-50-117; the selected detail region does not establish process-line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Pump schedule identifies 34-P-045A/B with P&ID reference 34-50-117; the selected detail region does not establish process-line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4309,7 +4357,7 @@
         "evidence_source": "work/U-34/extract/page_162.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Pump-detail piping and instrument connections are visible; equipment tags and full start/end points are not legible in this crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Pump-detail piping and instrument connections are visible; equipment tags and full start/end points are not legible in this crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4335,7 +4383,7 @@
         "evidence_source": "work/U-34/extract/page_163.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A heat-exchanger-shaped pump-detail element and line connections are visible; tag identity, line numbers and complete path order are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A heat-exchanger-shaped pump-detail element and line connections are visible; tag identity, line numbers and complete path order are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4361,7 +4409,7 @@
         "evidence_source": "work/U-34/extract/page_164.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A vendor fill/quick-connection detail and adjacent line are visible; line identity, off-page reference and full endpoint are not established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A vendor fill/quick-connection detail and adjacent line are visible; line identity, off-page reference and full endpoint are not established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
       ],
       "last_validation_result": null
     },
@@ -4387,7 +4435,7 @@
         "evidence_source": "work/U-34/extract/page_165.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The selected engineering crop is nearly blank; it does not resolve the pump detail topology. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The selected engineering crop is nearly blank; it does not resolve the pump detail topology. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4413,7 +4461,7 @@
         "evidence_source": "work/U-34/extract/page_166.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop shows a pump-detail instrument/component schedule (including PSV and TE entries), but not enough of the associated piping to establish component order or physical line endpoints. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a pump-detail instrument/component schedule (including PSV and TE entries), but not enough of the associated piping to establish component order or physical line endpoints. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4439,7 +4487,7 @@
         "evidence_source": "work/U-34/extract/page_167.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows pump/detail references and a table, not a fully traceable process path; table associations are not treated as physical connections. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows pump/detail references and a table, not a fully traceable process path; table associations are not treated as physical connections. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4465,7 +4513,7 @@
         "evidence_source": "work/U-34/extract/page_168.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows a pump assembly and associated nozzle/instrument connections, but connections run beyond the crop and line identities are incomplete. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a pump assembly and associated nozzle/instrument connections, but connections run beyond the crop and line identities are incomplete. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4491,7 +4539,7 @@
         "evidence_source": "work/U-34/extract/page_169.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop contains schedule/table content and only partial engineering context; table associations cannot establish piping paths. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop contains schedule/table content and only partial engineering context; table associations cannot establish piping paths. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4517,7 +4565,7 @@
         "evidence_source": "work/U-34/extract/page_170.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop shows linework and endpoint labels, but the related branches and their upstream/downstream continuations fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows linework and endpoint labels, but the related branches and their upstream/downstream continuations fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4543,7 +4591,7 @@
         "evidence_source": "work/U-34/extract/page_171.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: Multiple service branches and equipment references are visible, but line intersections and complete continuations are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Multiple service branches and equipment references are visible, but line intersections and complete continuations are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4569,7 +4617,7 @@
         "evidence_source": "work/U-34/extract/page_172.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: Equipment/nozzle and instrument details are visible, but individual physical line identities and complete ordered paths are clipped. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Equipment/nozzle and instrument details are visible, but individual physical line identities and complete ordered paths are clipped. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4595,7 +4643,7 @@
         "evidence_source": "work/U-34/extract/page_173.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: A distribution manifold with several drops and service labels is visible; the full run termini, line numbers, and off-page identities are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: A distribution manifold with several drops and service labels is visible; the full run termini, line numbers, and off-page identities are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4621,7 +4669,7 @@
         "evidence_source": "work/U-34/extract/page_174.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: Several line-to-equipment references and inline symbols are visible, but the crop does not show both ends of a complete run or establish every valve order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Several line-to-equipment references and inline symbols are visible, but the crop does not show both ends of a complete run or establish every valve order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4647,7 +4695,7 @@
         "evidence_source": "work/U-34/extract/page_175.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: Only a limited, disconnected portion of the drawing is visible in this crop; no complete line path or confirmed component order is established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Only a limited, disconnected portion of the drawing is visible in this crop; no complete line path or confirmed component order is established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4673,7 +4721,7 @@
         "evidence_source": "work/U-34/extract/page_176.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows utility piping and parallel connections, but multiple lines continue beyond the crop and are not traceable end-to-end. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows utility piping and parallel connections, but multiple lines continue beyond the crop and are not traceable end-to-end. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4699,7 +4747,7 @@
         "evidence_source": "work/U-34/extract/page_177.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r6c8: A densely detailed area with revision clouds, linework, and inline symbols is visible; the crop does not resolve complete paths or off-page identities. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r6c8: A densely detailed area with revision clouds, linework, and inline symbols is visible; the crop does not resolve complete paths or off-page identities. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4725,7 +4773,7 @@
         "evidence_source": "work/U-34/extract/page_178.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: Several connected streams and equipment boxes are visible, but full upstream/downstream endpoints and all line numbers are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Several connected streams and equipment boxes are visible, but full upstream/downstream endpoints and all line numbers are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4751,7 +4799,7 @@
         "evidence_source": "work/U-34/extract/page_179.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4777,7 +4825,7 @@
         "evidence_source": "work/U-34/extract/page_180.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The selected crop contains only limited drawing content and does not establish a complete process path. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains only limited drawing content and does not establish a complete process path. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4803,7 +4851,7 @@
         "evidence_source": "work/U-34/extract/page_181.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4829,7 +4877,7 @@
         "evidence_source": "work/U-34/extract/page_182.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: Multiple pipe branches and tag boxes are visible, but full line identifiers/endpoints and ordered inline components are not all inside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Multiple pipe branches and tag boxes are visible, but full line identifiers/endpoints and ordered inline components are not all inside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4855,7 +4903,7 @@
         "evidence_source": "work/U-34/extract/page_183.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: The crop shows stream labels and branches to equipment, but it does not contain both ends of the streams or all off-page references. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: The crop shows stream labels and branches to equipment, but it does not contain both ends of the streams or all off-page references. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4881,7 +4929,7 @@
         "evidence_source": "work/U-34/extract/page_184.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r5c4: A distribution run and multiple branches are visible, but the crop alone cannot establish complete endpoints or all line numbers. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r5c4: A distribution run and multiple branches are visible, but the crop alone cannot establish complete endpoints or all line numbers. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4907,7 +4955,7 @@
         "evidence_source": "work/U-34/extract/page_185.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: A service header, vertical drops, and equipment references are visible; complete paths, endpoint identities, and inline components are not resolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: A service header, vertical drops, and equipment references are visible; complete paths, endpoint identities, and inline components are not resolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4933,7 +4981,7 @@
         "evidence_source": "work/U-34/extract/page_186.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: A shared header, multiple branches, and equipment references are visible, but lines continue beyond the crop and many line identities are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: A shared header, multiple branches, and equipment references are visible, but lines continue beyond the crop and many line identities are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4959,7 +5007,7 @@
         "evidence_source": "work/U-34/extract/page_187.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: Several control/valve and drain connections are visible, but the cropped area does not establish complete piping paths or signal-vs-process relationships. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Several control/valve and drain connections are visible, but the cropped area does not establish complete piping paths or signal-vs-process relationships. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -4985,7 +5033,7 @@
         "evidence_source": "work/U-34/extract/page_188.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: Relief/drain headers and multiple tagged branches are visible, but full destinations and ordered inline components fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Relief/drain headers and multiple tagged branches are visible, but full destinations and ordered inline components fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5011,7 +5059,7 @@
         "evidence_source": "work/U-34/extract/page_189.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows instrument symbols and associated piping, but does not establish complete physical line endpoints; control/measurement indications are not converted to process edges. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows instrument symbols and associated piping, but does not establish complete physical line endpoints; control/measurement indications are not converted to process edges. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5037,7 +5085,7 @@
         "evidence_source": "work/U-34/extract/page_190.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows tagged process branches and control-valve references, but complete endpoints and line paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows tagged process branches and control-valve references, but complete endpoints and line paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5063,7 +5111,7 @@
         "evidence_source": "work/U-34/extract/page_191.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: Several distribution branches are visible, but stream identifiers and complete endpoints cannot be resolved from this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Several distribution branches are visible, but stream identifiers and complete endpoints cannot be resolved from this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5089,7 +5137,7 @@
         "evidence_source": "work/U-34/extract/page_192.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c4: A manifold with multiple tagged drops and equipment connections is visible, but not all line numbers/endpoints or component sequences are contained in this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c4: A manifold with multiple tagged drops and equipment connections is visible, but not all line numbers/endpoints or component sequences are contained in this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5115,7 +5163,7 @@
         "evidence_source": "work/U-34/extract/page_193.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows multiple header/branch connections and line labels, but the full path endpoints and cross-sheet identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows multiple header/branch connections and line labels, but the full path endpoints and cross-sheet identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5141,7 +5189,7 @@
         "evidence_source": "work/U-34/extract/page_194.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: Several parallel streams and branches are visible, but destinations and complete component order are clipped beyond the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Several parallel streams and branches are visible, but destinations and complete component order are clipped beyond the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5167,7 +5215,7 @@
         "evidence_source": "work/U-34/extract/page_195.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows a large header network, but the full direction and all endpoint identities cannot be established from this selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a large header network, but the full direction and all endpoint identities cannot be established from this selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5193,7 +5241,7 @@
         "evidence_source": "work/U-34/extract/page_196.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows a complex header and branches; multiple lines are clipped and exact cross-sheet continuation remains unresolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a complex header and branches; multiple lines are clipped and exact cross-sheet continuation remains unresolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5219,7 +5267,7 @@
         "evidence_source": "work/U-34/extract/page_197.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The crop shows a dense set of process branches, but endpoint identities and component sequences are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a dense set of process branches, but endpoint identities and component sequences are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5245,7 +5293,7 @@
         "evidence_source": "work/U-34/extract/page_198.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: Tagged lines and equipment references are visible, but the selected area does not establish complete paths or component order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Tagged lines and equipment references are visible, but the selected area does not establish complete paths or component order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5271,7 +5319,7 @@
         "evidence_source": "work/U-34/extract/page_199.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: Multiple streams, inline items, and equipment references are visible, but their complete end-to-end paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Multiple streams, inline items, and equipment references are visible, but their complete end-to-end paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5297,7 +5345,7 @@
         "evidence_source": "work/U-34/extract/page_200.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: A header/branch arrangement is visible, but endpoints and line-number associations are incomplete in the selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: A header/branch arrangement is visible, but endpoints and line-number associations are incomplete in the selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5323,7 +5371,7 @@
         "evidence_source": "work/U-34/extract/page_201.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop shows a dense utility distribution with numerous branch labels; full routes and off-page identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a dense utility distribution with numerous branch labels; full routes and off-page identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5349,7 +5397,7 @@
         "evidence_source": "work/U-34/extract/page_202.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop shows many parallel line branches and equipment references, but endpoints and ordered components are not all visible. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows many parallel line branches and equipment references, but endpoints and ordered components are not all visible. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5375,7 +5423,7 @@
         "evidence_source": "work/U-34/extract/page_203.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: The crop shows a utility distribution manifold and multiple drops; complete line paths and off-page identities remain unresolved. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a utility distribution manifold and multiple drops; complete line paths and off-page identities remain unresolved. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5401,7 +5449,7 @@
         "evidence_source": "work/U-34/extract/page_204.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r3c5: Multiple condensate lines and equipment branches are visible, but full endpoints and line/component ordering are outside the crop. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Multiple condensate lines and equipment branches are visible, but full endpoints and line/component ordering are outside the crop. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     },
@@ -5427,7 +5475,7 @@
         "evidence_source": "work/U-34/extract/page_205.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED \u2014 Inspected engineering tile r2c2: The selected crop shows steam/condensate branches, but does not resolve complete paths, endpoints, or all inline components. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop shows steam/condensate branches, but does not resolve complete paths, endpoints, or all inline components. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
       ],
       "last_validation_result": null
     }

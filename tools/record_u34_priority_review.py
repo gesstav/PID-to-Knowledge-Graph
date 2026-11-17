@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""Persist verified, non-final observations for the first U-34 priority sheets."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+REBUILD = ROOT / "work" / "U-34" / "rebuild"
+MANIFEST_PATH = REBUILD / "input_pid_manifest.json"
+sys.path.insert(0, str(ROOT / "skills" / "pid-to-kg" / "scripts"))
+from pidkg.models import PageExtraction  # noqa: E402
+
+
+REVIEWED = {
+    3: {
+        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "equipment": [
+            {
+                "id": "34-V-021",
+                "tag": "34-V-021",
+                "name": "HC feed surge drum",
+                "kind": "vertical_vessel",
+                "confidence": 0.9,
+                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+            }
+        ],
+    },
+    4: {
+        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "equipment": [
+            {
+                "id": "34-P-012A",
+                "tag": "34-P-012A",
+                "kind": "centrifugal_pump",
+                "confidence": 0.9,
+                "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+            },
+            {
+                "id": "34-P-012B",
+                "tag": "34-P-012B",
+                "kind": "centrifugal_pump",
+                "confidence": 0.9,
+                "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+            },
+        ],
+    },
+    8: {
+        "tiles": ["overview.png", "tiles/r4c11.png", "tiles/r11c16.png"],
+        "equipment": [
+            {
+                "id": tag,
+                "tag": tag,
+                "name": "effluent exchanger",
+                "kind": "heat_exchanger",
+                "confidence": 0.9,
+                "notes": "Equipment tag and exchanger symbol verified on the overview.",
+            }
+            for tag in (
+                "34-E-011",
+                "34-E-013",
+                "34-E-015",
+                "34-E-018A",
+                "34-E-018B",
+                "34-E-018C",
+            )
+        ],
+    },
+    19: {
+        "tiles": ["overview.png", "tiles/r3c4.png"],
+        "equipment": [
+            {
+                "id": "34-V-033",
+                "tag": "34-V-033",
+                "name": "HC recycle gas compressor knockout drum",
+                "kind": "vertical_vessel",
+                "confidence": 0.9,
+                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+            }
+        ],
+    },
+    20: {
+        "tiles": ["overview.png", "tiles/r1c1.png", "tiles/r3c1.png"],
+        "equipment": [
+            {
+                "id": "34-K-005",
+                "tag": "34-K-005",
+                "name": "HC recycle gas compressor",
+                "kind": "compressor",
+                "confidence": 0.95,
+                "notes": "Tag and service are legible in tile r1c1.",
+            },
+            {
+                "id": "34-KT-005",
+                "tag": "34-KT-005",
+                "name": "HC recycle gas compressor steam turbine",
+                "kind": "steam_turbine_driver",
+                "confidence": 0.95,
+                "notes": "Tag and service are legible in tile r1c1.",
+            },
+        ],
+        "components": [
+            {
+                "id": "XV-163",
+                "tag": "XV-163",
+                "kind": "on_off_valve",
+                "confidence": 0.9,
+                "bbox": [0.385, 0.47, 0.417, 0.5],
+                "notes": (
+                    "Visible at a valve symbol on a vertical connection meeting "
+                    '12"-PG-3402001-FA21; its path and endpoints are unresolved.'
+                ),
+            }
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-019",
+                "tag": "34-50-019",
+                "name": "Recycle gas from 34-V-033",
+                "direction": "in",
+                "other_drawing": "222-34-50-019",
+                "other_item": "34-V-033",
+                "line_number": '16"-PG-3401901-FA21',
+                "confidence": 0.98,
+                "notes": "Callout and line number verified in tile r1c1.",
+            },
+            {
+                "id": "OPC_34-50-008",
+                "tag": "34-50-008",
+                "name": "Recycle gas to 34-E-018A/B/C",
+                "direction": "out",
+                "other_drawing": "222-34-50-008",
+                "other_item": "34-E-018A/B/C",
+                "line_number": '10"-PG-3402001-FA21',
+                "confidence": 0.99,
+                "notes": "Callout and line number verified in tile r3c1.",
+            }
+        ],
+    },
+    21: {
+        "tiles": ["overview.png", "tiles/r1c4.png", "tiles/r3c4.png"],
+        "equipment": [
+            {
+                "id": "34-V-029",
+                "tag": "34-V-029",
+                "name": "HC first stage suction drum",
+                "kind": "vertical_vessel",
+                "confidence": 0.9,
+                "notes": "Tag and service verified on the page overview/title-block design data.",
+            }
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-022",
+                "tag": "34-50-022",
+                "name": "Makeup gas to 34-K-006A first stage suction",
+                "direction": "out",
+                "other_drawing": "01990-34-50-023",
+                "other_item": "34-K-006A",
+                "line_number": '8"-H-3402129-DA22',
+                "confidence": 0.99,
+                "notes": (
+                    "Callout verified in tile r1c4 and matched to page 023 by "
+                    "the same connector ID and line number, plus reciprocal endpoint text."
+                ),
+            }
+        ],
+    },
+    23: {
+        "tiles": ["overview.png", "tiles/r1c1.png", "tiles/r3c4.png"],
+        "equipment": [
+            {
+                "id": "34-K-006A",
+                "tag": "34-K-006A",
+                "name": "HC makeup gas compressor A",
+                "kind": "compressor",
+                "confidence": 0.9,
+                "notes": "Tag and service verified on the page overview/title block.",
+            }
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-022",
+                "tag": "34-50-022",
+                "name": "Makeup gas from 34-V-029",
+                "direction": "in",
+                "other_drawing": "222-34-50-021",
+                "other_item": "34-V-029",
+                "line_number": '8"-H-3402129-DA22',
+                "confidence": 0.99,
+                "notes": (
+                    "Callout and line number verified in tile r1c1; reciprocal "
+                    "outgoing connector is on page 021."
+                ),
+            }
+        ],
+    },
+    29: {
+        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "equipment": [
+            {
+                "id": "34-P-015",
+                "tag": "34-P-015",
+                "kind": "centrifugal_pump",
+                "confidence": 0.9,
+                "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+            },
+            {
+                "id": "34-V-036",
+                "tag": "34-V-036",
+                "kind": "vertical_vessel",
+                "confidence": 0.9,
+                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+            },
+        ],
+    },
+}
+
+
+def main() -> None:
+    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    queue = {item["page_number"]: item for item in manifest["queue"]}
+    out_dir = REBUILD / "extract"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    pending: list[tuple[int, Path, dict]] = []
+    for page, evidence in REVIEWED.items():
+        target = out_dir / f"page_{page:03}.json"
+        if target.exists():
+            raise FileExistsError(f"Refusing to overwrite extraction: {target}")
+        legacy_path = ROOT / queue[page]["legacy_placeholder_path"]
+        legacy = json.loads(legacy_path.read_text(encoding="utf-8"))
+        record = {
+            "schema_version": legacy["schema_version"],
+            "page": page,
+            "sheet": legacy["sheet"],
+            "equipment": evidence.get("equipment", []),
+            "components": evidence.get("components", []),
+            "instruments": [],
+            "lines": [],
+            "signals": [],
+            "off_page_connectors": evidence.get("connectors", []),
+            "boundaries": [],
+            "tiles_reviewed": evidence["tiles"],
+            "unreadable": [
+                "Partial source review only. Equipment connections, ordered line paths, "
+                "instrument measurement points, and signal routes remain untraced; "
+                "this page must stay REVIEW_REQUIRED and must not contribute topology."
+            ],
+        }
+        validated = PageExtraction.model_validate(record)
+        pending.append((page, target, validated.model_dump(mode="json", by_alias=True)))
+
+    for page, target, record in pending:
+        target.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        entry = queue[page]
+        entry["processed_status"] = "partial_review"
+        entry["extraction_json_path"] = target.relative_to(ROOT).as_posix()
+        entry["last_validation_result"] = {
+            "schema_valid": True,
+            "status": "partial_review",
+            "graph_approved": False,
+            "notes": "PageExtraction schema validation passed; topology review is incomplete.",
+        }
+        entry["unreadable_unresolved_items"] = [
+            "Partial source review recorded in the rebuild extraction JSON; topology is incomplete."
+        ]
+        entry["source_revision_evidence"]["evidence_source"] = (
+            f"{entry['source_pdf_path']} (visually reviewed local overview/regions)"
+        )
+
+    MANIFEST_PATH.write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    print(f"Recorded {len(pending)} partial priority-page reviews; all remain REVIEW_REQUIRED.")
+
+
+if __name__ == "__main__":
+    main()

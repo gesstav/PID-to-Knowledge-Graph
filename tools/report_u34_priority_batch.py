@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Generate durable QA, provenance, coverage, build, and connector reports."""
+
+from __future__ import annotations
+
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+REBUILD = ROOT / "work" / "U-34" / "rebuild"
+sys.path.insert(0, str(ROOT / "skills" / "pid-to-kg" / "scripts"))
+from pidkg.models import PageExtraction  # noqa: E402
+
+
+PRIORITY_PAGES = [3, 4, 8, 19, 20, 21, 23, 29]
+GROUPS = (
+    "equipment",
+    "components",
+    "instruments",
+    "lines",
+    "signals",
+    "off_page_connectors",
+    "boundaries",
+)
+
+
+def write_json(relative_path: str, data: dict) -> None:
+    target = REBUILD / relative_path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def main() -> None:
+    manifest_path = REBUILD / "input_pid_manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    queue = {item["page_number"]: item for item in manifest["queue"]}
+    source_items: list[dict] = []
+    counts: Counter[str] = Counter()
+
+    for page in PRIORITY_PAGES:
+        entry = queue[page]
+        extraction_path = ROOT / entry["extraction_json_path"]
+        extraction = PageExtraction.model_validate_json(extraction_path.read_text(encoding="utf-8"))
+        entry["last_validation_result"] = {
+            "schema_valid": True,
+            "status": "partial_review",
+            "graph_approved": False,
+            "notes": "PageExtraction schema validation passed; topology review is incomplete.",
+        }
+        legacy = json.loads((ROOT / entry["legacy_placeholder_path"]).read_text(encoding="utf-8"))
+        entry["unreadable_unresolved_items"] = list(legacy.get("unreadable", []))
+        entry["unreadable_unresolved_items"].append(
+            "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        )
+        for group in GROUPS:
+            for item in getattr(extraction, group):
+                counts[group] += 1
+                source_items.append(
+                    {
+                        "page": page,
+                        "drawing_number": extraction.sheet.drawing_number,
+                        "source_pdf": entry["source_pdf_path"],
+                        "render": entry["render_path"],
+                        "reviewed_regions": extraction.tiles_reviewed,
+                        "group": group,
+                        "local_id": item.id,
+                        "tag": getattr(item, "tag", None),
+                        "bbox": getattr(item, "bbox", None),
+                    }
+                )
+
+    manifest_path.write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    page_reports = [
+        {
+            "page": page,
+            "disposition": queue[page]["disposition"],
+            "processed_status": queue[page]["processed_status"],
+            "schema_valid": True,
+            "graph_approved": queue[page]["disposition"]
+            in manifest["approved_graph_dispositions"],
+        }
+        for page in PRIORITY_PAGES
+    ]
+    primitive_count = sum(counts[group] for group in GROUPS)
+    bbox_count = sum(item["bbox"] is not None for item in source_items)
+    write_json(
+        "qa/priority_batch_001.json",
+        {
+            "batch": "priority-001",
+            "pages": page_reports,
+            "schema_valid_pages": len(page_reports),
+            "schema_errors": [],
+            "graph_approved_pages": sum(item["graph_approved"] for item in page_reports),
+            "topology_edges_asserted": counts["lines"] + counts["signals"],
+            "primitive_item_counts": dict(counts),
+            "primitive_items_total": primitive_count,
+            "items_with_page_and_source_pdf_provenance": len(source_items),
+            "items_with_bbox": bbox_count,
+            "provenance_note": (
+                "Each recorded item is tied to its source PDF, page, and reviewed render; "
+                "most item locations have not yet been narrowed to a page-coordinate bbox."
+            ),
+            "result": "valid_partial_review_not_graph_ready",
+        },
+    )
+    write_json(
+        "provenance/priority_batch_001.json",
+        {
+            "batch": "priority-001",
+            "items": source_items,
+            "relationships": [],
+            "relationship_note": "No physical or signal relationships were asserted in this batch.",
+        },
+    )
+    write_json(
+        "connector_reconciliation/priority_batch_001.json",
+        {
+            "batch": "priority-001",
+            "matched": [
+                {
+                    "connector_id": "34-50-022",
+                    "line_number": '8"-H-3402129-DA22',
+                    "outgoing": {"page": 21, "to": "34-K-006A"},
+                    "incoming": {"page": 23, "from": "34-V-029"},
+                    "match_evidence": [
+                        "same printed connector identifier",
+                        "same printed line number",
+                        "reciprocal makeup-gas endpoint descriptions",
+                    ],
+                    "status": "source_verified_match",
+                }
+            ],
+            "unresolved": [
+                {
+                    "page": 20,
+                    "connector_id": "34-50-019",
+                    "line_number": '16"-PG-3401901-FA21',
+                    "reason": "The reciprocal outgoing connector on page 019 has not been recorded.",
+                },
+                {
+                    "page": 20,
+                    "connector_id": "34-50-008",
+                    "line_number": '10"-PG-3402001-FA21',
+                    "reason": "The reciprocal incoming connector on page 008 has not yet been recorded.",
+                },
+            ],
+        },
+    )
+    dispositions = Counter(item["disposition"] for item in manifest["queue"])
+    write_json(
+        "coverage/priority_batch_001.json",
+        {
+            "batch": "priority-001",
+            "authoritative_pdf_count": manifest["pdf_count"],
+            "authoritative_page_count": manifest["page_count"],
+            "queue_entries": len(manifest["queue"]),
+            "queue_pdf_identifiers": len({item["pdf_filename"] for item in manifest["queue"]}),
+            "disposition_counts": dict(dispositions),
+            "priority_pages_reviewed_partially": len(page_reports),
+            "priority_pages_graph_approved": 0,
+            "pages_remaining_after_priority_batch": manifest["page_count"] - len(page_reports),
+        },
+    )
+    write_json(
+        "build/priority_batch_001.json",
+        {
+            "batch": "priority-001",
+            "status": "not_run",
+            "graph_written": False,
+            "reason": (
+                "All reviewed pages remain REVIEW_REQUIRED. The generic builder consumes "
+                "extraction JSONs without consulting this manifest, so running it would "
+                "incorrectly include unapproved partial evidence."
+            ),
+            "approved_input_pages": 0,
+        },
+    )
+    print(
+        f"Reports written: {len(page_reports)} schema-valid partial pages, "
+        f"{primitive_count} source-linked items, {counts['lines'] + counts['signals']} relationships."
+    )
+
+
+if __name__ == "__main__":
+    main()

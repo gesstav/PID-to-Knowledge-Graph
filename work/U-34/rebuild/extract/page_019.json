@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "page": 19,
+  "sheet": {
+    "drawing_number": "222-34-50-019",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Compressor Knockout Drum, Piping & Instrument Diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "As Built",
+    "rotation": null,
+    "legend_notes": []
+  },
+  "equipment": [
+    {
+      "id": "34-V-033",
+      "tag": "34-V-033",
+      "name": "HC recycle gas compressor knockout drum",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": null,
+      "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+      "attributes": {},
+      "kind": "vertical_vessel",
+      "part_of": null
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c4.png"
+  ],
+  "unreadable": [
+    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+  ]
+}
