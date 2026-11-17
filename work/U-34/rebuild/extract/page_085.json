@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "page": 85,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-118", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Diesel Product MP & LP Steam Generator, Piping & Instrument Diagram", "revision": "5", "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-E-046", "tag": "34-E-046", "kind": "heat_exchanger", "name": "Diesel product MP steam generator", "attributes": {"verified_single_circuit_lines": ["L_PL3411714_TO_E046", "L_E046_TO_E047"]}, "notes": "Only the diesel-product circuit is emitted; the steam circuit is excluded."},
+    {"id": "34-E-047", "tag": "34-E-047", "kind": "heat_exchanger", "name": "Diesel product LP steam generator", "attributes": {"verified_single_circuit_lines": ["L_E046_TO_E047", "L_E047_TO_120"]}, "notes": "Only the diesel-product circuit is emitted; the steam circuit is excluded."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3411714_TO_E046", "line_number": "8\"-PL-3411714-BA55", "size": "8\"", "service": "PL", "from": "OPC_34-50-117_PL3411714", "to": "34-E-046", "flow_direction": "shown", "notes": "Incoming diesel product runs right and up into the E-046 right upper process connection; the TV-153 branch is excluded."},
+    {"id": "L_E046_TO_E047", "line_number": "8\"-PL-3411801-BA22", "size": "8\"", "service": "PL", "from": "34-E-046", "to": "34-E-047", "flow_direction": "shown", "notes": "The E-046 lower right process connection rises, runs right and descends to E-047 upper right process connection."},
+    {"id": "L_E047_TO_120", "line_number": "8\"-PL-3411802-BA22", "size": "8\"", "service": "PL", "from": "34-E-047", "to": "OPC_34-50-120_PL3411802", "flow_direction": "shown", "notes": "The E-047 lower right product outlet runs right to sheet 120."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-117_PL3411714", "tag": "34-50-117", "name": "Diesel product from 34-P-047", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-P-047", "line_number": "8\"-PL-3411714-BA55", "notes": "Connector, source, line number and 300°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-120_PL3411802", "tag": "34-50-120", "name": "Diesel product to 34-E-048", "direction": "out", "other_drawing": "34-50-120", "other_item": "34-E-048", "line_number": "8\"-PL-3411802-BA22", "notes": "Connector, destination, line number and 189°C-HC condition verified in source-render crop; the sheet 120 counterpart remains unverified."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:product (page.png, normalized x=0.05..0.82, y=0.34..0.80)", "source_render_crop:circuit (page.png, normalized x=0.30..0.82, y=0.10..0.51)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)"],
+  "unreadable": ["Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Its counterpart, steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."]
+}
