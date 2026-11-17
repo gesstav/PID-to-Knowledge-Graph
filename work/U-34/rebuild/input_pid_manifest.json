@@ -508,21 +508,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_17.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_017.json",
       "legacy_placeholder_path": "work/U-34/extract/page_17.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-017",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_17.json"
+        "evidence_source": "docs/P&IDs/222-34-50-017.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-017, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Lean Amine Pumps, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The pump discharge route through FV-175 and XV-168 to sheet 018 is traced. The FV-175 bypass, pump suction, other branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-018",
@@ -546,7 +545,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-018.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 is traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 and the sheet 017 lean amine inlet to the scrubber are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },

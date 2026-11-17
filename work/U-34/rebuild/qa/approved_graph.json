@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_037.json",
-  "reconciliation_sha256": "9cf3644bd119543aeecea1e24f15d7e450516c1d03b82303c4073d81b23659be",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_038.json",
+  "reconciliation_sha256": "6b3ee0c312653187389bea0a2113ec85477e253db0296621e89be5139d9ed5e7",
   "dispositions": {
-    "NEW_EXTRACTED": 26,
-    "REVIEW_REQUIRED": 179
+    "NEW_EXTRACTED": 27,
+    "REVIEW_REQUIRED": 178
   },
   "contributing_pages": [
     {
@@ -162,14 +162,25 @@
       ]
     },
     {
+      "page": 17,
+      "drawing_number": "01990-34-50-017",
+      "source_pdf": "docs/P&IDs/222-34-50-017.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_017.json",
+      "extraction_sha256": "6a8fb9ee0b94ca9b713e99d2badd1d892bd033c2563cb37618d7a7bf8b6cfaee",
+      "unresolved": [
+        "The pump discharge route through FV-175 and XV-168 to sheet 018 is traced. The FV-175 bypass, pump suction, other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 18,
       "drawing_number": "01990-34-50-018",
       "source_pdf": "docs/P&IDs/222-34-50-018.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_018.json",
-      "extraction_sha256": "86fa53850c5b2256b39be2f6847c1465ab1a67c3e9d3d784473dba9b7969fe26",
+      "extraction_sha256": "12538b697479793fe6ee604d06078b3b63034fff2d3909e1cbbeac10d4056581",
       "unresolved": [
-        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 is traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 and the sheet 017 lean amine inlet to the scrubber are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -307,14 +318,14 @@
       ]
     }
   ],
-  "nodes": 260,
-  "edges": 240,
+  "nodes": 272,
+  "edges": 252,
   "edges_by_type": {
-    "FLOWS_TO": 208,
+    "FLOWS_TO": 219,
     "SIGNAL_TO": 6,
-    "PART_OF": 26
+    "PART_OF": 27
   },
-  "verified_connector_matches": 44,
+  "verified_connector_matches": 45,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -602,6 +613,10 @@
         "id": "OPC_34-50-018_PG3401201"
       },
       {
+        "page": 17,
+        "id": "OPC_34-50-018_PL3401704"
+      },
+      {
         "page": 19,
         "id": "OPC_34-50-018_PG3401801"
       }
@@ -731,9 +746,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 259,
-  "primitive_nodes": 259,
-  "edges_with_provenance": 240,
+  "nodes_with_provenance": 271,
+  "primitive_nodes": 271,
+  "edges_with_provenance": 252,
   "derived_edges": 0,
   "issues": [
     {
