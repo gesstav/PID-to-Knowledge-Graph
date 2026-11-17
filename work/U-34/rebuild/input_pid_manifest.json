@@ -2887,7 +2887,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-133.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming LPG feed to the lower 34-V-062 connection is traced. Its other inlet and bypass, vessel outlets, other connections and branches, equipment, instruments and signals remain untraced."
+        "The incoming LPG feed to the lower 34-V-062 connection and top outlet to sheet 134 are traced. Its other inlet and bypass, other vessel outlets, connections and branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2907,18 +2907,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_101_title.png",
       "hints_path": "work/U-34/hints/page_101.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_101.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-134",
+        "revision": "8",
+        "issue_status": "As Built for G-797 by Metron",
+        "evidence_source": "docs/P&IDs/222-34-50-134.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming LPG to the lower 34-V-072 connection and its top outlet to 34-V-063 are traced. Other drum inlets, filter outlet and bypass, other connections and branches, equipment, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-135",

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "page": 101,
+  "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-134", "title": "Piping & Instrument Diagram, Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Sand Filter", "revision": "8", "issue_status": "As Built for G-797 by Metron"},
+  "equipment": [
+    {"id": "34-V-072", "tag": "34-V-072", "kind": "vertical_vessel", "name": "Water wash drum", "notes": "Vessel tag, symbol and LPG inlet and outlet verified in source render."},
+    {"id": "34-V-063", "tag": "34-V-063", "kind": "filter", "name": "Sand filter", "notes": "Filter tag, symbol and inlet verified in source render."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3413301_TO_V072", "line_number": "2\"-PL-3413301-BA21", "size": "2\"", "service": "PL", "from": "OPC_34-50-133_PL3413301", "to": "34-V-072", "flow_direction": "shown", "notes": "Incoming LPG runs right and down, then right into the lower drum connection; another inlet is not traced."},
+    {"id": "L_V072_TO_V063", "line_number": "2\"-PL-3413401-BA21", "size": "2\"", "service": "PL", "from": "34-V-072", "to": "34-V-063", "flow_direction": "shown", "notes": "The drum top outlet runs right into the sand filter; a bypass branches from this line."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-133_PL3413301", "tag": "34-50-133", "name": "LPG from 34-V-062", "direction": "in", "other_drawing": "34-50-133", "other_item": "34-V-062", "line_number": "2\"-PL-3413301-BA21", "notes": "Connector, source, line number and 40°C-NI condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.68)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["Only the incoming LPG to the lower 34-V-072 connection and its top outlet to 34-V-063 are traced. Other drum inlets, filter outlet and bypass, other connections and branches, equipment, instruments and signals remain untraced."]
+}

@@ -8,13 +8,15 @@
   "components": [],
   "instruments": [],
   "lines": [
-    {"id": "L_PL3413215_TO_V062", "line_number": "2\"-PL-3413215-BA21", "size": "2\"", "service": "PL", "from": "OPC_34-50-132_PL3413215", "to": "34-V-062", "flow_direction": "shown", "notes": "Incoming LPG runs right and up, then right into the lower vessel connection; another inlet and bypass branch are not traced."}
+    {"id": "L_PL3413215_TO_V062", "line_number": "2\"-PL-3413215-BA21", "size": "2\"", "service": "PL", "from": "OPC_34-50-132_PL3413215", "to": "34-V-062", "flow_direction": "shown", "notes": "Incoming LPG runs right and up, then right into the lower vessel connection; another inlet and bypass branch are not traced."},
+    {"id": "L_V062_TO_134", "line_number": "2\"-PL-3413301-BA21", "size": "2\"", "service": "PL", "from": "34-V-062", "to": "OPC_34-50-134_PL3413301", "flow_direction": "shown", "notes": "The vessel top outlet runs up and right to sheet 134."}
   ],
   "signals": [],
   "off_page_connectors": [
-    {"id": "OPC_34-50-132_PL3413215", "tag": "34-50-132", "name": "LPG from 34-E-063", "direction": "in", "other_drawing": "34-50-132", "other_item": "34-E-063", "line_number": "2\"-PL-3413215-BA21", "notes": "Connector, source, line number and 40°C-NI condition verified in source-render crop."}
+    {"id": "OPC_34-50-132_PL3413215", "tag": "34-50-132", "name": "LPG from 34-E-063", "direction": "in", "other_drawing": "34-50-132", "other_item": "34-E-063", "line_number": "2\"-PL-3413215-BA21", "notes": "Connector, source, line number and 40°C-NI condition verified in source-render crop."},
+    {"id": "OPC_34-50-134_PL3413301", "tag": "34-50-134", "name": "LPG to 34-V-072", "direction": "out", "other_drawing": "34-50-134", "other_item": "34-V-072", "line_number": "2\"-PL-3413301-BA21", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:feed (page.png, normalized x=0.03..0.36, y=0.34..0.81)", "source_render_crop:process (page.png, normalized x=0.01..0.68, y=0.04..0.65)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
-  "unreadable": ["Only the incoming LPG feed to the lower 34-V-062 connection is traced. Its other inlet and bypass, vessel outlets, other connections and branches, equipment, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:feed (page.png, normalized x=0.03..0.36, y=0.34..0.81)", "source_render_crop:process (page.png, normalized x=0.01..0.68, y=0.04..0.65)", "source_render_crop:outlet (page.png, normalized x=0.25..0.82, y=0.20..0.40)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["The incoming LPG feed to the lower 34-V-062 connection and top outlet to sheet 134 are traced. Its other inlet and bypass, other vessel outlets, connections and branches, equipment, instruments and signals remain untraced."]
 }
