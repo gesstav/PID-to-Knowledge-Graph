@@ -187,7 +187,12 @@ REVIEWED = {
         ],
     },
     20: {
-        "tiles": ["overview.png", "tiles/r1c1.png", "tiles/r3c1.png"],
+        "tiles": [
+            "overview.png",
+            "tiles/r1c1.png",
+            "tiles/r3c1.png",
+            "source_pdf_crop_normalized_top_left:[0.14,0.34,0.78,0.62]",
+        ],
         "equipment": [
             {
                 "id": "34-K-005",
@@ -214,8 +219,10 @@ REVIEWED = {
                 "confidence": 0.9,
                 "bbox": [0.385, 0.47, 0.417, 0.5],
                 "notes": (
-                    "Visible at a valve symbol on a vertical connection meeting "
-                    '12"-PG-3402001-FA21; its path and endpoints are unresolved.'
+                    "Source crop confirms XV-163 inline on the horizontal "
+                    '12"-PG-3402001-FA21 run. The separate 10"-PG-3402001-FA21 '
+                    "continuation to 34-50-008 is visible, but their transition/"
+                    "branch relationship is unresolved."
                 ),
             }
         ],

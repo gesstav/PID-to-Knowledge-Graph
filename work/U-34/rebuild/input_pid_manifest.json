@@ -584,7 +584,7 @@
         "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
         "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction.",
         "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
-        "XV-163 is on a vertical connection meeting 12\\\"-PG-3402001-FA21; its endpoint-to-endpoint route and relation to the 10\\\"-PG-3402001-FA21 continuation are unresolved."
+        "XV-163 is inline on the horizontal 12\"-PG-3402001-FA21 run; its endpoint-to-endpoint route and relation to the separate 10\"-PG-3402001-FA21 continuation are unresolved."
       ],
       "last_validation_result": {
         "schema_valid": true,
