@@ -535,21 +535,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_18.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_018.json",
       "legacy_placeholder_path": "work/U-34/extract/page_18.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-018",
         "revision": "6",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_18.json"
+        "evidence_source": "docs/P&IDs/222-34-50-018.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 01990-34-50-018, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Scrubber and Knockout Drum, Piping & Instrument Diagram, revision 6, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 is traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-019",
@@ -573,7 +572,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-019.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
+        "The sheet 018 gas inlet, vessel top outlet and its 4-inch branch are traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
         "A second 34-50-020 callout is verified on 4\"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed."
       ],
       "last_validation_result": {

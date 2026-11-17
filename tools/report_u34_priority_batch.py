@@ -246,6 +246,12 @@ def main() -> None:
             "candidates": [],
             "unresolved": [
                 {
+                    "page": 19,
+                    "connector_id": "34-50-018",
+                    "line_number": '16"-PG-3401801-FA51',
+                    "reason": "The partner sheet 018 is outside this priority-only report.",
+                },
+                {
                     "page": 20,
                     "connector_id": "34-50-012",
                     "line_number": '12"-PG-3402003-FA21',

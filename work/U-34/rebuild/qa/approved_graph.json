@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_036.json",
-  "reconciliation_sha256": "24eee17c00319fdeaa758dcdab6de4e0b8891ea8433d582cf140c8287538b62f",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_037.json",
+  "reconciliation_sha256": "9cf3644bd119543aeecea1e24f15d7e450516c1d03b82303c4073d81b23659be",
   "dispositions": {
-    "NEW_EXTRACTED": 25,
-    "REVIEW_REQUIRED": 180
+    "NEW_EXTRACTED": 26,
+    "REVIEW_REQUIRED": 179
   },
   "contributing_pages": [
     {
@@ -162,14 +162,25 @@
       ]
     },
     {
+      "page": 18,
+      "drawing_number": "01990-34-50-018",
+      "source_pdf": "docs/P&IDs/222-34-50-018.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_018.json",
+      "extraction_sha256": "86fa53850c5b2256b39be2f6847c1465ab1a67c3e9d3d784473dba9b7969fe26",
+      "unresolved": [
+        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 is traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 19,
       "drawing_number": "222-34-50-019",
       "source_pdf": "docs/P&IDs/222-34-50-019.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_019.json",
-      "extraction_sha256": "e00599cbc4d93473e121bb205294aed24e3438bd87046c6a9635ef1956080b1b",
+      "extraction_sha256": "9caae88e09ff99bd51c359676cd0cd3b45937075ec71ca51d1c44562040806ba",
       "unresolved": [
-        "The vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
+        "The sheet 018 gas inlet, vessel top outlet and its 4-inch branch are traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
         "A second 34-50-020 callout is verified on 4\"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed."
       ]
     },
@@ -296,21 +307,15 @@
       ]
     }
   ],
-  "nodes": 250,
-  "edges": 229,
+  "nodes": 260,
+  "edges": 240,
   "edges_by_type": {
-    "FLOWS_TO": 198,
+    "FLOWS_TO": 208,
     "SIGNAL_TO": 6,
-    "PART_OF": 25
+    "PART_OF": 26
   },
-  "verified_connector_matches": 42,
+  "verified_connector_matches": 44,
   "unresolved_connectors": [
-    {
-      "page": 13,
-      "id": "OPC_34-50-018_PG3401201",
-      "tag": "34-50-018",
-      "line_number": "16\"-PG-3401201-FA52"
-    },
     {
       "page": 19,
       "id": "OPC_34-50-020_PG3402004",
@@ -581,7 +586,31 @@
         "id": "OPC_34-50-012_PG3402003"
       }
     ],
+    "34-50-013": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-013_PG3401201"
+      },
+      {
+        "page": 18,
+        "id": "OPC_34-50-013_PG3401201"
+      }
+    ],
+    "34-50-018": [
+      {
+        "page": 13,
+        "id": "OPC_34-50-018_PG3401201"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-018_PG3401801"
+      }
+    ],
     "34-50-019": [
+      {
+        "page": 18,
+        "id": "OPC_34-50-019_PG3401801"
+      },
       {
         "page": 20,
         "id": "OPC_34-50-019_UNDESCRIBED"
@@ -702,9 +731,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 249,
-  "primitive_nodes": 249,
-  "edges_with_provenance": 229,
+  "nodes_with_provenance": 259,
+  "primitive_nodes": 259,
+  "edges_with_provenance": 240,
   "derived_edges": 0,
   "issues": [
     {
@@ -722,6 +751,14 @@
       "sheet": "SHEET:222-34-50-012",
       "page": 12,
       "node": "34-V-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-018",
+      "page": 18,
+      "node": "34-V-030"
     },
     {
       "severity": "info",

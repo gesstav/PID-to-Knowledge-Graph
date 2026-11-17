@@ -457,6 +457,7 @@ REVIEWED = {
             "source_pdf_crop:top_34-50-020_line",
             "tiles/r1c3.png",
             "tiles/r2c3.png",
+            "source_render_crop:recycle_inlet (page.png, normalized x=0.02..0.61, y=0.15..0.49)",
         ],
         "equipment": [
             {
@@ -469,6 +470,7 @@ REVIEWED = {
             }
         ],
         "lines": [
+            {"id": "L_PG3401801_TO_V033", "line_number": '16"-PG-3401801-FA51', "size": '16"', "service": "PG", "from": "OPC_34-50-018_PG3401801", "to": "34-V-033", "flow_direction": "shown", "notes": "The incoming recycle gas runs right, down and right into 34-V-033."},
             {
                 "id": "L_PG3401901_TO_020",
                 "line_number": '16"-PG-3401901-FA21',
@@ -486,6 +488,7 @@ REVIEWED = {
             },
         ],
         "connectors": [
+            {"id": "OPC_34-50-018_PG3401801", "tag": "34-50-018", "name": "Recycle gas from 34-C-028", "direction": "in", "other_drawing": "34-50-018", "other_item": "34-C-028", "line_number": '16"-PG-3401801-FA51', "notes": "Connector, source and line number verified in source-render crop."},
             {
                 "id": "OPC_34-50-020_PG3401901",
                 "tag": "34-50-020",
@@ -508,7 +511,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "The vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
+            "The sheet 018 gas inlet, vessel top outlet and its 4-inch branch are traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
             'A second 34-50-020 callout is verified on 4"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed.',
         ],
     },
