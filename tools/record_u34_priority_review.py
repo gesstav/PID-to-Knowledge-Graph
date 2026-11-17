@@ -440,6 +440,8 @@ REVIEWED = {
             "tiles/r1c4.png",
             "tiles/r3c4.png",
             "source_pdf_crop:top_34-50-020_line",
+            "tiles/r1c3.png",
+            "tiles/r2c3.png",
         ],
         "equipment": [
             {
@@ -448,8 +450,25 @@ REVIEWED = {
                 "name": "HC recycle gas compressor knockout drum",
                 "kind": "vertical_vessel",
                 "confidence": 0.9,
-                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+                "notes": "Tag and vessel symbol verified; the top outlet to the sheet 020 connector is traced.",
             }
+        ],
+        "lines": [
+            {
+                "id": "L_PG3401901_TO_020",
+                "line_number": '16"-PG-3401901-FA21',
+                "size": '16"', "service": "PG", "from": "34-V-033",
+                "to": "OPC_34-50-020_PG3401901", "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": "The top outlet rises and turns right to the recycle compressor connector; smaller branches leave the run.",
+            },
+            {
+                "id": "L_PG3402004_TO_020", "service": "PG",
+                "from": {"line": "L_PG3401901_TO_020"},
+                "to": "OPC_34-50-020_PG3402004", "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": 'A 4"-PG-3401901-FA21 branch rises from the top outlet and becomes 4"-PG-3402004-AA22 before the undescribed sheet 020 connector.',
+            },
         ],
         "connectors": [
             {
@@ -474,7 +493,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "Partial source review only: the vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
             'A second 34-50-020 callout is verified on 4"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed; no equipment endpoint or topology is asserted.',
         ],
     },
@@ -516,6 +535,11 @@ REVIEWED = {
                 "confidence": 0.9,
                 "bbox": [0.385, 0.47, 0.417, 0.5],
                 "notes": 'XV-163 is inline on the 12"-PG-3402001-FA21 compressor discharge; the run reduces to 10" downstream and continues to 34-50-008.',
+            },
+            {
+                "id": "XV-164", "tag": "XV-164", "kind": "on_off_valve",
+                "confidence": 0.99,
+                "notes": "Motor-operated valve on the compressor suction, controlled by IS-157.",
             }
         ],
         "instruments": [
@@ -528,6 +552,18 @@ REVIEWED = {
             }
         ],
         "lines": [
+            {
+                "id": "L_PG3401901_TO_XV164", "line_number": '16"-PG-3401901-FA21',
+                "size": '16"', "service": "PG", "from": "OPC_34-50-019",
+                "to": "XV-164", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "The incoming suction line runs right and down through the flow element to XV-164.",
+            },
+            {
+                "id": "L_XV164_TO_K005", "line_number": '16"-PG-3401901-FA21',
+                "size": '16"', "service": "PG", "from": "XV-164",
+                "to": "34-K-005", "flow_direction": "shown", "confidence": 0.99,
+                "notes": 'Downstream of XV-164 the suction line continues down through a 16" x 14" reducer into 34-K-005.',
+            },
             {
                 "id": "L_PG3402001_DISCHARGE",
                 "line_number": '12"-PG-3402001-FA21',
@@ -557,10 +593,15 @@ REVIEWED = {
                 "purpose": "unknown",
                 "confidence": 0.99,
                 "notes": "A dashed signal line with arrow runs from IS-157 to the XV-163 motor actuator in tile r2c2.",
+            },
+            {
+                "from": "IS-157", "to": "XV-164", "type": "unknown",
+                "purpose": "unknown", "confidence": 0.99,
+                "notes": "A signal arrow leads from IS-157 to the XV-164 motor actuator in tile r1c1.",
             }
         ],
         "unreadable": [
-            "Partial source review only: the 34-K-005 discharge through XV-163 to the sheet 008 connector is traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+            "Partial source review only: the 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
         ],
         "connectors": [
             {

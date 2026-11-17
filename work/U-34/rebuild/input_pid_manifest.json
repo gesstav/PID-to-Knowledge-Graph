@@ -550,7 +550,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-019, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Compressor Knockout Drum, Piping & Instrument Diagram, revision 6, status: As Built.",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "Partial source review only: the vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
         "A second 34-50-020 callout is verified on 4\"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed; no equipment endpoint or topology is asserted."
       ],
       "last_validation_result": {
@@ -585,7 +585,7 @@
         "REVIEW_REQUIRED: title block identifies sheet 222-34-50-020, HC Recycle Gas Compressor, revision 6, As Built. The overview, title tile r3c4, and engineering tiles r1c2, r2c1-r2c3 were visually inspected.",
         "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
         "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction.",
-        "Partial source review only: the 34-K-005 discharge through XV-163 to the sheet 008 connector is traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+        "Partial source review only: the 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
