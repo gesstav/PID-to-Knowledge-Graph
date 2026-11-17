@@ -247,10 +247,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_029.json",
-      "extraction_sha256": "e02936e5472df7899292be9d6d5452a5d6c8dd73ef9750c3156817c476fc98a1",
+      "extraction_sha256": "0c359ff85a48db0f33f5eca83b8f67b8ca607ecd153d317b4011df528e1da819",
       "unresolved": [
-        "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-        "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced."
+        "The vessel-to-pump suction, discharge through FV-199 to sheet 003, and downstream branch to sheet 203 are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -270,16 +269,16 @@
       "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_122.json",
-      "extraction_sha256": "ed63e981875e500a11a2238d3114798e1f1bf01b44f6e51abb3d3ccd0a04b191",
+      "extraction_sha256": "71f38940cd6e1f0d5ed4d0b8fde892df119955db789cc9453500208307c49fba",
       "unresolved": [
-        "Only the sheet 029 sulfiding-agent connector is recorded. Local injection route, equipment, branches, other connectors, instruments and signals remain untraced."
+        "The sheet 029 sulfiding injection to the 34-V-002 outlet upstream of XV-011 is traced. Other equipment, branches, connectors, instruments and signals remain untraced."
       ]
     }
   ],
-  "nodes": 211,
-  "edges": 184,
+  "nodes": 216,
+  "edges": 190,
   "edges_by_type": {
-    "FLOWS_TO": 157,
+    "FLOWS_TO": 163,
     "SIGNAL_TO": 4,
     "PART_OF": 23
   },
@@ -638,9 +637,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 210,
-  "primitive_nodes": 210,
-  "edges_with_provenance": 184,
+  "nodes_with_provenance": 215,
+  "primitive_nodes": 215,
+  "edges_with_provenance": 190,
   "derived_edges": 0,
   "issues": [
     {
@@ -804,6 +803,14 @@
       "node": "34-V-036"
     },
     {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-203",
+      "page": 122,
+      "node": "34-V-002"
+    },
+    {
       "severity": "warning",
       "code": "instrument_not_located",
       "message": "IS-151 (switch) senses the process but has no 'measures' location",
@@ -854,7 +861,7 @@
     {
       "severity": "info",
       "code": "inferred_flow_direction",
-      "message": "22 flow edges have inferred (not drawn) direction"
+      "message": "24 flow edges have inferred (not drawn) direction"
     }
   ]
 }

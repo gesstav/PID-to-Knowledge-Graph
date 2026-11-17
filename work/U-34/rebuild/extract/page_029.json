@@ -78,6 +78,16 @@
       "flow_direction": "shown",
       "confidence": 0.99,
       "notes": "The control-valve outlet runs left to the sheet 003 sulfiding connector; a bypass and other branches are also present."
+    },
+    {
+      "id": "L_CH3402908_TO_203",
+      "line_number": "1½\"-CH-3402908-AA22",
+      "size": "1½\"",
+      "service": "CH",
+      "from": {"line": "L_CH3402904_TO_003"},
+      "to": "OPC_34-50-203_CH3402908",
+      "flow_direction": "shown",
+      "notes": "A branch downstream of FV-199 runs down and right to the sheet 203 sulfiding connector; it crosses the pump discharge and vessel suction lines without joining them."
     }
   ],
   "signals": [],
@@ -123,10 +133,10 @@
     "tiles/r5c3.png",
     "tiles/r5c4.png",
     "tiles/r5c5.png",
-    "tiles/r6c4.png"
+    "tiles/r6c4.png",
+    "source_render_crop:discharge_branches (page.png, normalized x=0.155..0.81, y=0.66..0.85)"
   ],
   "unreadable": [
-    "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
-    "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 is matched to sheet 203; its local branch route remains untraced."
+    "The vessel-to-pump suction, discharge through FV-199 to sheet 003, and downstream branch to sheet 203 are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced."
   ]
 }
