@@ -246,6 +246,12 @@ def main() -> None:
             "candidates": [],
             "unresolved": [
                 {
+                    "page": 20,
+                    "connector_id": "34-50-019",
+                    "line_number": None,
+                    "reason": "The unlabelled connector to 34-J-010 may correspond to the 4-inch outlet on sheet 019, but its line number and source description are not printed; the match remains unverified.",
+                },
+                {
                     "page": 21,
                     "connector_id": "34-50-022",
                     "line_number": '8"-H-3402129-DA22',

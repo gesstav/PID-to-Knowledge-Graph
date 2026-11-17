@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_033.json",
-  "reconciliation_sha256": "90e4653341466370dbbb25dc56e3ec6a7d6f7dd2409d2176d7fa69de253c995d",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_034.json",
+  "reconciliation_sha256": "b3d3d660f789f512f01ef0d8602c011db45ccf6f1f96602074c758d129d92cfd",
   "dispositions": {
     "NEW_EXTRACTED": 23,
     "REVIEW_REQUIRED": 182
@@ -157,9 +157,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-020.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_020.json",
-      "extraction_sha256": "c81622b26884617deed944f8c38428e93f088b8b1202a0668378b3689a3df2f3",
+      "extraction_sha256": "627ac6d55d7228419f6c2103335a185bb8337349668da51c9ba91c8d51ea1da9",
       "unresolved": [
-        "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
+        "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -274,10 +274,10 @@
       ]
     }
   ],
-  "nodes": 230,
-  "edges": 210,
+  "nodes": 233,
+  "edges": 212,
   "edges_by_type": {
-    "FLOWS_TO": 181,
+    "FLOWS_TO": 183,
     "SIGNAL_TO": 6,
     "PART_OF": 23
   },
@@ -288,6 +288,12 @@
       "id": "OPC_34-50-020_PG3402004",
       "tag": "34-50-020",
       "line_number": "4\"-PG-3402004-AA22"
+    },
+    {
+      "page": 20,
+      "id": "OPC_34-50-019_UNDESCRIBED",
+      "tag": "34-50-019",
+      "line_number": null
     }
   ],
   "duplicate_connector_tags": {
@@ -525,6 +531,16 @@
         "id": "OPC_34-50-011_PG3401114"
       }
     ],
+    "34-50-019": [
+      {
+        "page": 20,
+        "id": "OPC_34-50-019_UNDESCRIBED"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-019"
+      }
+    ],
     "34-50-022": [
       {
         "page": 21,
@@ -636,9 +652,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 229,
-  "primitive_nodes": 229,
-  "edges_with_provenance": 210,
+  "nodes_with_provenance": 232,
+  "primitive_nodes": 232,
+  "edges_with_provenance": 212,
   "derived_edges": 0,
   "issues": [
     {
@@ -664,6 +680,14 @@
       "sheet": "SHEET:222-34-50-020",
       "page": 20,
       "node": "34-KT-005"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'ejector' not in vocabulary",
+      "sheet": "SHEET:222-34-50-020",
+      "page": 20,
+      "node": "34-J-010"
     },
     {
       "severity": "info",

@@ -524,6 +524,8 @@ REVIEWED = {
             "tiles/r3c2.png",
             "tiles/r3c3.png",
             "source_render_crop:quench_connector (page.png, normalized x=0.015..0.34 y=0.84..0.93)",
+            "source_render_crop:unlabelled_connector (page.png, normalized x=0.02..0.53, y=0.07..0.19)",
+            "source_render_crop:ejector (page.png, normalized x=0.44..0.63, y=0.09..0.26)",
         ],
         "equipment": [
             {
@@ -542,6 +544,7 @@ REVIEWED = {
                 "confidence": 0.95,
                 "notes": "Tag and service are legible in tile r1c1.",
             },
+            {"id": "34-J-010", "tag": "34-J-010", "name": "HC ejector", "kind": "ejector", "notes": "Ejector tag, symbol and service verified on overview and source crop."},
         ],
         "components": [
             {
@@ -600,6 +603,7 @@ REVIEWED = {
                 "confidence": 0.99,
                 "notes": 'The 12"-PG-3402001-FA21 run continues right from XV-163, reduces to 10"-PG-3402001-FA21, turns down, and runs left to the sheet 008 connector.',
             },
+            {"id": "L_019_TO_J010", "from": "OPC_34-50-019_UNDESCRIBED", "to": "34-J-010", "flow_direction": "shown", "notes": "The undescribed incoming connector runs right through an untagged valve and then down into the ejector. No line number or upstream endpoint is printed on this sheet."},
         ],
         "signals": [
             {
@@ -617,9 +621,10 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
+            "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
+            {"id": "OPC_34-50-019_UNDESCRIBED", "tag": "34-50-019", "name": "Undescribed continuation to 34-J-010", "direction": "in", "other_drawing": "34-50-019", "notes": "The incoming sheet 019 connector and its route to the ejector are visible, but no line number or source description is printed."},
             {
                 "id": "OPC_34-50-007_PG3402002",
                 "tag": "34-50-007",
