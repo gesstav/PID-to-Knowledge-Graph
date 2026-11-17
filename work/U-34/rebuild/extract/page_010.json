@@ -49,11 +49,13 @@
       "flow_direction": "shown",
       "notes": "The incoming overhead from sheet 008 runs right and up into E-019's left connection."
     },
-    {"id": "L_PZ3401002", "line_number": "18\"-PZ-3401002-FA52", "size": "18\"", "service": "PZ", "from": "34-E-019", "to": "OPC_34-50-012_PZ3401002", "flow_direction": "shown", "notes": "The exchanger's right connection runs right, up and right to the sheet 012 condenser connector, on the same shown overhead circuit as its left connection."}
+    {"id": "L_PZ3401002", "line_number": "18\"-PZ-3401002-FA52", "size": "18\"", "service": "PZ", "from": "34-E-019", "to": "OPC_34-50-012_PZ3401002", "flow_direction": "shown", "notes": "The exchanger's right connection runs right, up and right to the sheet 012 condenser connector, on the same shown overhead circuit as its left connection."},
+    {"id": "L_PL3401210_TO_OVERHEAD", "line_number": "4\"-PL-3401210-FA21", "size": "4\"", "service": "PL", "from": "OPC_34-50-012_PL3401210", "to": {"line": "L_PZ3400810"}, "flow_direction": "shown", "notes": "The incoming wash-water line runs left, changes to 4\"-PL-3401006-FD21 and injects into the overhead line upstream of E-019; its other branch is excluded."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-012_PZ3401002", "tag": "34-50-012", "name": "Hot separator overhead to 34-EA-007", "direction": "out", "other_drawing": "34-50-012", "other_item": "34-EA-007", "line_number": "18\"-PZ-3401002-FA52", "notes": "Connector, destination and line number verified in source-render crop."},
+    {"id": "OPC_34-50-012_PL3401210", "tag": "34-50-012", "name": "Wash water from wash water pumps", "direction": "in", "other_drawing": "34-50-012", "other_item": "wash water pumps", "line_number": "4\"-PL-3401210-FA21", "notes": "Connector, source, line number and 52°C-W condition verified in source-render crop."},
     {
       "id": "OPC_34-50-008_PZ3401001",
       "tag": "34-50-008",
@@ -86,9 +88,9 @@
     }
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "tiles/r1c1.png", "tiles/r2c1.png", "tiles/r2c3.png", "tiles/r3c1.png", "tiles/r3c4.png", "source_render_crop:E019_outlet (page.png, normalized x=0.46..0.84, y=0.15..0.88)"],
+  "tiles_reviewed": ["overview.png", "tiles/r1c1.png", "tiles/r2c1.png", "tiles/r2c3.png", "tiles/r3c1.png", "tiles/r3c4.png", "source_render_crop:E019_outlet (page.png, normalized x=0.46..0.84, y=0.15..0.88)", "source_render_crop:wash_water (page.png, normalized x=0.42..0.84, y=0.48..0.90)"],
   "unreadable": [
-    "The incoming overhead connections to E-017A and E-019 and the E-019 outlet to sheet 012 are traced. Other exchanger outlets and circuits, branches, other connectors, instruments and signals remain untraced.",
+    "The incoming overhead connections to E-017A and E-019, wash-water injection upstream of E-019, and the E-019 outlet to sheet 012 are traced. Other exchanger outlets and circuits, branches, other connectors, instruments and signals remain untraced.",
     "Exchanger process circuits must remain separate; no paths between circuits are asserted."
   ]
 }
