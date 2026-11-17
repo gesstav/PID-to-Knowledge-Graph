@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "page": 102,
+  "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-135", "title": "Piping & Instrument Diagram, Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Depropanizer", "revision": "8", "issue_status": "As Built for G000612 AF-4289"},
+  "equipment": [
+    {"id": "34-E-064", "tag": "34-E-064", "kind": "heat_exchanger", "name": "Depropanizer feed-bottoms exchanger", "attributes": {"verified_single_circuit_lines": ["L_PL3413405_TO_E064", "L_E064_TO_C064"]}, "notes": "Only the shown LPG feed circuit is emitted; the bottoms circuit is excluded."},
+    {"id": "34-C-064", "tag": "34-C-064", "kind": "column", "name": "Depropanizer", "notes": "Column tag, symbol and feed connection verified in source render."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3413405_TO_E064", "line_number": "2\"-PL-3413405-BA21", "size": "2\"", "service": "PL", "from": "OPC_34-50-134_PL3413405", "to": "34-E-064", "flow_direction": "shown", "notes": "Incoming LPG runs right and up into the bottom connection of the exchanger feed circuit."},
+    {"id": "L_E064_TO_C064", "line_number": "3\"-PL-3413504-BA21", "size": "3\"", "service": "PL", "from": "34-E-064", "to": "34-C-064", "flow_direction": "shown", "notes": "The exchanger feed-circuit outlet runs up and right into the depropanizer."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-134_PL3413405", "tag": "34-50-134", "name": "LPG from 34-V-063", "direction": "in", "other_drawing": "34-50-134", "other_item": "34-V-063", "line_number": "2\"-PL-3413405-BA21", "notes": "Connector, source, line number and 40°C-NI condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:process (page.png, normalized x=0.01..0.84, y=0.04..0.83)", "source_render_crop:title (page.png, normalized x=0.80..0.995, y=0.75..0.998)"],
+  "unreadable": ["Only the incoming LPG through the feed circuit of 34-E-064 to 34-C-064 is traced. Exchanger bottoms circuit, other column connections and branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-135."]
+}

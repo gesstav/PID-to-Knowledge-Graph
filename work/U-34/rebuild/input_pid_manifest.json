@@ -2918,7 +2918,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-134.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming LPG to the lower 34-V-072 connection and its top outlet to 34-V-063 are traced. Other drum inlets, filter outlet and bypass, other connections and branches, equipment, instruments and signals remain untraced."
+        "The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2938,18 +2938,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_102_title.png",
       "hints_path": "work/U-34/hints/page_102.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_102.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-135",
+        "revision": "8",
+        "issue_status": "As Built for G000612 AF-4289",
+        "evidence_source": "docs/P&IDs/222-34-50-135.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming LPG through the feed circuit of 34-E-064 to 34-C-064 is traced. Exchanger bottoms circuit, other column connections and branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-135."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-136",
