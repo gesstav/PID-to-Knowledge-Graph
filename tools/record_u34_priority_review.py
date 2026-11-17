@@ -261,6 +261,7 @@ REVIEWED = {
             "tiles/r11c16.png",
             "source_pdf_crop:right_connector_panel_fullheight",
             "source_pdf_crop:left_connector_panel_fullheight",
+            "source_pdf_crop:recycle_gas_E018_train",
         ],
         "equipment": [
             {
@@ -279,6 +280,41 @@ REVIEWED = {
                 "34-E-018B",
                 "34-E-018C",
             )
+        ],
+        "lines": [
+            {
+                "id": "L_PG3402001_TO_E018C",
+                "line_number": '10"-PG-3402001-FA21',
+                "size": '10"', "service": "PG", "from": "OPC_34-50-020",
+                "to": "34-E-018C", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "Recycle gas runs left from the connector, then up into the right-hand process connection of E-018C; a 4-inch branch leaves this run.",
+            },
+            {
+                "id": "L_PG3400806_TO_009",
+                "line_number": '4"-PG-3400806-FA21',
+                "size": '4"', "service": "PG", "from": {"line": "L_PG3402001_TO_E018C"},
+                "to": "OPC_34-50-009_PG3400806", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "A branch from the incoming recycle-gas run goes down and right to the E-016 connector.",
+            },
+            {
+                "id": "L_E018C_TO_E018B", "service": "PG",
+                "from": "34-E-018C", "to": "34-E-018B",
+                "flow_direction": "inferred", "confidence": 0.99,
+                "notes": "The horizontal recycle-gas circuit connects E-018C to E-018B; direction follows the shown inlet and outlet arrows.",
+            },
+            {
+                "id": "L_E018B_TO_E018A", "service": "PG",
+                "from": "34-E-018B", "to": "34-E-018A",
+                "flow_direction": "inferred", "confidence": 0.99,
+                "notes": "The horizontal recycle-gas circuit connects E-018B to E-018A; direction follows the shown inlet and outlet arrows.",
+            },
+            {
+                "id": "L_PG3400801_TO_E015",
+                "line_number": '10"-PG-3400801-FD21',
+                "size": '10"', "service": "PG", "from": "34-E-018A",
+                "to": "34-E-015", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "The E-018A left outlet runs down and enters the right-hand process connection of E-015.",
+            },
         ],
         "connectors": [
             {
@@ -394,7 +430,8 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only. The eleven off-page connector callouts on this sheet are verified and recorded, but the partner drawings, local equipment paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+            "Partial source review only: the incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node.",
         ],
     },
     19: {
