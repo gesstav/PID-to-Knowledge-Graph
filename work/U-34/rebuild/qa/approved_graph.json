@@ -87,9 +87,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-007.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_007.json",
-      "extraction_sha256": "bbf2d8aa58db644c902c6668c956070f4f1fddc968f81620d9844cddf8075fcf",
+      "extraction_sha256": "51bc3617ce1b087e73ac92e7b9cc470fadb346ed58c8780a4417c10684126c95",
       "unresolved": [
-        "The reactor effluent inlet and outlet, incoming quench through TV-180, and the quench continuation to sheet 006 are traced. The reactor inlet quench control branches, other connectors, instruments and signals remain untraced."
+        "The reactor effluent inlet and outlet, incoming quench through TV-180 and parallel TV-175A/B, and the quench continuation to sheet 006 are traced. Other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -362,10 +362,10 @@
       ]
     }
   ],
-  "nodes": 344,
-  "edges": 338,
+  "nodes": 350,
+  "edges": 346,
   "edges_by_type": {
-    "FLOWS_TO": 301,
+    "FLOWS_TO": 309,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
@@ -862,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 343,
-  "primitive_nodes": 343,
-  "edges_with_provenance": 338,
+  "nodes_with_provenance": 349,
+  "primitive_nodes": 349,
+  "edges_with_provenance": 346,
   "derived_edges": 0,
   "issues": [
     {
