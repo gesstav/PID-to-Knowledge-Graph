@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_054.json",
-  "reconciliation_sha256": "992059d98dcff735c106d64705dd070b5205523486985ecc3d33399335d6b5b9",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_055.json",
+  "reconciliation_sha256": "34006d77a7651a1aff0af930f700ffebdf7518528628e84c75ba6c0f730053d1",
   "dispositions": {
-    "NEW_EXTRACTED": 44,
-    "REVIEW_REQUIRED": 161
+    "NEW_EXTRACTED": 45,
+    "REVIEW_REQUIRED": 160
   },
   "contributing_pages": [
     {
@@ -488,9 +488,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-132.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_099.json",
-      "extraction_sha256": "6d809b78a22e00dec7c2951142a7ed8b88a3f51a32fc59643da46ccb25033e32",
+      "extraction_sha256": "29349222df462c3bea22aa18b88f3f71ddfba6bd2ae0d8d8673ef4b658748868",
       "unresolved": [
-        "The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061 and receiver liquid through XV-321, pumps 34-P-054A/B and FV-367 to sheet 131 are traced. Valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."
+        "The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061, receiver liquid through XV-321 and pumps 34-P-054A/B, reflux through FV-367 to sheet 131, and LPG through 34-E-063A/B to sheet 133 are traced. Cooling-water circuits, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 100,
+      "drawing_number": "222-34-50-133",
+      "source_pdf": "docs/P&IDs/222-34-50-133.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_100.json",
+      "extraction_sha256": "b4a2354c9bd6abc82756112003837e9c1a55c8b446ee74d98e3df27dedf95120",
+      "unresolved": [
+        "Only the incoming LPG feed to the lower 34-V-062 connection is traced. Its other inlet and bypass, vessel outlets, other connections and branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -505,14 +516,14 @@
       ]
     }
   ],
-  "nodes": 523,
-  "edges": 525,
+  "nodes": 533,
+  "edges": 535,
   "edges_by_type": {
-    "FLOWS_TO": 475,
+    "FLOWS_TO": 484,
     "SIGNAL_TO": 6,
-    "PART_OF": 44
+    "PART_OF": 45
   },
-  "verified_connector_matches": 67,
+  "verified_connector_matches": 68,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1204,12 +1215,16 @@
       {
         "page": 98,
         "id": "OPC_34-50-132_PL3413217"
+      },
+      {
+        "page": 100,
+        "id": "OPC_34-50-132_PL3413215"
       }
     ]
   },
-  "nodes_with_provenance": 522,
-  "primitive_nodes": 522,
-  "edges_with_provenance": 525,
+  "nodes_with_provenance": 532,
+  "primitive_nodes": 532,
+  "edges_with_provenance": 535,
   "derived_edges": 0,
   "issues": [
     {
@@ -1467,6 +1482,14 @@
       "sheet": "SHEET:01990-34-50-132",
       "page": 99,
       "node": "34-V-061"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-133",
+      "page": 100,
+      "node": "34-V-062"
     },
     {
       "severity": "info",

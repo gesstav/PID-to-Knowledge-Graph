@@ -2856,7 +2856,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-132.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061 and receiver liquid through XV-321, pumps 34-P-054A/B and FV-367 to sheet 131 are traced. Valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."
+        "The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061, receiver liquid through XV-321 and pumps 34-P-054A/B, reflux through FV-367 to sheet 131, and LPG through 34-E-063A/B to sheet 133 are traced. Cooling-water circuits, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2876,18 +2876,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_100_title.png",
       "hints_path": "work/U-34/hints/page_100.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_100.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-133",
+        "revision": "7",
+        "issue_status": "As Built G/679",
+        "evidence_source": "docs/P&IDs/222-34-50-133.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming LPG feed to the lower 34-V-062 connection is traced. Its other inlet and bypass, vessel outlets, other connections and branches, equipment, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-134",
