@@ -230,6 +230,29 @@ def main() -> None:
                     "line_number": '8"-PL-3410404-BA22',
                     "reason": "The referenced fractionation-sheet partner has not been reviewed.",
                 },
+                {
+                    "page": 21,
+                    "connector_id": "34-50-024",
+                    "line_number": '8"-H-3402114-DA22',
+                    "reason": "The referenced makeup-gas compressor sheet has not been reviewed.",
+                },
+                {
+                    "page": 21,
+                    "connector_id": "34-50-026",
+                    "line_number": '8"-H-3402115-DA22',
+                    "reason": "The referenced makeup-gas compressor sheet has not been reviewed.",
+                },
+            ],
+            "unresolved_signal_continuations": [
+                {
+                    "page": 21,
+                    "callouts": [
+                        {"id": "34-50-026", "endpoint": "PY-183C"},
+                        {"id": "34-50-022", "endpoint": "PY-177C"},
+                        {"id": "34-50-024", "endpoint": "PY-180C"},
+                    ],
+                    "reason": "Signal routes and counterpart endpoints have not been traced.",
+                }
             ],
         },
     )

@@ -277,6 +277,28 @@ REVIEWED = {
                     "Callout verified in tile r1c4 and matched to page 023 by "
                     "the same connector ID and line number, plus reciprocal endpoint text."
                 ),
+            },
+            {
+                "id": "OPC_34-50-024_H3402114",
+                "tag": "34-50-024",
+                "name": "Makeup gas to 34-K-006B first stage suction",
+                "direction": "out",
+                "other_drawing": "34-50-024",
+                "other_item": "34-K-006B",
+                "line_number": '8"-H-3402114-DA22',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and destination verified in tile r1c4.",
+            },
+            {
+                "id": "OPC_34-50-026_H3402115",
+                "tag": "34-50-026",
+                "name": "Makeup gas to 34-K-006C first stage suction",
+                "direction": "out",
+                "other_drawing": "34-50-026",
+                "other_item": "34-K-006C",
+                "line_number": '8"-H-3402115-DA22',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and destination verified in tile r1c4.",
             }
         ],
     },
