@@ -2487,7 +2487,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-118.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Its counterpart, steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."
+        "Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2526,18 +2526,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_87_title.png",
       "hints_path": "work/U-34/hints/page_87.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_087.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-120",
+        "revision": "12",
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-120.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming diesel product through E-048A/B, FV-405, EA-046 and E-049A/B is traced. Downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-121",

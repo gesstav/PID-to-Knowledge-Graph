@@ -16,9 +16,9 @@
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-117_PL3411714", "tag": "34-50-117", "name": "Diesel product from 34-P-047", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-P-047", "line_number": "8\"-PL-3411714-BA55", "notes": "Connector, source, line number and 300°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-120_PL3411802", "tag": "34-50-120", "name": "Diesel product to 34-E-048", "direction": "out", "other_drawing": "34-50-120", "other_item": "34-E-048", "line_number": "8\"-PL-3411802-BA22", "notes": "Connector, destination, line number and 189°C-HC condition verified in source-render crop; the sheet 120 counterpart remains unverified."}
+    {"id": "OPC_34-50-120_PL3411802", "tag": "34-50-120", "name": "Diesel product to 34-E-048", "direction": "out", "other_drawing": "34-50-120", "other_item": "34-E-048", "line_number": "8\"-PL-3411802-BA22", "notes": "Connector, destination, line number and 189°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
   "tiles_reviewed": ["overview.png", "source_render_crop:product (page.png, normalized x=0.05..0.82, y=0.34..0.80)", "source_render_crop:circuit (page.png, normalized x=0.30..0.82, y=0.10..0.51)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)"],
-  "unreadable": ["Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Its counterpart, steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."]
+  "unreadable": ["Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."]
 }
