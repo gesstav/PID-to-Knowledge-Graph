@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_083.json",
-  "reconciliation_sha256": "a2cc435a1ed362eac6a222987d26b9df6299f5f8e002239ed8e1ea9dde5a393e",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_084.json",
+  "reconciliation_sha256": "bd38c2a1a8872bbb34e8c4cb1f3d1f6be5f7ff2f0a745ea3b03691b0db06b9b9",
   "dispositions": {
-    "NEW_EXTRACTED": 63,
-    "REVIEW_REQUIRED": 142
+    "NEW_EXTRACTED": 64,
+    "REVIEW_REQUIRED": 141
   },
   "contributing_pages": [
     {
@@ -399,9 +399,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-107.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_074.json",
-      "extraction_sha256": "dc0a7f36355341435eea1762e496448d66b6e03e6bde5bd6ae62ccb35e8feeb3",
+      "extraction_sha256": "47c6d3909ac44f4e53ae6d07af81d3e5850ae9c0034650c0d2422c4f41a9ab64",
       "unresolved": [
-        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101, 108 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
+        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 75,
+      "drawing_number": "01990-34-50-108",
+      "source_pdf": "docs/P&IDs/222-34-50-108.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_075.json",
+      "extraction_sha256": "d116d56926450180baa5fa2659326d187d812ab21e3a802560c4a198140c9428",
+      "unresolved": [
+        "The stripper overhead through EA-042 and V-044 and receiver hydrocarbon through P-042A/B and FV-317 back to sheet 107 are traced. Receiver boot and sour-water circuits, other hydrocarbon outlets, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -713,14 +724,14 @@
       ]
     }
   ],
-  "nodes": 928,
-  "edges": 958,
+  "nodes": 945,
+  "edges": 977,
   "edges_by_type": {
-    "FLOWS_TO": 889,
+    "FLOWS_TO": 907,
     "SIGNAL_TO": 6,
-    "PART_OF": 63
+    "PART_OF": 64
   },
-  "verified_connector_matches": 99,
+  "verified_connector_matches": 101,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -745,18 +756,6 @@
       "id": "OPC_34-50-101_PZ3410112",
       "tag": "34-50-101",
       "line_number": "8\"-PZ-3410112-AA55"
-    },
-    {
-      "page": 74,
-      "id": "OPC_34-50-108_PG3410701",
-      "tag": "34-50-108",
-      "line_number": "12\"-PG-3410701-AA22"
-    },
-    {
-      "page": 74,
-      "id": "OPC_34-50-108_PL3410806",
-      "tag": "34-50-108",
-      "line_number": "3\"-PL-3410806-AA22"
     },
     {
       "page": 74,
@@ -1528,6 +1527,20 @@
         "id": "OPC_34-50-108_PL3410806"
       }
     ],
+    "34-50-107": [
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PG3410701"
+      },
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PL3410806"
+      },
+      {
+        "page": 81,
+        "id": "OPC_34-50-107_LS3411410"
+      }
+    ],
     "34-50-116": [
       {
         "page": 79,
@@ -1839,9 +1852,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 927,
-  "primitive_nodes": 927,
-  "edges_with_provenance": 958,
+  "nodes_with_provenance": 944,
+  "primitive_nodes": 944,
+  "edges_with_provenance": 977,
   "derived_edges": 0,
   "issues": [
     {
@@ -2115,6 +2128,30 @@
       "sheet": "SHEET:01990-34-50-107",
       "page": 74,
       "node": "XV-338"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "34-EA-042"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "34-V-044"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "XV-332"
     },
     {
       "severity": "info",

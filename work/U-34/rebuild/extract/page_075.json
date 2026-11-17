@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "page": 75,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-108", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, HT LP Stripper Receiver & Overhead Pumps, Piping & Instrument Diagram", "revision": "9", "issue_status": "G/000844 As Built (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-EA-042", "tag": "34-EA-042", "kind": "air_cooler", "name": "HT LP stripper condenser", "attributes": {"verified_single_circuit_lines": ["L_PG3410701_TO_EA042", "L_EA042_TO_V044"], "verified_service_transition": {"line_services": {"L_PG3410701_TO_EA042": "PG", "L_EA042_TO_V044": "PL"}, "evidence": "The source shows the 12-inch PG stripper overhead entering the condenser and its 6-inch PL outlet descending to the receiver."}}, "notes": "Tag, symbol and inlet and outlet verified in source-render crop."},
+    {"id": "34-V-044", "tag": "34-V-044", "kind": "horizontal_vessel", "name": "HT LP stripper receiver", "notes": "Tag, symbol and hydrocarbon inlet and outlet verified in source-render crop."},
+    {"id": "34-P-042A", "tag": "34-P-042A", "kind": "pump", "name": "HT LP stripper overhead pump A", "notes": "Tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-042B", "tag": "34-P-042B", "kind": "pump", "name": "HT LP stripper overhead pump B", "notes": "Tag, symbol, suction and discharge verified in source-render crop."}
+  ],
+  "components": [
+    {"id": "XV-332", "tag": "XV-332", "kind": "valve", "notes": "Shutdown valve on receiver hydrocarbon outlet, shown TSD."},
+    {"id": "FV-317", "tag": "FV-317", "kind": "control_valve", "notes": "Flow-control valve on stripper reflux branch; bypass excluded."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PG3410701_TO_EA042", "line_number": "12\"-PG-3410701-AA22", "size": "12\"", "service": "PG", "from": "OPC_34-50-107_PG3410701", "to": "34-EA-042", "flow_direction": "shown", "notes": "Incoming stripper overhead runs right into the condenser."},
+    {"id": "L_EA042_TO_V044", "line_number": "6\"-PL-3410803-AA22", "size": "6\"", "service": "PL", "from": "34-EA-042", "to": "34-V-044", "flow_direction": "shown", "notes": "The condenser outlet runs right and down into the receiver."},
+    {"id": "L_V044_TO_XV332", "line_number": "6\"-PL-3410807-AA22", "size": "6\"", "service": "PL", "from": "34-V-044", "to": "XV-332", "flow_direction": "shown", "notes": "The receiver hydrocarbon outlet descends through XV-332; boot outlet excluded."},
+    {"id": "L_XV332_TO_P042A", "line_number": "6\"-PL-3410807-AA22", "size": "6\"", "service": "PL", "from": "XV-332", "to": "34-P-042A", "flow_direction": "shown", "notes": "The common suction header runs down and left to pump A."},
+    {"id": "L_XV332_TO_P042B", "line_number": "6\"-PL-3410807-AA22", "size": "6\"", "service": "PL", "from": "XV-332", "to": "34-P-042B", "flow_direction": "shown", "notes": "The common suction header runs down and left to pump B."},
+    {"id": "L_P042A_TO_FV317", "line_number": "3\"-PL-3410805-AA22", "size": "3\"", "service": "PL", "from": "34-P-042A", "to": "FV-317", "flow_direction": "shown", "notes": "Pump A discharge joins the common header and runs up to the reflux valve; other branches are excluded."},
+    {"id": "L_P042B_TO_FV317", "line_number": "3\"-PL-3410805-AA22", "size": "3\"", "service": "PL", "from": "34-P-042B", "to": "FV-317", "flow_direction": "shown", "notes": "Pump B discharge joins the common header and runs up to the reflux valve; other branches are excluded."},
+    {"id": "L_FV317_TO_107", "line_number": "3\"-PL-3410806-AA22", "size": "3\"", "service": "PL", "from": "FV-317", "to": "OPC_34-50-107_PL3410806", "flow_direction": "shown", "notes": "The valve outlet runs up and left to sheet 107; bypass excluded."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-107_PG3410701", "tag": "34-50-107", "name": "HT LP stripper overhead from 34-C-042", "direction": "in", "other_drawing": "34-50-107", "other_item": "34-C-042", "line_number": "12\"-PG-3410701-AA22", "notes": "Connector, source, line number and 161°C-PP condition verified in source-render crop."},
+    {"id": "OPC_34-50-107_PL3410806", "tag": "34-50-107", "name": "HT LP stripper overhead liquid to 34-C-042", "direction": "out", "other_drawing": "34-50-107", "other_item": "34-C-042", "line_number": "3\"-PL-3410806-AA22", "notes": "Connector, destination, line number and 92°C-PP condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:overhead (page.png, normalized x=0.02..0.56, y=0.08..0.58)", "source_render_crop:pumps (page.png, normalized x=0.02..0.55, y=0.40..0.96)", "source_render_crop:title (page.png, normalized x=0.81..0.998, y=0.76..0.998)"],
+  "unreadable": ["The stripper overhead through EA-042 and V-044 and receiver hydrocarbon through P-042A/B and FV-317 back to sheet 107 are traced. Receiver boot and sour-water circuits, other hydrocarbon outlets, bypasses, branches, connectors, equipment, instruments and signals remain untraced."]
+}

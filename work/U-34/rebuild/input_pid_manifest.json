@@ -2164,7 +2164,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-107.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101, 108 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
+        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2179,23 +2179,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_75.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_075.json",
       "legacy_placeholder_path": "work/U-34/extract/page_75.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_75.json"
+        "drawing_number": "01990-34-50-108",
+        "revision": "9",
+        "issue_status": "G/000844 As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-108.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was central horizontal vessel.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The stripper overhead through EA-042 and V-044 and receiver hydrocarbon through P-042A/B and FV-317 back to sheet 107 are traced. Receiver boot and sour-water circuits, other hydrocarbon outlets, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-109",
