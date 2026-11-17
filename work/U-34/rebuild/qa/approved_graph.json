@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_051.json",
-  "reconciliation_sha256": "cb7abd5e739e3a781d70a8443bd5442eeb5e2f002d1479fbc6e8937bd6351b5e",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_052.json",
+  "reconciliation_sha256": "2b58324dac6407365aee33c64b01b3794b4ff92f12923d25151b672d680aaf4e",
   "dispositions": {
-    "NEW_EXTRACTED": 42,
-    "REVIEW_REQUIRED": 163
+    "NEW_EXTRACTED": 43,
+    "REVIEW_REQUIRED": 162
   },
   "contributing_pages": [
     {
@@ -455,9 +455,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-126.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_093.json",
-      "extraction_sha256": "37041f9b01626fccc31f0403807064747d5003e950bfc3aa875d929e1d395686",
+      "extraction_sha256": "ac0504967095645499fe16b54d91315160b2b3d5dab0e303fac42ff3407bb49d",
       "unresolved": [
-        "The sheet 125 feed and sheet 129 reflux inlets, and overhead outlet to sheet 129 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, and net bottoms through XV-316 and FV-358 to sheet 131 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. Other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -472,6 +472,17 @@
       ]
     },
     {
+      "page": 98,
+      "drawing_number": "01990-34-50-131",
+      "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_098.json",
+      "extraction_sha256": "cceb00557c5dc4b33a3eeab155355dc979e9f23cb7aad2427d67585b15af8ca2",
+      "unresolved": [
+        "Only the incoming deethanizer bottoms to the debutanizer are traced. The candidate sheet 126 continuation has a 114°C versus 125°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 122,
       "drawing_number": "01990-34-50-203",
       "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
@@ -483,12 +494,12 @@
       ]
     }
   ],
-  "nodes": 490,
-  "edges": 491,
+  "nodes": 500,
+  "edges": 500,
   "edges_by_type": {
-    "FLOWS_TO": 443,
+    "FLOWS_TO": 451,
     "SIGNAL_TO": 6,
-    "PART_OF": 42
+    "PART_OF": 43
   },
   "verified_connector_matches": 65,
   "unresolved_connectors": [
@@ -529,10 +540,22 @@
       "line_number": "6\"-PG-3412601-BB53"
     },
     {
+      "page": 93,
+      "id": "OPC_34-50-131_PL3412610",
+      "tag": "34-50-131",
+      "line_number": "4\"-PL-3412610-AA22"
+    },
+    {
       "page": 96,
       "id": "OPC_34-50-126_PG3412601",
       "tag": "34-50-126",
       "line_number": "6\"-PG-3412601-BB53"
+    },
+    {
+      "page": 98,
+      "id": "OPC_34-50-126_PL3412610",
+      "tag": "34-50-126",
+      "line_number": "4\"-PL-3412610-AA22"
     }
   ],
   "duplicate_connector_tags": {
@@ -1132,6 +1155,10 @@
       {
         "page": 96,
         "id": "OPC_34-50-126_PL3412903"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-126_PL3412610"
       }
     ],
     "34-50-129": [
@@ -1145,9 +1172,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 489,
-  "primitive_nodes": 489,
-  "edges_with_provenance": 491,
+  "nodes_with_provenance": 499,
+  "primitive_nodes": 499,
+  "edges_with_provenance": 500,
   "derived_edges": 0,
   "issues": [
     {
