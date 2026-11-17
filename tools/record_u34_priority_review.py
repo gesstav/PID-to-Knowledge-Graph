@@ -27,7 +27,7 @@ REVIEWED = {
             "tiles/r4c5.png",
             "tiles/r5c5.png",
             "tiles/r5c7.png",
-            "source_pdf_crop:sulfiding_connector_condition",
+            "source_pdf_crop:sulfiding_connector_condition (scale=3, crop=(1600,430,380,1100))",
         ],
         "equipment": [
             {
@@ -261,7 +261,7 @@ REVIEWED = {
             "tiles/r11c16.png",
             "source_pdf_crop:right_connector_panel_fullheight",
             "source_pdf_crop:left_connector_panel_fullheight",
-            "source_pdf_crop:recycle_gas_E018_train",
+            "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
         ],
         "equipment": [
             {
@@ -800,7 +800,7 @@ REVIEWED = {
             "tiles/r6c9.png",
             "source_pdf_crop:left_sulfiding_agent_continuation",
             "source_pdf_crop:right_lower_unifining_continuation",
-            "source_pdf_crop:sulfiding_connector_condition",
+            "source_pdf_crop:sulfiding_connector_condition (scale=3, crop=(95,438,1668,1111))",
             "tiles/r4c5.png",
             "tiles/r5c2.png",
             "tiles/r5c3.png",
