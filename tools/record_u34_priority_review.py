@@ -278,9 +278,11 @@ REVIEWED = {
             {"id": "L_MOV151_TO_XV156", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "MOV-151", "to": "XV-156", "flow_direction": "shown", "notes": "MOV-151 outlet joins the common header, which rises, runs right and descends to XV-156."},
             {"id": "L_MOV152_TO_XV156", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "MOV-152", "to": "XV-156", "flow_direction": "shown", "notes": "MOV-152 outlet joins the common header, which rises, runs right and descends to XV-156."},
             {"id": "L_XV156_TO_009", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "XV-156", "to": "OPC_34-50-009_PL3400401", "flow_direction": "shown", "notes": "The XV-156 outlet continues down and right to sheet 009."},
+            {"id": "L_P012A_TO_SPILLBACK", "line_number": '8"-PL-3400402-AA22', "size": '8"', "service": "PL", "from": "34-P-012A", "to": "OPC_34-50-003_PL3400402", "flow_direction": "shown", "notes": "The pump A discharge branches before its check valve down to the common spillback header and sheet 003."},
+            {"id": "L_P012B_TO_SPILLBACK", "line_number": '8"-PL-3400402-AA22', "size": '8"', "service": "PL", "from": "34-P-012B", "to": "OPC_34-50-003_PL3400402", "flow_direction": "shown", "notes": "The pump B discharge branches before its check valve down to the common spillback header and sheet 003."},
         ],
         "unreadable": [
-            "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 is traced. Spillback routes, other branches, instrument measurement points, and signal routes remain untraced.",
+            "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 and pump discharge spillback branches to sheet 003 are traced. The controlled common-header spillback, other branches, instrument measurement points, and signal routes remain untraced.",
         ],
     },
     8: {

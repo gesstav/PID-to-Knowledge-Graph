@@ -54,9 +54,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-004.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_004.json",
-      "extraction_sha256": "a8fb4396fea448e0b155be6c749d28c0cd1e9f46b9175d45affd00bfb13fd793",
+      "extraction_sha256": "980e7020d9c8552d518faa8e32163d168ac22e6a1acd5a6b8241bf4182a69f95",
       "unresolved": [
-        "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 is traced. Spillback routes, other branches, instrument measurement points, and signal routes remain untraced."
+        "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 and pump discharge spillback branches to sheet 003 are traced. The controlled common-header spillback, other branches, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -625,10 +625,10 @@
       ]
     }
   ],
-  "nodes": 735,
-  "edges": 751,
+  "nodes": 737,
+  "edges": 755,
   "edges_by_type": {
-    "FLOWS_TO": 690,
+    "FLOWS_TO": 694,
     "SIGNAL_TO": 6,
     "PART_OF": 55
   },
@@ -1525,9 +1525,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 734,
-  "primitive_nodes": 734,
-  "edges_with_provenance": 751,
+  "nodes_with_provenance": 736,
+  "primitive_nodes": 736,
+  "edges_with_provenance": 755,
   "derived_edges": 0,
   "issues": [
     {
