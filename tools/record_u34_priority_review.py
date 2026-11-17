@@ -328,6 +328,26 @@ REVIEWED = {
                     "Callout and line number verified in tile r1c1; reciprocal "
                     "outgoing connector is on page 021."
                 ),
+            },
+            {
+                "id": "OPC_34-50-022_H3402220",
+                "tag": "34-50-022",
+                "name": "Makeup gas from 34-V-031A",
+                "direction": "in",
+                "other_item": "34-V-031A",
+                "line_number": '6"-H-3402220-DA22',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and source equipment verified in tile r1c1.",
+            },
+            {
+                "id": "OPC_34-50-022_H3402222",
+                "tag": "34-50-022",
+                "name": "Makeup gas from 34-V-032A",
+                "direction": "in",
+                "other_item": "34-V-032A",
+                "line_number": '6"-H-3402222-EA21',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and source equipment verified in tile r1c1.",
             }
         ],
     },

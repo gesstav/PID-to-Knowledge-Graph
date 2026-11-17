@@ -248,6 +248,18 @@ def main() -> None:
                     "line_number": '1½"-CH-3402908-AA22',
                     "reason": "The referenced distillate-unifining partner sheet has not been reviewed.",
                 },
+                {
+                    "page": 23,
+                    "connector_id": "34-50-022",
+                    "line_number": '6"-H-3402220-DA22',
+                    "reason": "The 34-V-031A source sheet has not been reviewed.",
+                },
+                {
+                    "page": 23,
+                    "connector_id": "34-50-022",
+                    "line_number": '6"-H-3402222-EA21',
+                    "reason": "The 34-V-032A source sheet has not been reviewed.",
+                },
             ],
             "unresolved_signal_continuations": [
                 {
