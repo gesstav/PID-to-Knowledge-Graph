@@ -24,6 +24,9 @@ REVIEWED = {
             "source_pdf_crop:lower_left_hydrocracking_continuation",
             "source_pdf_crop:upper_left_feed_continuation",
             "source_pdf_crop:feed_connector_to_34-V-021",
+            "tiles/r4c5.png",
+            "tiles/r5c5.png",
+            "tiles/r5c7.png",
         ],
         "equipment": [
             {
@@ -32,7 +35,25 @@ REVIEWED = {
                 "name": "HC feed surge drum",
                 "kind": "vertical_vessel",
                 "confidence": 0.9,
-                "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+                "notes": "Tag and vessel symbol verified on the page overview; the feed and bottom outlet paths are traced.",
+            }
+        ],
+        "components": [
+            {
+                "id": "XV-165",
+                "tag": "XV-165",
+                "kind": "on_off_valve",
+                "confidence": 0.99,
+                "notes": "Motor-operated valve shown on the surge drum bottom outlet; see tile r4c5.",
+            }
+        ],
+        "instruments": [
+            {
+                "id": "IS-151",
+                "tag": "IS-151",
+                "location": "unknown",
+                "confidence": 0.99,
+                "notes": "IS-151 is shown connected to the XV-165 actuator in tile r4c5.",
             }
         ],
         "connectors": [
@@ -116,10 +137,42 @@ REVIEWED = {
                     "The source overview and targeted feed-to-vessel crop show the "
                     "34-50-002 callout and line entering 34-V-021."
                 ),
+            },
+            {
+                "id": "L_PL3400303",
+                "line_number": '16"-PL-3400303-AA22',
+                "size": '16"',
+                "service": "PL",
+                "from": "34-V-021",
+                "to": "XV-165",
+                "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": "Bottom outlet runs to XV-165; other lines join upstream of the valve.",
+            },
+            {
+                "id": "L_PL3400304",
+                "line_number": '16"-PL-3400304-GA21',
+                "size": '16"',
+                "service": "PL",
+                "from": "XV-165",
+                "to": "OPC_34-50-004_PL3400304",
+                "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": "Downstream of XV-165 the outlet runs down and right to the sheet 004 feed connector; a smaller branch also leaves this run.",
+            },
+        ],
+        "signals": [
+            {
+                "from": "IS-151",
+                "to": "XV-165",
+                "type": "unknown",
+                "purpose": "unknown",
+                "confidence": 0.99,
+                "notes": "A dashed signal line with arrow runs from IS-151 to the valve motor actuator in tile r4c5.",
             }
         ],
         "unreadable": [
-            "Partial source review only: the 10-inch feed from 34-50-002 to 34-V-021 is traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "Partial source review only: the feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
             "The 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced.",
         ],
     },
@@ -368,6 +421,11 @@ REVIEWED = {
             "tiles/r1c1.png",
             "tiles/r3c1.png",
             "source_pdf_crop:center_XV163_and_recycle_runs",
+            "tiles/r2c1.png",
+            "tiles/r2c2.png",
+            "tiles/r2c3.png",
+            "tiles/r3c2.png",
+            "tiles/r3c3.png",
         ],
         "equipment": [
             {
@@ -394,13 +452,52 @@ REVIEWED = {
                 "kind": "on_off_valve",
                 "confidence": 0.9,
                 "bbox": [0.385, 0.47, 0.417, 0.5],
-                "notes": (
-                    "Source crop confirms XV-163 inline on the horizontal "
-                    '12"-PG-3402001-FA21 run. The separate 10"-PG-3402001-FA21 '
-                    "continuation to 34-50-008 is visible, but their transition/"
-                    "branch relationship is unresolved."
-                ),
+                "notes": 'XV-163 is inline on the 12"-PG-3402001-FA21 compressor discharge; the run reduces to 10" downstream and continues to 34-50-008.',
             }
+        ],
+        "instruments": [
+            {
+                "id": "IS-157",
+                "tag": "IS-157",
+                "location": "unknown",
+                "confidence": 0.99,
+                "notes": "IS-157 is shown connected to the XV-163 actuator in tile r2c2.",
+            }
+        ],
+        "lines": [
+            {
+                "id": "L_PG3402001_DISCHARGE",
+                "line_number": '12"-PG-3402001-FA21',
+                "size": '12"',
+                "service": "PG",
+                "from": "34-K-005",
+                "to": "XV-163",
+                "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": "The compressor discharge rises and runs right to XV-163; instruments and smaller connections tap the run.",
+            },
+            {
+                "id": "L_PG3402001_TO_008",
+                "service": "PG",
+                "from": "XV-163",
+                "to": "OPC_34-50-008",
+                "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": 'The 12"-PG-3402001-FA21 run continues right from XV-163, reduces to 10"-PG-3402001-FA21, turns down, and runs left to the sheet 008 connector.',
+            },
+        ],
+        "signals": [
+            {
+                "from": "IS-157",
+                "to": "XV-163",
+                "type": "unknown",
+                "purpose": "unknown",
+                "confidence": 0.99,
+                "notes": "A dashed signal line with arrow runs from IS-157 to the XV-163 motor actuator in tile r2c2.",
+            }
+        ],
+        "unreadable": [
+            "Partial source review only: the 34-K-005 discharge through XV-163 to the sheet 008 connector is traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
         ],
         "connectors": [
             {
@@ -597,9 +694,9 @@ def main() -> None:
             "sheet": legacy["sheet"],
             "equipment": evidence.get("equipment", []),
             "components": evidence.get("components", []),
-            "instruments": [],
+            "instruments": evidence.get("instruments", []),
             "lines": evidence.get("lines", []),
-            "signals": [],
+            "signals": evidence.get("signals", []),
             "off_page_connectors": evidence.get("connectors", []),
             "boundaries": [],
             "tiles_reviewed": evidence["tiles"],

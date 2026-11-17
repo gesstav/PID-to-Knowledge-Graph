@@ -18,14 +18,30 @@
       "status": null,
       "confidence": 0.9,
       "bbox": null,
-      "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+      "notes": "Tag and vessel symbol verified on the page overview; the feed and bottom outlet paths are traced.",
       "attributes": {},
       "kind": "vertical_vessel",
       "part_of": null
     }
   ],
-  "components": [],
-  "instruments": [],
+  "components": [
+    {
+      "id": "XV-165",
+      "tag": "XV-165",
+      "kind": "on_off_valve",
+      "confidence": 0.99,
+      "notes": "Motor-operated valve shown on the surge drum bottom outlet; see tile r4c5."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "IS-151",
+      "tag": "IS-151",
+      "location": "unknown",
+      "confidence": 0.99,
+      "notes": "IS-151 is shown connected to the XV-165 actuator in tile r4c5."
+    }
+  ],
   "lines": [
     {
       "id": "L_PL3400203",
@@ -39,9 +55,40 @@
       "status": null,
       "confidence": 0.99,
       "notes": "The source overview and targeted feed-to-vessel crop show the 34-50-002 callout and line entering 34-V-021."
+    },
+    {
+      "id": "L_PL3400303",
+      "line_number": "16\"-PL-3400303-AA22",
+      "size": "16\"",
+      "service": "PL",
+      "from": "34-V-021",
+      "to": "XV-165",
+      "flow_direction": "shown",
+      "confidence": 0.99,
+      "notes": "Bottom outlet runs to XV-165; other lines join upstream of the valve."
+    },
+    {
+      "id": "L_PL3400304",
+      "line_number": "16\"-PL-3400304-GA21",
+      "size": "16\"",
+      "service": "PL",
+      "from": "XV-165",
+      "to": "OPC_34-50-004_PL3400304",
+      "flow_direction": "shown",
+      "confidence": 0.99,
+      "notes": "Downstream of XV-165 the outlet runs down and right to the sheet 004 feed connector; a smaller branch also leaves this run."
     }
   ],
-  "signals": [],
+  "signals": [
+    {
+      "from": "IS-151",
+      "to": "XV-165",
+      "type": "unknown",
+      "purpose": "unknown",
+      "confidence": 0.99,
+      "notes": "A dashed signal line with arrow runs from IS-151 to the valve motor actuator in tile r4c5."
+    }
+  ],
   "off_page_connectors": [
     {
       "id": "OPC_34-50-029_CH3402904",
@@ -133,10 +180,13 @@
     "source_pdf_crop:lower_right_connector_panel",
     "source_pdf_crop:lower_left_hydrocracking_continuation",
     "source_pdf_crop:upper_left_feed_continuation",
-    "source_pdf_crop:feed_connector_to_34-V-021"
+    "source_pdf_crop:feed_connector_to_34-V-021",
+    "tiles/r4c5.png",
+    "tiles/r5c5.png",
+    "tiles/r5c7.png"
   ],
   "unreadable": [
-    "Partial source review only: the 10-inch feed from 34-50-002 to 34-V-021 is traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+    "Partial source review only: the feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
     "The 34-50-029 / 34-50-003 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-NI on page 003 versus 40°C-ND on page 029); no cross-sheet graph edge is asserted until reconciled.",
     "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
     "Connectors 34-50-002 on 10\\\"-PL-3400203-AA22 and 34-50-001 on 2\\\"-PL-3400110-AA22 are verified callouts, but their partner sheets have not been reviewed.",

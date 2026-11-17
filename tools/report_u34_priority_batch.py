@@ -61,7 +61,7 @@ def main() -> None:
             if note not in entry["unreadable_unresolved_items"]:
                 entry["unreadable_unresolved_items"].append(note)
         for group in GROUPS:
-            for item in getattr(extraction, group):
+            for index, item in enumerate(getattr(extraction, group), start=1):
                 counts[group] += 1
                 source_items.append(
                     {
@@ -71,7 +71,7 @@ def main() -> None:
                         "render": entry["render_path"],
                         "reviewed_regions": extraction.tiles_reviewed,
                         "group": group,
-                        "local_id": item.id,
+                        "local_id": f"signal_{index}" if group == "signals" else item.id,
                         "tag": getattr(item, "tag", None),
                         "bbox": getattr(item, "bbox", None),
                     }
@@ -92,13 +92,14 @@ def main() -> None:
                     "flow_direction": line.flow_direction,
                 }
             )
-        for signal in extraction.signals:
+        for index, signal in enumerate(extraction.signals, start=1):
             relationships.append(
                 {
                     "page": page,
                     "drawing_number": extraction.sheet.drawing_number,
                     "source_pdf": entry["source_pdf_path"],
                     "reviewed_regions": extraction.tiles_reviewed,
+                    "local_id": f"signal_{index}",
                     "relationship_type": "signal",
                     "from": signal.from_,
                     "to": signal.to,
