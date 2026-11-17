@@ -22,11 +22,38 @@
       "attributes": {},
       "kind": "compressor",
       "part_of": null
+    },
+    {
+      "id": "34-V-119A",
+      "tag": "34-V-119A",
+      "kind": "pulsation_dampener",
+      "confidence": 0.99,
+      "notes": "First-stage suction pulsation suppression device, identified by tag and note 8."
     }
   ],
   "components": [],
   "instruments": [],
-  "lines": [],
+  "lines": [
+    {
+      "id": "L_H3402129_TO_V119A",
+      "line_number": "8\"-H-3402129-DA22",
+      "size": "8\"",
+      "service": "H",
+      "from": "OPC_34-50-022",
+      "to": "34-V-119A",
+      "flow_direction": "shown",
+      "confidence": 0.99,
+      "notes": "The sheet 021 makeup-gas connector runs right, turns down, and enters the top of 34-V-119A."
+    },
+    {
+      "id": "L_V119A_TO_K006A",
+      "from": "34-V-119A",
+      "to": "34-K-006A",
+      "flow_direction": "inferred",
+      "confidence": 0.99,
+      "notes": "The bottom of 34-V-119A connects to the first stage of 34-K-006A."
+    }
+  ],
   "signals": [],
   "off_page_connectors": [
     {
@@ -74,9 +101,11 @@
   "tiles_reviewed": [
     "overview.png",
     "tiles/r1c1.png",
-    "tiles/r3c4.png"
+    "tiles/r3c4.png",
+    "tiles/r1c3.png",
+    "tiles/r2c3.png"
   ],
   "unreadable": [
-    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+    "Partial source review only: the sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
   ]
 }

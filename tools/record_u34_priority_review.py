@@ -550,7 +550,10 @@ REVIEWED = {
         ],
     },
     21: {
-        "tiles": ["overview.png", "tiles/r1c4.png", "tiles/r3c4.png"],
+        "tiles": [
+            "overview.png", "tiles/r1c4.png", "tiles/r3c4.png",
+            "tiles/r1c2.png", "tiles/r2c2.png",
+        ],
         "equipment": [
             {
                 "id": "34-V-029",
@@ -560,6 +563,45 @@ REVIEWED = {
                 "confidence": 0.9,
                 "notes": "Tag and service verified on the page overview/title-block design data.",
             }
+        ],
+        "components": [
+            {
+                "id": "XV-157", "tag": "XV-157", "kind": "on_off_valve",
+                "confidence": 0.99,
+                "notes": "Motor-operated valve on the first-stage suction branch to 34-K-006A.",
+            }
+        ],
+        "instruments": [
+            {
+                "id": "IS-160", "tag": "IS-160", "location": "unknown",
+                "confidence": 0.99,
+                "notes": "IS-160 is shown connected to the XV-157 motor actuator.",
+            }
+        ],
+        "lines": [
+            {
+                "id": "L_H3402113_TO_XV157", "service": "H",
+                "from": "34-V-029", "to": "XV-157", "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": 'The vessel top outlet rises on 10"-H-3402113-BA26; the 34-K-006A branch reduces to 8 inches before XV-157. Other branches leave the header.',
+            },
+            {
+                "id": "L_H3402129_TO_022", "line_number": '8"-H-3402129-DA22',
+                "size": '8"', "service": "H", "from": "XV-157",
+                "to": "OPC_34-50-022", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "The 8-inch run continues right from XV-157, up, and right to the 34-K-006A first-stage suction connector.",
+            },
+        ],
+        "signals": [
+            {
+                "from": "IS-160", "to": "XV-157", "type": "unknown",
+                "purpose": "unknown", "confidence": 0.99,
+                "notes": "A signal arrow leads from IS-160 to the XV-157 motor actuator in tile r1c2.",
+            }
+        ],
+        "unreadable": [
+            "Partial source review only: the 34-V-029 top outlet through XV-157 to the 34-K-006A connector is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced.",
         ],
         "connectors": [
             {
@@ -601,7 +643,10 @@ REVIEWED = {
         ],
     },
     23: {
-        "tiles": ["overview.png", "tiles/r1c1.png", "tiles/r3c4.png"],
+        "tiles": [
+            "overview.png", "tiles/r1c1.png", "tiles/r3c4.png",
+            "tiles/r1c3.png", "tiles/r2c3.png",
+        ],
         "equipment": [
             {
                 "id": "34-K-006A",
@@ -610,7 +655,28 @@ REVIEWED = {
                 "kind": "compressor",
                 "confidence": 0.9,
                 "notes": "Tag and service verified on the page overview/title block.",
+            },
+            {
+                "id": "34-V-119A", "tag": "34-V-119A",
+                "kind": "pulsation_dampener", "confidence": 0.99,
+                "notes": "First-stage suction pulsation suppression device, identified by tag and note 8.",
             }
+        ],
+        "lines": [
+            {
+                "id": "L_H3402129_TO_V119A", "line_number": '8"-H-3402129-DA22',
+                "size": '8"', "service": "H", "from": "OPC_34-50-022",
+                "to": "34-V-119A", "flow_direction": "shown", "confidence": 0.99,
+                "notes": "The sheet 021 makeup-gas connector runs right, turns down, and enters the top of 34-V-119A.",
+            },
+            {
+                "id": "L_V119A_TO_K006A", "from": "34-V-119A", "to": "34-K-006A",
+                "flow_direction": "inferred", "confidence": 0.99,
+                "notes": "The bottom of 34-V-119A connects to the first stage of 34-K-006A.",
+            },
+        ],
+        "unreadable": [
+            "Partial source review only: the sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
         ],
         "connectors": [
             {
