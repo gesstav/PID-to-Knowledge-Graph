@@ -257,9 +257,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_071.json",
-      "extraction_sha256": "d8e80d1c089323fbd81ade82a6727f0fb047cdbb9d819d490be297a48c35b701",
+      "extraction_sha256": "6e0c1bb2a1cac2d8cf131e8eb69189b2509fc529c6fffaa7131fffcc85ef195b",
       "unresolved": [
-        "Only the sheet 003 recycle-oil connector is recorded. Local route, exchanger circuits, other equipment, branches, connectors, instruments and signals remain untraced."
+        "The recycle-oil route from FV-310 to the sheet 003 connector is traced. Its upstream route, valve bypass, joining branches, exchanger circuits, other equipment, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -274,10 +274,10 @@
       ]
     }
   ],
-  "nodes": 220,
-  "edges": 198,
+  "nodes": 222,
+  "edges": 200,
   "edges_by_type": {
-    "FLOWS_TO": 171,
+    "FLOWS_TO": 173,
     "SIGNAL_TO": 4,
     "PART_OF": 23
   },
@@ -636,9 +636,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 219,
-  "primitive_nodes": 219,
-  "edges_with_provenance": 198,
+  "nodes_with_provenance": 221,
+  "primitive_nodes": 221,
+  "edges_with_provenance": 200,
   "derived_edges": 0,
   "issues": [
     {
