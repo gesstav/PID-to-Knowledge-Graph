@@ -133,7 +133,8 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-004, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Heater, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "The 16-inch feed from 34-50-003 and 8-inch spillback to 34-50-003 are visible across the pump area, but branch points, reducer/valve order, and the separate P-012A/B path endpoints have not been fully traced; no line edges are asserted."
       ],
       "last_validation_result": {
         "schema_valid": true,

@@ -128,6 +128,7 @@ REVIEWED = {
             "overview.png",
             "tiles/r6c9.png",
             "source_pdf_crop:left_spillback_feed_connector_panel",
+            "source_pdf_crop:pump_suction_header_and_discharge",
         ],
         "equipment": [
             {
@@ -168,6 +169,10 @@ REVIEWED = {
                 "confidence": 0.99,
                 "notes": "Connector, service, and line number verified in source PDF crop.",
             },
+        ],
+        "unreadable": [
+            "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The 16-inch feed from 34-50-003 and 8-inch spillback to 34-50-003 are visible across the pump area, but branch points, reducer/valve order, and the separate P-012A/B path endpoints have not been fully traced; no line edges are asserted.",
         ],
     },
     8: {
