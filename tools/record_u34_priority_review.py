@@ -737,6 +737,7 @@ REVIEWED = {
         "tiles": [
             "overview.png", "tiles/r1c1.png", "tiles/r3c4.png",
             "tiles/r1c3.png", "tiles/r2c3.png",
+            "source_render_crop:compressor_suction (page.png, normalized x=0.02..0.72, y=0.07..0.64)",
         ],
         "equipment": [
             {
@@ -751,7 +752,11 @@ REVIEWED = {
                 "id": "34-V-119A", "tag": "34-V-119A",
                 "kind": "pulsation_dampener", "confidence": 0.99,
                 "notes": "First-stage suction pulsation suppression device, identified by tag and note 8.",
-            }
+            },
+            {"id": "34-V-121A", "tag": "34-V-121A", "kind": "pulsation_dampener",
+             "notes": "Second-stage suction pulsation suppression device, identified by tag and note 8."},
+            {"id": "34-V-123A", "tag": "34-V-123A", "kind": "pulsation_dampener",
+             "notes": "Third-stage suction pulsation suppression device, identified by tag and note 8."},
         ],
         "lines": [
             {
@@ -765,9 +770,23 @@ REVIEWED = {
                 "flow_direction": "inferred", "confidence": 0.99,
                 "notes": "The bottom of 34-V-119A connects to the first stage of 34-K-006A.",
             },
+            {"id": "L_H3402220_TO_V121A", "line_number": '6"-H-3402220-DA22',
+             "size": '6"', "service": "H", "from": "OPC_34-50-022_H3402220",
+             "to": "34-V-121A", "flow_direction": "shown",
+             "notes": "The second-stage suction line turns down and enters 34-V-121A."},
+            {"id": "L_V121A_TO_K006A", "from": "34-V-121A", "to": "34-K-006A",
+             "flow_direction": "inferred",
+             "notes": "The bottom of 34-V-121A connects to the second stage of 34-K-006A; direction follows the shown suction inlet."},
+            {"id": "L_H3402222_TO_V123A", "line_number": '6"-H-3402222-EA21',
+             "size": '6"', "service": "H", "from": "OPC_34-50-022_H3402222",
+             "to": "34-V-123A", "flow_direction": "shown",
+             "notes": "The third-stage suction line turns down and enters 34-V-123A."},
+            {"id": "L_V123A_TO_K006A", "from": "34-V-123A", "to": "34-K-006A",
+             "flow_direction": "inferred",
+             "notes": "The bottom of 34-V-123A connects to the third stage of 34-K-006A; direction follows the shown suction inlet."},
         ],
         "unreadable": [
-            "The sheet 022 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
+            "The sheet 022 makeup-gas connectors are traced through 34-V-119A, 34-V-121A, and 34-V-123A to the respective compressor stages. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
             {

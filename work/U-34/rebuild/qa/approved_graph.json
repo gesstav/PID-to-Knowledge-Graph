@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_030.json",
-  "reconciliation_sha256": "891d1a20ac971e73f8b795ff85436bf2ec6a018cbecf3f4b834ce85f3926013f",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_031.json",
+  "reconciliation_sha256": "81514713d57c792d6bbd8aef2ba10bf761c75ae3674a4665531df567319a7c56",
   "dispositions": {
     "NEW_EXTRACTED": 21,
     "REVIEW_REQUIRED": 184
@@ -181,9 +181,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-022.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_022.json",
-      "extraction_sha256": "448daa046c324f42be4d0a7aa0a05e3a1b627d00382ee6670f5bc306c29aabf7",
+      "extraction_sha256": "64af524800d65d76da9a6fb41468cbabf984b8ceb01c395f8adce1895d6bf3eb",
       "unresolved": [
-        "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
+        "The first-stage continuation and second- and third-stage suction drum outlets are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -192,9 +192,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-023.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_023.json",
-      "extraction_sha256": "2c448014f92c3b457731526f938adf317294c05f9b955d6aface47fdd5d7ba10",
+      "extraction_sha256": "77d8dd4818602550b6ac4ed1dde02d2d3da6d0b674ef82eb4aaaeac9fe02c90f",
       "unresolved": [
-        "The sheet 022 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
+        "The sheet 022 makeup-gas connectors are traced through 34-V-119A, 34-V-121A, and 34-V-123A to the respective compressor stages. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -254,14 +254,14 @@
       ]
     }
   ],
-  "nodes": 171,
-  "edges": 138,
+  "nodes": 183,
+  "edges": 152,
   "edges_by_type": {
-    "FLOWS_TO": 113,
+    "FLOWS_TO": 127,
     "SIGNAL_TO": 4,
     "PART_OF": 21
   },
-  "verified_connector_matches": 31,
+  "verified_connector_matches": 33,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -274,18 +274,6 @@
       "id": "OPC_34-50-020_PG3402004",
       "tag": "34-50-020",
       "line_number": "4\"-PG-3402004-AA22"
-    },
-    {
-      "page": 23,
-      "id": "OPC_34-50-022_H3402220",
-      "tag": "34-50-022",
-      "line_number": "6\"-H-3402220-DA22"
-    },
-    {
-      "page": 23,
-      "id": "OPC_34-50-022_H3402222",
-      "tag": "34-50-022",
-      "line_number": "6\"-H-3402222-EA21"
     },
     {
       "page": 25,
@@ -606,11 +594,25 @@
         "page": 26,
         "id": "OPC_34-50-021_H3402115"
       }
+    ],
+    "34-50-023": [
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402129"
+      },
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402220"
+      },
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402222"
+      }
     ]
   },
-  "nodes_with_provenance": 170,
-  "primitive_nodes": 170,
-  "edges_with_provenance": 138,
+  "nodes_with_provenance": 182,
+  "primitive_nodes": 182,
+  "edges_with_provenance": 152,
   "derived_edges": 0,
   "issues": [
     {
@@ -648,10 +650,42 @@
     {
       "severity": "info",
       "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-022",
+      "page": 22,
+      "node": "34-V-031A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-022",
+      "page": 22,
+      "node": "34-V-032A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
       "message": "equipment kind 'pulsation_dampener' not in vocabulary",
       "sheet": "SHEET:01990-34-50-023",
       "page": 23,
       "node": "34-V-119A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-023",
+      "page": 23,
+      "node": "34-V-121A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-023",
+      "page": 23,
+      "node": "34-V-123A"
     },
     {
       "severity": "info",
@@ -728,7 +762,7 @@
     {
       "severity": "info",
       "code": "inferred_flow_direction",
-      "message": "10 flow edges have inferred (not drawn) direction"
+      "message": "14 flow edges have inferred (not drawn) direction"
     }
   ]
 }
