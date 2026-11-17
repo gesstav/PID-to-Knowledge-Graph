@@ -386,7 +386,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-012.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The hot-separator overhead and recycle-gas spillback to the condenser, its outlet to 34-V-025 and the separator gas outlet are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
+        "The hot-separator overhead and recycle-gas spillback to the condenser, its outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -412,7 +412,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-013.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the cold-separator gas continuation is traced. Its controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
+        "The cold-separator gas and hydrocarbon continuations are traced. Individual control valve paths and signals, the gas controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -427,21 +427,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_14.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_014.json",
       "legacy_placeholder_path": "work/U-34/extract/page_14.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-014",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_14.json"
+        "evidence_source": "docs/P&IDs/222-34-50-014.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-014, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Outlet Flash Drum, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel inlet and liquid outlet, other branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-015",
@@ -465,7 +464,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-015.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced; partners of the sheet 014 and 012 inlets are unconfirmed."
+        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },

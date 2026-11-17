@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_039.json",
-  "reconciliation_sha256": "f58136105c98e0bd5358cd384211541c252714f92531fef87dfcfb1d04f2dee5",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_040.json",
+  "reconciliation_sha256": "12896e6da12436731e1faae231cfd40094a5d12aa3308e055c238fcaa50d137f",
   "dispositions": {
-    "NEW_EXTRACTED": 29,
-    "REVIEW_REQUIRED": 176
+    "NEW_EXTRACTED": 30,
+    "REVIEW_REQUIRED": 175
   },
   "contributing_pages": [
     {
@@ -145,9 +145,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-012.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_012.json",
-      "extraction_sha256": "650e006ae8e268ee12ca2431432882183070753eca585ab3979738b686fe6937",
+      "extraction_sha256": "92e46c0298b0fd6e97e5aebcc101446f9e06302433f5177f5addbcf1c45aefff",
       "unresolved": [
-        "The hot-separator overhead and recycle-gas spillback to the condenser, its outlet to 34-V-025 and the separator gas outlet are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
+        "The hot-separator overhead and recycle-gas spillback to the condenser, its outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -156,9 +156,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-013.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_013.json",
-      "extraction_sha256": "c735f1ef4f33896df1e8085e357fdf2062cffb4b539fbd8652cc3a180df0b8c1",
+      "extraction_sha256": "ec9bd5188ffbab597364873ce0278cb550ea3e35091f25753db7964817552f6b",
       "unresolved": [
-        "Only the cold-separator gas continuation is traced. Its controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
+        "The cold-separator gas and hydrocarbon continuations are traced. Individual control valve paths and signals, the gas controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 14,
+      "drawing_number": "01990-34-50-014",
+      "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_014.json",
+      "extraction_sha256": "9b5f0bb228c9440cc395f92f027416e24215d9fe5147b9ec0055a1e503bd6f64",
+      "unresolved": [
+        "The sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel inlet and liquid outlet, other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -167,9 +178,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-015.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_015.json",
-      "extraction_sha256": "3bf9f63833010d7cc796463fe9e94f1143ea38862b7e63e3ff7fc970d177e386",
+      "extraction_sha256": "931929828fc03d9273e51a75105cee9b9560dae3f1a5725723699d510e69e09c",
       "unresolved": [
-        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced; partners of the sheet 014 and 012 inlets are unconfirmed."
+        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -340,27 +351,15 @@
       ]
     }
   ],
-  "nodes": 288,
-  "edges": 267,
+  "nodes": 302,
+  "edges": 282,
   "edges_by_type": {
-    "FLOWS_TO": 232,
+    "FLOWS_TO": 246,
     "SIGNAL_TO": 6,
-    "PART_OF": 29
+    "PART_OF": 30
   },
-  "verified_connector_matches": 46,
+  "verified_connector_matches": 50,
   "unresolved_connectors": [
-    {
-      "page": 15,
-      "id": "OPC_34-50-014_PZ3401407",
-      "tag": "34-50-014",
-      "line_number": "8\"-PZ-3401407-BA92"
-    },
-    {
-      "page": 15,
-      "id": "OPC_34-50-012_PZ3401219",
-      "tag": "34-50-012",
-      "line_number": "4\"-PZ-3401219-BA53"
-    },
     {
       "page": 16,
       "id": "OPC_34-50-030_PG3401602",
@@ -633,6 +632,10 @@
         "id": "OPC_34-50-012_PG3401201"
       },
       {
+        "page": 13,
+        "id": "OPC_34-50-012_PL3401205"
+      },
+      {
         "page": 15,
         "id": "OPC_34-50-012_PZ3401219"
       },
@@ -647,8 +650,30 @@
         "id": "OPC_34-50-013_PG3401201"
       },
       {
+        "page": 12,
+        "id": "OPC_34-50-013_PL3401205"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-013_PZ3401304"
+      },
+      {
         "page": 18,
         "id": "OPC_34-50-013_PG3401201"
+      }
+    ],
+    "34-50-015": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-015_PZ3401219"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-015_PZ3401407"
+      },
+      {
+        "page": 16,
+        "id": "OPC_34-50-015_PG3401501"
       }
     ],
     "34-50-018": [
@@ -663,6 +688,16 @@
       {
         "page": 19,
         "id": "OPC_34-50-018_PG3401801"
+      }
+    ],
+    "34-50-014": [
+      {
+        "page": 13,
+        "id": "OPC_34-50-014_PZ3401304"
+      },
+      {
+        "page": 15,
+        "id": "OPC_34-50-014_PZ3401407"
       }
     ],
     "34-50-019": [
@@ -790,9 +825,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 287,
-  "primitive_nodes": 287,
-  "edges_with_provenance": 267,
+  "nodes_with_provenance": 301,
+  "primitive_nodes": 301,
+  "edges_with_provenance": 282,
   "derived_edges": 0,
   "issues": [
     {
@@ -810,6 +845,14 @@
       "sheet": "SHEET:222-34-50-012",
       "page": 12,
       "node": "34-V-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-014",
+      "page": 14,
+      "node": "34-V-024"
     },
     {
       "severity": "info",
@@ -1018,6 +1061,14 @@
       "node": "34-E-013",
       "sheet": "SHEET:222-34-50-008",
       "page": 8
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-V-024 has no process connections",
+      "node": "34-V-024",
+      "sheet": "SHEET:01990-34-50-014",
+      "page": 14
     },
     {
       "severity": "warning",
