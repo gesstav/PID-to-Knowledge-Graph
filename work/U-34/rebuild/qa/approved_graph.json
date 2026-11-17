@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_050.json",
-  "reconciliation_sha256": "80c57c0d41d5e598dcfe71b115d1a829e64eefa7216d19bc721dd27a599599a0",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_051.json",
+  "reconciliation_sha256": "cb7abd5e739e3a781d70a8443bd5442eeb5e2f002d1479fbc6e8937bd6351b5e",
   "dispositions": {
     "NEW_EXTRACTED": 42,
     "REVIEW_REQUIRED": 163
@@ -455,9 +455,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-126.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_093.json",
-      "extraction_sha256": "9504ce4b3e619324efd42ef262249c450decafd8ab0ca647aa37b922b436199a",
+      "extraction_sha256": "37041f9b01626fccc31f0403807064747d5003e950bfc3aa875d929e1d395686",
       "unresolved": [
-        "The sheet 125 feed inlet and the overhead outlet to sheet 129 are traced. The candidate sheet 129 continuation has a 45°C versus 56°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+        "The sheet 125 feed and sheet 129 reflux inlets, and overhead outlet to sheet 129 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -466,9 +466,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-129.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_096.json",
-      "extraction_sha256": "b4461eee78553ac4bbc4c64a05f5500d5438089e22dfcb24f46e6431592ef2a9",
+      "extraction_sha256": "bafa1087aca2b606a90945b6b2df573e8ac61b368539dc476d6d9aad429b5e05",
       "unresolved": [
-        "Only incoming overhead through the condenser process circuit to 34-V-059 is traced. The candidate sheet 126 continuation has a 56°C versus 45°C condition discrepancy and remains unmatched; the cooling-water circuit, receiver outlets, other connections and branches, equipment, instruments and signals remain untraced. The title block prints client number 222-32-50-129 and identifies replacement drawing 01990-34-50-129."
+        "Incoming overhead through the condenser process circuit to 34-V-059 and receiver liquid through XV-319, pumps 34-P-053A/B and FV-362 to sheet 126 are traced. The candidate overhead continuation from sheet 126 has a 56°C versus 45°C condition discrepancy and remains unmatched; the cooling-water circuit, valve bypass, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The title block prints client number 222-32-50-129 and identifies replacement drawing 01990-34-50-129."
       ]
     },
     {
@@ -483,14 +483,14 @@
       ]
     }
   ],
-  "nodes": 477,
-  "edges": 476,
+  "nodes": 490,
+  "edges": 491,
   "edges_by_type": {
-    "FLOWS_TO": 428,
+    "FLOWS_TO": 443,
     "SIGNAL_TO": 6,
     "PART_OF": 42
   },
-  "verified_connector_matches": 64,
+  "verified_connector_matches": 65,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1128,12 +1128,26 @@
       {
         "page": 96,
         "id": "OPC_34-50-126_PG3412601"
+      },
+      {
+        "page": 96,
+        "id": "OPC_34-50-126_PL3412903"
+      }
+    ],
+    "34-50-129": [
+      {
+        "page": 93,
+        "id": "OPC_34-50-129_PG3412601"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-129_PL3412903"
       }
     ]
   },
-  "nodes_with_provenance": 476,
-  "primitive_nodes": 476,
-  "edges_with_provenance": 476,
+  "nodes_with_provenance": 489,
+  "primitive_nodes": 489,
+  "edges_with_provenance": 491,
   "derived_edges": 0,
   "issues": [
     {
