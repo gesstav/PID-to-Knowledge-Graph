@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_069.json",
-  "reconciliation_sha256": "1cfd97f3c40428e18a79f01c0e6e8cdb8f85296e22107be539da86bdc8696d02",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_070.json",
+  "reconciliation_sha256": "8b1f265fbd5fde92eece51520b3abc223a617d411a380fdeb9aedb4b889a89c0",
   "dispositions": {
     "NEW_EXTRACTED": 55,
     "REVIEW_REQUIRED": 150
@@ -189,9 +189,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-016.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_016.json",
-      "extraction_sha256": "4d3abb207d4bde793815ff0d15850e114add22907d932e482139db56cd5be7f8",
+      "extraction_sha256": "6001565b2e20e1c2b5c7bd58a4d9c8862f1427de398595ed371383923522237b",
       "unresolved": [
-        "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 is traced. The sheet 030 partner, joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
+        "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 and incoming diesel through FV-174 and XV-180 to 34-C-035 are traced. Joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -455,9 +455,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-120.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_087.json",
-      "extraction_sha256": "1346da7e3fe865fc7e514cda551cddf95314304dea4d582ba1bea0bf5fb2a7ca",
+      "extraction_sha256": "82bdb1dcd434469b4ec3a45dbe409ef6531e0c24e9060b7c8633fc54ff587278",
       "unresolved": [
-        "Only the incoming diesel product through E-048A/B, FV-405, EA-046 and E-049A/B is traced. Downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
+        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
       ]
     },
     {
@@ -626,14 +626,14 @@
       ]
     }
   ],
-  "nodes": 691,
-  "edges": 699,
+  "nodes": 704,
+  "edges": 714,
   "edges_by_type": {
-    "FLOWS_TO": 638,
+    "FLOWS_TO": 653,
     "SIGNAL_TO": 6,
     "PART_OF": 55
   },
-  "verified_connector_matches": 82,
+  "verified_connector_matches": 83,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1091,6 +1091,10 @@
       {
         "page": 30,
         "id": "OPC_34-50-016_PG3401602"
+      },
+      {
+        "page": 87,
+        "id": "OPC_34-50-016_PL3412009"
       }
     ],
     "34-50-030": [
@@ -1101,6 +1105,16 @@
       {
         "page": 21,
         "id": "OPC_34-50-030_H3403009"
+      }
+    ],
+    "34-50-120": [
+      {
+        "page": 16,
+        "id": "OPC_34-50-120_PL3412009"
+      },
+      {
+        "page": 85,
+        "id": "OPC_34-50-120_PL3411802"
       }
     ],
     "34-50-019": [
@@ -1504,9 +1518,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 690,
-  "primitive_nodes": 690,
-  "edges_with_provenance": 699,
+  "nodes_with_provenance": 703,
+  "primitive_nodes": 703,
+  "edges_with_provenance": 714,
   "derived_edges": 0,
   "issues": [
     {
@@ -1540,6 +1554,14 @@
       "sheet": "SHEET:222-34-50-015",
       "page": 15,
       "node": "34-V-026"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:222-34-50-016",
+      "page": 16,
+      "node": "XV-180"
     },
     {
       "severity": "info",

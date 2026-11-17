@@ -7,7 +7,9 @@
     {"id": "34-E-048B", "tag": "34-E-048B", "kind": "heat_exchanger", "name": "BFW preheater B", "attributes": {"verified_single_circuit_lines": ["L_E048A_TO_E048B", "L_E048B_TO_FV405"]}, "notes": "Only the diesel-product circuit is emitted; the BFW circuit is excluded."},
     {"id": "34-EA-046", "tag": "34-EA-046", "kind": "air_cooler", "name": "Diesel product cooler", "attributes": {"verified_single_circuit_lines": ["L_FV405_TO_EA046", "L_EA046_TO_E049A"]}, "notes": "Only the diesel-product circuit is emitted; the separate kerosene circuit is excluded."},
     {"id": "34-E-049A", "tag": "34-E-049A", "kind": "heat_exchanger", "name": "Diesel product trim cooler A", "attributes": {"verified_single_circuit_lines": ["L_EA046_TO_E049A", "L_E049A_TO_E049B"]}, "notes": "Only the diesel-product circuit is emitted; the cooling-water circuit is excluded."},
-    {"id": "34-E-049B", "tag": "34-E-049B", "kind": "heat_exchanger", "name": "Diesel product trim cooler B", "attributes": {"verified_single_circuit_lines": ["L_E049A_TO_E049B"]}, "notes": "Only the diesel-product circuit is emitted; the cooling-water circuit and downstream branches are excluded."}
+    {"id": "34-E-049B", "tag": "34-E-049B", "kind": "heat_exchanger", "name": "Diesel product trim cooler B", "attributes": {"verified_single_circuit_lines": ["L_E049A_TO_E049B", "L_E049B_TO_P071A", "L_E049B_TO_P071B"]}, "notes": "Only the diesel-product circuit is emitted; the cooling-water circuit is excluded."},
+    {"id": "34-P-071A", "tag": "34-P-071A", "kind": "pump", "name": "Diesel sponge oil pump A", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-071B", "tag": "34-P-071B", "kind": "pump", "name": "Diesel sponge oil pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."}
   ],
   "components": [
     {"id": "FV-405", "tag": "FV-405", "kind": "control_valve", "fail_position": "FC", "notes": "Flow control valve on the diesel product line; bypass excluded."}
@@ -19,13 +21,18 @@
     {"id": "L_E048B_TO_FV405", "line_number": "8\"-PL-3412001-BA22", "size": "8\"", "service": "PL", "from": "34-E-048B", "to": "FV-405", "flow_direction": "shown", "notes": "The preheater B bottom process outlet runs right to FV-405; bypass and branches are excluded."},
     {"id": "L_FV405_TO_EA046", "line_number": "8\"-PL-3412001-BA22", "size": "8\"", "service": "PL", "from": "FV-405", "to": "34-EA-046", "flow_direction": "shown", "notes": "The valve outlet runs right, up and right to the air-cooler's upper inlet."},
     {"id": "L_EA046_TO_E049A", "line_number": "8\"-PL-3412002-BA22", "size": "8\"", "service": "PL", "from": "34-EA-046", "to": "34-E-049A", "flow_direction": "shown", "notes": "The air-cooler's upper outlet runs down into trim cooler A; side branches are excluded."},
-    {"id": "L_E049A_TO_E049B", "line_number": "10\"-PL-3412040-BA22", "size": "10\"", "service": "PL", "from": "34-E-049A", "to": "34-E-049B", "flow_direction": "shown", "notes": "The vertically connected diesel-product process circuit runs from trim cooler A to B."}
+    {"id": "L_E049A_TO_E049B", "line_number": "10\"-PL-3412040-BA22", "size": "10\"", "service": "PL", "from": "34-E-049A", "to": "34-E-049B", "flow_direction": "shown", "notes": "The vertically connected diesel-product process circuit runs from trim cooler A to B."},
+    {"id": "L_E049B_TO_P071A", "line_number": "3\"-PL-3412007-DA22", "size": "3\"", "service": "PL", "from": "34-E-049B", "to": "34-P-071A", "flow_direction": "shown", "notes": "The diesel outlet 10\"-PL-3412004-BA22 branches through 3\"-PL-3412005-BA22 to pump A suction."},
+    {"id": "L_E049B_TO_P071B", "line_number": "3\"-PL-3412008-DA22", "size": "3\"", "service": "PL", "from": "34-E-049B", "to": "34-P-071B", "flow_direction": "shown", "notes": "The diesel outlet 10\"-PL-3412004-BA22 branches through 3\"-PL-3412005-BA22 to pump B suction."},
+    {"id": "L_P071A_TO_016", "line_number": "3\"-PL-3412009-DA22", "size": "3\"", "service": "PL", "from": "34-P-071A", "to": "OPC_34-50-016_PL3412009", "flow_direction": "shown", "notes": "Pump A discharge joins the common header running left to sheet 016; recirculation branches are excluded."},
+    {"id": "L_P071B_TO_016", "line_number": "3\"-PL-3412009-DA22", "size": "3\"", "service": "PL", "from": "34-P-071B", "to": "OPC_34-50-016_PL3412009", "flow_direction": "shown", "notes": "Pump B discharge joins the common header running left to sheet 016; recirculation branches are excluded."}
   ],
   "signals": [],
   "off_page_connectors": [
-    {"id": "OPC_34-50-118_PL3411802", "tag": "34-50-118", "name": "Diesel product from 34-E-047", "direction": "in", "other_drawing": "34-50-118", "other_item": "34-E-047", "line_number": "8\"-PL-3411802-BA22", "notes": "Connector, source, line number and 189°C-HC condition verified in source-render crop."}
+    {"id": "OPC_34-50-118_PL3411802", "tag": "34-50-118", "name": "Diesel product from 34-E-047", "direction": "in", "other_drawing": "34-50-118", "other_item": "34-E-047", "line_number": "8\"-PL-3411802-BA22", "notes": "Connector, source, line number and 189°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-016_PL3412009", "tag": "34-50-016", "name": "Diesel to 34-C-035", "direction": "out", "other_drawing": "34-50-016", "other_item": "34-C-035", "line_number": "3\"-PL-3412009-DA22", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:diesel (page.png, normalized x=0.02..0.67, y=0.16..0.73)", "source_render_crop:title (page.png, normalized x=0.83..0.997, y=0.77..0.995)"],
-  "unreadable": ["Only the incoming diesel product through E-048A/B, FV-405, EA-046 and E-049A/B is traced. Downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:diesel (page.png, normalized x=0.02..0.67, y=0.16..0.73)", "source_render_crop:pumps (page.png, normalized x=0.34..0.83, y=0.43..0.96)", "source_render_crop:sponge (page.png, normalized x=0.02..0.83, y=0.72..0.95)", "source_render_crop:title (page.png, normalized x=0.83..0.997, y=0.77..0.995)"],
+  "unreadable": ["The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."]
 }
