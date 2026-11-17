@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "page": 28,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-028",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Neutralization Storage, Piping & Instrument Diagram",
+    "revision": "7",
+    "issue_status": "As Built"
+  },
+  "equipment": [
+    {"id": "34-TK-010", "tag": "34-TK-010", "kind": "tank", "name": "HC neutralization storage tank", "notes": "Tank tag and symbol verified in source render."},
+    {"id": "34-P-017", "tag": "34-P-017", "kind": "pump", "name": "HC neutralization filling pump", "notes": "Pump tag, symbol and flow direction verified in source render."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3402801", "line_number": "6\"-PL-3402801-AA22", "size": "6\"", "service": "PL", "from": "34-TK-010", "to": "34-P-017", "flow_direction": "shown", "notes": "Tank bottom outlet runs left into pump suction."},
+    {"id": "L_PL3402802", "line_number": "4\"-PL-3402802-AA22", "size": "4\"", "service": "PL", "from": "34-P-017", "to": "34-TK-010", "flow_direction": "shown", "notes": "Pump discharge branches upward and returns to a separate tank nozzle; distribution header is not traced."}
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r3c4.png", "source_render_crop:tank_pump (page.png, normalized x=0.24..0.69, y=0.43..0.77)", "source_render_crop:distribution (page.png, normalized x=0.08..0.54, y=0.18..0.83)"],
+  "unreadable": [
+    "Only the tank-to-filling-pump suction and pump recycle to the tank are traced. The distribution and return headers, equipment connections, drains, steam circuit, other equipment, connectors, instruments and signals remain untraced."
+  ]
+}

@@ -8,8 +8,8 @@
   "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_042.json",
   "reconciliation_sha256": "152bfb840dabe83bbae677b8af363777aa6a302deec70049a0c48bd85950f854",
   "dispositions": {
-    "NEW_EXTRACTED": 31,
-    "REVIEW_REQUIRED": 174
+    "NEW_EXTRACTED": 32,
+    "REVIEW_REQUIRED": 173
   },
   "contributing_pages": [
     {
@@ -318,6 +318,17 @@
       ]
     },
     {
+      "page": 28,
+      "drawing_number": "01990-34-50-028",
+      "source_pdf": "docs/P&IDs/222-34-50-028.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_028.json",
+      "extraction_sha256": "fbe1092990326ff4b52e683c4308077e7fa74984538027a9269f9aef5002519e",
+      "unresolved": [
+        "Only the tank-to-filling-pump suction and pump recycle to the tank are traced. The distribution and return headers, equipment connections, drains, steam circuit, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 29,
       "drawing_number": "01990-34-50-029",
       "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
@@ -362,12 +373,12 @@
       ]
     }
   ],
-  "nodes": 350,
-  "edges": 346,
+  "nodes": 355,
+  "edges": 351,
   "edges_by_type": {
-    "FLOWS_TO": 309,
+    "FLOWS_TO": 313,
     "SIGNAL_TO": 6,
-    "PART_OF": 31
+    "PART_OF": 32
   },
   "verified_connector_matches": 53,
   "unresolved_connectors": [
@@ -862,9 +873,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 349,
-  "primitive_nodes": 349,
-  "edges_with_provenance": 346,
+  "nodes_with_provenance": 354,
+  "primitive_nodes": 354,
+  "edges_with_provenance": 351,
   "derived_edges": 0,
   "issues": [
     {
