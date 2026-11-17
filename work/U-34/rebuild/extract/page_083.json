@@ -3,24 +3,31 @@
   "page": 83,
   "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-116", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Bottom, Piping & Instrument Diagram", "revision": "9", "issue_status": "G/000425 As Built (revision history; title-block approval box states Approved for Construction)"},
   "equipment": [
-    {"id": "34-C-052", "tag": "34-C-052", "kind": "column", "name": "Product fractionator", "notes": "Column tag, symbol and service verified in source render."}
+    {"id": "34-C-052", "tag": "34-C-052", "kind": "column", "name": "Product fractionator", "notes": "Column tag, symbol and service verified in source render."},
+    {"id": "34-EA-044", "tag": "34-EA-044", "kind": "air_cooler", "name": "Diesel pumparound cooler", "notes": "Tag, symbol and diesel pumparound inlet and outlet verified in source-render crop."}
   ],
-  "components": [],
+  "components": [
+    {"id": "FV-329", "tag": "FV-329", "kind": "control_valve", "fail_position": "FO", "notes": "Flow-control valve on the diesel pumparound return; bypass excluded."}
+  ],
   "instruments": [],
   "lines": [
     {"id": "L_PG3411201_TO_C052", "line_number": "12\"-PG-3411201-BA55", "size": "12\"", "service": "PG", "from": "OPC_34-50-112_PG3411201", "to": "34-C-052", "flow_direction": "shown", "notes": "The incoming preflash drum overhead runs right into the product fractionator."},
     {"id": "L_PZ3411302_TO_C052", "line_number": "24\"-PZ-3411302-BA55", "size": "24\"", "service": "PZ", "from": "OPC_34-50-113_PZ3411302", "to": "34-C-052", "flow_direction": "shown", "notes": "The heater feed runs right, up and right into the fractionator flash zone."},
     {"id": "L_C052_TO_117_DIESEL", "line_number": "16\"-PL-3411601-BA55", "size": "16\"", "service": "PL", "from": "34-C-052", "to": "OPC_34-50-117_PL3411601", "flow_direction": "shown", "notes": "The diesel side draw runs right, up and right to sheet 117."},
-    {"id": "L_PG3411701_TO_C052", "line_number": "12\"-PG-3411701-AA55", "size": "12\"", "service": "PG", "from": "OPC_34-50-117_PG3411701", "to": "34-C-052", "flow_direction": "shown", "notes": "The incoming diesel vapor runs left, down, left and up before entering the fractionator."}
+    {"id": "L_PG3411701_TO_C052", "line_number": "12\"-PG-3411701-AA55", "size": "12\"", "service": "PG", "from": "OPC_34-50-117_PG3411701", "to": "34-C-052", "flow_direction": "shown", "notes": "The incoming diesel vapor runs left, down, left and up before entering the fractionator."},
+    {"id": "L_PL3412701_TO_FV329", "line_number": "8\"-PL-3412701-BA22", "size": "8\"", "service": "PL", "from": "OPC_34-50-127_PL3412701", "to": "FV-329", "flow_direction": "shown", "notes": "Incoming diesel pumparound runs left to FV-329; bypass excluded."},
+    {"id": "L_FV329_TO_EA044", "line_number": "8\"-PL-3411602-AA22", "size": "8\"", "service": "PL", "from": "FV-329", "to": "34-EA-044", "flow_direction": "shown", "notes": "The valve outlet continues left behind the column, with interruption marks, to the air-cooler inlet."},
+    {"id": "L_EA044_TO_C052", "line_number": "8\"-PL-3411603-AA22", "size": "8\"", "service": "PL", "from": "34-EA-044", "to": "34-C-052", "flow_direction": "shown", "notes": "The cooler outlet runs left, down and right into the fractionator."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-112_PG3411201", "tag": "34-50-112", "name": "Preflash drum overhead from 34-V-051", "direction": "in", "other_drawing": "34-50-112", "other_item": "34-V-051", "line_number": "12\"-PG-3411201-BA55", "notes": "Connector, source, line number and 254°C-HC condition verified in source-render crop."},
     {"id": "OPC_34-50-113_PZ3411302", "tag": "34-50-113", "name": "Feed to flash zone from 34-H-040", "direction": "in", "other_drawing": "34-50-113", "other_item": "34-H-040", "line_number": "24\"-PZ-3411302-BA55", "notes": "Connector, source, line number and 384°C-HC condition verified in source-render crop."},
     {"id": "OPC_34-50-117_PL3411601", "tag": "34-50-117", "name": "Diesel to 34-C-053", "direction": "out", "other_drawing": "34-50-117", "other_item": "34-C-053", "line_number": "16\"-PL-3411601-BA55", "notes": "Connector, destination, line number and 253°C-HC condition verified in source render."},
-    {"id": "OPC_34-50-117_PG3411701", "tag": "34-50-117", "name": "Diesel vapor from 34-C-053", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-C-053", "line_number": "12\"-PG-3411701-AA55", "notes": "Connector, source, line number and 266°C-HC condition verified in source render."}
+    {"id": "OPC_34-50-117_PG3411701", "tag": "34-50-117", "name": "Diesel vapor from 34-C-053", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-C-053", "line_number": "12\"-PG-3411701-AA55", "notes": "Connector, source, line number and 266°C-HC condition verified in source render."},
+    {"id": "OPC_34-50-127_PL3412701", "tag": "34-50-127", "name": "Diesel pumparound from 34-E-060", "direction": "in", "other_drawing": "34-50-127", "other_item": "34-E-060", "line_number": "8\"-PL-3412701-BA22", "notes": "Connector, source, line number and 189°C-PP condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:preflash_overhead (page.png, normalized x=0.02..0.40, y=0.28..0.45)", "source_render_crop:title (page.png, normalized x=0.81..0.99, y=0.80..0.995)", "source_render_crop:revision (page.png, normalized x=0.83..0.99, y=0.70..0.91)", "source_render_crop:heater_feed (page.png, normalized x=0.02..0.45, y=0.37..0.82)", "source_render_crop:diesel (page.png, normalized x=0.28..0.82, y=0.19..0.39)"],
-  "unreadable": ["The preflash overhead and heater feed inlets, diesel side draw to sheet 117 and diesel vapor return from sheet 117 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:preflash_overhead (page.png, normalized x=0.02..0.40, y=0.28..0.45)", "source_render_crop:title (page.png, normalized x=0.81..0.99, y=0.80..0.995)", "source_render_crop:revision (page.png, normalized x=0.83..0.99, y=0.70..0.91)", "source_render_crop:heater_feed (page.png, normalized x=0.02..0.45, y=0.37..0.82)", "source_render_crop:diesel (page.png, normalized x=0.28..0.82, y=0.19..0.39)", "source_render_crop:pumparound (page.png, normalized x=0.11..0.82, y=0.07..0.31)", "source_render_crop:pumparound_connector (page.png, normalized x=0.73..0.84, y=0.08..0.16)"],
+  "unreadable": ["The preflash overhead and heater feed inlets, diesel side draw to sheet 117, diesel vapor return from sheet 117 and diesel pumparound return via FV-329 and EA-044 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."]
 }

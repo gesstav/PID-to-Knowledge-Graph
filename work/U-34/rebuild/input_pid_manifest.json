@@ -2429,7 +2429,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-116.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The preflash overhead and heater feed inlets, diesel side draw to sheet 117 and diesel vapor return from sheet 117 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
+        "The preflash overhead and heater feed inlets, diesel side draw to sheet 117, diesel vapor return from sheet 117 and diesel pumparound return via FV-329 and EA-044 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2700,7 +2700,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-126.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, and net bottoms through XV-316 and FV-358 to sheet 131 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. Other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
+        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, net bottoms through XV-316 and FV-358 to sheet 131, and diesel pumparound through the E-059 heating circuit to sheet 127 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. The E-059 deethanizer circuit, other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2720,18 +2720,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_94_title.png",
       "hints_path": "work/U-34/hints/page_94.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_094.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-127",
+        "revision": "6",
+        "issue_status": "As Built for 2014 Shutdown (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-127.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the diesel pumparound circuit through E-060 is traced. Steam, boiler-feedwater and other circuits, connectors, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-128",
@@ -2834,7 +2836,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-131.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The sheet 126 pumparound continuation is unmodeled; the candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,

@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_075.json",
-  "reconciliation_sha256": "8a8dcae00b191024ee47134199072dfb3e695a098d3f0a7dc68b7153511b3795",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_076.json",
+  "reconciliation_sha256": "8571709ca73d5dcdd289c8b90d86f1c8b7e5ab4e1e34fb759e02aa0844f6d8a4",
   "dispositions": {
-    "NEW_EXTRACTED": 57,
-    "REVIEW_REQUIRED": 148
+    "NEW_EXTRACTED": 58,
+    "REVIEW_REQUIRED": 147
   },
   "contributing_pages": [
     {
@@ -421,9 +421,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_083.json",
-      "extraction_sha256": "dd23b0b12ae760e887f89f18d43b8e7314035700a3dae89a02bc0652627ee3b6",
+      "extraction_sha256": "ba05b60b0a1e4e20cb5439cf1aaf07beee003998639cc370a51ce7c0e0e35da4",
       "unresolved": [
-        "The preflash overhead and heater feed inlets, diesel side draw to sheet 117 and diesel vapor return from sheet 117 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
+        "The preflash overhead and heater feed inlets, diesel side draw to sheet 117, diesel vapor return from sheet 117 and diesel pumparound return via FV-329 and EA-044 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -487,7 +487,7 @@
       "source_pdf": "docs/P&IDs/222-34-50-122.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_089.json",
-      "extraction_sha256": "fcb3c9695bc3d3378d28c4f7eb97c9044e332bf0e75df71f6f2f5c63d1ec1422",
+      "extraction_sha256": "d9eebf439bcea813e810c7729e37bae086ff5a9ac5539a7c8e56f7016c0c0a78",
       "unresolved": [
         "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."
       ]
@@ -509,9 +509,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-126.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_093.json",
-      "extraction_sha256": "ac0504967095645499fe16b54d91315160b2b3d5dab0e303fac42ff3407bb49d",
+      "extraction_sha256": "454df64fb334809d817a5f05a4d436d84a1bf7d3d1d6e4f45f4d2c9208bf2944",
       "unresolved": [
-        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, and net bottoms through XV-316 and FV-358 to sheet 131 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. Other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
+        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, net bottoms through XV-316 and FV-358 to sheet 131, and diesel pumparound through the E-059 heating circuit to sheet 127 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. The E-059 deethanizer circuit, other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 94,
+      "drawing_number": "01990-34-50-127",
+      "source_pdf": "docs/P&IDs/222-34-50-127.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_094.json",
+      "extraction_sha256": "2f4e6c053344e9480b9d1635cbba953462a985a01b21da9383bc03ca4d6b367b",
+      "unresolved": [
+        "Only the diesel pumparound circuit through E-060 is traced. Steam, boiler-feedwater and other circuits, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -531,9 +542,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_098.json",
-      "extraction_sha256": "2df23474538a5d5b5257606e0de8efcdbca899595df2b88631f666455dbc880c",
+      "extraction_sha256": "20432b46db74002a4960eac4c04c326be1178fa0748f731485ac4b3ca5e828f1",
       "unresolved": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The sheet 126 pumparound continuation is unmodeled; the candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -647,14 +658,14 @@
       ]
     }
   ],
-  "nodes": 814,
-  "edges": 836,
+  "nodes": 833,
+  "edges": 856,
   "edges_by_type": {
-    "FLOWS_TO": 773,
+    "FLOWS_TO": 792,
     "SIGNAL_TO": 6,
-    "PART_OF": 57
+    "PART_OF": 58
   },
-  "verified_connector_matches": 89,
+  "verified_connector_matches": 92,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -739,12 +750,6 @@
       "id": "OPC_34-50-126_PL3412610",
       "tag": "34-50-126",
       "line_number": "4\"-PL-3412610-AA22"
-    },
-    {
-      "page": 98,
-      "id": "OPC_34-50-126_PL3413105",
-      "tag": "34-50-126",
-      "line_number": "8\"-PL-3413105-BA22"
     },
     {
       "page": 102,
@@ -1408,6 +1413,10 @@
       {
         "page": 84,
         "id": "OPC_34-50-116_PG3411701"
+      },
+      {
+        "page": 94,
+        "id": "OPC_34-50-116_PL3412701"
       }
     ],
     "34-50-113": [
@@ -1444,6 +1453,16 @@
       {
         "page": 107,
         "id": "OPC_34-50-117_PZ3414002"
+      }
+    ],
+    "34-50-127": [
+      {
+        "page": 83,
+        "id": "OPC_34-50-127_PL3412701"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-127_PL3412607"
       }
     ],
     "34-50-118": [
@@ -1518,6 +1537,10 @@
         "id": "OPC_34-50-131_PL3412610"
       },
       {
+        "page": 93,
+        "id": "OPC_34-50-131_PL3413105"
+      },
+      {
         "page": 99,
         "id": "OPC_34-50-131_PG3413101"
       },
@@ -1530,6 +1553,10 @@
       {
         "page": 92,
         "id": "OPC_34-50-126_PL3412508"
+      },
+      {
+        "page": 94,
+        "id": "OPC_34-50-126_PL3412607"
       },
       {
         "page": 96,
@@ -1649,9 +1676,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 813,
-  "primitive_nodes": 813,
-  "edges_with_provenance": 836,
+  "nodes_with_provenance": 832,
+  "primitive_nodes": 832,
+  "edges_with_provenance": 856,
   "derived_edges": 0,
   "issues": [
     {
@@ -1925,6 +1952,14 @@
       "sheet": "SHEET:01990-34-50-112",
       "page": 79,
       "node": "34-V-051"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-116",
+      "page": 83,
+      "node": "34-EA-044"
     },
     {
       "severity": "info",
