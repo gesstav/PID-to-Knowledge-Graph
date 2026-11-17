@@ -8,12 +8,22 @@
     "revision": "5",
     "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"
   },
-  "equipment": [],
-  "components": [],
+  "equipment": [
+    {"id": "34-E-016", "tag": "34-E-016", "kind": "heat_exchanger", "name": "HC hot separator vapor-feed exchanger", "attributes": {"verified_single_circuit_lines": ["L_TV194_TO_E016"]}, "notes": "Only the feed-side inlet is emitted; the hot-separator-vapor circuit and downstream feed circuit are excluded."}
+  ],
+  "components": [
+    {"id": "FV-166", "tag": "FV-166", "kind": "control_valve", "fail_position": "FC", "notes": "Flow control valve on the incoming charge feed; bypass excluded."},
+    {"id": "TV-194", "tag": "TV-194", "kind": "control_valve", "notes": "Three-way temperature control valve on the charge feed; bypass outlet excluded."}
+  ],
   "instruments": [],
-  "lines": [],
+  "lines": [
+    {"id": "L_PL3400401_TO_FV166", "line_number": "10\"-PL-3400401-GA21", "size": "10\"", "service": "PL", "from": "OPC_34-50-004_PL3400401", "to": "FV-166", "flow_direction": "shown", "notes": "Incoming charge feed runs right and up to FV-166."},
+    {"id": "L_FV166_TO_TV194", "service": "PL", "from": "FV-166", "to": "TV-194", "flow_direction": "shown", "notes": "The flow-valve outlet continues up to the three-way temperature valve; bypass excluded."},
+    {"id": "L_TV194_TO_E016", "service": "PZ", "from": "TV-194", "to": "34-E-016", "flow_direction": "shown", "notes": "The temperature-valve outlet runs left and up to the exchanger's left feed connection; recycle gas joins this route upstream of the exchanger."}
+  ],
   "signals": [],
   "off_page_connectors": [
+    {"id": "OPC_34-50-004_PL3400401", "tag": "34-50-004", "name": "Feed from 34-P-012A/B", "direction": "in", "other_drawing": "34-50-004", "other_item": "34-P-012A/B", "line_number": "10\"-PL-3400401-GA21", "notes": "Connector, source, line number and 173°C-ST condition verified in source-render crop."},
     {
       "id": "OPC_34-50-006_PZ3400904",
       "tag": "34-50-006",
@@ -102,10 +112,11 @@
     "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))",
     "source_render_crop:right_connector_panel (page.png, crop=(6500,1700,8250,2600))",
     "source_render_crop:upper_right_connector (page.png, crop=(6500,1000,8250,1800))",
-    "source_render_crop:lower_left_connector (page.png, normalized x=0.045..0.25 y=0.79..0.88)"
+    "source_render_crop:lower_left_connector (page.png, normalized x=0.045..0.25 y=0.79..0.88)",
+    "source_render_crop:feed (page.png, normalized x=0.03..0.79, y=0.22..0.87)",
+    "source_render_crop:valve_circuit (page.png, normalized x=0.22..0.72, y=0.25..0.72)"
   ],
   "unreadable": [
-    "Five sheet 008 connectors and connectors to sheets 006, 010 and 011 are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
-    "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
+    "The sheet 004 charge feed through FV-166 and TV-194 to the feed inlet of 34-E-016 is traced. Its downstream feed circuit, separate exchanger circuits, bypasses, joining branches, other connectors, instruments and signals remain untraced."
   ]
 }

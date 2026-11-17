@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_070.json",
-  "reconciliation_sha256": "8b1f265fbd5fde92eece51520b3abc223a617d411a380fdeb9aedb4b889a89c0",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_071.json",
+  "reconciliation_sha256": "498299274635b9ced6291e1450196ca796770db089f04de4d169df2d1a9f6e9d",
   "dispositions": {
     "NEW_EXTRACTED": 55,
     "REVIEW_REQUIRED": 150
@@ -54,9 +54,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-004.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_004.json",
-      "extraction_sha256": "a89da2e7b0a444728219b0d53dc424bf9d599e7f0cc19a916825a2dee1460674",
+      "extraction_sha256": "a8fb4396fea448e0b155be6c749d28c0cd1e9f46b9175d45affd00bfb13fd793",
       "unresolved": [
-        "The sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced."
+        "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 is traced. Spillback routes, other branches, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -110,10 +110,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_009.json",
-      "extraction_sha256": "9d466f31a8d53c48c945f61f5360e7a6ded3a289c82e73a41cc5a6164ace8745",
+      "extraction_sha256": "fa157f1de6deb8711aa83a2fbf536c8263b19975eb4499641620ebae3e58a9a5",
       "unresolved": [
-        "Five sheet 008 connectors and connectors to sheets 006, 010 and 011 are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
-        "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
+        "The sheet 004 charge feed through FV-166 and TV-194 to the feed inlet of 34-E-016 is traced. Its downstream feed circuit, separate exchanger circuits, bypasses, joining branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -626,14 +625,14 @@
       ]
     }
   ],
-  "nodes": 704,
-  "edges": 714,
+  "nodes": 720,
+  "edges": 731,
   "edges_by_type": {
-    "FLOWS_TO": 653,
+    "FLOWS_TO": 670,
     "SIGNAL_TO": 6,
     "PART_OF": 55
   },
-  "verified_connector_matches": 83,
+  "verified_connector_matches": 84,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -779,6 +778,10 @@
       {
         "page": 3,
         "id": "OPC_34-50-004_PL3400304"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-004_PL3400401"
       }
     ],
     "34-50-104": [
@@ -793,6 +796,44 @@
       {
         "page": 106,
         "id": "OPC_34-50-104_PL3413909"
+      }
+    ],
+    "34-50-009": [
+      {
+        "page": 4,
+        "id": "OPC_34-50-009_PL3400401"
+      },
+      {
+        "page": 6,
+        "id": "OPC_34-50-009_PZ3400904"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400807"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400808"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400906"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400905"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PG3400806"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-009_PZ3400907"
+      },
+      {
+        "page": 11,
+        "id": "OPC_34-50-009_PG3401114"
       }
     ],
     "34-50-006": [
@@ -875,40 +916,6 @@
       {
         "page": 20,
         "id": "OPC_34-50-007_PG3402002"
-      }
-    ],
-    "34-50-009": [
-      {
-        "page": 6,
-        "id": "OPC_34-50-009_PZ3400904"
-      },
-      {
-        "page": 8,
-        "id": "OPC_34-50-009_PZ3400807"
-      },
-      {
-        "page": 8,
-        "id": "OPC_34-50-009_PZ3400808"
-      },
-      {
-        "page": 8,
-        "id": "OPC_34-50-009_PZ3400906"
-      },
-      {
-        "page": 8,
-        "id": "OPC_34-50-009_PZ3400905"
-      },
-      {
-        "page": 8,
-        "id": "OPC_34-50-009_PG3400806"
-      },
-      {
-        "page": 10,
-        "id": "OPC_34-50-009_PZ3400907"
-      },
-      {
-        "page": 11,
-        "id": "OPC_34-50-009_PG3401114"
       }
     ],
     "34-50-005": [
@@ -1518,9 +1525,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 703,
-  "primitive_nodes": 703,
-  "edges_with_provenance": 714,
+  "nodes_with_provenance": 719,
+  "primitive_nodes": 719,
+  "edges_with_provenance": 731,
   "derived_edges": 0,
   "issues": [
     {
@@ -1530,6 +1537,30 @@
       "sheet": "SHEET:01990-34-50-003",
       "page": 3,
       "node": "34-V-021"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "MOV-151"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "MOV-152"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "XV-156"
     },
     {
       "severity": "info",

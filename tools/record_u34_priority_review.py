@@ -191,6 +191,9 @@ REVIEWED = {
         ],
     },
     4: {
+        "sheet_overrides": {
+            "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Charge Pumps, Piping & Instrument Diagram",
+        },
         "tiles": [
             "overview.png",
             "tiles/r6c9.png",
@@ -198,6 +201,8 @@ REVIEWED = {
             "source_pdf_crop:pump_suction_header_and_discharge",
             "tiles/r5c3.png",
             "tiles/r5c5.png",
+            "source_render_crop:discharge (page.png, normalized x=0.25..0.82, y=0.16..0.91)",
+            "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)",
         ],
         "equipment": [
             {
@@ -214,6 +219,11 @@ REVIEWED = {
                 "confidence": 0.9,
                 "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
             },
+        ],
+        "components": [
+            {"id": "MOV-151", "tag": "MOV-151", "kind": "valve", "notes": "Motor-operated valve on pump A discharge."},
+            {"id": "MOV-152", "tag": "MOV-152", "kind": "valve", "notes": "Motor-operated valve on pump B discharge."},
+            {"id": "XV-156", "tag": "XV-156", "kind": "valve", "fail_position": "FC", "notes": "Shutdown valve on the common charge-pump discharge to sheet 009."},
         ],
         "connectors": [
             {
@@ -238,6 +248,7 @@ REVIEWED = {
                 "confidence": 0.99,
                 "notes": "Connector, service, and line number verified in source PDF crop.",
             },
+            {"id": "OPC_34-50-009_PL3400401", "tag": "34-50-009", "name": "Feed to 34-E-016", "direction": "out", "other_drawing": "34-50-009", "other_item": "34-E-016", "line_number": '10"-PL-3400401-GA21', "notes": "Connector, destination, line number and 173°C-ST condition verified in source-render crop."},
         ],
         "lines": [
             {
@@ -262,9 +273,14 @@ REVIEWED = {
                 "confidence": 0.99,
                 "notes": 'The feed header branches before pump A\'s suction valve, runs right and down to pump B, and passes its suction valve and 16" x 10" reducer.',
             },
+            {"id": "L_P012A_TO_MOV151", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "34-P-012A", "to": "MOV-151", "flow_direction": "shown", "notes": "Pump A discharge rises and runs right through a check valve to MOV-151."},
+            {"id": "L_P012B_TO_MOV152", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "34-P-012B", "to": "MOV-152", "flow_direction": "shown", "notes": "Pump B discharge rises and runs left through a check valve to MOV-152."},
+            {"id": "L_MOV151_TO_XV156", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "MOV-151", "to": "XV-156", "flow_direction": "shown", "notes": "MOV-151 outlet joins the common header, which rises, runs right and descends to XV-156."},
+            {"id": "L_MOV152_TO_XV156", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "MOV-152", "to": "XV-156", "flow_direction": "shown", "notes": "MOV-152 outlet joins the common header, which rises, runs right and descends to XV-156."},
+            {"id": "L_XV156_TO_009", "line_number": '10"-PL-3400401-GA21', "size": '10"', "service": "PL", "from": "XV-156", "to": "OPC_34-50-009_PL3400401", "flow_direction": "shown", "notes": "The XV-156 outlet continues down and right to sheet 009."},
         ],
         "unreadable": [
-            "The sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced.",
+            "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 is traced. Spillback routes, other branches, instrument measurement points, and signal routes remain untraced.",
         ],
     },
     8: {
@@ -983,7 +999,7 @@ def main() -> None:
         record = {
             "schema_version": legacy["schema_version"],
             "page": page,
-            "sheet": legacy["sheet"],
+            "sheet": {**legacy["sheet"], **evidence.get("sheet_overrides", {})},
             "equipment": evidence.get("equipment", []),
             "components": evidence.get("components", []),
             "instruments": evidence.get("instruments", []),
