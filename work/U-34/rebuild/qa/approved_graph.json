@@ -42,10 +42,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_003.json",
-      "extraction_sha256": "4f53050745e20d2cf19f814d77910e3fbe64ae65858bb605eabff8bf65d004c9",
+      "extraction_sha256": "f8f1038d8adf89d5d3dfb2f5e605f336b1789dee2fa362c244f1b6bfbf609aff",
       "unresolved": [
-        "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
-        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 is matched to sheet 104; the local route remains untraced.",
+        "The feed to 34-V-021, its bottom outlet through XV-165, and the 001, 004, 029 and 104 connector junctions are traced. Other branches, instrument measurement points, and signal routes remain untraced.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ]
     },
@@ -275,10 +274,10 @@
       ]
     }
   ],
-  "nodes": 216,
-  "edges": 190,
+  "nodes": 220,
+  "edges": 198,
   "edges_by_type": {
-    "FLOWS_TO": 163,
+    "FLOWS_TO": 171,
     "SIGNAL_TO": 4,
     "PART_OF": 23
   },
@@ -637,9 +636,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 215,
-  "primitive_nodes": 215,
-  "edges_with_provenance": 190,
+  "nodes_with_provenance": 219,
+  "primitive_nodes": 219,
+  "edges_with_provenance": 198,
   "derived_edges": 0,
   "issues": [
     {
