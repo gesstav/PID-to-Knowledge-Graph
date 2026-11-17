@@ -28,13 +28,73 @@
   "instruments": [],
   "lines": [],
   "signals": [],
-  "off_page_connectors": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-50-029_CH3402904",
+      "tag": "34-50-029",
+      "name": "Sulfiding agent from 34-P-015",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector and line number verified in source PDF crop; line condition differs on page 029.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "01990-34-50-029",
+      "other_item": "34-P-015",
+      "line_number": "2\"-CH-3402904-AA22"
+    },
+    {
+      "id": "OPC_34-50-004_PL3400402",
+      "tag": "34-50-004",
+      "name": "Spillback from 34-P-012A/B",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "01990-34-50-004",
+      "other_item": "34-P-012A/B",
+      "line_number": "8\"-PL-3400402-AA22"
+    },
+    {
+      "id": "OPC_34-50-004_PL3400304",
+      "tag": "34-50-004",
+      "name": "Feed to 34-P-012A/B",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "out",
+      "other_drawing": "01990-34-50-004",
+      "other_item": "34-P-012A/B",
+      "line_number": "16\"-PL-3400304-GA21"
+    },
+    {
+      "id": "OPC_34-50-104_PL3410404",
+      "tag": "34-50-104",
+      "name": "Recycle oil from 34-E-044 at fractionation section",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "34-50-104",
+      "other_item": "34-E-044",
+      "line_number": "8\"-PL-3410404-BA22"
+    }
+  ],
   "boundaries": [],
   "tiles_reviewed": [
     "overview.png",
-    "tiles/r6c9.png"
+    "tiles/r6c9.png",
+    "source_pdf_crop_normalized_top_left:[0.68,0.68,0.84,0.90]"
   ],
   "unreadable": [
-    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+    "The 34-50-029 / 34-50-003 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-NI on page 003 versus 40°C-ND on page 029); no cross-sheet graph edge is asserted until reconciled.",
+    "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed."
   ]
 }

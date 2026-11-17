@@ -96,7 +96,9 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-003, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Feed Surge Drum, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "The 34-50-029 / 34-50-003 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-NI on page 003 versus 40°C-ND on page 029); no cross-sheet graph edge is asserted until reconciled.",
+        "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -581,7 +583,8 @@
         "REVIEW_REQUIRED: title block identifies sheet 222-34-50-020, HC Recycle Gas Compressor, revision 6, As Built. The overview, title tile r3c4, and engineering tiles r1c2, r2c1-r2c3 were visually inspected.",
         "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
         "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction.",
-        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "XV-163 is on a vertical connection meeting 12\\\"-PG-3402001-FA21; its endpoint-to-endpoint route and relation to the 10\\\"-PG-3402001-FA21 continuation are unresolved."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -842,7 +845,8 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-029, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Sulfide Injection, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "The 34-50-003 / 34-50-029 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-ND on page 029 versus 40°C-NI on page 003); no cross-sheet graph edge is asserted until reconciled."
       ],
       "last_validation_result": {
         "schema_valid": true,

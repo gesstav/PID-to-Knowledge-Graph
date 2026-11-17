@@ -40,11 +40,41 @@
   "instruments": [],
   "lines": [],
   "signals": [],
-  "off_page_connectors": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-50-003_PL3400402",
+      "tag": "34-50-003",
+      "name": "Spillback to 34-V-021",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "out",
+      "other_drawing": "01990-34-50-003",
+      "other_item": "34-V-021",
+      "line_number": "8\"-PL-3400402-AA22"
+    },
+    {
+      "id": "OPC_34-50-003_PL3400304",
+      "tag": "34-50-003",
+      "name": "Feed from 34-V-021",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "01990-34-50-003",
+      "other_item": "34-V-021",
+      "line_number": "16\"-PL-3400304-GA21"
+    }
+  ],
   "boundaries": [],
   "tiles_reviewed": [
     "overview.png",
-    "tiles/r6c9.png"
+    "tiles/r6c9.png",
+    "source_pdf_crop_normalized_top_left:[0.00,0.68,0.32,0.94]"
   ],
   "unreadable": [
     "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."

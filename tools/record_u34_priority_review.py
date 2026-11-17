@@ -17,7 +17,11 @@ from pidkg.models import PageExtraction  # noqa: E402
 
 REVIEWED = {
     3: {
-        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "tiles": [
+            "overview.png",
+            "tiles/r6c9.png",
+            "source_pdf_crop_normalized_top_left:[0.68,0.68,0.84,0.90]",
+        ],
         "equipment": [
             {
                 "id": "34-V-021",
@@ -28,9 +32,59 @@ REVIEWED = {
                 "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
             }
         ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-029_CH3402904",
+                "tag": "34-50-029",
+                "name": "Sulfiding agent from 34-P-015",
+                "direction": "in",
+                "other_drawing": "01990-34-50-029",
+                "other_item": "34-P-015",
+                "line_number": '2"-CH-3402904-AA22',
+                "confidence": 0.99,
+                "notes": "Connector and line number verified in source PDF crop; line condition differs on page 029.",
+            },
+            {
+                "id": "OPC_34-50-004_PL3400402",
+                "tag": "34-50-004",
+                "name": "Spillback from 34-P-012A/B",
+                "direction": "in",
+                "other_drawing": "01990-34-50-004",
+                "other_item": "34-P-012A/B",
+                "line_number": '8"-PL-3400402-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
+            },
+            {
+                "id": "OPC_34-50-004_PL3400304",
+                "tag": "34-50-004",
+                "name": "Feed to 34-P-012A/B",
+                "direction": "out",
+                "other_drawing": "01990-34-50-004",
+                "other_item": "34-P-012A/B",
+                "line_number": '16"-PL-3400304-GA21',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
+            },
+            {
+                "id": "OPC_34-50-104_PL3410404",
+                "tag": "34-50-104",
+                "name": "Recycle oil from 34-E-044 at fractionation section",
+                "direction": "in",
+                "other_drawing": "34-50-104",
+                "other_item": "34-E-044",
+                "line_number": '8"-PL-3410404-BA22',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
+            },
+        ],
     },
     4: {
-        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "tiles": [
+            "overview.png",
+            "tiles/r6c9.png",
+            "source_pdf_crop_normalized_top_left:[0.00,0.68,0.32,0.94]",
+        ],
         "equipment": [
             {
                 "id": "34-P-012A",
@@ -45,6 +99,30 @@ REVIEWED = {
                 "kind": "centrifugal_pump",
                 "confidence": 0.9,
                 "notes": "Tag and pump symbol verified on the page overview; connections are not traced.",
+            },
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-003_PL3400402",
+                "tag": "34-50-003",
+                "name": "Spillback to 34-V-021",
+                "direction": "out",
+                "other_drawing": "01990-34-50-003",
+                "other_item": "34-V-021",
+                "line_number": '8"-PL-3400402-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
+            },
+            {
+                "id": "OPC_34-50-003_PL3400304",
+                "tag": "34-50-003",
+                "name": "Feed from 34-V-021",
+                "direction": "in",
+                "other_drawing": "01990-34-50-003",
+                "other_item": "34-V-021",
+                "line_number": '16"-PL-3400304-GA21',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
             },
         ],
     },
@@ -225,7 +303,11 @@ REVIEWED = {
         ],
     },
     29: {
-        "tiles": ["overview.png", "tiles/r6c9.png"],
+        "tiles": [
+            "overview.png",
+            "tiles/r6c9.png",
+            "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]",
+        ],
         "equipment": [
             {
                 "id": "34-P-015",
@@ -241,6 +323,19 @@ REVIEWED = {
                 "confidence": 0.9,
                 "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
             },
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-003_CH3402904",
+                "tag": "34-50-003",
+                "name": "Sulfiding agent to 34-P-012A/B",
+                "direction": "out",
+                "other_drawing": "01990-34-50-003",
+                "other_item": "34-P-012A/B",
+                "line_number": '2"-CH-3402904-AA22',
+                "confidence": 0.99,
+                "notes": "Connector and line number verified in source PDF crop; line condition differs on page 003.",
+            }
         ],
     },
 }

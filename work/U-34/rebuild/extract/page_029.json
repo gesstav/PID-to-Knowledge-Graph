@@ -40,13 +40,30 @@
   "instruments": [],
   "lines": [],
   "signals": [],
-  "off_page_connectors": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-50-003_CH3402904",
+      "tag": "34-50-003",
+      "name": "Sulfiding agent to 34-P-012A/B",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector and line number verified in source PDF crop; line condition differs on page 003.",
+      "attributes": {},
+      "direction": "out",
+      "other_drawing": "01990-34-50-003",
+      "other_item": "34-P-012A/B",
+      "line_number": "2\"-CH-3402904-AA22"
+    }
+  ],
   "boundaries": [],
   "tiles_reviewed": [
     "overview.png",
-    "tiles/r6c9.png"
+    "tiles/r6c9.png",
+    "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]"
   ],
   "unreadable": [
-    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+    "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+    "The 34-50-003 / 34-50-029 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-ND on page 029 versus 40°C-NI on page 003); no cross-sheet graph edge is asserted until reconciled."
   ]
 }

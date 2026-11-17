@@ -92,6 +92,17 @@ def main() -> None:
     ]
     primitive_count = sum(counts[group] for group in GROUPS)
     bbox_count = sum(item["bbox"] is not None for item in source_items)
+    tagged: dict[str, list[dict]] = {}
+    for item in source_items:
+        if item["tag"]:
+            tagged.setdefault(item["tag"], []).append(
+                {"page": item["page"], "group": item["group"], "local_id": item["local_id"]}
+            )
+    duplicate_tags = [
+        {"tag": tag, "occurrences": occurrences, "status": "reported_not_merged"}
+        for tag, occurrences in sorted(tagged.items())
+        if len(occurrences) > 1
+    ]
     write_json(
         f"qa/{batch}.json",
         {
@@ -105,6 +116,7 @@ def main() -> None:
             "primitive_items_total": primitive_count,
             "items_with_page_and_source_pdf_provenance": len(source_items),
             "items_with_bbox": bbox_count,
+            "duplicate_tags": duplicate_tags,
             "provenance_note": (
                 "Each recorded item is tied to its source PDF, page, and reviewed render; "
                 "most item locations have not yet been narrowed to a page-coordinate bbox."
@@ -162,6 +174,44 @@ def main() -> None:
                     ],
                     "status": "source_verified_match",
                 },
+                {
+                    "connector_id": "34-50-004 / 34-50-003",
+                    "line_number": '8"-PL-3400402-AA22',
+                    "outgoing": {"page": 4, "to": "34-V-021"},
+                    "incoming": {"page": 3, "from": "34-P-012A/B"},
+                    "match_evidence": [
+                        "same printed line number",
+                        "reciprocal spillback descriptions",
+                        "each connector references the other drawing",
+                    ],
+                    "status": "source_verified_match",
+                },
+                {
+                    "connector_id": "34-50-004 / 34-50-003",
+                    "line_number": '16"-PL-3400304-GA21',
+                    "outgoing": {"page": 3, "to": "34-P-012A/B"},
+                    "incoming": {"page": 4, "from": "34-V-021"},
+                    "match_evidence": [
+                        "same printed line number",
+                        "reciprocal feed descriptions",
+                        "each connector references the other drawing",
+                    ],
+                    "status": "source_verified_match",
+                },
+            ],
+            "candidates": [
+                {
+                    "connector_id": "34-50-003 / 34-50-029",
+                    "line_number": '2"-CH-3402904-AA22',
+                    "outgoing": {"page": 29, "to": "34-P-012A/B"},
+                    "incoming": {"page": 3, "from": "34-P-015"},
+                    "status": "requires_review",
+                    "reason": (
+                        "Both current sheets show the same line number and reciprocal "
+                        "drawing references, but the line condition is 40°C-ND on page 029 "
+                        "and 40°C-NI on page 003."
+                    ),
+                }
             ],
             "unresolved": [
                 {
@@ -173,7 +223,13 @@ def main() -> None:
                         "recycle-gas connector, but its line number, direction, and endpoint "
                         "are unverified."
                     ),
-                }
+                },
+                {
+                    "page": 3,
+                    "connector_id": "34-50-104",
+                    "line_number": '8"-PL-3410404-BA22',
+                    "reason": "The referenced fractionation-sheet partner has not been reviewed.",
+                },
             ],
         },
     )
