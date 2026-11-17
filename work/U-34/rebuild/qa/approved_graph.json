@@ -167,9 +167,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_014.json",
-      "extraction_sha256": "ed41f29f3ba85999b1ad9767983f329807b12769dcae26af0a0c5faf82448d51",
+      "extraction_sha256": "43a194e45456044e55873c6992bc545e4ab9f81318be50b438720e29230ceb38",
       "unresolved": [
-        "The sheet 011 hydrocarbon inlet, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. The visually traced hot flash drum overhead to condenser is not emitted because its PG inlet and PZ outlet require circuit-aware representation; vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."
+        "The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. Vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -362,10 +362,10 @@
       ]
     }
   ],
-  "nodes": 319,
-  "edges": 300,
+  "nodes": 320,
+  "edges": 302,
   "edges_by_type": {
-    "FLOWS_TO": 263,
+    "FLOWS_TO": 265,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
@@ -862,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 318,
-  "primitive_nodes": 318,
-  "edges_with_provenance": 300,
+  "nodes_with_provenance": 319,
+  "primitive_nodes": 319,
+  "edges_with_provenance": 302,
   "derived_edges": 0,
   "issues": [
     {

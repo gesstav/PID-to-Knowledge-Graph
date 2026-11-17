@@ -32,7 +32,10 @@ create a current reconciliation report whenever approved pages or matches change
 the priority report generator only covers the original eight sheets. For a heat
 exchanger with process edges, `attributes.verified_single_circuit_lines` lists
 all line IDs visually verified to belong to the same circuit. Different or
-unverified circuits must remain unresolved until modeled separately. The build
+unverified circuits must remain unresolved until modeled separately. For a
+visually verified two-line inlet/outlet circuit with a service change,
+`attributes.verified_service_transition` also records `line_services` (line ID
+to service) and a nonempty source-evidence description. The build
 rejects unapproved records, nonlocal endpoints, ambiguous connector matches,
 connector tags that do not reference the matched drawing, and missing evidence
 rather than filling gaps by inference.

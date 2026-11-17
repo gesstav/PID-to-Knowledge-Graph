@@ -126,6 +126,35 @@ def test_rejects_duplicate_tags_and_mixed_exchanger_circuits(tmp_path):
     with pytest.raises(ValueError, match="circuit separation"):
         build.build_verified(manifest, approved, {"matched": []})
 
+    data["lines"][1]["service"] = "PZ"
+    data["equipment"][0]["attributes"] = {
+        "verified_single_circuit_lines": ["line", "second"],
+        "verified_service_transition": {
+            "line_services": {"line": "PG", "second": "PL"},
+            "evidence": "Visually traced the same process circuit.",
+        },
+    }
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="circuit separation"):
+        build.build_verified(manifest, approved, {"matched": []})
+    data["equipment"][0]["attributes"]["verified_service_transition"]["line_services"]["second"] = "PZ"
+    data["equipment"][0]["attributes"]["verified_service_transition"]["evidence"] = ""
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="circuit separation"):
+        build.build_verified(manifest, approved, {"matched": []})
+    data["equipment"][0]["attributes"]["verified_service_transition"]["evidence"] = "Same circuit traced."
+    data["lines"][1]["from"], data["lines"][1]["to"] = "C", "P-002"
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="circuit separation"):
+        build.build_verified(manifest, approved, {"matched": []})
+    data["lines"][1]["from"], data["lines"][1]["to"] = "P-002", "C"
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    build.build_verified(manifest, approved, {"matched": []})
+
 
 def test_rejects_cross_page_endpoint_fallback(tmp_path):
     manifest = fixture_manifest(tmp_path)

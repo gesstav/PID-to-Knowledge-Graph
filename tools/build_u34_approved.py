@@ -206,15 +206,17 @@ def build_verified(
     for _, extraction in approved:
         services: dict[str, set[str | None]] = defaultdict(set)
         incident_lines: dict[str, set[str]] = defaultdict(set)
+        circuit_ends: dict[str, dict[str, tuple[str | None, str]]] = defaultdict(dict)
         exchangers = {item.id for item in extraction.equipment if item.kind == "heat_exchanger"}
         for line in extraction.lines:
             if exchangers.intersection(line.path):
                 raise ValueError(f"Page {extraction.page}: exchanger in line path needs circuit separation")
-            for endpoint in (line.from_, line.to):
+            for direction, endpoint in (("out", line.from_), ("in", line.to)):
                 item_id = endpoint if isinstance(endpoint, str) else endpoint.item
                 if item_id in exchangers:
                     services[item_id].add(line.service)
                     incident_lines[item_id].add(line.id)
+                    circuit_ends[item_id][line.id] = (line.service, direction)
         for item in extraction.equipment:
             if item.id in exchangers and incident_lines[item.id]:
                 reviewed = item.attributes.get("verified_single_circuit_lines")
@@ -222,12 +224,27 @@ def build_verified(
                     not isinstance(reviewed, list)
                     or not all(isinstance(line_id, str) for line_id in reviewed)
                     or set(reviewed) != incident_lines[item.id]
-                    or len(services[item.id]) > 1
                     or None in services[item.id]
                 ):
                     raise ValueError(
                         f"Page {extraction.page}: exchanger {item.id} needs circuit separation"
                     )
+                if len(services[item.id]) > 1:
+                    transition = item.attributes.get("verified_service_transition")
+                    ends = circuit_ends[item.id]
+                    if (
+                        not isinstance(transition, dict)
+                        or not isinstance(transition.get("evidence"), str)
+                        or not transition["evidence"].strip()
+                        or transition.get("line_services") != {
+                            line_id: service for line_id, (service, _) in ends.items()
+                        }
+                        or len(ends) != 2
+                        or {direction for _, direction in ends.values()} != {"in", "out"}
+                    ):
+                        raise ValueError(
+                            f"Page {extraction.page}: exchanger {item.id} needs circuit separation"
+                        )
 
     graph = builder.finalize()
     for node in graph.nodes:
