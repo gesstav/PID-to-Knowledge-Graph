@@ -76,9 +76,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-006.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_006.json",
-      "extraction_sha256": "34e393e1da2001d8734e4aa8d1f20cfa37c01e4c5bbec73035634c48f3a8eb9e",
+      "extraction_sha256": "1789d6ff35dd0447d870b07e252abc6d5819ee8693a61aecc1c2519f401d9f7e",
       "unresolved": [
-        "The sheet 005 recycle gas and sheet 009 feed join at the reactor top inlet; the reactor effluent outlet is traced. Quench routes, branches, other connectors, instruments and signals remain untraced."
+        "The sheet 005 recycle gas and sheet 009 feed join at the reactor top inlet; the reactor effluent outlet and sheet 007 quench through TV-165 and TV-167 are traced. Other branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -362,10 +362,10 @@
       ]
     }
   ],
-  "nodes": 338,
-  "edges": 330,
+  "nodes": 344,
+  "edges": 338,
   "edges_by_type": {
-    "FLOWS_TO": 293,
+    "FLOWS_TO": 301,
     "SIGNAL_TO": 6,
     "PART_OF": 31
   },
@@ -862,9 +862,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 337,
-  "primitive_nodes": 337,
-  "edges_with_provenance": 330,
+  "nodes_with_provenance": 343,
+  "primitive_nodes": 343,
+  "edges_with_provenance": 338,
   "derived_edges": 0,
   "issues": [
     {
