@@ -336,6 +336,7 @@ REVIEWED = {
             "overview.png",
             "tiles/r6c9.png",
             "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]",
+            "source_pdf_crop_normalized_top_left:[0.45,0.66,0.88,0.90]",
         ],
         "equipment": [
             {
@@ -364,6 +365,17 @@ REVIEWED = {
                 "line_number": '2"-CH-3402904-AA22',
                 "confidence": 0.99,
                 "notes": "Connector and line number verified in source PDF crop; line condition differs on page 003.",
+            },
+            {
+                "id": "OPC_34-50-203_CH3402908",
+                "tag": "34-50-203",
+                "name": "Sulfiding agent to 34-P-001A/B at distillate unifining section",
+                "direction": "out",
+                "other_drawing": "34-50-203",
+                "other_item": "34-P-001A/B",
+                "line_number": '1½"-CH-3402908-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, line number, and destination verified in source PDF crop.",
             }
         ],
     },

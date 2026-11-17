@@ -54,16 +54,32 @@
       "other_drawing": "01990-34-50-003",
       "other_item": "34-P-012A/B",
       "line_number": "2\"-CH-3402904-AA22"
+    },
+    {
+      "id": "OPC_34-50-203_CH3402908",
+      "tag": "34-50-203",
+      "name": "Sulfiding agent to 34-P-001A/B at distillate unifining section",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, line number, and destination verified in source PDF crop.",
+      "attributes": {},
+      "direction": "out",
+      "other_drawing": "34-50-203",
+      "other_item": "34-P-001A/B",
+      "line_number": "1½\"-CH-3402908-AA22"
     }
   ],
   "boundaries": [],
   "tiles_reviewed": [
     "overview.png",
     "tiles/r6c9.png",
-    "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]"
+    "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]",
+    "source_pdf_crop_normalized_top_left:[0.45,0.66,0.88,0.90]"
   ],
   "unreadable": [
     "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
-    "The 34-50-003 / 34-50-029 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-ND on page 029 versus 40°C-NI on page 003); no cross-sheet graph edge is asserted until reconciled."
+    "The 34-50-003 / 34-50-029 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-ND on page 029 versus 40°C-NI on page 003); no cross-sheet graph edge is asserted until reconciled.",
+    "The 34-50-203 continuation on 1½\\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed."
   ]
 }
