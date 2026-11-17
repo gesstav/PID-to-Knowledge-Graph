@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_029.json",
-  "reconciliation_sha256": "724e65933f55034f2839be198dcf0a3381b8bb0a432f6e307d9d3e68d9a8bf9e",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_030.json",
+  "reconciliation_sha256": "891d1a20ac971e73f8b795ff85436bf2ec6a018cbecf3f4b834ce85f3926013f",
   "dispositions": {
-    "NEW_EXTRACTED": 20,
-    "REVIEW_REQUIRED": 185
+    "NEW_EXTRACTED": 21,
+    "REVIEW_REQUIRED": 184
   },
   "contributing_pages": [
     {
@@ -169,10 +169,21 @@
       "source_pdf": "docs/P&IDs/222-34-50-021.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_021.json",
-      "extraction_sha256": "fed8f03f56ce5814611231f56d8ddc56ad24dbcc65452278cc2033c40cb73086",
+      "extraction_sha256": "a88e92a5967003306f6a12a5a5d361694cbdbaaebc27e0f87f965d67fcc8e8b6",
       "unresolved": [
         "The 34-V-029 top outlet through XV-157 to the 34-K-006A connector is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
         "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced."
+      ]
+    },
+    {
+      "page": 22,
+      "drawing_number": "01990-34-50-022",
+      "source_pdf": "docs/P&IDs/222-34-50-022.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_022.json",
+      "extraction_sha256": "448daa046c324f42be4d0a7aa0a05e3a1b627d00382ee6670f5bc306c29aabf7",
+      "unresolved": [
+        "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
       ]
     },
     {
@@ -181,9 +192,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-023.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_023.json",
-      "extraction_sha256": "1df0f283d262ffe1d1ffc5df197a65a9b5cc1f43bca1cac22dbfe1dd3e2bded8",
+      "extraction_sha256": "2c448014f92c3b457731526f938adf317294c05f9b955d6aface47fdd5d7ba10",
       "unresolved": [
-        "The sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
+        "The sheet 022 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
       ]
     },
     {
@@ -192,7 +203,7 @@
       "source_pdf": "docs/P&IDs/222-34-50-024.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_024.json",
-      "extraction_sha256": "83d69abf554bd9d2053a426bb5a40f67644f165434e1d999047944b46a08c35b",
+      "extraction_sha256": "252c0d788bf414b5f178538b8d60281111e2b025b0094c8ca4fa23c17fc50108",
       "unresolved": [
         "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
       ]
@@ -214,7 +225,7 @@
       "source_pdf": "docs/P&IDs/222-34-50-026.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_026.json",
-      "extraction_sha256": "4c0ce708a6bfd06a6b62896c5a4a1cbd6df8a79aa85ecf0098529a9a041f123d",
+      "extraction_sha256": "fa02f7955fa531e9a7ac8361eddd9cfbca2f0498ab35ee2517bed2c64e9363dc",
       "unresolved": [
         "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
       ]
@@ -243,14 +254,14 @@
       ]
     }
   ],
-  "nodes": 167,
-  "edges": 134,
+  "nodes": 171,
+  "edges": 138,
   "edges_by_type": {
-    "FLOWS_TO": 110,
+    "FLOWS_TO": 113,
     "SIGNAL_TO": 4,
-    "PART_OF": 20
+    "PART_OF": 21
   },
-  "verified_connector_matches": 30,
+  "verified_connector_matches": 31,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -584,6 +595,10 @@
     ],
     "34-50-021": [
       {
+        "page": 22,
+        "id": "OPC_34-50-021_H3402129"
+      },
+      {
         "page": 24,
         "id": "OPC_34-50-021_H3402114"
       },
@@ -593,9 +608,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 166,
-  "primitive_nodes": 166,
-  "edges_with_provenance": 134,
+  "nodes_with_provenance": 170,
+  "primitive_nodes": 170,
+  "edges_with_provenance": 138,
   "derived_edges": 0,
   "issues": [
     {

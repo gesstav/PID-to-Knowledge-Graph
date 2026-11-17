@@ -172,9 +172,9 @@ def build_verified(
         if out_page not in by_page or in_page not in by_page:
             continue
         pair = []
-        for page, direction, side, endpoint_key in (
-            (out_page, "out", match["outgoing"], "to"),
-            (in_page, "in", match["incoming"], "from"),
+        for page, other_page, direction, side, endpoint_key in (
+            (out_page, in_page, "out", match["outgoing"], "to"),
+            (in_page, out_page, "in", match["incoming"], "from"),
         ):
             entry, extraction = by_page[page]
             connectors = [
@@ -186,6 +186,9 @@ def build_verified(
             connector = connectors[0]
             if not side.get(endpoint_key) or side[endpoint_key] != connector.other_item:
                 raise ValueError(f"Stale connector endpoint for {page}: {connector.id}")
+            other_drawing = by_page[other_page][1].sheet.drawing_number
+            if not connector.tag or not other_drawing or not other_drawing.endswith(connector.tag):
+                raise ValueError(f"Connector drawing reference mismatch for {page}: {connector.id}")
             gid = builder.resolve(page, connector.id)
             if not gid or gid in linked:
                 raise ValueError(f"Duplicate or unresolved connector {page}: {connector.id}")

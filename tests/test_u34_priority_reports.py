@@ -57,6 +57,7 @@ def test_priority_report_records_signal_and_branch_provenance(tmp_path, monkeypa
     qa = json.loads((rebuild / "qa" / "test.json").read_text())
     updated_manifest = json.loads((rebuild / "input_pid_manifest.json").read_text())
     provenance = json.loads((rebuild / "provenance" / "test.json").read_text())
+    reconciliation = json.loads((rebuild / "connector_reconciliation" / "test.json").read_text())
     assert qa["signal_relationships"] == 1
     assert qa["graph_approved_pages"] == 0
     assert not updated_manifest["queue"][0]["last_validation_result"]["graph_approved"]
@@ -64,3 +65,7 @@ def test_priority_report_records_signal_and_branch_provenance(tmp_path, monkeypa
     assert provenance["relationships"][0]["source_pdf"] == "source_3.pdf"
     assert provenance["items"][0]["local_id"] == "signal_1"
     assert provenance["relationships"][1]["from"]["line"] == "header"
+    assert not any(
+        match["outgoing"]["page"] == 21 and match["incoming"]["page"] == 23
+        for match in reconciliation["matched"]
+    )

@@ -183,18 +183,6 @@ def main() -> None:
             "batch": batch,
             "matched": [
                 {
-                    "connector_id": "34-50-022",
-                    "line_number": '8"-H-3402129-DA22',
-                    "outgoing": {"page": 21, "to": "34-K-006A"},
-                    "incoming": {"page": 23, "from": "34-V-029"},
-                    "match_evidence": [
-                        "same printed connector identifier",
-                        "same printed line number",
-                        "reciprocal makeup-gas endpoint descriptions",
-                    ],
-                    "status": "source_verified_match",
-                },
-                {
                     "connector_id": "34-50-008 / 34-50-020",
                     "line_number": '10"-PG-3402001-FA21',
                     "outgoing": {"page": 20, "to": "34-E-018A/B/C"},
@@ -257,6 +245,18 @@ def main() -> None:
             ],
             "candidates": [],
             "unresolved": [
+                {
+                    "page": 21,
+                    "connector_id": "34-50-022",
+                    "line_number": '8"-H-3402129-DA22',
+                    "reason": "The intermediate sheet 022 is outside this priority-only report.",
+                },
+                {
+                    "page": 23,
+                    "connector_id": "34-50-022",
+                    "line_number": '8"-H-3402129-DA22',
+                    "reason": "The intermediate sheet 022 is outside this priority-only report.",
+                },
                 {
                     "page": 19,
                     "connector_id": "34-50-020",

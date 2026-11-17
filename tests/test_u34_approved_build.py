@@ -76,6 +76,10 @@ def test_approved_only_build_requires_explicit_connector_match(tmp_path):
     match["incoming"]["from"] = "stale"
     with pytest.raises(ValueError, match="Stale connector"):
         build.build_verified(manifest, approved, {"matched": [match]})
+    match["incoming"]["from"] = "P-001"
+    approved[0][1].off_page_connectors[0].tag = "sheet-3"
+    with pytest.raises(ValueError, match="drawing reference mismatch"):
+        build.build_verified(manifest, approved, {"matched": [match]})
 
 
 def test_rejects_unapproved_or_ambiguous_evidence(tmp_path):

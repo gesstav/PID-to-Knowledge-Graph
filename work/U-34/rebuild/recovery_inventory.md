@@ -24,7 +24,7 @@ From the repository root, build and run QA with the explicitly selected,
 source-verified connector reconciliation report:
 
 ```sh
-python tools/build_u34_approved.py --reconciliation work/U-34/rebuild/connector_reconciliation/corpus_batch_029.json
+python tools/build_u34_approved.py --reconciliation work/U-34/rebuild/connector_reconciliation/corpus_batch_030.json
 ```
 
 The output is `kg/graph.json`, with QA in `qa/approved_graph.json`. Select or
@@ -33,5 +33,6 @@ the priority report generator only covers the original eight sheets. For a heat
 exchanger with process edges, `attributes.verified_single_circuit_lines` lists
 all line IDs visually verified to belong to the same circuit. Different or
 unverified circuits must remain unresolved until modeled separately. The build
-rejects unapproved records, nonlocal endpoints, ambiguous connector matches, and
-missing evidence rather than filling gaps by inference.
+rejects unapproved records, nonlocal endpoints, ambiguous connector matches,
+connector tags that do not reference the matched drawing, and missing evidence
+rather than filling gaps by inference.

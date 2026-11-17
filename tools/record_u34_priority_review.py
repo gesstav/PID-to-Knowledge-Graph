@@ -701,13 +701,12 @@ REVIEWED = {
                 "tag": "34-50-022",
                 "name": "Makeup gas to 34-K-006A first stage suction",
                 "direction": "out",
-                "other_drawing": "01990-34-50-023",
+                "other_drawing": "34-50-022",
                 "other_item": "34-K-006A",
                 "line_number": '8"-H-3402129-DA22',
                 "confidence": 0.99,
                 "notes": (
-                    "Callout verified in tile r1c4 and matched to page 023 by "
-                    "the same connector ID and line number, plus reciprocal endpoint text."
+                    "Callout verified in tile r1c4; the immediate continuation is on page 022."
                 ),
             },
             {
@@ -759,7 +758,7 @@ REVIEWED = {
                 "id": "L_H3402129_TO_V119A", "line_number": '8"-H-3402129-DA22',
                 "size": '8"', "service": "H", "from": "OPC_34-50-022",
                 "to": "34-V-119A", "flow_direction": "shown", "confidence": 0.99,
-                "notes": "The sheet 021 makeup-gas connector runs right, turns down, and enters the top of 34-V-119A.",
+                "notes": "The sheet 022 makeup-gas connector runs right, turns down, and enters the top of 34-V-119A.",
             },
             {
                 "id": "L_V119A_TO_K006A", "from": "34-V-119A", "to": "34-K-006A",
@@ -768,7 +767,7 @@ REVIEWED = {
             },
         ],
         "unreadable": [
-            "The sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
+            "The sheet 022 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
             {
@@ -776,13 +775,13 @@ REVIEWED = {
                 "tag": "34-50-022",
                 "name": "Makeup gas from 34-V-029",
                 "direction": "in",
-                "other_drawing": "222-34-50-021",
+                "other_drawing": "34-50-022",
                 "other_item": "34-V-029",
                 "line_number": '8"-H-3402129-DA22',
                 "confidence": 0.99,
                 "notes": (
                     "Callout and line number verified in tile r1c1; reciprocal "
-                    "outgoing connector is on page 021."
+                    "outgoing connector is on page 022."
                 ),
             },
             {
