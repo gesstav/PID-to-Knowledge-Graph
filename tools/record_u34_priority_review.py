@@ -20,7 +20,9 @@ REVIEWED = {
         "tiles": [
             "overview.png",
             "tiles/r6c9.png",
-            "source_pdf_crop_normalized_top_left:[0.68,0.68,0.84,0.90]",
+            "source_pdf_crop:lower_right_connector_panel",
+            "source_pdf_crop:lower_left_hydrocracking_continuation",
+            "source_pdf_crop:upper_left_feed_continuation",
         ],
         "equipment": [
             {
@@ -77,13 +79,35 @@ REVIEWED = {
                 "confidence": 0.99,
                 "notes": "Connector, service, and line number verified in source PDF crop.",
             },
+            {
+                "id": "OPC_34-50-002_PL3400203",
+                "tag": "34-50-002",
+                "name": "Feed from 34-F-005A/B",
+                "direction": "in",
+                "other_drawing": "222-34-50-002",
+                "other_item": "34-F-005A/B",
+                "line_number": '10"-PL-3400203-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source PDF crop.",
+            },
+            {
+                "id": "OPC_34-50-001_PL3400110",
+                "tag": "34-50-001",
+                "name": "Hydrocracking from 34-V-020",
+                "direction": "in",
+                "other_drawing": "222-34-50-001",
+                "other_item": "34-V-020",
+                "line_number": '2"-PL-3400110-AA22',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in source overview crop.",
+            },
         ],
     },
     4: {
         "tiles": [
             "overview.png",
             "tiles/r6c9.png",
-            "source_pdf_crop_normalized_top_left:[0.00,0.68,0.32,0.94]",
+            "source_pdf_crop:left_spillback_feed_connector_panel",
         ],
         "equipment": [
             {
@@ -191,7 +215,7 @@ REVIEWED = {
             "overview.png",
             "tiles/r1c1.png",
             "tiles/r3c1.png",
-            "source_pdf_crop_normalized_top_left:[0.14,0.34,0.78,0.62]",
+            "source_pdf_crop:center_XV163_and_recycle_runs",
         ],
         "equipment": [
             {
@@ -355,8 +379,8 @@ REVIEWED = {
         "tiles": [
             "overview.png",
             "tiles/r6c9.png",
-            "source_pdf_crop_normalized_top_left:[0.00,0.58,0.34,0.82]",
-            "source_pdf_crop_normalized_top_left:[0.45,0.66,0.88,0.90]",
+            "source_pdf_crop:left_sulfiding_agent_continuation",
+            "source_pdf_crop:right_lower_unifining_continuation",
         ],
         "equipment": [
             {

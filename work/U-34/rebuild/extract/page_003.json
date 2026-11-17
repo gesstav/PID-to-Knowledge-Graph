@@ -84,17 +84,49 @@
       "other_drawing": "34-50-104",
       "other_item": "34-E-044",
       "line_number": "8\"-PL-3410404-BA22"
+    },
+    {
+      "id": "OPC_34-50-002_PL3400203",
+      "tag": "34-50-002",
+      "name": "Feed from 34-F-005A/B",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source PDF crop.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "222-34-50-002",
+      "other_item": "34-F-005A/B",
+      "line_number": "10\"-PL-3400203-AA22"
+    },
+    {
+      "id": "OPC_34-50-001_PL3400110",
+      "tag": "34-50-001",
+      "name": "Hydrocracking from 34-V-020",
+      "status": null,
+      "confidence": 0.99,
+      "bbox": null,
+      "notes": "Connector, service, and line number verified in source overview crop.",
+      "attributes": {},
+      "direction": "in",
+      "other_drawing": "222-34-50-001",
+      "other_item": "34-V-020",
+      "line_number": "2\"-PL-3400110-AA22"
     }
   ],
   "boundaries": [],
   "tiles_reviewed": [
     "overview.png",
     "tiles/r6c9.png",
-    "source_pdf_crop_normalized_top_left:[0.68,0.68,0.84,0.90]"
+    "source_pdf_crop:lower_right_connector_panel",
+    "source_pdf_crop:lower_left_hydrocracking_continuation",
+    "source_pdf_crop:upper_left_feed_continuation"
   ],
   "unreadable": [
     "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
     "The 34-50-029 / 34-50-003 continuation candidate shares line number 2\\\"-CH-3402904-AA22, but the printed line condition differs (40°C-NI on page 003 versus 40°C-ND on page 029); no cross-sheet graph edge is asserted until reconciled.",
-    "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed."
+    "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
+    "Connectors 34-50-002 on 10\\\"-PL-3400203-AA22 and 34-50-001 on 2\\\"-PL-3400110-AA22 are verified callouts, but their partner sheets have not been reviewed.",
+    "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
   ]
 }

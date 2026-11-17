@@ -231,6 +231,18 @@ def main() -> None:
                     "reason": "The referenced fractionation-sheet partner has not been reviewed.",
                 },
                 {
+                    "page": 3,
+                    "connector_id": "34-50-002",
+                    "line_number": '10"-PL-3400203-AA22',
+                    "reason": "The feed continuation to 34-F-005A/B references the sheet-002 partner, which has not been reviewed.",
+                },
+                {
+                    "page": 3,
+                    "connector_id": "34-50-001",
+                    "line_number": '2"-PL-3400110-AA22',
+                    "reason": "The hydrocracking continuation from 34-V-020 references the sheet-001 partner, which has not been reviewed.",
+                },
+                {
                     "page": 21,
                     "connector_id": "34-50-024",
                     "line_number": '8"-H-3402114-DA22',
@@ -262,6 +274,11 @@ def main() -> None:
                 },
             ],
             "unresolved_signal_continuations": [
+                {
+                    "page": 3,
+                    "callouts": [{"id": "34-50-001", "endpoint": "LY-152"}],
+                    "reason": "The visible signal continuation route and counterpart endpoint have not been traced.",
+                },
                 {
                     "page": 21,
                     "callouts": [
