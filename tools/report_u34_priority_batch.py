@@ -42,6 +42,7 @@ def main() -> None:
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     queue = {item["page_number"]: item for item in manifest["queue"]}
     source_items: list[dict] = []
+    relationships: list[dict] = []
     counts: Counter[str] = Counter()
 
     for page in PRIORITY_PAGES:
@@ -75,6 +76,36 @@ def main() -> None:
                         "bbox": getattr(item, "bbox", None),
                     }
                 )
+        for line in extraction.lines:
+            relationships.append(
+                {
+                    "page": page,
+                    "drawing_number": extraction.sheet.drawing_number,
+                    "source_pdf": entry["source_pdf_path"],
+                    "reviewed_regions": extraction.tiles_reviewed,
+                    "local_id": line.id,
+                    "relationship_type": "physical_line",
+                    "line_number": line.line_number,
+                    "from": line.from_,
+                    "to": line.to,
+                    "path": line.path,
+                    "flow_direction": line.flow_direction,
+                }
+            )
+        for signal in extraction.signals:
+            relationships.append(
+                {
+                    "page": page,
+                    "drawing_number": extraction.sheet.drawing_number,
+                    "source_pdf": entry["source_pdf_path"],
+                    "reviewed_regions": extraction.tiles_reviewed,
+                    "relationship_type": "signal",
+                    "from": signal.from_,
+                    "to": signal.to,
+                    "type": signal.type,
+                    "purpose": signal.purpose,
+                }
+            )
 
     manifest_path.write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -112,6 +143,8 @@ def main() -> None:
             "schema_errors": [],
             "graph_approved_pages": sum(item["graph_approved"] for item in page_reports),
             "topology_edges_asserted": counts["lines"] + counts["signals"],
+            "physical_relationships": counts["lines"],
+            "signal_relationships": counts["signals"],
             "primitive_item_counts": dict(counts),
             "primitive_items_total": primitive_count,
             "items_with_page_and_source_pdf_provenance": len(source_items),
@@ -129,8 +162,11 @@ def main() -> None:
         {
             "batch": batch,
             "items": source_items,
-            "relationships": [],
-            "relationship_note": "No physical or signal relationships were asserted in this batch.",
+            "relationships": relationships,
+            "relationship_note": (
+                "Each asserted physical line or signal is tied to its source PDF, page, "
+                "reviewed render regions, and local extraction identifier."
+            ),
         },
     )
     write_json(

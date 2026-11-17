@@ -23,6 +23,7 @@ REVIEWED = {
             "source_pdf_crop:lower_right_connector_panel",
             "source_pdf_crop:lower_left_hydrocracking_continuation",
             "source_pdf_crop:upper_left_feed_continuation",
+            "source_pdf_crop:feed_connector_to_34-V-021",
         ],
         "equipment": [
             {
@@ -84,7 +85,6 @@ REVIEWED = {
                 "tag": "34-50-002",
                 "name": "Feed from 34-F-005A/B",
                 "direction": "in",
-                "other_drawing": "222-34-50-002",
                 "other_item": "34-F-005A/B",
                 "line_number": '10"-PL-3400203-AA22',
                 "confidence": 0.99,
@@ -95,12 +95,32 @@ REVIEWED = {
                 "tag": "34-50-001",
                 "name": "Hydrocracking from 34-V-020",
                 "direction": "in",
-                "other_drawing": "222-34-50-001",
                 "other_item": "34-V-020",
                 "line_number": '2"-PL-3400110-AA22',
                 "confidence": 0.99,
                 "notes": "Connector, service, and line number verified in source overview crop.",
             },
+        ],
+        "lines": [
+            {
+                "id": "L_PL3400203",
+                "line_number": '10"-PL-3400203-AA22',
+                "size": '10"',
+                "service": "PL",
+                "from": "OPC_34-50-002_PL3400203",
+                "to": "34-V-021",
+                "path": [],
+                "flow_direction": "shown",
+                "confidence": 0.99,
+                "notes": (
+                    "The source overview and targeted feed-to-vessel crop show the "
+                    "34-50-002 callout and line entering 34-V-021."
+                ),
+            }
+        ],
+        "unreadable": [
+            "Partial source review only: the 10-inch feed from 34-50-002 to 34-V-021 is traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced.",
         ],
     },
     4: {
@@ -446,16 +466,16 @@ def main() -> None:
             "equipment": evidence.get("equipment", []),
             "components": evidence.get("components", []),
             "instruments": [],
-            "lines": [],
+            "lines": evidence.get("lines", []),
             "signals": [],
             "off_page_connectors": evidence.get("connectors", []),
             "boundaries": [],
             "tiles_reviewed": evidence["tiles"],
-            "unreadable": [
+            "unreadable": evidence.get("unreadable", [
                 "Partial source review only. Equipment connections, ordered line paths, "
                 "instrument measurement points, and signal routes remain untraced; "
                 "this page must stay REVIEW_REQUIRED and must not contribute topology."
-            ],
+            ]),
         }
         validated = PageExtraction.model_validate(record)
         pending.append((page, target, validated.model_dump(mode="json", by_alias=True)))
