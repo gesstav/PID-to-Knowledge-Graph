@@ -3031,18 +3031,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_105_title.png",
       "hints_path": "work/U-34/hints/page_105.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_105.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-138",
+        "revision": "6",
+        "issue_status": "As Built as per HELPE comments/AF-14-4232",
+        "evidence_source": "docs/P&IDs/222-34-50-138.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "The sheet 129 gas inlet to 34-V-047, drum overhead to 34-C-048 and scrubber overhead to sheet 139 are traced. The reciprocal sheet 129 gas route, other drum and column connections, branches, equipment, instruments and signals remain untraced. The title block identifies client drawing 222-34-50-138 but prints replacement drawing 01990-34-50-139."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-139",
@@ -3055,18 +3062,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_106_title.png",
       "hints_path": "work/U-34/hints/page_106.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_106.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-139",
+        "revision": "10",
+        "issue_status": "As Built contract 4403025136-G.761 by 3K",
+        "evidence_source": "docs/P&IDs/222-34-50-139.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming fuel gas to 34-C-049 is traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-140",
