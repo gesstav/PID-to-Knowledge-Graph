@@ -2621,7 +2621,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-123.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the wash-water tank bottom through HC wash-water pumps P-065A/B and XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
+        "The wash-water tank bottom and incoming recovered water from sheet 124 feed the HC wash-water pump suction header; P-065A/B discharge through XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2636,18 +2636,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_91_title.png",
       "hints_path": "work/U-34/hints/page_91.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_091.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-124",
+        "revision": "6",
+        "issue_status": "G/716 As Built (revision history)",
+        "evidence_source": "docs/P&IDs/222-34-50-124.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 is traced. Receiver overhead, hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-125",

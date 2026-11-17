@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "page": 91,
+  "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-124", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Overhead System, Piping & Instrument Diagram", "revision": "6", "issue_status": "G/716 As Built (revision history)"},
+  "equipment": [
+    {"id": "34-V-057", "tag": "34-V-057", "kind": "horizontal_vessel", "name": "Product fractionator receiver", "notes": "Receiver tag, symbol and boot outlet verified in source-render crop."},
+    {"id": "34-P-066A", "tag": "34-P-066A", "kind": "pump", "name": "Product fractionator receiver water pump A", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-066B", "tag": "34-P-066B", "kind": "pump", "name": "Product fractionator receiver water pump B", "notes": "Pump tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-E-055", "tag": "34-E-055", "kind": "heat_exchanger", "name": "Product fractionator receiver water cooler", "attributes": {"verified_single_circuit_lines": ["L_P066A_TO_E055", "L_P066B_TO_E055", "L_E055_TO_LV327A"]}, "notes": "Only the receiver water circuit is emitted; the cooling-water circuit is excluded."}
+  ],
+  "components": [
+    {"id": "LV-327A", "tag": "LV-327A", "kind": "control_valve", "fail_position": "FC", "notes": "Level-control valve on the wash-water branch; bypass excluded."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_V057_TO_P066A", "line_number": "3\"-PL-3412409-AA22", "size": "3\"", "service": "PL", "from": "34-V-057", "to": "34-P-066A", "flow_direction": "shown", "notes": "The receiver boot bottom outlet feeds the common suction header and pump A."},
+    {"id": "L_V057_TO_P066B", "line_number": "3\"-PL-3412409-AA22", "size": "3\"", "service": "PL", "from": "34-V-057", "to": "34-P-066B", "flow_direction": "shown", "notes": "The receiver boot bottom outlet feeds the common suction header and pump B."},
+    {"id": "L_P066A_TO_E055", "line_number": "2\"-PL-3412406-AA22", "size": "2\"", "service": "PL", "from": "34-P-066A", "to": "34-E-055", "flow_direction": "shown", "notes": "Pump A discharge joins the common header and runs up and left to the cooler top process connection; recirculation is excluded."},
+    {"id": "L_P066B_TO_E055", "line_number": "2\"-PL-3412406-AA22", "size": "2\"", "service": "PL", "from": "34-P-066B", "to": "34-E-055", "flow_direction": "shown", "notes": "Pump B discharge joins the common header and runs up and left to the cooler top process connection; recirculation is excluded."},
+    {"id": "L_E055_TO_LV327A", "line_number": "2\"-PL-3412407-AA22", "size": "2\"", "service": "PL", "from": "34-E-055", "to": "LV-327A", "flow_direction": "shown", "notes": "The cooler bottom process outlet runs down through LV-327A; the sour-water branch is excluded."},
+    {"id": "L_LV327A_TO_123", "line_number": "2\"-PL-3412407-AA22", "size": "2\"", "service": "PL", "from": "LV-327A", "to": "OPC_34-50-123_PL3412407", "flow_direction": "shown", "notes": "The valve outlet runs down and left to sheet 123."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-123_PL3412407", "tag": "34-50-123", "name": "Wash water to wash water line", "direction": "out", "other_drawing": "34-50-123", "other_item": "wash water line", "line_number": "2\"-PL-3412407-AA22", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:water (page.png, normalized x=0.02..0.53, y=0.37..0.98)", "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.80..0.995)"],
+  "unreadable": ["Only receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 is traced. Receiver overhead, hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."]
+}

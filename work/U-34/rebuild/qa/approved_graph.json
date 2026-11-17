@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_078.json",
-  "reconciliation_sha256": "cd03a2ae883f04a3b22a3f47922dcb7ed2c58c0fa5f3e899df9251d481608e0d",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_079.json",
+  "reconciliation_sha256": "037f08aadc46263c6603d656638154515baf011cd5475835a15b32f2fa8f7472",
   "dispositions": {
-    "NEW_EXTRACTED": 59,
-    "REVIEW_REQUIRED": 146
+    "NEW_EXTRACTED": 60,
+    "REVIEW_REQUIRED": 145
   },
   "contributing_pages": [
     {
@@ -498,9 +498,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-123.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_090.json",
-      "extraction_sha256": "bbd41720debfa9eaf8e9cc09d78c99b005d8c546ef381a078bad6a3927b02005",
+      "extraction_sha256": "404884569f46fb787ef0a1a35666cab4b7f3d7985a3c5d82d4e5fa0249824724",
       "unresolved": [
-        "Only the wash-water tank bottom through HC wash-water pumps P-065A/B and XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
+        "The wash-water tank bottom and incoming recovered water from sheet 124 feed the HC wash-water pump suction header; P-065A/B discharge through XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 91,
+      "drawing_number": "222-34-50-124",
+      "source_pdf": "docs/P&IDs/222-34-50-124.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_091.json",
+      "extraction_sha256": "cda00e644000c7045ccb6bc742664634ec529adab1ebbc9edc8f4a8484451b78",
+      "unresolved": [
+        "Only receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 is traced. Receiver overhead, hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
       ]
     },
     {
@@ -669,14 +680,14 @@
       ]
     }
   ],
-  "nodes": 850,
-  "edges": 875,
+  "nodes": 866,
+  "edges": 893,
   "edges_by_type": {
-    "FLOWS_TO": 810,
+    "FLOWS_TO": 827,
     "SIGNAL_TO": 6,
-    "PART_OF": 59
+    "PART_OF": 60
   },
-  "verified_connector_matches": 94,
+  "verified_connector_matches": 95,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1136,6 +1147,16 @@
       {
         "page": 16,
         "id": "OPC_34-50-015_PG3401501"
+      }
+    ],
+    "34-50-123": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-123_PW3412302"
+      },
+      {
+        "page": 91,
+        "id": "OPC_34-50-123_PL3412407"
       }
     ],
     "34-50-018": [
@@ -1699,9 +1720,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 849,
-  "primitive_nodes": 849,
-  "edges_with_provenance": 875,
+  "nodes_with_provenance": 865,
+  "primitive_nodes": 865,
+  "edges_with_provenance": 893,
   "derived_edges": 0,
   "issues": [
     {
@@ -2039,6 +2060,14 @@
       "sheet": "SHEET:01990-34-50-123",
       "page": 90,
       "node": "XV-324"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "34-V-057"
     },
     {
       "severity": "info",
