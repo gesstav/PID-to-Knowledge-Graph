@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_027.json",
-  "reconciliation_sha256": "a38b94b142b2dc519fee14bd6af02f10f330a6da37c5d7554392ed8e80195205",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_028.json",
+  "reconciliation_sha256": "33721f9fc213d025af0fbd410d3b7b789ab7de8a7c38bd6cb400785db980440b",
   "dispositions": {
-    "NEW_EXTRACTED": 16,
-    "REVIEW_REQUIRED": 189
+    "NEW_EXTRACTED": 18,
+    "REVIEW_REQUIRED": 187
   },
   "contributing_pages": [
     {
@@ -187,6 +187,28 @@
       ]
     },
     {
+      "page": 24,
+      "drawing_number": "01990-34-50-024",
+      "source_pdf": "docs/P&IDs/222-34-50-024.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_024.json",
+      "extraction_sha256": "83d69abf554bd9d2053a426bb5a40f67644f165434e1d999047944b46a08c35b",
+      "unresolved": [
+        "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 26,
+      "drawing_number": "01990-34-50-026",
+      "source_pdf": "docs/P&IDs/222-34-50-026.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_026.json",
+      "extraction_sha256": "4c0ce708a6bfd06a6b62896c5a4a1cbd6df8a79aa85ecf0098529a9a041f123d",
+      "unresolved": [
+        "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 29,
       "drawing_number": "01990-34-50-029",
       "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
@@ -199,14 +221,14 @@
       ]
     }
   ],
-  "nodes": 143,
-  "edges": 114,
+  "nodes": 151,
+  "edges": 122,
   "edges_by_type": {
-    "FLOWS_TO": 94,
+    "FLOWS_TO": 100,
     "SIGNAL_TO": 4,
-    "PART_OF": 16
+    "PART_OF": 18
   },
-  "verified_connector_matches": 26,
+  "verified_connector_matches": 28,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -221,18 +243,6 @@
       "line_number": "4\"-PG-3402004-AA22"
     },
     {
-      "page": 21,
-      "id": "OPC_34-50-024_H3402114",
-      "tag": "34-50-024",
-      "line_number": "8\"-H-3402114-DA22"
-    },
-    {
-      "page": 21,
-      "id": "OPC_34-50-026_H3402115",
-      "tag": "34-50-026",
-      "line_number": "8\"-H-3402115-DA22"
-    },
-    {
       "page": 23,
       "id": "OPC_34-50-022_H3402220",
       "tag": "34-50-022",
@@ -243,6 +253,18 @@
       "id": "OPC_34-50-022_H3402222",
       "tag": "34-50-022",
       "line_number": "6\"-H-3402222-EA21"
+    },
+    {
+      "page": 24,
+      "id": "OPC_34-50-025_H3402114",
+      "tag": "34-50-025",
+      "line_number": "8\"-H-3402114-DA22"
+    },
+    {
+      "page": 26,
+      "id": "OPC_34-50-027_H3402115",
+      "tag": "34-50-027",
+      "line_number": "8\"-H-3402115-DA22"
     },
     {
       "page": 29,
@@ -489,11 +511,21 @@
         "page": 23,
         "id": "OPC_34-50-022_H3402222"
       }
+    ],
+    "34-50-021": [
+      {
+        "page": 24,
+        "id": "OPC_34-50-021_H3402114"
+      },
+      {
+        "page": 26,
+        "id": "OPC_34-50-021_H3402115"
+      }
     ]
   },
-  "nodes_with_provenance": 142,
-  "primitive_nodes": 142,
-  "edges_with_provenance": 114,
+  "nodes_with_provenance": 150,
+  "primitive_nodes": 150,
+  "edges_with_provenance": 122,
   "derived_edges": 0,
   "issues": [
     {
