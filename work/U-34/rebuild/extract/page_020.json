@@ -139,6 +139,16 @@
   ],
   "off_page_connectors": [
     {
+      "id": "OPC_34-50-007_PG3402002",
+      "tag": "34-50-007",
+      "name": "Recycle gas to 34-R-005/006 (quenching gas)",
+      "direction": "out",
+      "other_drawing": "34-50-007",
+      "other_item": "34-R-005/006",
+      "line_number": "12\"-PG-3402002-FA21",
+      "notes": "Connector, destination and line number verified in lower-left source-render crop; the on-sheet route remains untraced."
+    },
+    {
       "id": "OPC_34-50-019",
       "tag": "34-50-019",
       "name": "Recycle gas from 34-V-033",
@@ -177,7 +187,8 @@
     "tiles/r2c2.png",
     "tiles/r2c3.png",
     "tiles/r3c2.png",
-    "tiles/r3c3.png"
+    "tiles/r3c3.png",
+    "source_render_crop:quench_connector (page.png, normalized x=0.015..0.34 y=0.84..0.93)"
   ],
   "unreadable": [
     "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced."

@@ -156,21 +156,25 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_05.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_005.json",
       "legacy_placeholder_path": "work/U-34/extract/page_05.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-005",
         "revision": "5",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_05.json"
+        "evidence_source": "docs/P&IDs/222-34-50-005.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-005, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Heater, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the sheet 008 recycle-gas connector is recorded; heater passes, branches, other connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-006",
@@ -210,21 +214,25 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_07.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_007.json",
       "legacy_placeholder_path": "work/U-34/extract/page_07.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-007",
         "revision": "6",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_07.json"
+        "evidence_source": "docs/P&IDs/222-34-50-007.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 01990-34-50-007, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Reactor No. 2, Piping & Instrument Diagram, revision 6, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the reactor effluent outlet and incoming recycle-gas callout are recorded. Reactor feed, quench branches, other connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-008",
