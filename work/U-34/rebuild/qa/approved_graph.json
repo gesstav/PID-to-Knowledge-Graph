@@ -565,9 +565,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-139.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_106.json",
-      "extraction_sha256": "3c2bdadd62f69ea683a62e28aea9f789e4d17f5c60f7ef6c8127a10f3694ed21",
+      "extraction_sha256": "7eedfb168453b414bb197a3e6f553f19a2ee977b60bfecfaf1dc622d027fc500",
       "unresolved": [
-        "Incoming fuel gas, heavy naphtha through FV-377, and the column bottoms through pumps 34-P-056A/B and LV-345 to sheet 104 are traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
+        "Incoming fuel gas, heavy naphtha through FV-377, the 34-P-063/34-E-070 intercooler loop, and the column bottoms through pumps 34-P-056A/B and LV-345 to sheet 104 are traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
       ]
     },
     {
@@ -582,10 +582,10 @@
       ]
     }
   ],
-  "nodes": 630,
-  "edges": 633,
+  "nodes": 635,
+  "edges": 639,
   "edges_by_type": {
-    "FLOWS_TO": 576,
+    "FLOWS_TO": 582,
     "SIGNAL_TO": 6,
     "PART_OF": 51
   },
@@ -1410,9 +1410,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 629,
-  "primitive_nodes": 629,
-  "edges_with_provenance": 633,
+  "nodes_with_provenance": 634,
+  "primitive_nodes": 634,
+  "edges_with_provenance": 639,
   "derived_edges": 0,
   "issues": [
     {
