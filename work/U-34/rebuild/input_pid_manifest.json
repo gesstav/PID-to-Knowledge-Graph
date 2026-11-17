@@ -2825,7 +2825,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-131.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming deethanizer bottoms to the debutanizer are traced. The candidate sheet 126 continuation has a 114°C versus 125°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms to the debutanizer and its overhead to sheet 132 are traced. The candidate sheet 126 continuation has a 114°C versus 125°C condition discrepancy and remains unmatched; other column connections, branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2845,18 +2845,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_99_title.png",
       "hints_path": "work/U-34/hints/page_99.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_099.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-132",
+        "revision": "5",
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-132.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061 is traced. Valve bypasses, receiver outlets, other connections and branches, equipment, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-133",
