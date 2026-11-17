@@ -17,7 +17,8 @@
   ],
   "components": [
     {"id": "FV-166", "tag": "FV-166", "kind": "control_valve", "fail_position": "FC", "notes": "Flow control valve on the incoming charge feed; bypass excluded."},
-    {"id": "TV-194", "tag": "TV-194", "kind": "control_valve", "notes": "Three-way temperature control valve on the charge feed; bypass outlet excluded."}
+    {"id": "TV-194", "tag": "TV-194", "kind": "control_valve", "notes": "Three-way temperature control valve on the charge feed; bypass outlet excluded."},
+    {"id": "FV-168", "tag": "FV-168", "kind": "control_valve", "fail_position": "FC", "notes": "Flow control valve on the recycle-gas injection line; bypass excluded."}
   ],
   "instruments": [],
   "lines": [
@@ -31,7 +32,9 @@
     {"id": "L_E014B_TO_E012A", "line_number": "12\"-PZ-3400903-GJ21", "size": "12\"", "service": "PZ", "from": "34-E-014B", "to": "34-E-012A", "flow_direction": "shown", "notes": "The exchanger B feed outlet joins the shared header to the parallel E-012A/B feed inlets."},
     {"id": "L_E014B_TO_E012B", "line_number": "12\"-PZ-3400903-GJ21", "size": "12\"", "service": "PZ", "from": "34-E-014B", "to": "34-E-012B", "flow_direction": "shown", "notes": "The exchanger B feed outlet joins the shared header to the parallel E-012A/B feed inlets."},
     {"id": "L_E012A_TO_006", "line_number": "12\"-PZ-3400904-GL21", "size": "12\"", "service": "PZ", "from": "34-E-012A", "to": "OPC_34-50-006_PZ3400904", "flow_direction": "shown", "notes": "The exchanger A feed outlet joins the shared outlet header to sheet 006."},
-    {"id": "L_E012B_TO_006", "line_number": "12\"-PZ-3400904-GL21", "size": "12\"", "service": "PZ", "from": "34-E-012B", "to": "OPC_34-50-006_PZ3400904", "flow_direction": "shown", "notes": "The exchanger B feed outlet joins the shared outlet header to sheet 006."}
+    {"id": "L_E012B_TO_006", "line_number": "12\"-PZ-3400904-GL21", "size": "12\"", "service": "PZ", "from": "34-E-012B", "to": "OPC_34-50-006_PZ3400904", "flow_direction": "shown", "notes": "The exchanger B feed outlet joins the shared outlet header to sheet 006."},
+    {"id": "L_PG3400806_TO_FV168", "line_number": "4\"-PG-3400806-FA21", "size": "4\"", "service": "PG", "from": "OPC_34-50-008_PG3400806", "to": "FV-168", "flow_direction": "shown", "notes": "Incoming recycle gas runs right, up and left to FV-168."},
+    {"id": "L_FV168_TO_E016_FEED", "line_number": "4\"-PG-3400806-FA21", "size": "4\"", "service": "PG", "from": "FV-168", "to": {"line": "L_TV194_TO_E016"}, "flow_direction": "shown", "notes": "The valve outlet runs left and up to join the feed line upstream of E-016."}
   ],
   "signals": [],
   "off_page_connectors": [
@@ -129,6 +132,6 @@
     "source_render_crop:valve_circuit (page.png, normalized x=0.22..0.72, y=0.25..0.72)"
   ],
   "unreadable": [
-    "The sheet 004 charge feed through FV-166, TV-194, the E-016 feed circuit, parallel E-014A/B and parallel E-012A/B feed circuits to sheet 006 is traced. Separate exchanger circuits, bypasses, joining branches, other connectors, instruments and signals remain untraced."
+    "The sheet 004 charge feed through FV-166, TV-194, the E-016 feed circuit, parallel E-014A/B and parallel E-012A/B feed circuits to sheet 006 is traced; recycle gas from sheet 008 joins the feed upstream of E-016 through FV-168. Separate exchanger circuits, bypasses, other branches and connectors, instruments and signals remain untraced."
   ]
 }

@@ -110,9 +110,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_009.json",
-      "extraction_sha256": "b0fda6e96a29f762b84fe671b6c2b34f1efb06dbbdf5c754f8a4f1397614171c",
+      "extraction_sha256": "53ed0a236e9ae62118c2dd4c1626278e6d0e7f7b5437015eb8341a7a36bb07d4",
       "unresolved": [
-        "The sheet 004 charge feed through FV-166, TV-194, the E-016 feed circuit, parallel E-014A/B and parallel E-012A/B feed circuits to sheet 006 is traced. Separate exchanger circuits, bypasses, joining branches, other connectors, instruments and signals remain untraced."
+        "The sheet 004 charge feed through FV-166, TV-194, the E-016 feed circuit, parallel E-014A/B and parallel E-012A/B feed circuits to sheet 006 is traced; recycle gas from sheet 008 joins the feed upstream of E-016 through FV-168. Separate exchanger circuits, bypasses, other branches and connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -625,10 +625,10 @@
       ]
     }
   ],
-  "nodes": 732,
-  "edges": 747,
+  "nodes": 735,
+  "edges": 751,
   "edges_by_type": {
-    "FLOWS_TO": 686,
+    "FLOWS_TO": 690,
     "SIGNAL_TO": 6,
     "PART_OF": 55
   },
@@ -1525,9 +1525,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 731,
-  "primitive_nodes": 731,
-  "edges_with_provenance": 747,
+  "nodes_with_provenance": 734,
+  "primitive_nodes": 734,
+  "edges_with_provenance": 751,
   "derived_edges": 0,
   "issues": [
     {
