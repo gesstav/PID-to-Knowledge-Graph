@@ -7,21 +7,26 @@
     {"id": "34-E-053", "tag": "34-E-053", "kind": "heat_exchanger", "name": "Heavy naphtha product trim cooler", "attributes": {"verified_single_circuit_lines": ["L_EA048_TO_E053", "L_E053_TO_139"]}, "notes": "Only the heavy-naphtha product circuit is emitted; cooling-water circuit is excluded."},
     {"id": "34-EA-048", "tag": "34-EA-048", "kind": "air_cooler", "name": "Heavy naphtha product cooler", "notes": "Air-cooler tag, symbol and product outlet verified in source-render crop."}
   ],
-  "components": [],
+  "components": [
+    {"id": "TV-373", "tag": "TV-373", "kind": "control_valve", "fail_position": "FC", "notes": "Temperature-control valve on the heavy naphtha bypass around E-057."}
+  ],
   "instruments": [],
   "lines": [
     {"id": "L_PL3410506_TO_E057", "line_number": "3\"-PL-3410506-BA52", "size": "3\"", "service": "PL", "from": "OPC_34-50-105_PL3410506", "to": "34-E-057", "flow_direction": "shown", "notes": "Incoming net overhead runs right and up into the exchanger's bottom connection."},
     {"id": "L_E057_TO_126", "line_number": "3\"-PL-3412508-BA52", "size": "3\"", "service": "PL", "from": "34-E-057", "to": "OPC_34-50-126_PL3412508", "flow_direction": "shown", "notes": "The exchanger's top connection rises and runs right to sheet 126 on the shown feed circuit."},
     {"id": "L_E053_TO_139", "line_number": "6\"-PL-3412505-BA22", "size": "6\"", "service": "PL", "from": "34-E-053", "to": "OPC_34-50-139_PL3412505", "flow_direction": "shown", "notes": "The trim cooler bottom product outlet branches right and down to sheet 139; other product branches are excluded."},
-    {"id": "L_EA048_TO_E053", "line_number": "6\"-PL-3412502-BA22", "size": "6\"", "service": "PL", "from": "34-EA-048", "to": "34-E-053", "flow_direction": "shown", "notes": "The air-cooler outlet turns down into the trim-cooler top product connection."}
+    {"id": "L_EA048_TO_E053", "line_number": "6\"-PL-3412502-BA22", "size": "6\"", "service": "PL", "from": "34-EA-048", "to": "34-E-053", "flow_direction": "shown", "notes": "The air-cooler outlet turns down into the trim-cooler top product connection."},
+    {"id": "L_PL3412204_TO_TV373", "line_number": "3\"-PL-3412507-BA22", "size": "3\"", "service": "PL", "from": "OPC_34-50-122_PL3412204", "to": "TV-373", "flow_direction": "shown", "notes": "The incoming heavy naphtha branches up to TV-373 on the E-057 bypass; the separate E-057 product circuit is excluded."},
+    {"id": "L_TV373_TO_EA048", "line_number": "6\"-PL-3412501-BA22", "size": "6\"", "service": "PL", "from": "TV-373", "to": "34-EA-048", "flow_direction": "shown", "notes": "The valve outlet joins the downstream E-057 product outlet and rises to the EA-048 inlet. This route uses the E-057 bypass."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-105_PL3410506", "tag": "34-50-105", "name": "From 34-P-043A/B", "direction": "in", "other_drawing": "34-50-105", "other_item": "34-P-043A/B", "line_number": "3\"-PL-3410506-BA52", "notes": "Connector, source, line number and 38°C-NI condition verified in source-render crop."},
     {"id": "OPC_34-50-126_PL3412508", "tag": "34-50-126", "name": "Deethanizer feed to 34-C-058", "direction": "out", "other_drawing": "34-50-126", "other_item": "34-C-058", "line_number": "3\"-PL-3412508-BA52", "notes": "Connector, destination, line number and 94°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-139_PL3412505", "tag": "34-50-139", "name": "Heavy naphtha to 34-C-049", "direction": "out", "other_drawing": "34-50-139", "other_item": "34-C-049", "line_number": "6\"-PL-3412505-BA22", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
+    {"id": "OPC_34-50-139_PL3412505", "tag": "34-50-139", "name": "Heavy naphtha to 34-C-049", "direction": "out", "other_drawing": "34-50-139", "other_item": "34-C-049", "line_number": "6\"-PL-3412505-BA22", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."},
+    {"id": "OPC_34-50-122_PL3412204", "tag": "34-50-122", "name": "Heavy naphtha product from 34-P-050A/B", "direction": "in", "other_drawing": "34-50-122", "other_item": "34-P-050A/B", "line_number": "6\"-PL-3412204-BA22", "notes": "Connector, source, line number and 144°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
   "tiles_reviewed": ["overview.png", "source_render_crop:feed (page.png, normalized x=0.02..0.82, y=0.08..0.96)", "source_render_crop:naphtha (page.png, normalized x=0.45..0.82, y=0.29..0.83)", "source_render_crop:coolers (page.png, normalized x=0.30..0.67, y=0.07..0.48)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.77..0.998)"],
-  "unreadable": ["The sheet 105 deethanizer feed through the feed circuit of 34-E-057 to sheet 126 and the heavy-naphtha route from 34-EA-048 through 34-E-053 to sheet 139 are traced. The 34-E-057 heavy-naphtha circuit is excluded to avoid merging it with the deethanizer-feed circuit. Other exchanger circuits, branches and connectors, equipment, instruments and signals remain untraced."]
+  "unreadable": ["The sheet 105 deethanizer feed through the feed circuit of 34-E-057 to sheet 126 and the heavy-naphtha route via the TV-373 bypass, 34-EA-048 and 34-E-053 to sheet 139 are traced. The 34-E-057 heavy-naphtha circuit is excluded to avoid merging it with the deethanizer-feed circuit. Other exchanger circuits, branches and connectors, equipment, instruments and signals remain untraced."]
 }

@@ -2584,18 +2584,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_89_title.png",
       "hints_path": "work/U-34/hints/page_89.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_089.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-122",
+        "revision": "5",
+        "issue_status": "As Built by Saniko Metal Ltd for R.3082 (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-122.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The reboiler and diesel pumparound circuits, bypasses, other branches, connectors, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-123",
@@ -2667,7 +2669,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-125.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 105 deethanizer feed through the feed circuit of 34-E-057 to sheet 126 and the heavy-naphtha route from 34-EA-048 through 34-E-053 to sheet 139 are traced. The 34-E-057 heavy-naphtha circuit is excluded to avoid merging it with the deethanizer-feed circuit. Other exchanger circuits, branches and connectors, equipment, instruments and signals remain untraced."
+        "The sheet 105 deethanizer feed through the feed circuit of 34-E-057 to sheet 126 and the heavy-naphtha route via the TV-373 bypass, 34-EA-048 and 34-E-053 to sheet 139 are traced. The 34-E-057 heavy-naphtha circuit is excluded to avoid merging it with the deethanizer-feed circuit. Other exchanger circuits, branches and connectors, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
