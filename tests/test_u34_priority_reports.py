@@ -45,6 +45,8 @@ def test_priority_report_records_signal_and_branch_provenance(tmp_path, monkeypa
         "pdf_count": len(queue),
         "page_count": len(queue),
     }
+    queue[0]["disposition"] = "NEW_EXTRACTED"
+    queue[0]["last_validation_result"] = {"graph_approved": False}
     (rebuild / "input_pid_manifest.json").write_text(json.dumps(manifest))
     monkeypatch.setattr(report, "ROOT", tmp_path)
     monkeypatch.setattr(report, "REBUILD", rebuild)
@@ -53,9 +55,11 @@ def test_priority_report_records_signal_and_branch_provenance(tmp_path, monkeypa
     report.main()
 
     qa = json.loads((rebuild / "qa" / "test.json").read_text())
+    updated_manifest = json.loads((rebuild / "input_pid_manifest.json").read_text())
     provenance = json.loads((rebuild / "provenance" / "test.json").read_text())
     assert qa["signal_relationships"] == 1
     assert qa["graph_approved_pages"] == 0
+    assert not updated_manifest["queue"][0]["last_validation_result"]["graph_approved"]
     assert provenance["relationships"][0]["local_id"] == "signal_1"
     assert provenance["relationships"][0]["source_pdf"] == "source_3.pdf"
     assert provenance["items"][0]["local_id"] == "signal_1"

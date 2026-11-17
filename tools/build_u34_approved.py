@@ -1,0 +1,345 @@
+#!/usr/bin/env python3
+"""Build a U-34 graph from approved, source-verified extraction subsets only."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REBUILD = ROOT / "work" / "U-34" / "rebuild"
+sys.path.insert(0, str(ROOT / "skills" / "pid-to-kg" / "scripts"))
+
+from pidkg.build import GraphBuilder  # noqa: E402
+from pidkg.isa import normalize_tag  # noqa: E402
+from pidkg.models import PageExtraction, Provenance  # noqa: E402
+from pidkg.qa import run_qa  # noqa: E402
+
+APPROVED = {"NEW_EXTRACTED", "CARRIED_FORWARD_VERIFIED"}
+
+
+def load_approved(root: Path, manifest: dict) -> list[tuple[dict, PageExtraction]]:
+    allowed = set(manifest["approved_graph_dispositions"])
+    if not allowed or not allowed <= APPROVED:
+        raise ValueError("Manifest contains unsafe approved dispositions")
+    queue = manifest["queue"]
+    pages = [entry["page_number"] for entry in queue]
+    if len(pages) != manifest["page_count"] or len(set(pages)) != len(pages):
+        raise ValueError("Manifest page count or uniqueness is invalid")
+    if len({entry["pdf_filename"] for entry in queue}) != manifest["pdf_count"]:
+        raise ValueError("Manifest PDF count is invalid")
+
+    approved = []
+    seen_tags: dict[str, tuple[int, str]] = {}
+    for entry in queue:
+        if entry["disposition"] not in allowed:
+            continue
+        page = entry["page_number"]
+        result = entry.get("last_validation_result") or {}
+        if not result.get("schema_valid") or not result.get("graph_approved"):
+            raise ValueError(f"Page {page}: approval and schema validation are required")
+        for field in ("source_pdf_path", "render_path", "extraction_json_path"):
+            path = (root / entry[field]).resolve()
+            if not path.is_relative_to(root.resolve()) or not path.is_file():
+                raise ValueError(f"Page {page}: missing or unsafe {field}: {path}")
+        extraction = PageExtraction.model_validate_json(
+            (root / entry["extraction_json_path"]).read_text(encoding="utf-8")
+        )
+        if extraction.page != page or not extraction.sheet.drawing_number:
+            raise ValueError(f"Page {page}: extraction identity does not match manifest")
+        if extraction.sheet.drawing_number != entry["source_revision_evidence"]["drawing_number"]:
+            raise ValueError(f"Page {page}: drawing number does not match source evidence")
+        if not extraction.tiles_reviewed:
+            raise ValueError(f"Page {page}: no source review regions")
+        for group in (extraction.equipment, extraction.components, extraction.instruments):
+            for item in group:
+                if not item.notes:
+                    raise ValueError(f"Page {page}: {item.id} has no source evidence note")
+                tag = normalize_tag(item.tag) if item.tag else None
+                if tag and tag in seen_tags:
+                    raise ValueError(
+                        f"Duplicate tag {tag} requires explicit identity review: "
+                        f"{seen_tags[tag]} and {(page, item.id)}"
+                    )
+                if tag:
+                    seen_tags[tag] = (page, item.id)
+        if extraction.boundaries:
+            raise ValueError(f"Page {page}: boundary identity requires explicit review")
+        if any(not item.notes for item in extraction.off_page_connectors + extraction.lines):
+            raise ValueError(f"Page {page}: line or connector has no source evidence note")
+        if any(not signal.notes for signal in extraction.signals):
+            raise ValueError(f"Page {page}: signal has no source evidence note")
+        item_ids = {
+            item.id
+            for group in (extraction.equipment, extraction.components, extraction.instruments,
+                          extraction.off_page_connectors, extraction.boundaries)
+            for item in group
+        }
+        line_by_id = {line.id: line for line in extraction.lines}
+        for line in extraction.lines:
+            if not set(line.path) <= item_ids:
+                raise ValueError(f"Page {page}: line {line.id} has an undefined local path item")
+            for endpoint in (line.from_, line.to):
+                if isinstance(endpoint, str):
+                    valid = endpoint in item_ids
+                elif endpoint.item:
+                    valid = endpoint.item in item_ids
+                else:
+                    referenced = line_by_id.get(endpoint.line)
+                    valid = referenced is not None and (
+                        not endpoint.after or endpoint.after in referenced.path
+                    )
+                if not valid:
+                    raise ValueError(f"Page {page}: line {line.id} has an undefined local endpoint")
+        if any(s.from_ not in item_ids or s.to not in item_ids for s in extraction.signals):
+            raise ValueError(f"Page {page}: signal has an undefined local endpoint")
+        approved.append((entry, extraction))
+    if not approved:
+        raise ValueError("No approved source-verified extractions")
+    return approved
+
+
+def evidence(entry: dict, extraction: PageExtraction, local_id: str) -> dict:
+    return {
+        "page": extraction.page,
+        "drawing_number": extraction.sheet.drawing_number,
+        "source_pdf": entry["source_pdf_path"],
+        "reviewed_regions": extraction.tiles_reviewed,
+        "local_id": local_id,
+    }
+
+
+def build_verified(
+    manifest: dict, approved: list[tuple[dict, PageExtraction]], reconciliation: dict
+):
+    builder = GraphBuilder(manifest["plant_id"], manifest["plant_name"])
+    by_page = {extraction.page: (entry, extraction) for entry, extraction in approved}
+
+    for entry, extraction in approved:
+        builder.add_items(extraction)
+        sheet = builder._sheet_of_page[extraction.page]
+        builder.nodes[sheet].provenance = [
+            Provenance(sheet=sheet, page=extraction.page, local_id="sheet")
+        ]
+    for _, extraction in approved:
+        builder.add_connectivity(extraction)
+    if any(edge.type not in {"FLOWS_TO", "SIGNAL_TO"} for edge in builder.edges):
+        raise ValueError("Builder produced an unsupported or inferred relationship")
+    if any(issue["severity"] == "error" for issue in builder.issues):
+        raise ValueError(f"Invalid extraction references: {builder.issues}")
+
+    segments = {
+        segment: (page, line_id)
+        for (page, line_id), values in builder._segments.items()
+        for segment in values
+    }
+    for edge in builder.edges:
+        if edge.type == "FLOWS_TO":
+            segment = edge.target if edge.target in segments else edge.source
+            if segment not in segments:
+                raise ValueError(f"Unattributed physical edge {edge.id}")
+            page, local_id = segments[segment]
+        else:
+            page = next(
+                (p for p, sheet in builder._sheet_of_page.items() if sheet == edge.sheet),
+                None,
+            )
+            if page is None:
+                raise ValueError(f"Unattributed signal edge {edge.id}")
+            _, extraction = by_page[page]
+            matching = [
+                index
+                for index, signal in enumerate(extraction.signals, start=1)
+                if builder.resolve(page, signal.from_) == edge.source
+                and builder.resolve(page, signal.to) == edge.target
+            ]
+            if len(matching) != 1:
+                raise ValueError(f"Ambiguous signal edge {edge.id}")
+            local_id = f"signal_{matching[0]}"
+        entry, extraction = by_page[page]
+        edge.attributes["source_evidence"] = [evidence(entry, extraction, local_id)]
+
+    linked: set[str] = set()
+    for match in reconciliation["matched"]:
+        if match.get("status") != "source_verified_match" or not match.get("match_evidence"):
+            raise ValueError("Connector reconciliation contains an unverified match")
+        out_page, in_page = match["outgoing"]["page"], match["incoming"]["page"]
+        if out_page not in by_page or in_page not in by_page:
+            continue
+        pair = []
+        for page, direction, side, endpoint_key in (
+            (out_page, "out", match["outgoing"], "to"),
+            (in_page, "in", match["incoming"], "from"),
+        ):
+            entry, extraction = by_page[page]
+            connectors = [
+                item for item in extraction.off_page_connectors
+                if item.direction == direction and item.line_number == match["line_number"]
+            ]
+            if len(connectors) != 1:
+                raise ValueError(f"Ambiguous connector for {page}: {match['line_number']}")
+            connector = connectors[0]
+            if not side.get(endpoint_key) or side[endpoint_key] != connector.other_item:
+                raise ValueError(f"Stale connector endpoint for {page}: {connector.id}")
+            gid = builder.resolve(page, connector.id)
+            if not gid or gid in linked:
+                raise ValueError(f"Duplicate or unresolved connector {page}: {connector.id}")
+            pair.append((gid, evidence(entry, extraction, connector.id)))
+        edge = builder._edge(
+            pair[0][0], pair[1][0], "FLOWS_TO", off_page=True,
+            line_number=match["line_number"], match_evidence=match["match_evidence"],
+            source_evidence=[pair[0][1], pair[1][1]],
+        )
+        if edge is None:
+            raise ValueError(f"Duplicate connector edge: {match['line_number']}")
+        linked.update((pair[0][0], pair[1][0]))
+
+    # Each exchanger node represents only its explicitly reviewed circuit.
+    for _, extraction in approved:
+        services: dict[str, set[str | None]] = defaultdict(set)
+        incident_lines: dict[str, set[str]] = defaultdict(set)
+        exchangers = {item.id for item in extraction.equipment if item.kind == "heat_exchanger"}
+        for line in extraction.lines:
+            if exchangers.intersection(line.path):
+                raise ValueError(f"Page {extraction.page}: exchanger in line path needs circuit separation")
+            for endpoint in (line.from_, line.to):
+                item_id = endpoint if isinstance(endpoint, str) else endpoint.item
+                if item_id in exchangers:
+                    services[item_id].add(line.service)
+                    incident_lines[item_id].add(line.id)
+        for item in extraction.equipment:
+            if item.id in exchangers and incident_lines[item.id]:
+                reviewed = item.attributes.get("verified_single_circuit_lines")
+                if (
+                    not isinstance(reviewed, list)
+                    or not all(isinstance(line_id, str) for line_id in reviewed)
+                    or set(reviewed) != incident_lines[item.id]
+                    or len(services[item.id]) > 1
+                    or None in services[item.id]
+                ):
+                    raise ValueError(
+                        f"Page {extraction.page}: exchanger {item.id} needs circuit separation"
+                    )
+
+    graph = builder.finalize()
+    for node in graph.nodes:
+        if node.type != "Plant":
+            if not node.provenance:
+                raise ValueError(f"Missing node provenance: {node.id}")
+            node.attributes["source_pdfs"] = sorted({
+                by_page[provenance.page][0]["source_pdf_path"]
+                for provenance in node.provenance
+            })
+    for edge in graph.edges:
+        if edge.type == "PART_OF" and edge.source.startswith("SHEET:"):
+            page = graph_node_page(builder, edge.source)
+            entry, extraction = by_page[page]
+            edge.attributes["source_evidence"] = [evidence(entry, extraction, "sheet")]
+        if not edge.attributes.get("source_evidence"):
+            raise ValueError(f"Missing edge provenance: {edge.id}")
+    graph.issues.extend(run_qa(graph))
+    if any(issue["severity"] == "error" for issue in graph.issues):
+        raise ValueError(f"Graph QA errors: {graph.issues}")
+    graph.stats["issues_by_severity"] = dict(Counter(issue["severity"] for issue in graph.issues))
+    return graph, linked
+
+
+def graph_node_page(builder: GraphBuilder, sheet: str) -> int:
+    return next(page for page, sheet_id in builder._sheet_of_page.items() if sheet_id == sheet)
+
+
+def corpus_accounting(root: Path, manifest: dict) -> dict:
+    with (root / manifest["source_of_truth"]).open(encoding="utf-8", newline="") as stream:
+        sources = list(csv.DictReader(stream))
+    expected = {
+        (row["source_pdf"], int(row["first_merged_page"]) + offset)
+        for row in sources for offset in range(int(row["page_count"]))
+    }
+    actual = {(entry["pdf_filename"], entry["page_number"]) for entry in manifest["queue"]}
+    if len(sources) != manifest["pdf_count"] or expected != actual:
+        raise ValueError("Manifest queue does not match the authoritative source map")
+    missing = [entry["source_pdf_path"] for entry in manifest["queue"]
+               if not (root / entry["source_pdf_path"]).is_file()]
+    if missing:
+        raise ValueError(f"Source PDFs missing: {sorted(set(missing))}")
+    return {"pdf_count": len(sources), "page_count": len(expected), "queue_entries": len(actual)}
+
+
+def write_json(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reconciliation", type=Path, required=True,
+                        help="Source-verified connector reconciliation report")
+    args = parser.parse_args()
+    reconciliation_path = args.reconciliation.resolve()
+    if not reconciliation_path.is_relative_to((REBUILD / "connector_reconciliation").resolve()):
+        raise ValueError("Reconciliation report must be under the rebuild directory")
+    manifest = json.loads((REBUILD / "input_pid_manifest.json").read_text(encoding="utf-8"))
+    reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
+    accounting = corpus_accounting(ROOT, manifest)
+    approved = load_approved(ROOT, manifest)
+    graph, linked = build_verified(manifest, approved, reconciliation)
+    unresolved = [
+        {"page": p.page, "id": item.id, "tag": item.tag, "line_number": item.line_number}
+        for _, p in approved for item in p.off_page_connectors
+        if f"P{p.page:02d}.{item.id}" not in linked
+    ]
+    tags: dict[str, list[dict]] = defaultdict(list)
+    for _, page in approved:
+        for item in page.off_page_connectors:
+            if item.tag:
+                tags[item.tag].append({"page": page.page, "id": item.id})
+    qa = {
+        "status": "passed",
+        "corpus": accounting,
+        "reconciliation_path": reconciliation_path.relative_to(ROOT).as_posix(),
+        "reconciliation_sha256": hashlib.sha256(reconciliation_path.read_bytes()).hexdigest(),
+        "dispositions": dict(Counter(entry["disposition"] for entry in manifest["queue"])),
+        "contributing_pages": [
+            {"page": p.page, "drawing_number": p.sheet.drawing_number,
+             "source_pdf": entry["source_pdf_path"], "disposition": entry["disposition"],
+             "extraction_path": entry["extraction_json_path"],
+             "extraction_sha256": hashlib.sha256(
+                 (ROOT / entry["extraction_json_path"]).read_bytes()
+             ).hexdigest(),
+             "unresolved": p.unreadable}
+            for entry, p in approved
+        ],
+        "nodes": len(graph.nodes),
+        "edges": len(graph.edges),
+        "edges_by_type": dict(Counter(edge.type for edge in graph.edges)),
+        "verified_connector_matches": len(linked) // 2,
+        "unresolved_connectors": unresolved,
+        "duplicate_connector_tags": {tag: items for tag, items in tags.items() if len(items) > 1},
+        "nodes_with_provenance": sum(bool(n.provenance) for n in graph.nodes if n.type != "Plant"),
+        "primitive_nodes": sum(n.type != "Plant" for n in graph.nodes),
+        "edges_with_provenance": sum(bool(e.attributes.get("source_evidence")) for e in graph.edges),
+        "derived_edges": sum(edge.derived for edge in graph.edges),
+        "issues": graph.issues,
+    }
+    output = REBUILD / "kg" / "graph.json"
+    write_json(output, graph.model_dump(mode="json", by_alias=True, exclude_none=True))
+    write_json(REBUILD / "qa" / "approved_graph.json", qa)
+    write_json(REBUILD / "build" / "approved_graph.json", {
+        "status": "built", "graph_written": True,
+        "graph_path": output.relative_to(ROOT).as_posix(),
+        "approved_input_pages": len(approved),
+        "nodes": len(graph.nodes), "edges": len(graph.edges),
+        "qa_path": (REBUILD / "qa" / "approved_graph.json").relative_to(ROOT).as_posix(),
+    })
+    print(f"Built {len(graph.nodes)} nodes and {len(graph.edges)} edges from {len(approved)} approved pages")
+
+
+if __name__ == "__main__":
+    main()

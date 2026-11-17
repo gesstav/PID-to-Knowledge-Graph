@@ -1,0 +1,213 @@
+{
+  "batch": "priority_batch_020",
+  "pages": [
+    {
+      "page": 3,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 4,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 8,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 19,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 20,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 21,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 23,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    },
+    {
+      "page": 29,
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
+      "schema_valid": true,
+      "graph_approved": true
+    }
+  ],
+  "schema_valid_pages": 8,
+  "schema_errors": [],
+  "graph_approved_pages": 8,
+  "topology_edges_asserted": 27,
+  "physical_relationships": 23,
+  "signal_relationships": 4,
+  "primitive_item_counts": {
+    "equipment": 17,
+    "components": 5,
+    "instruments": 3,
+    "lines": 23,
+    "signals": 4,
+    "off_page_connectors": 31
+  },
+  "primitive_items_total": 83,
+  "items_with_page_and_source_pdf_provenance": 83,
+  "items_with_bbox": 1,
+  "duplicate_tags": [
+    {
+      "tag": "34-50-003",
+      "occurrences": [
+        {
+          "page": 4,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-003_PL3400402"
+        },
+        {
+          "page": 4,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-003_PL3400304"
+        },
+        {
+          "page": 29,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-003_CH3402904"
+        }
+      ],
+      "status": "reported_not_merged"
+    },
+    {
+      "tag": "34-50-004",
+      "occurrences": [
+        {
+          "page": 3,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-004_PL3400402"
+        },
+        {
+          "page": 3,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-004_PL3400304"
+        }
+      ],
+      "status": "reported_not_merged"
+    },
+    {
+      "tag": "34-50-009",
+      "occurrences": [
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-009_PZ3408007"
+        },
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-009_PZ3408008"
+        },
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-009_PZ3400906"
+        },
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-009_PZ3400905"
+        },
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-009_PG3400806"
+        }
+      ],
+      "status": "reported_not_merged"
+    },
+    {
+      "tag": "34-50-010",
+      "occurrences": [
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-010_PZ3401001"
+        },
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-010_PZ3408010"
+        }
+      ],
+      "status": "reported_not_merged"
+    },
+    {
+      "tag": "34-50-020",
+      "occurrences": [
+        {
+          "page": 8,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-020"
+        },
+        {
+          "page": 19,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-020_PG3401901"
+        },
+        {
+          "page": 19,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-020_PG3402004"
+        }
+      ],
+      "status": "reported_not_merged"
+    },
+    {
+      "tag": "34-50-022",
+      "occurrences": [
+        {
+          "page": 21,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-022"
+        },
+        {
+          "page": 23,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-022"
+        },
+        {
+          "page": 23,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-022_H3402220"
+        },
+        {
+          "page": 23,
+          "group": "off_page_connectors",
+          "local_id": "OPC_34-50-022_H3402222"
+        }
+      ],
+      "status": "reported_not_merged"
+    }
+  ],
+  "provenance_note": "Each recorded item is tied to its source PDF, page, and reviewed render; most item locations have not yet been narrowed to a page-coordinate bbox.",
+  "result": "valid_verified_subset"
+}

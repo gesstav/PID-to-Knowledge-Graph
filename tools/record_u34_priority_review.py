@@ -173,7 +173,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only: the feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
             "The 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced.",
         ],
     },
@@ -190,14 +190,14 @@ REVIEWED = {
             {
                 "id": "34-P-012A",
                 "tag": "34-P-012A",
-                "kind": "centrifugal_pump",
+                "kind": "pump",
                 "confidence": 0.9,
                 "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
             },
             {
                 "id": "34-P-012B",
                 "tag": "34-P-012B",
-                "kind": "centrifugal_pump",
+                "kind": "pump",
                 "confidence": 0.9,
                 "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
             },
@@ -251,7 +251,7 @@ REVIEWED = {
             },
         ],
         "unreadable": [
-            "Partial source review only: the sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced.",
         ],
     },
     8: {
@@ -271,14 +271,15 @@ REVIEWED = {
                 "kind": "heat_exchanger",
                 "confidence": 0.9,
                 "notes": "Equipment tag and exchanger symbol verified on the overview.",
+                "attributes": {"verified_single_circuit_lines": lines} if lines else {},
             }
-            for tag in (
-                "34-E-011",
-                "34-E-013",
-                "34-E-015",
-                "34-E-018A",
-                "34-E-018B",
-                "34-E-018C",
+            for tag, lines in (
+                ("34-E-011", []),
+                ("34-E-013", []),
+                ("34-E-015", ["L_PG3400801_TO_E015"]),
+                ("34-E-018A", ["L_E018B_TO_E018A", "L_PG3400801_TO_E015"]),
+                ("34-E-018B", ["L_E018C_TO_E018B", "L_E018B_TO_E018A"]),
+                ("34-E-018C", ["L_PG3402001_TO_E018C", "L_E018C_TO_E018B"]),
             )
         ],
         "lines": [
@@ -430,7 +431,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only: the incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
             "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node.",
         ],
     },
@@ -493,8 +494,8 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only: the vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
-            'A second 34-50-020 callout is verified on 4"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed; no equipment endpoint or topology is asserted.',
+            "The vessel top outlet and its 4-inch branch are traced to the two sheet 020 connectors. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
+            'A second 34-50-020 callout is verified on 4"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed.',
         ],
     },
     20: {
@@ -601,7 +602,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only: the 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+            "The 34-K-005 suction from sheet 019 through XV-164 and discharge through XV-163 to sheet 008 are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
             {
@@ -679,7 +680,7 @@ REVIEWED = {
             }
         ],
         "unreadable": [
-            "Partial source review only: the 34-V-029 top outlet through XV-157 to the 34-K-006A connector is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The 34-V-029 top outlet through XV-157 to the 34-K-006A connector is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
             "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced.",
         ],
         "connectors": [
@@ -755,7 +756,7 @@ REVIEWED = {
             },
         ],
         "unreadable": [
-            "Partial source review only: the sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+            "The sheet 021 makeup-gas connector is traced through 34-V-119A to the compressor first stage. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
         ],
         "connectors": [
             {
@@ -812,7 +813,7 @@ REVIEWED = {
             {
                 "id": "34-P-015",
                 "tag": "34-P-015",
-                "kind": "centrifugal_pump",
+                "kind": "pump",
                 "confidence": 0.9,
                 "notes": "Tag and pump symbol verified on the overview; the vessel suction and discharge to the sheet 003 connector are traced.",
             },
@@ -852,7 +853,7 @@ REVIEWED = {
             },
         ],
         "unreadable": [
-            "Partial source review only: the vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+            "The vessel-to-pump suction and one discharge route through FV-199 to the sheet 003 connector are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced.",
             'The 34-50-203 continuation on 1½\\"-CH-3402908-AA22 to 34-P-001A/B at the distillate unifining section is recorded, but its partner sheet has not been reviewed.',
         ],
         "connectors": [

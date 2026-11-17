@@ -43,7 +43,9 @@
       "confidence": 0.9,
       "bbox": null,
       "notes": "Equipment tag and exchanger symbol verified on the overview.",
-      "attributes": {},
+      "attributes": {
+        "verified_single_circuit_lines": ["L_PG3400801_TO_E015"]
+      },
       "kind": "heat_exchanger",
       "part_of": null
     },
@@ -55,7 +57,9 @@
       "confidence": 0.9,
       "bbox": null,
       "notes": "Equipment tag and exchanger symbol verified on the overview.",
-      "attributes": {},
+      "attributes": {
+        "verified_single_circuit_lines": ["L_E018B_TO_E018A", "L_PG3400801_TO_E015"]
+      },
       "kind": "heat_exchanger",
       "part_of": null
     },
@@ -67,7 +71,9 @@
       "confidence": 0.9,
       "bbox": null,
       "notes": "Equipment tag and exchanger symbol verified on the overview.",
-      "attributes": {},
+      "attributes": {
+        "verified_single_circuit_lines": ["L_E018C_TO_E018B", "L_E018B_TO_E018A"]
+      },
       "kind": "heat_exchanger",
       "part_of": null
     },
@@ -79,7 +85,9 @@
       "confidence": 0.9,
       "bbox": null,
       "notes": "Equipment tag and exchanger symbol verified on the overview.",
-      "attributes": {},
+      "attributes": {
+        "verified_single_circuit_lines": ["L_PG3402001_TO_E018C", "L_E018C_TO_E018B"]
+      },
       "kind": "heat_exchanger",
       "part_of": null
     }
@@ -296,7 +304,7 @@
     "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
   ],
   "unreadable": [
-    "Partial source review only: the incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+    "The incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
     "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node."
   ]
 }

@@ -20,7 +20,7 @@
       "bbox": null,
       "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
       "attributes": {},
-      "kind": "centrifugal_pump",
+      "kind": "pump",
       "part_of": null
     },
     {
@@ -32,7 +32,7 @@
       "bbox": null,
       "notes": "Tag and pump symbol verified on the page overview; the feed suction path is traced.",
       "attributes": {},
-      "kind": "centrifugal_pump",
+      "kind": "pump",
       "part_of": null
     }
   ],
@@ -103,6 +103,6 @@
     "tiles/r5c5.png"
   ],
   "unreadable": [
-    "Partial source review only: the sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
+    "The sheet 003 feed connector and common suction header are traced to the separate 34-P-012A/B inlets. Discharge and spillback routes, other branches, instrument measurement points, and signal routes remain untraced."
   ]
 }

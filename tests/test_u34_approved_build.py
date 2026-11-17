@@ -1,0 +1,133 @@
+import importlib.util
+import json
+from pathlib import Path
+
+import pytest
+
+
+ROOT = Path(__file__).resolve().parent.parent
+spec = importlib.util.spec_from_file_location("u34_build", ROOT / "tools" / "build_u34_approved.py")
+build = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(build)
+
+
+def fixture_page(root, page, direction, equipment):
+    extraction = {
+        "page": page,
+        "sheet": {"drawing_number": f"sheet-{page}"},
+        "equipment": [{"id": equipment, "tag": equipment, "kind": "pump", "notes": "visible"}],
+        "off_page_connectors": [{
+            "id": "connector", "tag": f"sheet-{3 - page}", "direction": direction,
+            "line_number": '8"-PG-1', "other_item": f"P-00{3 - page}", "notes": "visible",
+        }],
+        "lines": [{
+            "id": "line", "from": equipment if direction == "out" else "connector",
+            "to": "connector" if direction == "out" else equipment, "notes": "traced",
+        }],
+        "tiles_reviewed": ["tile.png"],
+    }
+    (root / f"page_{page}.json").write_text(json.dumps(extraction))
+    (root / f"source_{page}.pdf").write_bytes(b"source")
+    (root / f"render_{page}.png").write_bytes(b"render")
+    return {
+        "page_number": page, "pdf_filename": f"source_{page}.pdf",
+        "source_pdf_path": f"source_{page}.pdf", "render_path": f"render_{page}.png",
+        "extraction_json_path": f"page_{page}.json",
+        "disposition": "NEW_EXTRACTED",
+        "source_revision_evidence": {"drawing_number": f"sheet-{page}"},
+        "last_validation_result": {"schema_valid": True, "graph_approved": True},
+    }
+
+
+def fixture_manifest(root):
+    return {
+        "plant_id": "test", "plant_name": "Test",
+        "approved_graph_dispositions": ["NEW_EXTRACTED", "CARRIED_FORWARD_VERIFIED"],
+        "page_count": 3, "pdf_count": 3,
+        "queue": [
+            fixture_page(root, 1, "out", "P-001"),
+            fixture_page(root, 2, "in", "P-002"),
+            {"page_number": 3, "pdf_filename": "unapproved.pdf",
+             "disposition": "REVIEW_REQUIRED", "extraction_json_path": "does-not-exist.json"},
+        ],
+    }
+
+
+def test_approved_only_build_requires_explicit_connector_match(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    approved = build.load_approved(tmp_path, manifest)
+    graph, linked = build.build_verified(manifest, approved, {"matched": []})
+    assert len(approved) == 2
+    assert not linked
+    assert not any(e.attributes.get("off_page") for e in graph.edges)
+
+    match = {
+        "status": "source_verified_match", "match_evidence": ["reviewed both drawings"],
+        "line_number": '8"-PG-1', "outgoing": {"page": 1, "to": "P-002"},
+        "incoming": {"page": 2, "from": "P-001"},
+    }
+    graph, linked = build.build_verified(manifest, approved, {"matched": [match]})
+    assert len(linked) == 2
+    edge = next(e for e in graph.edges if e.attributes.get("off_page"))
+    assert len(edge.attributes["source_evidence"]) == 2
+    assert all(e.attributes.get("source_evidence") and not e.derived for e in graph.edges)
+    assert all(n.provenance for n in graph.nodes if n.type != "Plant")
+    assert {p.page for n in graph.nodes for p in n.provenance} == {1, 2}
+    match["incoming"]["from"] = "stale"
+    with pytest.raises(ValueError, match="Stale connector"):
+        build.build_verified(manifest, approved, {"matched": [match]})
+
+
+def test_rejects_unapproved_or_ambiguous_evidence(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    manifest["queue"][0]["last_validation_result"]["graph_approved"] = False
+    with pytest.raises(ValueError, match="approval"):
+        build.load_approved(tmp_path, manifest)
+    manifest["queue"][0]["last_validation_result"]["graph_approved"] = True
+    manifest["approved_graph_dispositions"].append("REVIEW_REQUIRED")
+    with pytest.raises(ValueError, match="unsafe"):
+        build.load_approved(tmp_path, manifest)
+    manifest["approved_graph_dispositions"].remove("REVIEW_REQUIRED")
+    approved = build.load_approved(tmp_path, manifest)
+    match = {
+        "status": "requires_review", "match_evidence": ["not verified"],
+        "line_number": '8"-PG-1', "outgoing": {"page": 1}, "incoming": {"page": 2},
+    }
+    with pytest.raises(ValueError, match="unverified"):
+        build.build_verified(manifest, approved, {"matched": [match]})
+
+
+def test_rejects_duplicate_tags_and_mixed_exchanger_circuits(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    second = tmp_path / "page_2.json"
+    data = json.loads(second.read_text())
+    data["equipment"][0]["tag"] = "P-001"
+    second.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="Duplicate tag"):
+        build.load_approved(tmp_path, manifest)
+
+    data["equipment"][0].update(tag="P-002", kind="heat_exchanger")
+    data["equipment"].append({"id": "C", "tag": "P-003", "kind": "pump", "notes": "visible"})
+    data["lines"][0]["service"] = "PG"
+    data["lines"].append({"id": "second", "from": "P-002", "to": "C", "service": "PZ",
+                          "notes": "visible"})
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="circuit separation"):
+        build.build_verified(manifest, approved, {"matched": []})
+    data["lines"][1]["service"] = "PG"
+    data["equipment"][0]["attributes"] = {"verified_single_circuit_lines": ["line"]}
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="circuit separation"):
+        build.build_verified(manifest, approved, {"matched": []})
+
+
+def test_rejects_cross_page_endpoint_fallback(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    first = tmp_path / "page_1.json"
+    data = json.loads(first.read_text())
+    data["lines"][0]["from"] = "P-002"
+    first.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="undefined local endpoint"):
+        build.load_approved(tmp_path, manifest)

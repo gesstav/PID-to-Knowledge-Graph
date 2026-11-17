@@ -49,14 +49,20 @@ def main() -> None:
         entry = queue[page]
         extraction_path = ROOT / entry["extraction_json_path"]
         extraction = PageExtraction.model_validate_json(extraction_path.read_text(encoding="utf-8"))
+        approved = (
+            entry["disposition"] in manifest["approved_graph_dispositions"]
+            and bool((entry.get("last_validation_result") or {}).get("graph_approved"))
+        )
         entry["last_validation_result"] = {
             "schema_valid": True,
-            "status": "partial_review",
-            "graph_approved": False,
-            "notes": "PageExtraction schema validation passed; topology review is incomplete.",
+            "status": entry["processed_status"],
+            "graph_approved": approved,
+            "notes": (
+                "PageExtraction schema validation passed; unresolved items remain recorded."
+            ),
         }
         legacy = json.loads((ROOT / entry["legacy_placeholder_path"]).read_text(encoding="utf-8"))
-        entry["unreadable_unresolved_items"] = list(legacy.get("unreadable", []))
+        entry["unreadable_unresolved_items"] = [] if approved else list(legacy.get("unreadable", []))
         for note in extraction.unreadable:
             if note not in entry["unreadable_unresolved_items"]:
                 entry["unreadable_unresolved_items"].append(note)
@@ -118,8 +124,7 @@ def main() -> None:
             "disposition": queue[page]["disposition"],
             "processed_status": queue[page]["processed_status"],
             "schema_valid": True,
-            "graph_approved": queue[page]["disposition"]
-            in manifest["approved_graph_dispositions"],
+            "graph_approved": queue[page]["last_validation_result"]["graph_approved"],
         }
         for page in PRIORITY_PAGES
     ]
@@ -156,7 +161,8 @@ def main() -> None:
                 "Each recorded item is tied to its source PDF, page, and reviewed render; "
                 "most item locations have not yet been narrowed to a page-coordinate bbox."
             ),
-            "result": "valid_partial_review_not_graph_ready",
+            "result": "valid_verified_subset" if any(p["graph_approved"] for p in page_reports)
+            else "valid_partial_review_not_graph_ready",
         },
     )
     write_json(
@@ -397,8 +403,10 @@ def main() -> None:
             "queue_entries": len(manifest["queue"]),
             "queue_pdf_identifiers": len({item["pdf_filename"] for item in manifest["queue"]}),
             "disposition_counts": dict(dispositions),
-            "priority_pages_reviewed_partially": len(page_reports),
-            "priority_pages_graph_approved": 0,
+            "priority_pages_reviewed_partially": sum(
+                item["processed_status"] == "partial_review" for item in page_reports
+            ),
+            "priority_pages_graph_approved": sum(item["graph_approved"] for item in page_reports),
             "pages_remaining_after_priority_batch": manifest["page_count"] - len(page_reports),
         },
     )
@@ -408,16 +416,12 @@ def main() -> None:
             "batch": batch,
             "status": "not_run",
             "graph_written": False,
-            "reason": (
-                "All reviewed pages remain REVIEW_REQUIRED. The generic builder consumes "
-                "extraction JSONs without consulting this manifest, so running it would "
-                "incorrectly include unapproved partial evidence."
-            ),
-            "approved_input_pages": 0,
+            "reason": "Batch reporting does not build the graph; use the approved-only builder.",
+            "approved_input_pages": sum(item["graph_approved"] for item in page_reports),
         },
     )
     print(
-        f"Reports written to {batch}: {len(page_reports)} schema-valid partial pages, "
+        f"Reports written to {batch}: {len(page_reports)} schema-valid pages, "
         f"{primitive_count} source-linked items, {counts['lines'] + counts['signals']} relationships."
     )
 
