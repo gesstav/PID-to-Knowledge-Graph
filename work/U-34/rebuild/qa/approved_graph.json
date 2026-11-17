@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_065.json",
-  "reconciliation_sha256": "2f8635321a4345f039073786e1eab2b242519a3276976327ce5bb07283b64466",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_066.json",
+  "reconciliation_sha256": "da53bad623663586c96573117f98ff0ee9eb8cb483a1879fac2de057a113252f",
   "dispositions": {
-    "NEW_EXTRACTED": 51,
-    "REVIEW_REQUIRED": 154
+    "NEW_EXTRACTED": 52,
+    "REVIEW_REQUIRED": 153
   },
   "contributing_pages": [
     {
@@ -422,9 +422,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_083.json",
-      "extraction_sha256": "2dad4ff38351e5bcf8c3458228992e4652d20f9652d948e75daa27c3c768094d",
+      "extraction_sha256": "dd23b0b12ae760e887f89f18d43b8e7314035700a3dae89a02bc0652627ee3b6",
       "unresolved": [
-        "The preflash overhead and heater feed inlets to the product fractionator are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
+        "The preflash overhead and heater feed inlets, diesel side draw to sheet 117 and diesel vapor return from sheet 117 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 84,
+      "drawing_number": "01990-34-50-117",
+      "source_pdf": "docs/P&IDs/222-34-50-117.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_084.json",
+      "extraction_sha256": "939c255820bd46969491f531a0f3babe9b04a2d0b9e0e0d2f87f3f6bc551166e",
+      "unresolved": [
+        "The incoming diesel through LV-320 and the stripper overhead vapor to sheet 116 are traced. Other column connections, pump and reboiler routes, branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -582,14 +593,14 @@
       ]
     }
   ],
-  "nodes": 635,
-  "edges": 639,
+  "nodes": 647,
+  "edges": 652,
   "edges_by_type": {
-    "FLOWS_TO": 582,
+    "FLOWS_TO": 594,
     "SIGNAL_TO": 6,
-    "PART_OF": 51
+    "PART_OF": 52
   },
-  "verified_connector_matches": 76,
+  "verified_connector_matches": 78,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1265,6 +1276,14 @@
       {
         "page": 80,
         "id": "OPC_34-50-116_PZ3411302"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-116_PL3411601"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-116_PG3411701"
       }
     ],
     "34-50-113": [
@@ -1275,6 +1294,16 @@
       {
         "page": 83,
         "id": "OPC_34-50-113_PZ3411302"
+      }
+    ],
+    "34-50-117": [
+      {
+        "page": 83,
+        "id": "OPC_34-50-117_PL3411601"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-117_PG3411701"
       }
     ],
     "34-50-126": [
@@ -1410,9 +1439,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 634,
-  "primitive_nodes": 634,
-  "edges_with_provenance": 639,
+  "nodes_with_provenance": 646,
+  "primitive_nodes": 646,
+  "edges_with_provenance": 652,
   "derived_edges": 0,
   "issues": [
     {
