@@ -2077,7 +2077,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-104.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The recycle-oil route from FV-310 to the sheet 003 connector is traced. Its upstream route, valve bypass, joining branches, exchanger circuits, other equipment, connectors, instruments and signals remain untraced."
+        "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2544,18 +2544,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_88_title.png",
       "hints_path": "work/U-34/hints/page_88.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_088.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-121",
+        "revision": "9",
+        "issue_status": "As Built by Saniko Metal Ltd for G.1012 (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-121.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, kerosene stripper and reboiler circuit, other equipment and branches, connectors, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-122",

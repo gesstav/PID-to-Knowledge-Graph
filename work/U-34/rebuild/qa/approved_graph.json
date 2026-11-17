@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_046.json",
-  "reconciliation_sha256": "712571e375d7ad218d6eaec4354c26212b35e48ed502c956e511495e098b3ca5",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_047.json",
+  "reconciliation_sha256": "a93767c5390c48e6972a9fd3d9842ccd2a05a3e6fdf04c5f7544a738f19efb70",
   "dispositions": {
-    "NEW_EXTRACTED": 37,
-    "REVIEW_REQUIRED": 168
+    "NEW_EXTRACTED": 38,
+    "REVIEW_REQUIRED": 167
   },
   "contributing_pages": [
     {
@@ -367,9 +367,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_071.json",
-      "extraction_sha256": "6e0c1bb2a1cac2d8cf131e8eb69189b2509fc529c6fffaa7131fffcc85ef195b",
+      "extraction_sha256": "7707dfdda88c0908b170220934378db2aef1c18bedffb520223cf8b1567c6cdb",
       "unresolved": [
-        "The recycle-oil route from FV-310 to the sheet 003 connector is traced. Its upstream route, valve bypass, joining branches, exchanger circuits, other equipment, connectors, instruments and signals remain untraced."
+        "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -417,6 +417,17 @@
       ]
     },
     {
+      "page": 88,
+      "drawing_number": "01990-34-50-121",
+      "source_pdf": "docs/P&IDs/222-34-50-121.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_088.json",
+      "extraction_sha256": "62c7f8641259421c5cb145182c66fdc883a4f33b99060976ba9e9c1e1183b97e",
+      "unresolved": [
+        "Only fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, kerosene stripper and reboiler circuit, other equipment and branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 122,
       "drawing_number": "01990-34-50-203",
       "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
@@ -428,14 +439,14 @@
       ]
     }
   ],
-  "nodes": 417,
-  "edges": 414,
+  "nodes": 433,
+  "edges": 430,
   "edges_by_type": {
-    "FLOWS_TO": 371,
+    "FLOWS_TO": 386,
     "SIGNAL_TO": 6,
-    "PART_OF": 37
+    "PART_OF": 38
   },
-  "verified_connector_matches": 59,
+  "verified_connector_matches": 60,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -460,6 +471,12 @@
       "id": "OPC_34-50-114_PL3411303",
       "tag": "34-50-114",
       "line_number": "6\"-PL-3411303-BA55"
+    },
+    {
+      "page": 88,
+      "id": "OPC_34-50-112_PL3411206",
+      "tag": "34-50-112",
+      "line_number": "8\"-PL-3411206-BA55"
     }
   ],
   "duplicate_connector_tags": {
@@ -527,6 +544,16 @@
       {
         "page": 3,
         "id": "OPC_34-50-004_PL3400304"
+      }
+    ],
+    "34-50-104": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-104_PL3410404"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-104_PL3412105"
       }
     ],
     "34-50-006": [
@@ -973,6 +1000,10 @@
       {
         "page": 83,
         "id": "OPC_34-50-112_PG3411201"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-112_PL3411206"
       }
     ],
     "34-50-116": [
@@ -996,9 +1027,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 416,
-  "primitive_nodes": 416,
-  "edges_with_provenance": 414,
+  "nodes_with_provenance": 432,
+  "primitive_nodes": 432,
+  "edges_with_provenance": 430,
   "derived_edges": 0,
   "issues": [
     {
@@ -1216,6 +1247,14 @@
       "sheet": "SHEET:222-34-50-030",
       "page": 30,
       "node": "34-PK-010"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-104",
+      "page": 71,
+      "node": "HV-312"
     },
     {
       "severity": "info",
