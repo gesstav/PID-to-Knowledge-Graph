@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_024.json",
-  "reconciliation_sha256": "41ffcce428f85a6e3d16a837332c6d4278292972b1bcf4327792b6d86eae399e",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_025.json",
+  "reconciliation_sha256": "b890886619ec2b098229e9c67407c10f108c0198c399503382ffb324ec069cb2",
   "dispositions": {
-    "NEW_EXTRACTED": 12,
-    "REVIEW_REQUIRED": 193
+    "NEW_EXTRACTED": 13,
+    "REVIEW_REQUIRED": 192
   },
   "contributing_pages": [
     {
@@ -78,9 +78,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_009.json",
-      "extraction_sha256": "2730966d53bb90b5534a0e8faeccc08a6eed1cc52d8244bd9fcedd3f6077f34a",
+      "extraction_sha256": "4650a3ec18251769113ccf7f542953c263205d7bd184212ed6905b3c7014b173",
       "unresolved": [
-        "Five sheet 008 connectors and one sheet 010 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Five sheet 008 connectors, one sheet 010 connector and one sheet 011 connector are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
       ]
     },
@@ -94,6 +94,17 @@
       "unresolved": [
         "Only the incoming overhead connections to E-017A and E-019 and three connector callouts are recorded. Exchanger outlets and other circuits, branches, other connectors, instruments and signals remain untraced.",
         "Exchanger process circuits must remain separate; no paths between circuits are asserted."
+      ]
+    },
+    {
+      "page": 11,
+      "drawing_number": "222-34-50-011",
+      "source_pdf": "docs/P&IDs/222-34-50-011.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_011.json",
+      "extraction_sha256": "229597df2b0153c5b5cf44d6ad38afdae833655810d6c5032252e4b2df8c7e80",
+      "unresolved": [
+        "Only the incoming effluent and top overhead outlet are traced. Vessel bottom outlet, branches, other connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -155,26 +166,20 @@
       ]
     }
   ],
-  "nodes": 116,
-  "edges": 91,
+  "nodes": 123,
+  "edges": 98,
   "edges_by_type": {
-    "FLOWS_TO": 75,
+    "FLOWS_TO": 81,
     "SIGNAL_TO": 4,
-    "PART_OF": 12
+    "PART_OF": 13
   },
-  "verified_connector_matches": 17,
+  "verified_connector_matches": 19,
   "unresolved_connectors": [
     {
       "page": 3,
       "id": "OPC_34-50-104_PL3410404",
       "tag": "34-50-104",
       "line_number": "8\"-PL-3410404-BA22"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-011_PZ3400809",
-      "tag": "34-50-011",
-      "line_number": "24\"-PZ-3400809-FE71"
     },
     {
       "page": 8,
@@ -316,6 +321,10 @@
       {
         "page": 10,
         "id": "OPC_34-50-009_PZ3400907"
+      },
+      {
+        "page": 11,
+        "id": "OPC_34-50-009_PG3401114"
       }
     ],
     "34-50-010": [
@@ -330,6 +339,16 @@
       {
         "page": 9,
         "id": "OPC_34-50-010_PZ3400907"
+      }
+    ],
+    "34-50-011": [
+      {
+        "page": 8,
+        "id": "OPC_34-50-011_PZ3400809"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-011_PG3401114"
       }
     ],
     "34-50-008": [
@@ -362,6 +381,10 @@
         "id": "OPC_34-50-008_PZ3400810"
       },
       {
+        "page": 11,
+        "id": "OPC_34-50-008_PZ3400809"
+      },
+      {
         "page": 20,
         "id": "OPC_34-50-008"
       }
@@ -385,9 +408,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 115,
-  "primitive_nodes": 115,
-  "edges_with_provenance": 91,
+  "nodes_with_provenance": 122,
+  "primitive_nodes": 122,
+  "edges_with_provenance": 98,
   "derived_edges": 0,
   "issues": [
     {
