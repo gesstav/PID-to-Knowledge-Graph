@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generator": "pid-to-kg 0.1.0",
-  "generated_at": "2026-11-17T20:29:34+00:00",
+  "generated_at": "2026-11-17T20:36:06+00:00",
   "plant": {
     "id": "u-34",
     "name": "U-34",
@@ -11,6 +11,7 @@
       "SHEET:01990-34-50-003",
       "SHEET:01990-34-50-004",
       "SHEET:222-34-50-008",
+      "SHEET:01990-34-50-009",
       "SHEET:222-34-50-019",
       "SHEET:222-34-50-020",
       "SHEET:222-34-50-021",
@@ -769,7 +770,8 @@
           "tiles/r11c16.png",
           "source_pdf_crop:right_connector_panel_fullheight",
           "source_pdf_crop:left_connector_panel_fullheight",
-          "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+          "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+          "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
         ],
         "unreadable": [
           "The incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
@@ -988,7 +990,7 @@
       ]
     },
     {
-      "id": "P08.OPC_34-50-009_PZ3408007",
+      "id": "P08.OPC_34-50-009_PZ3400807",
       "type": "OffPageConnector",
       "label": "Effluent to 34-E-012A/B",
       "tag": "34-50-009",
@@ -1000,7 +1002,7 @@
       "attributes": {
         "direction": "out",
         "other_item": "34-E-012A/B",
-        "line_number": "24\"-PZ-3408007-GL21",
+        "line_number": "24\"-PZ-3400807-GL21",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1010,7 +1012,7 @@
           "sheet": "SHEET:222-34-50-008",
           "page": 8,
           "source": "vision",
-          "local_id": "OPC_34-50-009_PZ3408007"
+          "local_id": "OPC_34-50-009_PZ3400807"
         }
       ]
     },
@@ -1042,7 +1044,7 @@
       ]
     },
     {
-      "id": "P08.OPC_34-50-009_PZ3408008",
+      "id": "P08.OPC_34-50-009_PZ3400808",
       "type": "OffPageConnector",
       "label": "Effluent to 34-E-014A/B",
       "tag": "34-50-009",
@@ -1054,7 +1056,7 @@
       "attributes": {
         "direction": "out",
         "other_item": "34-E-014A/B",
-        "line_number": "24\"-PZ-3408008-GL21",
+        "line_number": "24\"-PZ-3400808-GL21",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1064,12 +1066,12 @@
           "sheet": "SHEET:222-34-50-008",
           "page": 8,
           "source": "vision",
-          "local_id": "OPC_34-50-009_PZ3408008"
+          "local_id": "OPC_34-50-009_PZ3400808"
         }
       ]
     },
     {
-      "id": "P08.OPC_34-50-011_PZ3408009",
+      "id": "P08.OPC_34-50-011_PZ3400809",
       "type": "OffPageConnector",
       "label": "Effluent to 34-V-023",
       "tag": "34-50-011",
@@ -1081,7 +1083,7 @@
       "attributes": {
         "direction": "out",
         "other_item": "34-V-023",
-        "line_number": "24\"-PZ-3408009-FE71",
+        "line_number": "24\"-PZ-3400809-FE71",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1091,7 +1093,7 @@
           "sheet": "SHEET:222-34-50-008",
           "page": 8,
           "source": "vision",
-          "local_id": "OPC_34-50-011_PZ3408009"
+          "local_id": "OPC_34-50-011_PZ3400809"
         }
       ]
     },
@@ -1108,7 +1110,7 @@
       "attributes": {
         "direction": "in",
         "other_item": "34-E-014 A/B",
-        "line_number": "24\"-PZ-3400906-EF91",
+        "line_number": "24\"-PZ-3400906-FE91",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1177,7 +1179,7 @@
       ]
     },
     {
-      "id": "P08.OPC_34-50-010_PZ3408010",
+      "id": "P08.OPC_34-50-010_PZ3400810",
       "type": "OffPageConnector",
       "label": "Hot separator overhead to 34-E-019",
       "tag": "34-50-010",
@@ -1189,7 +1191,7 @@
       "attributes": {
         "direction": "out",
         "other_item": "34-E-019",
-        "line_number": "18\"-PZ-3408010-FD21",
+        "line_number": "18\"-PZ-3400810-FD21",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1199,7 +1201,7 @@
           "sheet": "SHEET:222-34-50-008",
           "page": 8,
           "source": "vision",
-          "local_id": "OPC_34-50-010_PZ3408010"
+          "local_id": "OPC_34-50-010_PZ3400810"
         }
       ]
     },
@@ -1231,7 +1233,7 @@
       ]
     },
     {
-      "id": "P08.OPC_34-50-005_PG3408004",
+      "id": "P08.OPC_34-50-005_PG3400804",
       "type": "OffPageConnector",
       "label": "Recycle gas to 34-H-005",
       "tag": "34-50-005",
@@ -1243,7 +1245,7 @@
       "attributes": {
         "direction": "out",
         "other_item": "34-H-005",
-        "line_number": "12\"-PG-3408004-GE21",
+        "line_number": "12\"-PG-3400804-GE21",
         "source_pdfs": [
           "docs/P&IDs/222-34-50-008.pdf"
         ]
@@ -1253,7 +1255,186 @@
           "sheet": "SHEET:222-34-50-008",
           "page": 8,
           "source": "vision",
-          "local_id": "OPC_34-50-005_PG3408004"
+          "local_id": "OPC_34-50-005_PG3400804"
+        }
+      ]
+    },
+    {
+      "id": "SHEET:01990-34-50-009",
+      "type": "Sheet",
+      "label": "01990-34-50-009",
+      "name": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (2 of 3), Piping & Instrument Diagram",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 1.0,
+      "attributes": {
+        "page": 9,
+        "drawing_number": "01990-34-50-009",
+        "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (2 of 3), Piping & Instrument Diagram",
+        "revision": "5",
+        "drawing_type": "pid",
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "notes": [],
+        "tiles_reviewed": [
+          "overview.png",
+          "tiles/r6c9.png",
+          "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+        ],
+        "unreadable": [
+          "Five sheet 008 connector callouts are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+          "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
+        ],
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "P09.OPC_34-50-008_PZ3400807",
+      "type": "OffPageConnector",
+      "label": "Effluent from 34-E-011",
+      "tag": "34-50-008",
+      "name": "Effluent from 34-E-011",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "in",
+        "other_drawing": "34-50-008",
+        "other_item": "34-E-011",
+        "line_number": "24\"-PZ-3400807-GL21",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "OPC_34-50-008_PZ3400807"
+        }
+      ]
+    },
+    {
+      "id": "P09.OPC_34-50-008_PZ3400808",
+      "type": "OffPageConnector",
+      "label": "Effluent from 34-E-013",
+      "tag": "34-50-008",
+      "name": "Effluent from 34-E-013",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "in",
+        "other_drawing": "34-50-008",
+        "other_item": "34-E-013",
+        "line_number": "24\"-PZ-3400808-GL21",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "OPC_34-50-008_PZ3400808"
+        }
+      ]
+    },
+    {
+      "id": "P09.OPC_34-50-008_PZ3400906",
+      "type": "OffPageConnector",
+      "label": "Effluent to 34-E-015",
+      "tag": "34-50-008",
+      "name": "Effluent to 34-E-015",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "out",
+        "other_drawing": "34-50-008",
+        "other_item": "34-E-015",
+        "line_number": "24\"-PZ-3400906-FE91",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "OPC_34-50-008_PZ3400906"
+        }
+      ]
+    },
+    {
+      "id": "P09.OPC_34-50-008_PZ3400905",
+      "type": "OffPageConnector",
+      "label": "Effluent to 34-E-013",
+      "tag": "34-50-008",
+      "name": "Effluent to 34-E-013",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "out",
+        "other_drawing": "34-50-008",
+        "other_item": "34-E-013",
+        "line_number": "24\"-PZ-3400905-GL21",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "OPC_34-50-008_PZ3400905"
+        }
+      ]
+    },
+    {
+      "id": "P09.OPC_34-50-008_PG3400806",
+      "type": "OffPageConnector",
+      "label": "Recycle gas from 34-K-005",
+      "tag": "34-50-008",
+      "name": "Recycle gas from 34-K-005",
+      "sheets": [
+        "SHEET:01990-34-50-009"
+      ],
+      "confidence": 0.9,
+      "attributes": {
+        "direction": "in",
+        "other_drawing": "34-50-008",
+        "other_item": "34-K-005",
+        "line_number": "4\"-PG-3400806-FA21",
+        "source_pdfs": [
+          "docs/P&IDs/222-34-50-009.pdf"
+        ]
+      },
+      "provenance": [
+        {
+          "sheet": "SHEET:01990-34-50-009",
+          "page": 9,
+          "source": "vision",
+          "local_id": "OPC_34-50-008_PG3400806"
         }
       ]
     },
@@ -3592,7 +3773,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3402001_TO_E018C"
           }
@@ -3621,7 +3803,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3402001_TO_E018C"
           }
@@ -3650,7 +3833,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3400806_TO_009"
           }
@@ -3679,7 +3863,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3400806_TO_009"
           }
@@ -3707,7 +3892,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_E018C_TO_E018B"
           }
@@ -3735,7 +3921,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_E018C_TO_E018B"
           }
@@ -3763,7 +3950,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_E018B_TO_E018A"
           }
@@ -3791,7 +3979,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_E018B_TO_E018A"
           }
@@ -3820,7 +4009,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3400801_TO_E015"
           }
@@ -3849,7 +4039,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "L_PG3400801_TO_E015"
           }
@@ -4745,6 +4936,221 @@
     },
     {
       "id": "E00059",
+      "source": "P08.OPC_34-50-009_PZ3400807",
+      "target": "P09.OPC_34-50-008_PZ3400807",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "24\"-PZ-3400807-GL21",
+        "match_evidence": [
+          "matching printed line number, temperature and reciprocal source/destination descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 8,
+            "drawing_number": "222-34-50-008",
+            "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r4c11.png",
+              "tiles/r11c16.png",
+              "source_pdf_crop:right_connector_panel_fullheight",
+              "source_pdf_crop:left_connector_panel_fullheight",
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
+            ],
+            "local_id": "OPC_34-50-009_PZ3400807"
+          },
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "OPC_34-50-008_PZ3400807"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00060",
+      "source": "P08.OPC_34-50-009_PZ3400808",
+      "target": "P09.OPC_34-50-008_PZ3400808",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "24\"-PZ-3400808-GL21",
+        "match_evidence": [
+          "matching printed line number, temperature and reciprocal source/destination descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 8,
+            "drawing_number": "222-34-50-008",
+            "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r4c11.png",
+              "tiles/r11c16.png",
+              "source_pdf_crop:right_connector_panel_fullheight",
+              "source_pdf_crop:left_connector_panel_fullheight",
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
+            ],
+            "local_id": "OPC_34-50-009_PZ3400808"
+          },
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "OPC_34-50-008_PZ3400808"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00061",
+      "source": "P09.OPC_34-50-008_PZ3400906",
+      "target": "P08.OPC_34-50-009_PZ3400906",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "24\"-PZ-3400906-FE91",
+        "match_evidence": [
+          "matching printed line number, temperature and reciprocal source/destination descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "OPC_34-50-008_PZ3400906"
+          },
+          {
+            "page": 8,
+            "drawing_number": "222-34-50-008",
+            "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r4c11.png",
+              "tiles/r11c16.png",
+              "source_pdf_crop:right_connector_panel_fullheight",
+              "source_pdf_crop:left_connector_panel_fullheight",
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
+            ],
+            "local_id": "OPC_34-50-009_PZ3400906"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00062",
+      "source": "P09.OPC_34-50-008_PZ3400905",
+      "target": "P08.OPC_34-50-009_PZ3400905",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "24\"-PZ-3400905-GL21",
+        "match_evidence": [
+          "matching printed line number, temperature and reciprocal source/destination descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "OPC_34-50-008_PZ3400905"
+          },
+          {
+            "page": 8,
+            "drawing_number": "222-34-50-008",
+            "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r4c11.png",
+              "tiles/r11c16.png",
+              "source_pdf_crop:right_connector_panel_fullheight",
+              "source_pdf_crop:left_connector_panel_fullheight",
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
+            ],
+            "local_id": "OPC_34-50-009_PZ3400905"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00063",
+      "source": "P08.OPC_34-50-009_PG3400806",
+      "target": "P09.OPC_34-50-008_PG3400806",
+      "type": "FLOWS_TO",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "off_page": true,
+        "line_number": "4\"-PG-3400806-FA21",
+        "match_evidence": [
+          "matching printed line number, temperature and reciprocal source/destination descriptions"
+        ],
+        "source_evidence": [
+          {
+            "page": 8,
+            "drawing_number": "222-34-50-008",
+            "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r4c11.png",
+              "tiles/r11c16.png",
+              "source_pdf_crop:right_connector_panel_fullheight",
+              "source_pdf_crop:left_connector_panel_fullheight",
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
+            ],
+            "local_id": "OPC_34-50-009_PG3400806"
+          },
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "OPC_34-50-008_PG3400806"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00064",
       "source": "P01.OPC_34-50-002",
       "target": "P02.OPC_34-50-001",
       "type": "FLOWS_TO",
@@ -4790,7 +5196,7 @@
       }
     },
     {
-      "id": "E00060",
+      "id": "E00065",
       "source": "P01.OPC_34-50-003",
       "target": "P03.OPC_34-50-001_PL3400110",
       "type": "FLOWS_TO",
@@ -4840,7 +5246,7 @@
       }
     },
     {
-      "id": "E00061",
+      "id": "E00066",
       "source": "P02.OPC_34-50-003_PL3400203",
       "target": "P03.OPC_34-50-002_PL3400203",
       "type": "FLOWS_TO",
@@ -4891,7 +5297,7 @@
       }
     },
     {
-      "id": "E00062",
+      "id": "E00067",
       "source": "P21.OPC_34-50-022",
       "target": "P23.OPC_34-50-022",
       "type": "FLOWS_TO",
@@ -4936,7 +5342,7 @@
       }
     },
     {
-      "id": "E00063",
+      "id": "E00068",
       "source": "P20.OPC_34-50-008",
       "target": "P08.OPC_34-50-020",
       "type": "FLOWS_TO",
@@ -4978,7 +5384,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "OPC_34-50-020"
           }
@@ -4986,7 +5393,7 @@
       }
     },
     {
-      "id": "E00064",
+      "id": "E00069",
       "source": "P19.OPC_34-50-020_PG3401901",
       "target": "P20.OPC_34-50-019",
       "type": "FLOWS_TO",
@@ -5037,7 +5444,7 @@
       }
     },
     {
-      "id": "E00065",
+      "id": "E00070",
       "source": "P04.OPC_34-50-003_PL3400402",
       "target": "P03.OPC_34-50-004_PL3400402",
       "type": "FLOWS_TO",
@@ -5088,7 +5495,7 @@
       }
     },
     {
-      "id": "E00066",
+      "id": "E00071",
       "source": "P03.OPC_34-50-004_PL3400304",
       "target": "P04.OPC_34-50-003_PL3400304",
       "type": "FLOWS_TO",
@@ -5139,7 +5546,7 @@
       }
     },
     {
-      "id": "E00067",
+      "id": "E00072",
       "source": "P29.OPC_34-50-003_CH3402904",
       "target": "P03.OPC_34-50-029_CH3402904",
       "type": "FLOWS_TO",
@@ -5195,7 +5602,7 @@
       }
     },
     {
-      "id": "E00068",
+      "id": "E00073",
       "source": "SHEET:222-34-50-001",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5220,7 +5627,7 @@
       }
     },
     {
-      "id": "E00069",
+      "id": "E00074",
       "source": "SHEET:222-34-50-002",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5246,7 +5653,7 @@
       }
     },
     {
-      "id": "E00070",
+      "id": "E00075",
       "source": "SHEET:01990-34-50-003",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5276,7 +5683,7 @@
       }
     },
     {
-      "id": "E00071",
+      "id": "E00076",
       "source": "SHEET:01990-34-50-004",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5302,7 +5709,7 @@
       }
     },
     {
-      "id": "E00072",
+      "id": "E00077",
       "source": "SHEET:222-34-50-008",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5320,7 +5727,8 @@
               "tiles/r11c16.png",
               "source_pdf_crop:right_connector_panel_fullheight",
               "source_pdf_crop:left_connector_panel_fullheight",
-              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))"
+              "source_pdf_crop:recycle_gas_E018_train (scale=2, crop=(1600,500,500,420))",
+              "source_render_crop:connector_panels (page.png, normalized x=0.015..0.18 y=0.62..0.76 and x=0.70..0.84 y=0.07..0.88)"
             ],
             "local_id": "sheet"
           }
@@ -5328,7 +5736,30 @@
       }
     },
     {
-      "id": "E00073",
+      "id": "E00078",
+      "source": "SHEET:01990-34-50-009",
+      "target": "PLANT:u-34",
+      "type": "PART_OF",
+      "confidence": 1.0,
+      "derived": false,
+      "attributes": {
+        "source_evidence": [
+          {
+            "page": 9,
+            "drawing_number": "01990-34-50-009",
+            "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+            "reviewed_regions": [
+              "overview.png",
+              "tiles/r6c9.png",
+              "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+            ],
+            "local_id": "sheet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E00079",
       "source": "SHEET:222-34-50-019",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5355,7 +5786,7 @@
       }
     },
     {
-      "id": "E00074",
+      "id": "E00080",
       "source": "SHEET:222-34-50-020",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5384,7 +5815,7 @@
       }
     },
     {
-      "id": "E00075",
+      "id": "E00081",
       "source": "SHEET:222-34-50-021",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5409,7 +5840,7 @@
       }
     },
     {
-      "id": "E00076",
+      "id": "E00082",
       "source": "SHEET:01990-34-50-023",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5434,7 +5865,7 @@
       }
     },
     {
-      "id": "E00077",
+      "id": "E00083",
       "source": "SHEET:01990-34-50-029",
       "target": "PLANT:u-34",
       "type": "PART_OF",
@@ -5466,20 +5897,20 @@
     }
   ],
   "stats": {
-    "nodes": 101,
-    "edges": 77,
+    "nodes": 107,
+    "edges": 83,
     "nodes_by_type": {
       "Component": 6,
       "Equipment": 19,
       "Instrument": 3,
-      "OffPageConnector": 35,
+      "OffPageConnector": 40,
       "PipeSegment": 27,
       "Plant": 1,
-      "Sheet": 10
+      "Sheet": 11
     },
     "edges_by_type": {
-      "FLOWS_TO": 63,
-      "PART_OF": 10,
+      "FLOWS_TO": 68,
+      "PART_OF": 11,
       "SIGNAL_TO": 4
     },
     "loops_by_type": {},

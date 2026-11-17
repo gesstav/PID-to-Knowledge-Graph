@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "page": 9,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-009",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (2 of 3), Piping & Instrument Diagram",
+    "revision": "5",
+    "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"
+  },
+  "equipment": [],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-50-008_PZ3400807",
+      "tag": "34-50-008",
+      "name": "Effluent from 34-E-011",
+      "direction": "in",
+      "other_drawing": "34-50-008",
+      "other_item": "34-E-011",
+      "line_number": "24\"-PZ-3400807-GL21",
+      "notes": "Connector, source and line number verified in left connector panel crop."
+    },
+    {
+      "id": "OPC_34-50-008_PZ3400808",
+      "tag": "34-50-008",
+      "name": "Effluent from 34-E-013",
+      "direction": "in",
+      "other_drawing": "34-50-008",
+      "other_item": "34-E-013",
+      "line_number": "24\"-PZ-3400808-GL21",
+      "notes": "Connector, source and line number verified in left connector panel crop."
+    },
+    {
+      "id": "OPC_34-50-008_PZ3400906",
+      "tag": "34-50-008",
+      "name": "Effluent to 34-E-015",
+      "direction": "out",
+      "other_drawing": "34-50-008",
+      "other_item": "34-E-015",
+      "line_number": "24\"-PZ-3400906-FE91",
+      "notes": "Connector, destination and line number verified in left connector panel crop."
+    },
+    {
+      "id": "OPC_34-50-008_PZ3400905",
+      "tag": "34-50-008",
+      "name": "Effluent to 34-E-013",
+      "direction": "out",
+      "other_drawing": "34-50-008",
+      "other_item": "34-E-013",
+      "line_number": "24\"-PZ-3400905-GL21",
+      "notes": "Connector, destination and line number verified in left connector panel crop."
+    },
+    {
+      "id": "OPC_34-50-008_PG3400806",
+      "tag": "34-50-008",
+      "name": "Recycle gas from 34-K-005",
+      "direction": "in",
+      "other_drawing": "34-50-008",
+      "other_item": "34-K-005",
+      "line_number": "4\"-PG-3400806-FA21",
+      "notes": "Connector, source and line number verified in left connector panel crop."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r6c9.png",
+    "source_render_crop:left_connector_panel (page.png, crop=(300,550,3000,5350))"
+  ],
+  "unreadable": [
+    "Five sheet 008 connector callouts are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+    "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
+  ]
+}

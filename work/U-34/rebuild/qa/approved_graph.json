@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_022.json",
-  "reconciliation_sha256": "54f57c4d7a58db41512674cebe7e4fe22be16a816600cb86dff911e303963f99",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_023.json",
+  "reconciliation_sha256": "c8a45f97e64c9084c853fb2b22c98154952e872f9f888cd308de8e3bc942636c",
   "dispositions": {
-    "NEW_EXTRACTED": 10,
-    "REVIEW_REQUIRED": 195
+    "NEW_EXTRACTED": 11,
+    "REVIEW_REQUIRED": 194
   },
   "contributing_pages": [
     {
@@ -66,10 +66,22 @@
       "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_008.json",
-      "extraction_sha256": "1bc91d9e99ecbc340a5a64c76df4622f9ee2e1efb9ff4da5ad60dcbc80467657",
+      "extraction_sha256": "f2a6e461872f1cfbc5df16ef32ac10f8f23519cf6fb7a7d52a0d074ba2951d62",
       "unresolved": [
         "The incoming recycle-gas path through E-018C/B/A to E-015 and the branch to the E-016 connector are traced. Other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
         "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node."
+      ]
+    },
+    {
+      "page": 9,
+      "drawing_number": "01990-34-50-009",
+      "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_009.json",
+      "extraction_sha256": "d1b8aec1de7ea659cfecd4c62a6144ca75fd9574d75c64d2ac8ff6eee57fd0a1",
+      "unresolved": [
+        "Five sheet 008 connector callouts are verified. Their on-sheet exchanger circuits, other connectors, branches, instruments and signals remain untraced.",
+        "Exchanger process circuits must remain separate; no exchanger topology has been asserted from connector labels alone."
       ]
     },
     {
@@ -131,14 +143,14 @@
       ]
     }
   ],
-  "nodes": 101,
-  "edges": 77,
+  "nodes": 107,
+  "edges": 83,
   "edges_by_type": {
-    "FLOWS_TO": 63,
+    "FLOWS_TO": 68,
     "SIGNAL_TO": 4,
-    "PART_OF": 10
+    "PART_OF": 11
   },
-  "verified_connector_matches": 9,
+  "verified_connector_matches": 14,
   "unresolved_connectors": [
     {
       "page": 3,
@@ -148,51 +160,21 @@
     },
     {
       "page": 8,
-      "id": "OPC_34-50-009_PZ3408007",
-      "tag": "34-50-009",
-      "line_number": "24\"-PZ-3408007-GL21"
-    },
-    {
-      "page": 8,
       "id": "OPC_34-50-010_PZ3401001",
       "tag": "34-50-010",
       "line_number": "18\"-PZ-3401001-FD21"
     },
     {
       "page": 8,
-      "id": "OPC_34-50-009_PZ3408008",
-      "tag": "34-50-009",
-      "line_number": "24\"-PZ-3408008-GL21"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-011_PZ3408009",
+      "id": "OPC_34-50-011_PZ3400809",
       "tag": "34-50-011",
-      "line_number": "24\"-PZ-3408009-FE71"
+      "line_number": "24\"-PZ-3400809-FE71"
     },
     {
       "page": 8,
-      "id": "OPC_34-50-009_PZ3400906",
-      "tag": "34-50-009",
-      "line_number": "24\"-PZ-3400906-EF91"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-009_PZ3400905",
-      "tag": "34-50-009",
-      "line_number": "24\"-PZ-3400905-GL21"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-009_PG3400806",
-      "tag": "34-50-009",
-      "line_number": "4\"-PG-3400806-FA21"
-    },
-    {
-      "page": 8,
-      "id": "OPC_34-50-010_PZ3408010",
+      "id": "OPC_34-50-010_PZ3400810",
       "tag": "34-50-010",
-      "line_number": "18\"-PZ-3408010-FD21"
+      "line_number": "18\"-PZ-3400810-FD21"
     },
     {
       "page": 8,
@@ -202,9 +184,9 @@
     },
     {
       "page": 8,
-      "id": "OPC_34-50-005_PG3408004",
+      "id": "OPC_34-50-005_PG3400804",
       "tag": "34-50-005",
-      "line_number": "12\"-PG-3408004-GE21"
+      "line_number": "12\"-PG-3400804-GE21"
     },
     {
       "page": 19,
@@ -313,11 +295,11 @@
     "34-50-009": [
       {
         "page": 8,
-        "id": "OPC_34-50-009_PZ3408007"
+        "id": "OPC_34-50-009_PZ3400807"
       },
       {
         "page": 8,
-        "id": "OPC_34-50-009_PZ3408008"
+        "id": "OPC_34-50-009_PZ3400808"
       },
       {
         "page": 8,
@@ -339,7 +321,33 @@
       },
       {
         "page": 8,
-        "id": "OPC_34-50-010_PZ3408010"
+        "id": "OPC_34-50-010_PZ3400810"
+      }
+    ],
+    "34-50-008": [
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400807"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400808"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400906"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400905"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PG3400806"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-008"
       }
     ],
     "34-50-022": [
@@ -361,9 +369,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 100,
-  "primitive_nodes": 100,
-  "edges_with_provenance": 77,
+  "nodes_with_provenance": 106,
+  "primitive_nodes": 106,
+  "edges_with_provenance": 83,
   "derived_edges": 0,
   "issues": [
     {

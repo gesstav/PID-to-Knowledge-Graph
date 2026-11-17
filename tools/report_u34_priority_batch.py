@@ -287,7 +287,7 @@ def main() -> None:
                 {
                     "page": 8,
                     "connector_id": "34-50-009",
-                    "line_number": '24"-PZ-3408007-GL21',
+                    "line_number": '24"-PZ-3400807-GL21',
                     "reason": "The effluent continuation to 34-E-012A/B has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
@@ -299,19 +299,19 @@ def main() -> None:
                 {
                     "page": 8,
                     "connector_id": "34-50-009",
-                    "line_number": '24"-PZ-3408008-GL21',
+                    "line_number": '24"-PZ-3400808-GL21',
                     "reason": "The effluent continuation to 34-E-014A/B has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
                     "page": 8,
                     "connector_id": "34-50-011",
-                    "line_number": '24"-PZ-3408009-FE71',
+                    "line_number": '24"-PZ-3400809-FE71',
                     "reason": "The effluent continuation to 34-V-023 has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
                     "page": 8,
                     "connector_id": "34-50-009",
-                    "line_number": '24"-PZ-3400906-EF91',
+                    "line_number": '24"-PZ-3400906-FE91',
                     "reason": "The effluent source 34-E-014 A/B has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
@@ -329,7 +329,7 @@ def main() -> None:
                 {
                     "page": 8,
                     "connector_id": "34-50-010",
-                    "line_number": '18"-PZ-3408010-FD21',
+                    "line_number": '18"-PZ-3400810-FD21',
                     "reason": "The hot-separator overhead continuation to 34-E-019 has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
@@ -341,7 +341,7 @@ def main() -> None:
                 {
                     "page": 8,
                     "connector_id": "34-50-005",
-                    "line_number": '12"-PG-3408004-GE21',
+                    "line_number": '12"-PG-3400804-GE21',
                     "reason": "The recycle-gas continuation to 34-H-005 has a verified callout, but its partner sheet has not been reviewed.",
                 },
                 {
