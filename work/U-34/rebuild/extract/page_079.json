@@ -6,17 +6,22 @@
     {"id": "34-E-045", "tag": "34-E-045", "kind": "heat_exchanger", "name": "Stripper bottoms - fractionator bottoms exchanger", "attributes": {"verified_single_circuit_lines": ["L_PZ3410319_TO_E045", "L_E045_TO_V051"]}, "notes": "Only the stripper-bottoms process circuit is emitted; the other exchanger circuit is excluded."},
     {"id": "34-V-051", "tag": "34-V-051", "kind": "vertical_vessel", "name": "Preflash drum", "notes": "Tag, vessel symbol and inlet verified in source render."}
   ],
-  "components": [],
+  "components": [
+    {"id": "PV-314", "tag": "PV-314", "kind": "control_valve", "fail_position": "FC", "notes": "Pressure-control valve shown on the preflash drum overhead; a bypass is also shown."}
+  ],
   "instruments": [],
   "lines": [
     {"id": "L_PZ3410319_TO_E045", "line_number": "12\"-PZ-3410319-BA55", "size": "12\"", "service": "PZ", "from": "OPC_34-50-103_PZ3410319", "to": "34-E-045", "flow_direction": "shown", "notes": "Incoming hydrocarbons from sheet 103 run right and up into the exchanger's bottom connection."},
-    {"id": "L_E045_TO_V051", "line_number": "16\"-PZ-3411209-BA55", "size": "16\"", "service": "PZ", "from": "34-E-045", "to": "34-V-051", "flow_direction": "shown", "notes": "The exchanger's top connection runs up and right into the preflash drum, on the same visually shown circuit."}
+    {"id": "L_E045_TO_V051", "line_number": "16\"-PZ-3411209-BA55", "size": "16\"", "service": "PZ", "from": "34-E-045", "to": "34-V-051", "flow_direction": "shown", "notes": "The exchanger's top connection runs up and right into the preflash drum, on the same visually shown circuit."},
+    {"id": "L_V051_TO_PV314", "line_number": "12\"-PG-3411201-BA55", "size": "12\"", "service": "PG", "from": "34-V-051", "to": "PV-314", "flow_direction": "shown", "notes": "The preflash drum overhead rises then runs right to PV-314."},
+    {"id": "L_PV314_TO_116", "line_number": "12\"-PG-3411201-BA55", "size": "12\"", "service": "PG", "from": "PV-314", "to": "OPC_34-50-116_PG3411201", "flow_direction": "shown", "notes": "The controlled overhead runs right, down and right to sheet 116; a valve bypass is also shown."}
   ],
   "signals": [],
   "off_page_connectors": [
-    {"id": "OPC_34-50-103_PZ3410319", "tag": "34-50-103", "name": "Hydrocarbons from 34-C-045", "direction": "in", "other_drawing": "34-50-103", "other_item": "34-C-045", "line_number": "12\"-PZ-3410319-BA55", "notes": "Connector, source, line number and 232°C-HC condition verified in source-render crop."}
+    {"id": "OPC_34-50-103_PZ3410319", "tag": "34-50-103", "name": "Hydrocarbons from 34-C-045", "direction": "in", "other_drawing": "34-50-103", "other_item": "34-C-045", "line_number": "12\"-PZ-3410319-BA55", "notes": "Connector, source, line number and 232°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-116_PG3411201", "tag": "34-50-116", "name": "Preflash drum overhead to 34-C-052", "direction": "out", "other_drawing": "34-50-116", "other_item": "34-C-052", "line_number": "12\"-PG-3411201-BA55", "notes": "Connector, destination, line number and 254°C-HC condition verified in source-render crop and overview."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:preflash_feed (page.png, normalized x=0.01..0.34, y=0.26..0.86)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.79..0.999)"],
-  "unreadable": ["Only the sheet 103 hydrocarbons through the stripper-bottoms circuit of 34-E-045 to preflash drum 34-V-051 are traced. The exchanger's other circuit, drum outlets, pumps, other branches and connectors, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:preflash_feed (page.png, normalized x=0.01..0.34, y=0.26..0.86)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.79..0.999)", "source_render_crop:preflash_overhead (page.png, normalized x=0.17..0.82, y=0.08..0.50)"],
+  "unreadable": ["The sheet 103 hydrocarbons through the stripper-bottoms circuit of 34-E-045 to preflash drum 34-V-051, and preflash overhead through PV-314 to sheet 116 are traced. The exchanger's other circuit, bottoms, pumps, valve bypass, other branches and connectors, instruments and signals remain untraced."]
 }

@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_044.json",
-  "reconciliation_sha256": "60cb921b889a2813fd33749e8a58e113aab8f45b268403896832c8e0888403de",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_045.json",
+  "reconciliation_sha256": "6c0e362aa01cabe88c26818afe6fcc36aee1d4b245089da688842544141439da",
   "dispositions": {
-    "NEW_EXTRACTED": 35,
-    "REVIEW_REQUIRED": 170
+    "NEW_EXTRACTED": 36,
+    "REVIEW_REQUIRED": 169
   },
   "contributing_pages": [
     {
@@ -389,9 +389,20 @@
       "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_079.json",
-      "extraction_sha256": "4d876921946a4f65dc8a9a7151db6c9252ab7840b278a8e8909781d6e4429c63",
+      "extraction_sha256": "68b13ccabe5aad69a166f1d9c3eecaba30c3ee4bb1974e4748e2d3e6ec5717c1",
       "unresolved": [
-        "Only the sheet 103 hydrocarbons through the stripper-bottoms circuit of 34-E-045 to preflash drum 34-V-051 are traced. The exchanger's other circuit, drum outlets, pumps, other branches and connectors, instruments and signals remain untraced."
+        "The sheet 103 hydrocarbons through the stripper-bottoms circuit of 34-E-045 to preflash drum 34-V-051, and preflash overhead through PV-314 to sheet 116 are traced. The exchanger's other circuit, bottoms, pumps, valve bypass, other branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 83,
+      "drawing_number": "222-34-50-116",
+      "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_083.json",
+      "extraction_sha256": "5598044d02b622c1c4d1c64e95d2c9c97b9e83ba758d3032d3d59007dc1c3960",
+      "unresolved": [
+        "Only the preflash overhead inlet to the product fractionator is traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -406,14 +417,14 @@
       ]
     }
   ],
-  "nodes": 389,
-  "edges": 385,
+  "nodes": 397,
+  "edges": 393,
   "edges_by_type": {
-    "FLOWS_TO": 344,
+    "FLOWS_TO": 351,
     "SIGNAL_TO": 6,
-    "PART_OF": 35
+    "PART_OF": 36
   },
-  "verified_connector_matches": 56,
+  "verified_connector_matches": 57,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -932,11 +943,21 @@
         "page": 26,
         "id": "OPC_34-50-027_H3402622"
       }
+    ],
+    "34-50-112": [
+      {
+        "page": 70,
+        "id": "OPC_34-50-112_PZ3410319"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-112_PG3411201"
+      }
     ]
   },
-  "nodes_with_provenance": 388,
-  "primitive_nodes": 388,
-  "edges_with_provenance": 385,
+  "nodes_with_provenance": 396,
+  "primitive_nodes": 396,
+  "edges_with_provenance": 393,
   "derived_edges": 0,
   "issues": [
     {
