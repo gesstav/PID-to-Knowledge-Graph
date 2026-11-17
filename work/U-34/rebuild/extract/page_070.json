@@ -11,20 +11,27 @@
   "equipment": [
     {"id": "34-C-045", "tag": "34-C-045", "kind": "column", "name": "HC stripper", "notes": "Column tag, symbol and service verified in source render."}
   ],
-  "components": [],
+  "components": [
+    {"id": "FV-306", "tag": "FV-306", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve shown on the stripper bottoms outlet; a bypass is also shown."}
+  ],
   "instruments": [],
   "lines": [
     {"id": "L_PZ3401406_TO_C045", "line_number": "12\"-PZ-3401406-BA55", "size": "12\"", "service": "PZ", "from": "OPC_34-50-014_PZ3401406", "to": "34-C-045", "flow_direction": "shown", "notes": "The incoming hot flash liquid runs right into the stripper."},
-    {"id": "L_PZ3401004_TO_C045", "line_number": "10\"-PZ-3401004-FA52", "size": "10\"", "service": "PZ", "from": "OPC_34-50-010_PZ3401004", "to": "34-C-045", "flow_direction": "shown", "notes": "The incoming cold flash drum liquid runs right into the stripper; its start-up circulation branch is not traced."}
+    {"id": "L_PZ3401004_TO_C045", "line_number": "10\"-PZ-3401004-FA52", "size": "10\"", "service": "PZ", "from": "OPC_34-50-010_PZ3401004", "to": "34-C-045", "flow_direction": "shown", "notes": "The incoming cold flash drum liquid runs right into the stripper; its start-up circulation branch is not traced."},
+    {"id": "L_C045_TO_106", "line_number": "16\"-PG-3410301-AA52", "size": "16\"", "service": "PG", "from": "34-C-045", "to": "OPC_34-50-106_PG3410301", "flow_direction": "shown", "notes": "The stripper overhead runs right and up to sheet 106."},
+    {"id": "L_C045_TO_FV306", "line_number": "16\"-PL-3410305-BA55", "size": "16\"", "service": "PL", "from": "34-C-045", "to": "FV-306", "flow_direction": "shown", "notes": "The stripper bottom outlet runs right and down to FV-306."},
+    {"id": "L_FV306_TO_112", "line_number": "12\"-PZ-3410319-BA55", "size": "12\"", "service": "PZ", "from": "FV-306", "to": "OPC_34-50-112_PZ3410319", "flow_direction": "shown", "notes": "The controlled bottoms outlet runs right to sheet 112; a valve bypass is also shown."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-014_PZ3401406", "tag": "34-50-014", "name": "Hot flash liquid from 34-V-024", "direction": "in", "other_drawing": "34-50-014", "other_item": "34-V-024", "line_number": "12\"-PZ-3401406-BA55", "notes": "Connector, source, line number and 317°C-HC condition verified in source-render crop."},
-    {"id": "OPC_34-50-010_PZ3401004", "tag": "34-50-010", "name": "HC cold flash drum liquid from 34-E-017A", "direction": "in", "other_drawing": "34-50-010", "other_item": "34-E-017A", "line_number": "10\"-PZ-3401004-FA52", "notes": "Connector, source, line number and 248°C-HC condition verified in source-render crop; reciprocal connection not yet verified."}
+    {"id": "OPC_34-50-010_PZ3401004", "tag": "34-50-010", "name": "HC cold flash drum liquid from 34-E-017A", "direction": "in", "other_drawing": "34-50-010", "other_item": "34-E-017A", "line_number": "10\"-PZ-3401004-FA52", "notes": "Connector, source, line number and 248°C-HC condition verified in source-render crop; reciprocal connection not yet verified."},
+    {"id": "OPC_34-50-106_PG3410301", "tag": "34-50-106", "name": "HC stripper overhead to 34-EA-043", "direction": "out", "other_drawing": "34-50-106", "other_item": "34-EA-043", "line_number": "16\"-PG-3410301-AA52", "notes": "Connector, destination, line number and 112°C-PP condition verified in source-render crop."},
+    {"id": "OPC_34-50-112_PZ3410319", "tag": "34-50-112", "name": "HC stripper bottoms to 34-E-045", "direction": "out", "other_drawing": "34-50-112", "other_item": "34-E-045", "line_number": "12\"-PZ-3410319-BA55", "notes": "Connector, destination, line number and 232°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:flash_liquid (page.png, normalized x=0.01..0.56, y=0.26..0.76)", "source_render_crop:title (page.png, normalized x=0.80..0.99, y=0.78..0.998)"],
+  "tiles_reviewed": ["overview.png", "source_render_crop:flash_liquid (page.png, normalized x=0.01..0.56, y=0.26..0.76)", "source_render_crop:title (page.png, normalized x=0.80..0.99, y=0.78..0.998)", "source_render_crop:overhead (page.png, normalized x=0.35..0.82, y=0.07..0.39)", "source_render_crop:bottoms (page.png, normalized x=0.35..0.82, y=0.55..0.84)"],
   "unreadable": [
-    "Only the sheet 014 hot flash liquid and sheet 010 cold flash drum liquid inlets to the stripper are traced. The reciprocal sheet 010 connection, stripper outlets, other connections and branches, instruments and signals remain untraced."
+    "The sheet 014 and sheet 010 liquid inlets, stripper overhead to sheet 106 and bottoms through FV-306 to sheet 112 are traced. The reciprocal sheet 010 connection, valve bypass, other connections and branches, instruments and signals remain untraced."
   ]
 }

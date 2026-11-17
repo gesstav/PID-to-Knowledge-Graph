@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_043.json",
-  "reconciliation_sha256": "972bbaa5419b6fbac291f33cb4e225af54bf3f18b30a2cbb48135681614a752a",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_044.json",
+  "reconciliation_sha256": "60cb921b889a2813fd33749e8a58e113aab8f45b268403896832c8e0888403de",
   "dispositions": {
-    "NEW_EXTRACTED": 33,
-    "REVIEW_REQUIRED": 172
+    "NEW_EXTRACTED": 35,
+    "REVIEW_REQUIRED": 170
   },
   "contributing_pages": [
     {
@@ -356,9 +356,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_070.json",
-      "extraction_sha256": "d19f27e9d7764f22905633ab3efc5930491da4596e81a36d7aecb98ec4ac5690",
+      "extraction_sha256": "498969ce3d5376081ba3e7d6ec9f975bf2c0ebb8a6e9058a2acbebe23342096a",
       "unresolved": [
-        "Only the sheet 014 hot flash liquid and sheet 010 cold flash drum liquid inlets to the stripper are traced. The reciprocal sheet 010 connection, stripper outlets, other connections and branches, instruments and signals remain untraced."
+        "The sheet 014 and sheet 010 liquid inlets, stripper overhead to sheet 106 and bottoms through FV-306 to sheet 112 are traced. The reciprocal sheet 010 connection, valve bypass, other connections and branches, instruments and signals remain untraced."
       ]
     },
     {
@@ -373,6 +373,28 @@
       ]
     },
     {
+      "page": 73,
+      "drawing_number": "222-34-50-106",
+      "source_pdf": "docs/P&IDs/222-34-50-106.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_073.json",
+      "extraction_sha256": "4a41518578f0c8698dd918aca3d2675e492cb780d6935b5fd78e3c442e0a3e8b",
+      "unresolved": [
+        "Only the incoming stripper overhead through EA-043 and E-042A/B to receiver 34-V-046 is traced. Exchanger cooling circuits, receiver outlets, other branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 79,
+      "drawing_number": "01990-34-50-112",
+      "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_079.json",
+      "extraction_sha256": "4d876921946a4f65dc8a9a7151db6c9252ab7840b278a8e8909781d6e4429c63",
+      "unresolved": [
+        "Only the sheet 103 hydrocarbons through the stripper-bottoms circuit of 34-E-045 to preflash drum 34-V-051 are traced. The exchanger's other circuit, drum outlets, pumps, other branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 122,
       "drawing_number": "01990-34-50-203",
       "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
@@ -384,14 +406,14 @@
       ]
     }
   ],
-  "nodes": 367,
-  "edges": 363,
+  "nodes": 389,
+  "edges": 385,
   "edges_by_type": {
-    "FLOWS_TO": 324,
+    "FLOWS_TO": 344,
     "SIGNAL_TO": 6,
-    "PART_OF": 33
+    "PART_OF": 35
   },
-  "verified_connector_matches": 54,
+  "verified_connector_matches": 56,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -749,6 +771,20 @@
         "id": "OPC_34-50-018_PG3401801"
       }
     ],
+    "34-50-103": [
+      {
+        "page": 14,
+        "id": "OPC_34-50-103_PZ3401406"
+      },
+      {
+        "page": 73,
+        "id": "OPC_34-50-103_PG3410301"
+      },
+      {
+        "page": 79,
+        "id": "OPC_34-50-103_PZ3410319"
+      }
+    ],
     "34-50-016": [
       {
         "page": 15,
@@ -898,9 +934,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 366,
-  "primitive_nodes": 366,
-  "edges_with_provenance": 363,
+  "nodes_with_provenance": 388,
+  "primitive_nodes": 388,
+  "edges_with_provenance": 385,
   "derived_edges": 0,
   "issues": [
     {
@@ -1118,6 +1154,22 @@
       "sheet": "SHEET:222-34-50-030",
       "page": 30,
       "node": "34-PK-010"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-106",
+      "page": 73,
+      "node": "34-V-046"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-112",
+      "page": 79,
+      "node": "34-V-051"
     },
     {
       "severity": "info",
