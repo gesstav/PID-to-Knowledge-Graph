@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_040.json",
-  "reconciliation_sha256": "12896e6da12436731e1faae231cfd40094a5d12aa3308e055c238fcaa50d137f",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_041.json",
+  "reconciliation_sha256": "887a0233bb7b62a49b0bd930d8c07be8dd83489493d0e721df5cd5686e839561",
   "dispositions": {
-    "NEW_EXTRACTED": 30,
-    "REVIEW_REQUIRED": 175
+    "NEW_EXTRACTED": 31,
+    "REVIEW_REQUIRED": 174
   },
   "contributing_pages": [
     {
@@ -245,9 +245,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-021.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_021.json",
-      "extraction_sha256": "ff4fa697facfaa0ed9b1eb8672b846894b3b22323b1d8161648e7aa6974b27e3",
+      "extraction_sha256": "cb3d27207a578d5594aa4b96b152970f6fee0342c0fcdb1eeba93e9f7615c0dd",
       "unresolved": [
-        "The 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
+        "The PSA hydrogen inlet and 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors are traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
         "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced."
       ]
     },
@@ -329,6 +329,17 @@
       ]
     },
     {
+      "page": 30,
+      "drawing_number": "222-34-50-030",
+      "source_pdf": "docs/P&IDs/222-34-50-030.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_030.json",
+      "extraction_sha256": "e3921fcff8bb481fadefc13a7379b22af892ecfc1de2b238ea297310db0a2805",
+      "unresolved": [
+        "The feed gas route from sheet 016 to 34-V-110 and product route from package TP-2 to sheet 021 are traced. The visible coalescer-to-package TP-1 line is not emitted until the package's internal paths are verified and separated; other connections, circuits, branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 71,
       "drawing_number": "01990-34-50-104",
       "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
@@ -351,21 +362,15 @@
       ]
     }
   ],
-  "nodes": 302,
-  "edges": 282,
+  "nodes": 315,
+  "edges": 295,
   "edges_by_type": {
-    "FLOWS_TO": 246,
+    "FLOWS_TO": 258,
     "SIGNAL_TO": 6,
-    "PART_OF": 30
+    "PART_OF": 31
   },
-  "verified_connector_matches": 50,
+  "verified_connector_matches": 52,
   "unresolved_connectors": [
-    {
-      "page": 16,
-      "id": "OPC_34-50-030_PG3401602",
-      "tag": "34-50-030",
-      "line_number": "4\"-PG-3401602-BA22"
-    },
     {
       "page": 19,
       "id": "OPC_34-50-020_PG3402004",
@@ -700,6 +705,26 @@
         "id": "OPC_34-50-014_PZ3401407"
       }
     ],
+    "34-50-016": [
+      {
+        "page": 15,
+        "id": "OPC_34-50-016_PG3401501"
+      },
+      {
+        "page": 30,
+        "id": "OPC_34-50-016_PG3401602"
+      }
+    ],
+    "34-50-030": [
+      {
+        "page": 16,
+        "id": "OPC_34-50-030_PG3401602"
+      },
+      {
+        "page": 21,
+        "id": "OPC_34-50-030_H3403009"
+      }
+    ],
     "34-50-019": [
       {
         "page": 18,
@@ -780,6 +805,10 @@
       {
         "page": 26,
         "id": "OPC_34-50-021_H3402115"
+      },
+      {
+        "page": 30,
+        "id": "OPC_34-50-021_H3403009"
       }
     ],
     "34-50-023": [
@@ -825,9 +854,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 301,
-  "primitive_nodes": 301,
-  "edges_with_provenance": 282,
+  "nodes_with_provenance": 314,
+  "primitive_nodes": 314,
+  "edges_with_provenance": 295,
   "derived_edges": 0,
   "issues": [
     {
@@ -1029,6 +1058,22 @@
       "sheet": "SHEET:01990-34-50-029",
       "page": 29,
       "node": "34-V-036"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-030",
+      "page": 30,
+      "node": "34-V-110"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'package' not in vocabulary",
+      "sheet": "SHEET:222-34-50-030",
+      "page": 30,
+      "node": "34-PK-010"
     },
     {
       "severity": "info",

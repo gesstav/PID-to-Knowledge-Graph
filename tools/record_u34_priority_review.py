@@ -668,6 +668,7 @@ REVIEWED = {
             "overview.png", "tiles/r1c4.png", "tiles/r3c4.png",
             "tiles/r1c2.png", "tiles/r2c2.png",
             "source_render_crop:suction_branches (page.png, normalized x=0.29..0.82, y=0.07..0.36)",
+            "source_render_crop:psa_join (page.png, normalized x=0.11..0.84, y=0.57..0.96)",
         ],
         "equipment": [
             {
@@ -698,6 +699,7 @@ REVIEWED = {
             {"id": "IS-162", "tag": "IS-162", "location": "unknown", "notes": "IS-162 is shown connected to the XV-159 motor actuator."},
         ],
         "lines": [
+            {"id": "L_H3403009_TO_V029", "line_number": '3"-H-3403009-BA22', "service": "H", "from": "OPC_34-50-030_H3403009", "to": "34-V-029", "flow_direction": "shown", "notes": "Incoming hydrogen product runs left and up, joining the makeup gas inlet header to 34-V-029."},
             {
                 "id": "L_H3402113_TO_XV157", "service": "H",
                 "from": "34-V-029", "to": "XV-157", "flow_direction": "shown",
@@ -725,10 +727,11 @@ REVIEWED = {
             {"from": "IS-162", "to": "XV-159", "type": "unknown", "purpose": "unknown", "notes": "A signal arrow leads from IS-162 to the XV-159 motor actuator."},
         ],
         "unreadable": [
-            "The 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
+            "The PSA hydrogen inlet and 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors are traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
             "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced.",
         ],
         "connectors": [
+            {"id": "OPC_34-50-030_H3403009", "tag": "34-50-030", "name": "Hydrogen product from 34-PK-010", "direction": "in", "other_drawing": "34-50-030", "other_item": "34-PK-010", "line_number": '3"-H-3403009-BA22', "notes": "Connector, source and line number verified in source-render crop."},
             {
                 "id": "OPC_34-50-022",
                 "tag": "34-50-022",

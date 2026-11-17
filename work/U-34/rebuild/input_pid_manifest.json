@@ -631,7 +631,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-021.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
+        "The PSA hydrogen inlet and 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors are traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
         "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced."
       ],
       "last_validation_result": {
@@ -896,21 +896,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_30.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_030.json",
       "legacy_placeholder_path": "work/U-34/extract/page_30.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-030",
         "revision": "8",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_30.json"
+        "evidence_source": "docs/P&IDs/222-34-50-030.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-030, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, PSA System, Piping & Instrument Diagram, revision 8, status: As Built.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The feed gas route from sheet 016 to 34-V-110 and product route from package TP-2 to sheet 021 are traced. The visible coalescer-to-package TP-1 line is not emitted until the package's internal paths are verified and separated; other connections, circuits, branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-031",
