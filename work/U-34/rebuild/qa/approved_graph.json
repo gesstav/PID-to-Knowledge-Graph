@@ -168,9 +168,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-021.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_021.json",
-      "extraction_sha256": "a88e92a5967003306f6a12a5a5d361694cbdbaaebc27e0f87f965d67fcc8e8b6",
+      "extraction_sha256": "ff4fa697facfaa0ed9b1eb8672b846894b3b22323b1d8161648e7aa6974b27e3",
       "unresolved": [
-        "The 34-V-029 top outlet through XV-157 to the 34-K-006A connector is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
+        "The 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors is traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
         "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced."
       ]
     },
@@ -274,11 +274,11 @@
       ]
     }
   ],
-  "nodes": 222,
-  "edges": 200,
+  "nodes": 230,
+  "edges": 210,
   "edges_by_type": {
-    "FLOWS_TO": 173,
-    "SIGNAL_TO": 4,
+    "FLOWS_TO": 181,
+    "SIGNAL_TO": 6,
     "PART_OF": 23
   },
   "verified_connector_matches": 39,
@@ -636,9 +636,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 221,
-  "primitive_nodes": 221,
-  "edges_with_provenance": 200,
+  "nodes_with_provenance": 229,
+  "primitive_nodes": 229,
+  "edges_with_provenance": 210,
   "derived_edges": 0,
   "issues": [
     {
@@ -854,6 +854,22 @@
       "code": "instrument_not_located",
       "message": "IS-160 (switch) senses the process but has no 'measures' location",
       "node": "IS-160",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-161 (switch) senses the process but has no 'measures' location",
+      "node": "IS-161",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-162 (switch) senses the process but has no 'measures' location",
+      "node": "IS-162",
       "sheet": "SHEET:222-34-50-021",
       "page": 21
     },
