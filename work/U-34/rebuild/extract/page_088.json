@@ -3,7 +3,10 @@
   "page": 88,
   "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-121", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Kerosene Stripper, Piping & Instrument Diagram", "revision": "9", "issue_status": "As Built by Saniko Metal Ltd for G.1012 (revision history; title-block approval box states Approved for Construction)"},
   "equipment": [
-    {"id": "34-E-052", "tag": "34-E-052", "kind": "heat_exchanger", "name": "Kerosene stripper reboiler", "attributes": {"verified_single_circuit_lines": ["L_PL3411206_TO_E052", "L_E052_TO_FV345"]}, "notes": "Only the fractionator-bottoms heating circuit is emitted; the kerosene stripper circuit is excluded."}
+    {"id": "34-E-052", "tag": "34-E-052", "kind": "heat_exchanger", "name": "Kerosene stripper reboiler", "attributes": {"verified_single_circuit_lines": ["L_PL3411206_TO_E052", "L_E052_TO_FV345"]}, "notes": "Only the fractionator-bottoms heating circuit is emitted; the kerosene stripper circuit is excluded."},
+    {"id": "34-C-054", "tag": "34-C-054", "kind": "column", "name": "Kerosene stripper", "notes": "Tag, symbol and bottom outlet verified in source-render crop."},
+    {"id": "34-P-049A", "tag": "34-P-049A", "kind": "pump", "name": "Kerosene product pump A", "notes": "Tag, symbol, suction and discharge verified in source-render crop."},
+    {"id": "34-P-049B", "tag": "34-P-049B", "kind": "pump", "name": "Kerosene product pump B", "notes": "Tag, symbol, suction and discharge verified in source-render crop."}
   ],
   "components": [
     {"id": "FV-345", "tag": "FV-345", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve shown on the reboiler heating-fluid outlet; a bypass is also shown."}
@@ -12,14 +15,19 @@
   "lines": [
     {"id": "L_PL3411206_TO_E052", "line_number": "8\"-PL-3411206-BA55", "size": "8\"", "service": "PL", "from": "OPC_34-50-112_PL3411206", "to": "34-E-052", "flow_direction": "shown", "notes": "Incoming fractionator bottoms run right, up and left into the reboiler's right connection; a differential-pressure bypass branches from the route."},
     {"id": "L_E052_TO_FV345", "line_number": "8\"-PL-3412105-BA55", "size": "8\"", "service": "PL", "from": "34-E-052", "to": "FV-345", "flow_direction": "shown", "notes": "The reboiler's left connection runs left and down to FV-345 on the shown bottoms circuit."},
-    {"id": "L_FV345_TO_104", "line_number": "8\"-PL-3412105-BA55", "size": "8\"", "service": "PL", "from": "FV-345", "to": "OPC_34-50-104_PL3412105", "flow_direction": "shown", "notes": "The valve outlet runs down and left to sheet 104; a bypass rejoins the route."}
+    {"id": "L_FV345_TO_104", "line_number": "8\"-PL-3412105-BA55", "size": "8\"", "service": "PL", "from": "FV-345", "to": "OPC_34-50-104_PL3412105", "flow_direction": "shown", "notes": "The valve outlet runs down and left to sheet 104; a bypass rejoins the route."},
+    {"id": "L_C054_TO_P049A", "line_number": "8\"-PL-3412136-BA22", "size": "8\"", "service": "PL", "from": "34-C-054", "to": "34-P-049A", "flow_direction": "shown", "notes": "The column bottom outlet 12\"-PL-3412107-AA22 feeds the common suction header and pump A."},
+    {"id": "L_C054_TO_P049B", "line_number": "8\"-PL-3412136-BA22", "size": "8\"", "service": "PL", "from": "34-C-054", "to": "34-P-049B", "flow_direction": "shown", "notes": "The column bottom outlet 12\"-PL-3412107-AA22 feeds the common suction header and pump B."},
+    {"id": "L_P049A_TO_119", "line_number": "6\"-PL-3412103-BA22", "size": "6\"", "service": "PL", "from": "34-P-049A", "to": "OPC_34-50-119_PL3412103", "flow_direction": "shown", "notes": "Pump A discharge joins the common header to sheet 119; minimum-flow recirculation is excluded."},
+    {"id": "L_P049B_TO_119", "line_number": "6\"-PL-3412103-BA22", "size": "6\"", "service": "PL", "from": "34-P-049B", "to": "OPC_34-50-119_PL3412103", "flow_direction": "shown", "notes": "Pump B discharge joins the common header to sheet 119; minimum-flow recirculation is excluded."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-112_PL3411206", "tag": "34-50-112", "name": "From 34-E-045", "direction": "in", "other_drawing": "34-50-112", "other_item": "34-E-045", "line_number": "8\"-PL-3411206-BA55", "notes": "Connector, source, line number and 263°C-HC condition verified in source-render crop; reciprocal exchanger circuit remains unresolved."},
-    {"id": "OPC_34-50-104_PL3412105", "tag": "34-50-104", "name": "Product fractionator bottoms to 34-E-044", "direction": "out", "other_drawing": "34-50-104", "other_item": "34-E-044", "line_number": "8\"-PL-3412105-BA55", "notes": "Connector, destination, line number and 235°C-HC condition verified in source-render crop."}
+    {"id": "OPC_34-50-104_PL3412105", "tag": "34-50-104", "name": "Product fractionator bottoms to 34-E-044", "direction": "out", "other_drawing": "34-50-104", "other_item": "34-E-044", "line_number": "8\"-PL-3412105-BA55", "notes": "Connector, destination, line number and 235°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-119_PL3412103", "tag": "34-50-119", "name": "Kerosene product to 34-E-050", "direction": "out", "other_drawing": "34-50-119", "other_item": "34-E-050", "line_number": "6\"-PL-3412103-BA22", "notes": "Connector, destination, line number and 198°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "source_render_crop:reboiler (page.png, normalized x=0.01..0.83, y=0.26..0.68)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.75..0.998)"],
-  "unreadable": ["Only fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, kerosene stripper and reboiler circuit, other equipment and branches, connectors, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "source_render_crop:reboiler (page.png, normalized x=0.01..0.83, y=0.26..0.68)", "source_render_crop:kerosene (page.png, normalized x=0.28..0.64, y=0.35..0.97)", "source_render_crop:product_connector (page.png, normalized x=0.02..0.58, y=0.68..0.90)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.75..0.998)"],
+  "unreadable": ["Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, and the kerosene stripper bottom through P-049A/B to sheet 119 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."]
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "page": 86,
+  "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-119", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Kerosene Product Cooler, Piping & Instrument Diagram", "revision": "11", "issue_status": "As Built for Ethanox Package (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-E-050B", "tag": "34-E-050B", "kind": "heat_exchanger", "name": "Product MP steam generator B", "attributes": {"verified_single_circuit_lines": ["L_PL3412103_TO_E050B", "L_E050B_TO_E050A"]}, "notes": "Only the kerosene product circuit is emitted; the BFW circuit is excluded."},
+    {"id": "34-E-050A", "tag": "34-E-050A", "kind": "heat_exchanger", "name": "Product MP steam generator A", "attributes": {"verified_single_circuit_lines": ["L_E050B_TO_E050A", "L_E050A_TO_EA047"]}, "notes": "Only the kerosene product circuit is emitted; the BFW circuit is excluded."},
+    {"id": "34-EA-047", "tag": "34-EA-047", "kind": "air_cooler", "name": "Kerosene product cooler", "attributes": {"verified_single_circuit_lines": ["L_E050A_TO_EA047", "L_EA047_TO_E051B"]}, "notes": "Tag, symbol and product connections verified in source-render crop."},
+    {"id": "34-E-051B", "tag": "34-E-051B", "kind": "heat_exchanger", "name": "Kerosene product trim cooler B", "attributes": {"verified_single_circuit_lines": ["L_EA047_TO_E051B", "L_E051B_TO_E051"]}, "notes": "Only the kerosene product circuit is emitted; the cooling-water circuit is excluded."},
+    {"id": "34-E-051", "tag": "34-E-051", "kind": "heat_exchanger", "name": "Kerosene product trim cooler", "attributes": {"verified_single_circuit_lines": ["L_E051B_TO_E051", "L_E051_TO_FV342"]}, "notes": "The equipment tag is printed 34-E-051. Only its kerosene product circuit is emitted; the cooling-water circuit is excluded."}
+  ],
+  "components": [
+    {"id": "FV-342", "tag": "FV-342", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve on the kerosene product branch to the diesel product line; bypass excluded."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3412103_TO_E050B", "line_number": "6\"-PL-3412103-BA22", "size": "6\"", "service": "PL", "from": "OPC_34-50-121_PL3412103", "to": "34-E-050B", "flow_direction": "shown", "notes": "Incoming kerosene runs left, up and left into E-050B's upper right process connection."},
+    {"id": "L_E050B_TO_E050A", "service": "PL", "from": "34-E-050B", "to": "34-E-050A", "flow_direction": "shown", "notes": "The right-side process connections of E-050B and E-050A are connected in series."},
+    {"id": "L_E050A_TO_EA047", "line_number": "6\"-PL-3411902-BA22", "size": "6\"", "service": "PL", "from": "34-E-050A", "to": "34-EA-047", "flow_direction": "shown", "notes": "The E-050A right process outlet runs right, up and left into EA-047; the bypass is excluded."},
+    {"id": "L_EA047_TO_E051B", "line_number": "6\"-PL-3411901-BA22", "size": "6\"", "service": "PL", "from": "34-EA-047", "to": "34-E-051B", "flow_direction": "shown", "notes": "The air cooler outlet runs left and down to E-051B's upper process connection."},
+    {"id": "L_E051B_TO_E051", "line_number": "6\"-PL-3411956-BA22", "size": "6\"", "service": "PL", "from": "34-E-051B", "to": "34-E-051", "flow_direction": "shown", "notes": "The vertically connected kerosene process circuit runs from E-051B to E-051."},
+    {"id": "L_E051_TO_FV342", "line_number": "6\"-PL-3411906-BA22", "size": "6\"", "service": "PL", "from": "34-E-051", "to": "FV-342", "flow_direction": "shown", "notes": "The cooler outlet branches from 6\"-PL-3411904-BA22 right and down through FV-342; the storage branch is excluded."},
+    {"id": "L_FV342_TO_120", "line_number": "6\"-PL-3411906-BA22", "size": "6\"", "service": "PL", "from": "FV-342", "to": "OPC_34-50-120_PL3411906", "flow_direction": "shown", "notes": "The valve outlet runs down and right to sheet 120."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-121_PL3412103", "tag": "34-50-121", "name": "Kerosene product from 34-P-049A/B", "direction": "in", "other_drawing": "34-50-121", "other_item": "34-P-049A/B", "line_number": "6\"-PL-3412103-BA22", "notes": "Connector, source, line number and 198°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-120_PL3411906", "tag": "34-50-120", "name": "Kerosene product to diesel product line", "direction": "out", "other_drawing": "34-50-120", "other_item": "diesel product line", "line_number": "6\"-PL-3411906-BA22", "notes": "Connector, destination, line number and 40°C-NI condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:kerosene (page.png, normalized x=0.23..0.83, y=0.10..0.88)", "source_render_crop:revision (page.png, normalized x=0.80..0.995, y=0.70..0.93)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)"],
+  "unreadable": ["Only kerosene product from sheet 121 through E-050B/A, EA-047, E-051B/051 and FV-342 to sheet 120 is traced. Steam and cooling-water circuits, storage and other branches, bypasses, package internals, other connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-119."]
+}

@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_071.json",
-  "reconciliation_sha256": "498299274635b9ced6291e1450196ca796770db089f04de4d169df2d1a9f6e9d",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_072.json",
+  "reconciliation_sha256": "e55bde1e593e124d7f8deb3d260b9baa71f658bfc7046603d9d862efbad782f7",
   "dispositions": {
-    "NEW_EXTRACTED": 55,
-    "REVIEW_REQUIRED": 150
+    "NEW_EXTRACTED": 56,
+    "REVIEW_REQUIRED": 149
   },
   "contributing_pages": [
     {
@@ -449,14 +449,25 @@
       ]
     },
     {
+      "page": 86,
+      "drawing_number": "222-34-50-119",
+      "source_pdf": "docs/P&IDs/222-34-50-119.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_086.json",
+      "extraction_sha256": "985ff5a244dc9b549bb8ff7d2bfe2e7769ec59d2e025fef9818e7d84406d4d50",
+      "unresolved": [
+        "Only kerosene product from sheet 121 through E-050B/A, EA-047, E-051B/051 and FV-342 to sheet 120 is traced. Steam and cooling-water circuits, storage and other branches, bypasses, package internals, other connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-119."
+      ]
+    },
+    {
       "page": 87,
       "drawing_number": "222-34-50-120",
       "source_pdf": "docs/P&IDs/222-34-50-120.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_087.json",
-      "extraction_sha256": "82bdb1dcd434469b4ec3a45dbe409ef6531e0c24e9060b7c8633fc54ff587278",
+      "extraction_sha256": "48a3d41fd140f9db2dba00f6a1098878fba2f3badb4a19c01706d4f092141a2a",
       "unresolved": [
-        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
+        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced, as is the kerosene product joining the pump suction header downstream of E-049B. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
       ]
     },
     {
@@ -465,9 +476,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-121.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_088.json",
-      "extraction_sha256": "62c7f8641259421c5cb145182c66fdc883a4f33b99060976ba9e9c1e1183b97e",
+      "extraction_sha256": "070913978d86b9fa536508a84917f6886578010e1959ccacadb7e35440d6dbde",
       "unresolved": [
-        "Only fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, kerosene stripper and reboiler circuit, other equipment and branches, connectors, instruments and signals remain untraced."
+        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, and the kerosene stripper bottom through P-049A/B to sheet 119 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -625,14 +636,14 @@
       ]
     }
   ],
-  "nodes": 737,
-  "edges": 755,
+  "nodes": 764,
+  "edges": 784,
   "edges_by_type": {
-    "FLOWS_TO": 694,
+    "FLOWS_TO": 722,
     "SIGNAL_TO": 6,
-    "PART_OF": 55
+    "PART_OF": 56
   },
-  "verified_connector_matches": 84,
+  "verified_connector_matches": 86,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1122,6 +1133,10 @@
       {
         "page": 85,
         "id": "OPC_34-50-120_PL3411802"
+      },
+      {
+        "page": 86,
+        "id": "OPC_34-50-120_PL3411906"
       }
     ],
     "34-50-019": [
@@ -1294,6 +1309,16 @@
         "id": "OPC_34-50-105_PL3410506"
       }
     ],
+    "34-50-121": [
+      {
+        "page": 71,
+        "id": "OPC_34-50-121_PL3412105"
+      },
+      {
+        "page": 86,
+        "id": "OPC_34-50-121_PL3412103"
+      }
+    ],
     "34-50-139": [
       {
         "page": 71,
@@ -1390,6 +1415,16 @@
       {
         "page": 84,
         "id": "OPC_34-50-140_PZ3414002"
+      }
+    ],
+    "34-50-119": [
+      {
+        "page": 87,
+        "id": "OPC_34-50-119_PL3411906"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-119_PL3412103"
       }
     ],
     "34-50-126": [
@@ -1525,9 +1560,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 736,
-  "primitive_nodes": 736,
-  "edges_with_provenance": 755,
+  "nodes_with_provenance": 763,
+  "primitive_nodes": 763,
+  "edges_with_provenance": 784,
   "derived_edges": 0,
   "issues": [
     {
@@ -1809,6 +1844,14 @@
       "sheet": "SHEET:01990-34-50-117",
       "page": 84,
       "node": "XV-314"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-119",
+      "page": 86,
+      "node": "34-EA-047"
     },
     {
       "severity": "info",

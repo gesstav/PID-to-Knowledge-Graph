@@ -2501,18 +2501,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_86_title.png",
       "hints_path": "work/U-34/hints/page_86.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_086.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-119",
+        "revision": "11",
+        "issue_status": "As Built for Ethanox Package (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-119.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only kerosene product from sheet 121 through E-050B/A, EA-047, E-051B/051 and FV-342 to sheet 120 is traced. Steam and cooling-water circuits, storage and other branches, bypasses, package internals, other connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-119."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-120",
@@ -2536,7 +2538,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-120.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
+        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced, as is the kerosene product joining the pump suction header downstream of E-049B. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2562,7 +2564,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-121.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, kerosene stripper and reboiler circuit, other equipment and branches, connectors, instruments and signals remain untraced."
+        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, and the kerosene stripper bottom through P-049A/B to sheet 119 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
