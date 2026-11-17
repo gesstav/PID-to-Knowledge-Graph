@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from collections import Counter
@@ -34,6 +35,9 @@ def write_json(relative_path: str, data: dict) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--batch", default="priority_batch_001")
+    batch = parser.parse_args().batch
     manifest_path = REBUILD / "input_pid_manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     queue = {item["page_number"]: item for item in manifest["queue"]}
@@ -52,9 +56,9 @@ def main() -> None:
         }
         legacy = json.loads((ROOT / entry["legacy_placeholder_path"]).read_text(encoding="utf-8"))
         entry["unreadable_unresolved_items"] = list(legacy.get("unreadable", []))
-        entry["unreadable_unresolved_items"].append(
-            "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
-        )
+        for note in extraction.unreadable:
+            if note not in entry["unreadable_unresolved_items"]:
+                entry["unreadable_unresolved_items"].append(note)
         for group in GROUPS:
             for item in getattr(extraction, group):
                 counts[group] += 1
@@ -89,9 +93,9 @@ def main() -> None:
     primitive_count = sum(counts[group] for group in GROUPS)
     bbox_count = sum(item["bbox"] is not None for item in source_items)
     write_json(
-        "qa/priority_batch_001.json",
+        f"qa/{batch}.json",
         {
-            "batch": "priority-001",
+            "batch": batch,
             "pages": page_reports,
             "schema_valid_pages": len(page_reports),
             "schema_errors": [],
@@ -109,18 +113,18 @@ def main() -> None:
         },
     )
     write_json(
-        "provenance/priority_batch_001.json",
+        f"provenance/{batch}.json",
         {
-            "batch": "priority-001",
+            "batch": batch,
             "items": source_items,
             "relationships": [],
             "relationship_note": "No physical or signal relationships were asserted in this batch.",
         },
     )
     write_json(
-        "connector_reconciliation/priority_batch_001.json",
+        f"connector_reconciliation/{batch}.json",
         {
-            "batch": "priority-001",
+            "batch": batch,
             "matched": [
                 {
                     "connector_id": "34-50-022",
@@ -133,29 +137,51 @@ def main() -> None:
                         "reciprocal makeup-gas endpoint descriptions",
                     ],
                     "status": "source_verified_match",
-                }
+                },
+                {
+                    "connector_id": "34-50-008 / 34-50-020",
+                    "line_number": '10"-PG-3402001-FA21',
+                    "outgoing": {"page": 20, "to": "34-E-018A/B/C"},
+                    "incoming": {"page": 8, "from": "34-K-005"},
+                    "match_evidence": [
+                        "same printed line number",
+                        "reciprocal recycle-gas endpoint descriptions",
+                        "each connector references the other drawing",
+                    ],
+                    "status": "source_verified_match",
+                },
+                {
+                    "connector_id": "34-50-020 / 34-50-019",
+                    "line_number": '16"-PG-3401901-FA21',
+                    "outgoing": {"page": 19, "to": "34-K-005"},
+                    "incoming": {"page": 20, "from": "34-V-033"},
+                    "match_evidence": [
+                        "same printed line number",
+                        "reciprocal recycle-gas endpoint descriptions",
+                        "each connector references the other drawing",
+                    ],
+                    "status": "source_verified_match",
+                },
             ],
             "unresolved": [
                 {
-                    "page": 20,
-                    "connector_id": "34-50-019",
-                    "line_number": '16"-PG-3401901-FA21',
-                    "reason": "The reciprocal outgoing connector on page 019 has not been recorded.",
-                },
-                {
-                    "page": 20,
-                    "connector_id": "34-50-008",
-                    "line_number": '10"-PG-3402001-FA21',
-                    "reason": "The reciprocal incoming connector on page 008 has not yet been recorded.",
-                },
+                    "page": 19,
+                    "connector_id": "34-50-020",
+                    "line_number": None,
+                    "reason": (
+                        "A second callout with this identifier is visible above the matched "
+                        "recycle-gas connector, but its line number, direction, and endpoint "
+                        "are unverified."
+                    ),
+                }
             ],
         },
     )
     dispositions = Counter(item["disposition"] for item in manifest["queue"])
     write_json(
-        "coverage/priority_batch_001.json",
+        f"coverage/{batch}.json",
         {
-            "batch": "priority-001",
+            "batch": batch,
             "authoritative_pdf_count": manifest["pdf_count"],
             "authoritative_page_count": manifest["page_count"],
             "queue_entries": len(manifest["queue"]),
@@ -167,9 +193,9 @@ def main() -> None:
         },
     )
     write_json(
-        "build/priority_batch_001.json",
+        f"build/{batch}.json",
         {
-            "batch": "priority-001",
+            "batch": batch,
             "status": "not_run",
             "graph_written": False,
             "reason": (
@@ -181,7 +207,7 @@ def main() -> None:
         },
     )
     print(
-        f"Reports written: {len(page_reports)} schema-valid partial pages, "
+        f"Reports written to {batch}: {len(page_reports)} schema-valid partial pages, "
         f"{primitive_count} source-linked items, {counts['lines'] + counts['signals']} relationships."
     )
 

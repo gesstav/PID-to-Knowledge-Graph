@@ -96,7 +96,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-003, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Feed Surge Drum, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -129,7 +129,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-004, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Heater, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -243,7 +243,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r11c16 were inspected; title block records 222-34-50-008, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Effluent Exchangers (1 of 3), Piping & Instrument Diagram, revision 5, status: As Built (revision history).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -546,7 +546,8 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-019, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Recycle Gas Compressor Knockout Drum, Piping & Instrument Diagram, revision 6, status: As Built.",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology.",
+        "A second 34-50-020 callout is visible above the recycle-gas connector, but its line number, direction, and endpoint have not been verified; no connector record or topology is asserted for it."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -580,7 +581,7 @@
         "REVIEW_REQUIRED: title block identifies sheet 222-34-50-020, HC Recycle Gas Compressor, revision 6, As Built. The overview, title tile r3c4, and engineering tiles r1c2, r2c1-r2c3 were visually inspected.",
         "XV-163 is visible at a valve symbol on a vertical connection meeting 12\"-PG-3402001-FA21. The relation is not resolved as an inline path versus branch, and the full physical endpoints and flow direction are not traced; no line record or FLOWS_TO/path assertion is made. Continue review across adjacent regions and off-page connectors before resolving topology.",
         "REVIEW_REQUIRED: remaining nonblank engineering tiles, tagged/untagged inline items, equipment connections, other line endpoints and signal paths were not fully transcribed; empty graph sections do not indicate a completed extraction.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -613,7 +614,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-021, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC First Stage Suction Drum, Piping & Instrument Diagram, revision 6, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -673,7 +674,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 01990-34-50-023, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor A, Piping & Instrument Diagram, revision 5, status: Approved for Construction (title block); revision 6 entry reads R/50027204/0000351.",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -841,7 +842,7 @@
       "unreadable_unresolved_items": [
         "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-029, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Sulfide Injection, Piping & Instrument Diagram, revision 5, status: As Built (revision history; title-block approval box states Approved for Construction).",
         "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page.",
-        "Partial source review is recorded in the rebuild extraction JSON; topology remains incomplete."
+        "Partial source review only. Equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced; this page must stay REVIEW_REQUIRED and must not contribute topology."
       ],
       "last_validation_result": {
         "schema_valid": true,

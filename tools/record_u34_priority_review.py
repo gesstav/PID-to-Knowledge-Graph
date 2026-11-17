@@ -68,9 +68,22 @@ REVIEWED = {
                 "34-E-018C",
             )
         ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-020",
+                "tag": "34-50-020",
+                "name": "Recycle gas from 34-K-005",
+                "direction": "in",
+                "other_drawing": "222-34-50-020",
+                "other_item": "34-K-005",
+                "line_number": '10"-PG-3402001-FA21',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified on the overview.",
+            }
+        ],
     },
     19: {
-        "tiles": ["overview.png", "tiles/r3c4.png"],
+        "tiles": ["overview.png", "tiles/r1c4.png", "tiles/r3c4.png"],
         "equipment": [
             {
                 "id": "34-V-033",
@@ -79,6 +92,19 @@ REVIEWED = {
                 "kind": "vertical_vessel",
                 "confidence": 0.9,
                 "notes": "Tag and vessel symbol verified on the page overview; connections are not traced.",
+            }
+        ],
+        "connectors": [
+            {
+                "id": "OPC_34-50-020_PG3401901",
+                "tag": "34-50-020",
+                "name": "Recycle gas to 34-K-005",
+                "direction": "out",
+                "other_drawing": "222-34-50-020",
+                "other_item": "34-K-005",
+                "line_number": '16"-PG-3401901-FA21',
+                "confidence": 0.99,
+                "notes": "Connector, service, and line number verified in tile r1c4.",
             }
         ],
     },

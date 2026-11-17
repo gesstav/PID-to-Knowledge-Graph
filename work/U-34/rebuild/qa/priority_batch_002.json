@@ -1,0 +1,75 @@
+{
+  "batch": "priority_batch_002",
+  "pages": [
+    {
+      "page": 3,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 4,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 8,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 19,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 20,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 21,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 23,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    },
+    {
+      "page": 29,
+      "disposition": "REVIEW_REQUIRED",
+      "processed_status": "partial_review",
+      "schema_valid": true,
+      "graph_approved": false
+    }
+  ],
+  "schema_valid_pages": 8,
+  "schema_errors": [],
+  "graph_approved_pages": 0,
+  "topology_edges_asserted": 0,
+  "primitive_item_counts": {
+    "equipment": 16,
+    "off_page_connectors": 6,
+    "components": 1
+  },
+  "primitive_items_total": 23,
+  "items_with_page_and_source_pdf_provenance": 23,
+  "items_with_bbox": 1,
+  "provenance_note": "Each recorded item is tied to its source PDF, page, and reviewed render; most item locations have not yet been narrowed to a page-coordinate bbox.",
+  "result": "valid_partial_review_not_graph_ready"
+}
