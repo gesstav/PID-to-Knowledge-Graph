@@ -8,7 +8,10 @@
     "revision": "5",
     "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"
   },
-  "equipment": [],
+  "equipment": [
+    {"id": "34-V-031C", "tag": "34-V-031C", "name": "HC second stage suction drum C", "kind": "vertical_vessel", "notes": "Tag and service verified on overview."},
+    {"id": "34-V-032C", "tag": "34-V-032C", "name": "HC third stage suction drum C", "kind": "vertical_vessel", "notes": "Tag and service verified on overview."}
+  ],
   "components": [],
   "instruments": [],
   "lines": [
@@ -21,7 +24,9 @@
       "to": "OPC_34-50-027_H3402115",
       "flow_direction": "shown",
       "notes": "The incoming makeup-gas line rises and runs across the top of the sheet to the first-stage suction connector; another line joins it."
-    }
+    },
+    {"id": "L_H3402620", "line_number": "6\"-H-3402620-DA22", "size": "6\"", "service": "H", "from": "34-V-031C", "to": "OPC_34-50-027_H3402620", "flow_direction": "shown", "notes": "Top outlet rises and turns right to second-stage suction; a controlled branch joins the route."},
+    {"id": "L_H3402622", "line_number": "6\"-H-3402622-EA21", "size": "6\"", "service": "H", "from": "34-V-032C", "to": "OPC_34-50-027_H3402622", "flow_direction": "shown", "notes": "Top outlet rises and turns right to third-stage suction; a controlled branch joins the route."}
   ],
   "signals": [],
   "off_page_connectors": [
@@ -44,11 +49,13 @@
       "other_item": "34-K-006C",
       "line_number": "8\"-H-3402115-DA22",
       "notes": "Connector, destination and line number verified in source-render crop."
-    }
+    },
+    {"id": "OPC_34-50-027_H3402620", "tag": "34-50-027", "name": "Makeup gas to 34-K-006C second stage suction", "direction": "out", "other_drawing": "34-50-027", "other_item": "34-K-006C", "line_number": "6\"-H-3402620-DA22", "notes": "Connector, destination and line number verified in source-render crop."},
+    {"id": "OPC_34-50-027_H3402622", "tag": "34-50-027", "name": "Makeup gas to 34-K-006C third stage suction", "direction": "out", "other_drawing": "34-50-027", "other_item": "34-K-006C", "line_number": "6\"-H-3402622-EA21", "notes": "Connector, destination and line number verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "tiles/r6c9.png", "source_render_crop:upper_connectors (page.png, normalized x=0.05..0.26 and x=0.66..0.83, y=0.11..0.21)"],
+  "tiles_reviewed": ["overview.png", "tiles/r6c9.png", "source_render_crop:upper_connectors (page.png, normalized x=0.05..0.26 and x=0.66..0.83, y=0.11..0.21)", "source_render_crop:drums (page.png, normalized x=0.30..0.82, y=0.12..0.49)"],
   "unreadable": [
-    "Only the first-stage suction continuation is traced. Its joining line, equipment, other connectors, branches, instruments and signals remain untraced."
+    "The first-stage continuation and second- and third-stage suction drum outlets are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
   ]
 }

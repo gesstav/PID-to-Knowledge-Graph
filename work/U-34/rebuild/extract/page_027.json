@@ -10,21 +10,27 @@
   },
   "equipment": [
     {"id": "34-K-006C", "tag": "34-K-006C", "name": "HC makeup gas compressor C", "kind": "compressor", "notes": "Tag and service verified on the page overview."},
-    {"id": "34-V-119C", "tag": "34-V-119C", "kind": "pulsation_dampener", "notes": "First-stage suction pulsation suppression device, identified by tag and note 8."}
+    {"id": "34-V-119C", "tag": "34-V-119C", "kind": "pulsation_dampener", "notes": "First-stage suction pulsation suppression device, identified by tag and note 8."},
+    {"id": "34-V-121C", "tag": "34-V-121C", "kind": "pulsation_dampener", "notes": "Second-stage suction pulsation suppression device, identified by tag and note 8."},
+    {"id": "34-V-123C", "tag": "34-V-123C", "kind": "pulsation_dampener", "notes": "Third-stage suction pulsation suppression device, identified by tag and note 8."}
   ],
   "components": [],
   "instruments": [],
   "lines": [
     {"id": "L_H3402115_TO_V119C", "line_number": "8\"-H-3402115-DA22", "size": "8\"", "service": "H", "from": "OPC_34-50-026_H3402115", "to": "34-V-119C", "flow_direction": "shown", "notes": "The incoming makeup-gas line runs right, turns down, and enters the top of 34-V-119C."},
-    {"id": "L_V119C_TO_K006C", "from": "34-V-119C", "to": "34-K-006C", "flow_direction": "inferred", "notes": "The bottom of 34-V-119C connects to the first stage of 34-K-006C; flow direction follows the shown suction inlet."}
+    {"id": "L_V119C_TO_K006C", "from": "34-V-119C", "to": "34-K-006C", "flow_direction": "inferred", "notes": "The bottom of 34-V-119C connects to the first stage of 34-K-006C; flow direction follows the shown suction inlet."},
+    {"id": "L_H3402620_TO_V121C", "line_number": "6\"-H-3402620-DA22", "size": "6\"", "service": "H", "from": "OPC_34-50-026_H3402620", "to": "34-V-121C", "flow_direction": "shown", "notes": "The second-stage suction line turns down and enters 34-V-121C."},
+    {"id": "L_V121C_TO_K006C", "from": "34-V-121C", "to": "34-K-006C", "flow_direction": "inferred", "notes": "The bottom of 34-V-121C connects to the second stage of 34-K-006C; direction follows the shown suction inlet."},
+    {"id": "L_H3402622_TO_V123C", "line_number": "6\"-H-3402622-EA21", "size": "6\"", "service": "H", "from": "OPC_34-50-026_H3402622", "to": "34-V-123C", "flow_direction": "shown", "notes": "The third-stage suction line turns down and enters 34-V-123C."},
+    {"id": "L_V123C_TO_K006C", "from": "34-V-123C", "to": "34-K-006C", "flow_direction": "inferred", "notes": "The bottom of 34-V-123C connects to the third stage of 34-K-006C; direction follows the shown suction inlet."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-026_H3402115", "tag": "34-50-026", "name": "Makeup gas from 34-V-029", "direction": "in", "other_drawing": "34-50-026", "other_item": "34-V-029", "line_number": "8\"-H-3402115-DA22", "notes": "Connector, source and line number verified in source-render crop."},
-    {"id": "OPC_34-50-026_H3402620", "tag": "34-50-026", "name": "Makeup gas from 34-V-031C", "direction": "in", "other_drawing": "34-50-026", "other_item": "34-V-031C", "line_number": "6\"-H-3402620-DA22", "notes": "Connector, source and line number verified in source-render crop; local route untraced."},
-    {"id": "OPC_34-50-026_H3402622", "tag": "34-50-026", "name": "Makeup gas from 34-V-032C", "direction": "in", "other_drawing": "34-50-026", "other_item": "34-V-032C", "line_number": "6\"-H-3402622-EA21", "notes": "Connector, source and line number verified in source-render crop; local route untraced."}
+    {"id": "OPC_34-50-026_H3402620", "tag": "34-50-026", "name": "Makeup gas from 34-V-031C", "direction": "in", "other_drawing": "34-50-026", "other_item": "34-V-031C", "line_number": "6\"-H-3402620-DA22", "notes": "Connector, source and line number verified in source-render crop."},
+    {"id": "OPC_34-50-026_H3402622", "tag": "34-50-026", "name": "Makeup gas from 34-V-032C", "direction": "in", "other_drawing": "34-50-026", "other_item": "34-V-032C", "line_number": "6\"-H-3402622-EA21", "notes": "Connector, source and line number verified in source-render crop."}
   ],
   "boundaries": [],
   "tiles_reviewed": ["overview.png", "tiles/r3c4.png", "source_render_crop:compressor_suction (page.png, normalized x=0.02..0.72, y=0.07..0.64)"],
-  "unreadable": ["Only the first-stage suction connector is traced through 34-V-119C to 34-K-006C. Other equipment connections, ordered line paths, connectors, instrument measurement points, and signal routes remain untraced."]
+  "unreadable": ["The sheet 026 makeup-gas connectors are traced through 34-V-119C, 34-V-121C, and 34-V-123C to the respective compressor stages. Other equipment connections, ordered line paths, connectors, instrument measurement points, and signal routes remain untraced."]
 }
