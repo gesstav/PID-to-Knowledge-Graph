@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_042.json",
-  "reconciliation_sha256": "152bfb840dabe83bbae677b8af363777aa6a302deec70049a0c48bd85950f854",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_043.json",
+  "reconciliation_sha256": "972bbaa5419b6fbac291f33cb4e225af54bf3f18b30a2cbb48135681614a752a",
   "dispositions": {
-    "NEW_EXTRACTED": 32,
-    "REVIEW_REQUIRED": 173
+    "NEW_EXTRACTED": 33,
+    "REVIEW_REQUIRED": 172
   },
   "contributing_pages": [
     {
@@ -167,9 +167,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_014.json",
-      "extraction_sha256": "43a194e45456044e55873c6992bc545e4ab9f81318be50b438720e29230ceb38",
+      "extraction_sha256": "ad7f4fff3fa96593639ecb7afb6dfbe0e31e18dce16da3b37425576c611a3d40",
       "unresolved": [
-        "The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. Vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."
+        "The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, sheet 013 hydrocarbon and condenser outlet to sheet 015, and vessel liquid outlet through XV-207 and FV-188 to sheet 103 are traced. Other branches, valve bypasses, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -351,6 +351,17 @@
       ]
     },
     {
+      "page": 70,
+      "drawing_number": "222-34-50-103",
+      "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_070.json",
+      "extraction_sha256": "d19f27e9d7764f22905633ab3efc5930491da4596e81a36d7aecb98ec4ac5690",
+      "unresolved": [
+        "Only the sheet 014 hot flash liquid and sheet 010 cold flash drum liquid inlets to the stripper are traced. The reciprocal sheet 010 connection, stripper outlets, other connections and branches, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 71,
       "drawing_number": "01990-34-50-104",
       "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
@@ -373,14 +384,14 @@
       ]
     }
   ],
-  "nodes": 355,
-  "edges": 351,
+  "nodes": 367,
+  "edges": 363,
   "edges_by_type": {
-    "FLOWS_TO": 313,
+    "FLOWS_TO": 324,
     "SIGNAL_TO": 6,
-    "PART_OF": 32
+    "PART_OF": 33
   },
-  "verified_connector_matches": 53,
+  "verified_connector_matches": 54,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -393,6 +404,12 @@
       "id": "OPC_34-50-019_UNDESCRIBED",
       "tag": "34-50-019",
       "line_number": null
+    },
+    {
+      "page": 70,
+      "id": "OPC_34-50-010_PZ3401004",
+      "tag": "34-50-010",
+      "line_number": "10\"-PZ-3401004-FA52"
     }
   ],
   "duplicate_connector_tags": {
@@ -626,6 +643,10 @@
       {
         "page": 12,
         "id": "OPC_34-50-010_PZ3401002"
+      },
+      {
+        "page": 70,
+        "id": "OPC_34-50-010_PZ3401004"
       }
     ],
     "34-50-011": [
@@ -676,6 +697,10 @@
       {
         "page": 15,
         "id": "OPC_34-50-014_PZ3401407"
+      },
+      {
+        "page": 70,
+        "id": "OPC_34-50-014_PZ3401406"
       }
     ],
     "34-50-013": [
@@ -873,9 +898,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 354,
-  "primitive_nodes": 354,
-  "edges_with_provenance": 351,
+  "nodes_with_provenance": 366,
+  "primitive_nodes": 366,
+  "edges_with_provenance": 363,
   "derived_edges": 0,
   "issues": [
     {

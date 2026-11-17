@@ -6,21 +6,28 @@
     {"id": "34-V-024", "tag": "34-V-024", "name": "HC hot flash drum", "kind": "vertical_vessel", "notes": "Tag, symbol and service verified on overview and source crop."},
     {"id": "34-EA-006", "tag": "34-EA-006", "name": "HC hot flash vapor condenser", "kind": "heat_exchanger", "attributes": {"verified_single_circuit_lines": ["L_V024_TO_EA006", "L_EA006_TO_HEADER"], "verified_service_transition": {"line_services": {"L_V024_TO_EA006": "PG", "L_EA006_TO_HEADER": "PZ"}, "evidence": "The source crop shows the drum overhead entering the air cooler's left connection and its condensate leaving the right connection on the same shown process circuit."}}, "notes": "The source shows one air-cooler process circuit from hot flash drum overhead to the condensate header."}
   ],
-  "components": [],
+  "components": [
+    {"id": "XV-207", "tag": "XV-207", "kind": "on_off_valve", "fail_position": "FC", "notes": "Shutdown valve shown on the hot flash drum liquid outlet."},
+    {"id": "FV-188", "tag": "FV-188", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve shown on the hot flash liquid line; a bypass is also shown."}
+  ],
   "instruments": [],
   "lines": [
     {"id": "L_V024_TO_EA006", "line_number": "6\"-PG-3401401-BD71", "size": "6\"", "service": "PG", "from": "34-V-024", "to": "34-EA-006", "flow_direction": "shown", "notes": "The vessel overhead rises and runs right to the condenser, changing to 6\"-PG-3401402-BD91 upstream of the exchanger."},
     {"id": "L_PZ3401105_TO_V024", "line_number": "10\"-PZ-3401105-BD71", "size": "10\"", "service": "PZ", "from": "OPC_34-50-011_PZ3401105", "to": "34-V-024", "flow_direction": "shown", "notes": "The incoming hydrocarbon runs right, up and right into the hot flash drum."},
     {"id": "L_PZ3401304_TO_015", "line_number": "6\"-PZ-3401304-BA52", "size": "6\"", "service": "PZ", "from": "OPC_34-50-013_PZ3401304", "to": "OPC_34-50-015_PZ3401407", "flow_direction": "shown", "notes": "The incoming hydrocarbon runs right, joins condenser outlet and changes to 8\"-PZ-3401407-BA92 before the sheet 015 connector."},
-    {"id": "L_EA006_TO_HEADER", "line_number": "4\"-PZ-3401408-BA92", "size": "4\"", "service": "PZ", "from": "34-EA-006", "to": {"line": "L_PZ3401304_TO_015"}, "flow_direction": "shown", "notes": "Condenser outlet runs down and joins the incoming sheet 013 hydrocarbon line."}
+    {"id": "L_EA006_TO_HEADER", "line_number": "4\"-PZ-3401408-BA92", "size": "4\"", "service": "PZ", "from": "34-EA-006", "to": {"line": "L_PZ3401304_TO_015"}, "flow_direction": "shown", "notes": "Condenser outlet runs down and joins the incoming sheet 013 hydrocarbon line."},
+    {"id": "L_V024_TO_XV207", "line_number": "12\"-PL-3401404-BD71", "size": "12\"", "service": "PL", "from": "34-V-024", "to": "XV-207", "flow_direction": "shown", "notes": "The bottom liquid outlet runs down and right through the shutdown valve."},
+    {"id": "L_XV207_TO_FV188", "line_number": "12\"-PL-3401404-BD71", "size": "12\"", "service": "PL", "from": "XV-207", "to": "FV-188", "flow_direction": "shown", "notes": "The liquid outlet continues down and right to the flow-control valve."},
+    {"id": "L_FV188_TO_103", "line_number": "12\"-PZ-3401406-BA55", "size": "12\"", "service": "PZ", "from": "FV-188", "to": "OPC_34-50-103_PZ3401406", "flow_direction": "shown", "notes": "The controlled outlet runs right and up to sheet 103; a valve bypass is also shown."}
   ],
   "signals": [],
   "off_page_connectors": [
     {"id": "OPC_34-50-011_PZ3401105", "tag": "34-50-011", "name": "Hydrocarbon from 34-V-023", "direction": "in", "other_drawing": "34-50-011", "other_item": "34-V-023", "line_number": "10\"-PZ-3401105-BD71", "notes": "Connector, source and line number verified in source-render crop."},
     {"id": "OPC_34-50-013_PZ3401304", "tag": "34-50-013", "name": "Hydrocarbon from 34-V-025", "direction": "in", "other_drawing": "34-50-013", "other_item": "34-V-025", "line_number": "6\"-PZ-3401304-BA52", "notes": "Connector, source and line number verified in source-render crop."},
-    {"id": "OPC_34-50-015_PZ3401407", "tag": "34-50-015", "name": "Hydrocarbon to 34-V-026", "direction": "out", "other_drawing": "34-50-015", "other_item": "34-V-026", "line_number": "8\"-PZ-3401407-BA92", "notes": "Connector, destination and line number verified in source-render crop."}
+    {"id": "OPC_34-50-015_PZ3401407", "tag": "34-50-015", "name": "Hydrocarbon to 34-V-026", "direction": "out", "other_drawing": "34-50-015", "other_item": "34-V-026", "line_number": "8\"-PZ-3401407-BA92", "notes": "Connector, destination and line number verified in source-render crop."},
+    {"id": "OPC_34-50-103_PZ3401406", "tag": "34-50-103", "name": "HC hot flash liquid to 34-C-045", "direction": "out", "other_drawing": "34-50-103", "other_item": "34-C-045", "line_number": "12\"-PZ-3401406-BA55", "notes": "Connector, destination, line number and 317°C-HC condition verified in source-render crop."}
   ],
   "boundaries": [],
-  "tiles_reviewed": ["overview.png", "tiles/r6c9.png", "source_render_crop:flash (page.png, normalized x=0.05..0.82, y=0.14..0.83)", "source_render_crop:hot_separator (page.png, normalized x=0.05..0.43, y=0.35..0.93)"],
-  "unreadable": ["The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, and sheet 013 hydrocarbon and condenser outlet to sheet 015 are traced. Vessel liquid outlet, other branches, connectors, instruments and signals remain untraced."]
+  "tiles_reviewed": ["overview.png", "tiles/r6c9.png", "source_render_crop:flash (page.png, normalized x=0.05..0.82, y=0.14..0.83)", "source_render_crop:hot_separator (page.png, normalized x=0.05..0.43, y=0.35..0.93)", "source_render_crop:flash_liquid (page.png, normalized x=0.03..0.83, y=0.36..0.94)"],
+  "unreadable": ["The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, sheet 013 hydrocarbon and condenser outlet to sheet 015, and vessel liquid outlet through XV-207 and FV-188 to sheet 103 are traced. Other branches, valve bypasses, connectors, instruments and signals remain untraced."]
 }
