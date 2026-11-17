@@ -2046,7 +2046,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-103.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 014 and sheet 010 liquid inlets, stripper overhead to sheet 106 and bottoms through FV-306 to sheet 112 are traced. The reciprocal sheet 010 connection, valve bypass, other connections and branches, instruments and signals remain untraced."
+        "The sheet 014 and sheet 010 liquid inlets, reflux from sheet 105, stripper overhead to sheet 106 and bottoms through FV-306 to sheet 112 are traced. The reciprocal sheet 010 connection, valve bypass, other connections and branches, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2092,23 +2092,25 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_72.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_072.json",
       "legacy_placeholder_path": "work/U-34/extract/page_72.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_72.json"
+        "drawing_number": "222-34-50-105",
+        "revision": "7",
+        "issue_status": "As Built for G-797 by Metron",
+        "evidence_source": "docs/P&IDs/222-34-50-105.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower-left pump pair.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the incoming receiver liquid through reflux pumps 34-P-058A/B and FV-313 to sheet 103 is traced. Other pumps, branches, valve bypasses, pump ancillary circuits, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-106",
@@ -2132,7 +2134,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-106.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "Only the incoming stripper overhead through EA-043 and E-042A/B to receiver 34-V-046 is traced. Exchanger cooling circuits, receiver outlets, other branches and connectors, instruments and signals remain untraced."
+        "The incoming stripper overhead through EA-043 and E-042A/B to receiver 34-V-046 and receiver outlet through XV-331 to sheet 105 are traced. Exchanger cooling circuits, other receiver outlets, branches and connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
