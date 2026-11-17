@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_068.json",
-  "reconciliation_sha256": "5a16e42e9ede9cff7ebd4a0b8892dac1f0e47f30db39a4b4493835a2e5fe4d21",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_069.json",
+  "reconciliation_sha256": "1cfd97f3c40428e18a79f01c0e6e8cdb8f85296e22107be539da86bdc8696d02",
   "dispositions": {
-    "NEW_EXTRACTED": 54,
-    "REVIEW_REQUIRED": 151
+    "NEW_EXTRACTED": 55,
+    "REVIEW_REQUIRED": 150
   },
   "contributing_pages": [
     {
@@ -433,9 +433,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-117.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_084.json",
-      "extraction_sha256": "fb2418548ad9e4fde68de4e86c6a0ed6b60e799818bbf4c10d08c639d73cb41b",
+      "extraction_sha256": "2e704e40eafbc230bb5ba42db48839bd05cc4dd371ce6fb7fc8c1ef35562a9a7",
       "unresolved": [
-        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, and column bottoms through XV-314 and product pumps to sheet 118 are traced. Other column connections, pumparound and reboiler routes, branches, connectors, instruments and signals remain untraced."
+        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, and reboiler return from sheet 140 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -604,6 +604,17 @@
       ]
     },
     {
+      "page": 107,
+      "drawing_number": "01990-34-50-140",
+      "source_pdf": "docs/P&IDs/222-34-50-140.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_107.json",
+      "extraction_sha256": "f84dd2b7f7517414169f7610f49ade5810909c70512007f92b72d674b012ed23",
+      "unresolved": [
+        "Only the incoming diesel through FV-395A and the upper heater pass to the common return is traced. The lower pass, flue gas, bypasses, branches, other connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 122,
       "drawing_number": "01990-34-50-203",
       "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
@@ -615,14 +626,14 @@
       ]
     }
   ],
-  "nodes": 678,
-  "edges": 684,
+  "nodes": 691,
+  "edges": 699,
   "edges_by_type": {
-    "FLOWS_TO": 624,
+    "FLOWS_TO": 638,
     "SIGNAL_TO": 6,
-    "PART_OF": 54
+    "PART_OF": 55
   },
-  "verified_connector_matches": 80,
+  "verified_connector_matches": 82,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1330,6 +1341,14 @@
       {
         "page": 85,
         "id": "OPC_34-50-117_PL3411714"
+      },
+      {
+        "page": 107,
+        "id": "OPC_34-50-117_PL3411715"
+      },
+      {
+        "page": 107,
+        "id": "OPC_34-50-117_PZ3414002"
       }
     ],
     "34-50-118": [
@@ -1340,6 +1359,16 @@
       {
         "page": 87,
         "id": "OPC_34-50-118_PL3411802"
+      }
+    ],
+    "34-50-140": [
+      {
+        "page": 84,
+        "id": "OPC_34-50-140_PL3411715"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-140_PZ3414002"
       }
     ],
     "34-50-126": [
@@ -1475,9 +1504,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 677,
-  "primitive_nodes": 677,
-  "edges_with_provenance": 684,
+  "nodes_with_provenance": 690,
+  "primitive_nodes": 690,
+  "edges_with_provenance": 699,
   "derived_edges": 0,
   "issues": [
     {

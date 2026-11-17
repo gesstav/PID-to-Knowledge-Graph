@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "page": 107,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-140", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Diesel Stripper Reboiler, Piping & Instrument Diagram", "revision": "5", "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-H-041", "tag": "34-H-041", "kind": "heater", "name": "Diesel stripper reboiler", "notes": "Only the source-traced upper process pass from FV-395A to the common return is emitted; the separate lower pass and flue gas are excluded."}
+  ],
+  "components": [
+    {"id": "FV-395A", "tag": "FV-395A", "kind": "control_valve", "notes": "Flow control valve on the upper reboiler pass; bypass excluded."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3411715_TO_FV395A", "line_number": "10\"-PL-3411715-BA55", "size": "10\"", "service": "PL", "from": "OPC_34-50-117_PL3411715", "to": "FV-395A", "flow_direction": "shown", "notes": "Incoming diesel runs up the common header and right to FV-395A; the lower pass branch is excluded."},
+    {"id": "L_FV395A_TO_H041", "line_number": "6\"-PL-3411715-BA55", "size": "6\"", "service": "PL", "from": "FV-395A", "to": "34-H-041", "flow_direction": "shown", "notes": "The valve outlet enters the upper reboiler process pass."},
+    {"id": "L_H041_TO_117", "line_number": "12\"-PZ-3414002-BA55", "size": "12\"", "service": "PZ", "from": "34-H-041", "to": "OPC_34-50-117_PZ3414002", "flow_direction": "shown", "notes": "The upper process pass exits on 10\"-PZ-3414002-BA55 and joins the common 12-inch return to sheet 117."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-117_PL3411715", "tag": "34-50-117", "name": "Diesel from 34-P-047A/B", "direction": "in", "other_drawing": "34-50-117", "other_item": "34-P-047A/B", "line_number": "10\"-PL-3411715-BA55", "notes": "Connector, source, line number and 300°C-HC condition verified in source-render crop."},
+    {"id": "OPC_34-50-117_PZ3414002", "tag": "34-50-117", "name": "Diesel to 34-C-053", "direction": "out", "other_drawing": "34-50-117", "other_item": "34-C-053", "line_number": "12\"-PZ-3414002-BA55", "notes": "Connector, destination, line number and 326°C-HC condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:reboiler (page.png, normalized x=0.05..0.82, y=0.14..0.78)", "source_render_crop:coil (page.png, normalized x=0.44..0.72, y=0.43..0.75)", "source_render_crop:title (page.png, normalized x=0.81..0.995, y=0.80..0.995)"],
+  "unreadable": ["Only the incoming diesel through FV-395A and the upper heater pass to the common return is traced. The lower pass, flue gas, bypasses, branches, other connectors, instruments and signals remain untraced."]
+}
