@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_038.json",
-  "reconciliation_sha256": "6b3ee0c312653187389bea0a2113ec85477e253db0296621e89be5139d9ed5e7",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_039.json",
+  "reconciliation_sha256": "f58136105c98e0bd5358cd384211541c252714f92531fef87dfcfb1d04f2dee5",
   "dispositions": {
-    "NEW_EXTRACTED": 27,
-    "REVIEW_REQUIRED": 178
+    "NEW_EXTRACTED": 29,
+    "REVIEW_REQUIRED": 176
   },
   "contributing_pages": [
     {
@@ -159,6 +159,28 @@
       "extraction_sha256": "c735f1ef4f33896df1e8085e357fdf2062cffb4b539fbd8652cc3a180df0b8c1",
       "unresolved": [
         "Only the cold-separator gas continuation is traced. Its controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 15,
+      "drawing_number": "222-34-50-015",
+      "source_pdf": "docs/P&IDs/222-34-50-015.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_015.json",
+      "extraction_sha256": "3bf9f63833010d7cc796463fe9e94f1143ea38862b7e63e3ff7fc970d177e386",
+      "unresolved": [
+        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced; partners of the sheet 014 and 012 inlets are unconfirmed."
+      ]
+    },
+    {
+      "page": 16,
+      "drawing_number": "222-34-50-016",
+      "source_pdf": "docs/P&IDs/222-34-50-016.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_016.json",
+      "extraction_sha256": "4d3abb207d4bde793815ff0d15850e114add22907d932e482139db56cd5be7f8",
+      "unresolved": [
+        "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 is traced. The sheet 030 partner, joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -318,15 +340,33 @@
       ]
     }
   ],
-  "nodes": 272,
-  "edges": 252,
+  "nodes": 288,
+  "edges": 267,
   "edges_by_type": {
-    "FLOWS_TO": 219,
+    "FLOWS_TO": 232,
     "SIGNAL_TO": 6,
-    "PART_OF": 27
+    "PART_OF": 29
   },
-  "verified_connector_matches": 45,
+  "verified_connector_matches": 46,
   "unresolved_connectors": [
+    {
+      "page": 15,
+      "id": "OPC_34-50-014_PZ3401407",
+      "tag": "34-50-014",
+      "line_number": "8\"-PZ-3401407-BA92"
+    },
+    {
+      "page": 15,
+      "id": "OPC_34-50-012_PZ3401219",
+      "tag": "34-50-012",
+      "line_number": "4\"-PZ-3401219-BA53"
+    },
+    {
+      "page": 16,
+      "id": "OPC_34-50-030_PG3401602",
+      "tag": "34-50-030",
+      "line_number": "4\"-PG-3401602-BA22"
+    },
     {
       "page": 19,
       "id": "OPC_34-50-020_PG3402004",
@@ -593,6 +633,10 @@
         "id": "OPC_34-50-012_PG3401201"
       },
       {
+        "page": 15,
+        "id": "OPC_34-50-012_PZ3401219"
+      },
+      {
         "page": 20,
         "id": "OPC_34-50-012_PG3402003"
       }
@@ -746,9 +790,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 271,
-  "primitive_nodes": 271,
-  "edges_with_provenance": 252,
+  "nodes_with_provenance": 287,
+  "primitive_nodes": 287,
+  "edges_with_provenance": 267,
   "derived_edges": 0,
   "issues": [
     {
@@ -766,6 +810,14 @@
       "sheet": "SHEET:222-34-50-012",
       "page": 12,
       "node": "34-V-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-015",
+      "page": 15,
+      "node": "34-V-026"
     },
     {
       "severity": "info",

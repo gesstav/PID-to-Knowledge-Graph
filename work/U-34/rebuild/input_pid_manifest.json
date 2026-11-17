@@ -454,21 +454,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_15.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_015.json",
       "legacy_placeholder_path": "work/U-34/extract/page_15.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-015",
         "revision": "8",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_15.json"
+        "evidence_source": "docs/P&IDs/222-34-50-015.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-015, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Cold Flash Drum, Piping & Instrument Diagram, revision 8, status: As Built.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced; partners of the sheet 014 and 012 inlets are unconfirmed."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-016",
@@ -481,21 +480,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_16.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_016.json",
       "legacy_placeholder_path": "work/U-34/extract/page_16.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-016",
         "revision": "9",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_16.json"
+        "evidence_source": "docs/P&IDs/222-34-50-016.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-016, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC PSA Gas Scrubber and Sponge Absorber, Piping & Instrument Diagram, revision 9, status: As Built.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 is traced. The sheet 030 partner, joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-017",
