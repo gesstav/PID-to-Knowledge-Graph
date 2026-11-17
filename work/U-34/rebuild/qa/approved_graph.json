@@ -5,8 +5,8 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_079.json",
-  "reconciliation_sha256": "037f08aadc46263c6603d656638154515baf011cd5475835a15b32f2fa8f7472",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_080.json",
+  "reconciliation_sha256": "39987cc42c404d944b8aa6a0c32228551db1bb0bd5ec6e18ee203f0b72921912",
   "dispositions": {
     "NEW_EXTRACTED": 60,
     "REVIEW_REQUIRED": 145
@@ -509,9 +509,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-124.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_091.json",
-      "extraction_sha256": "cda00e644000c7045ccb6bc742664634ec529adab1ebbc9edc8f4a8484451b78",
+      "extraction_sha256": "1234a5746477ac4c33ebb52026be725ed70a3c437c2221edf6740b649aacfe39",
       "unresolved": [
-        "Only receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 is traced. Receiver overhead, hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
+        "The sheet 115 overhead through EA-049 to the receiver and receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
       ]
     },
     {
@@ -680,10 +680,10 @@
       ]
     }
   ],
-  "nodes": 866,
-  "edges": 893,
+  "nodes": 870,
+  "edges": 897,
   "edges_by_type": {
-    "FLOWS_TO": 827,
+    "FLOWS_TO": 831,
     "SIGNAL_TO": 6,
     "PART_OF": 60
   },
@@ -742,6 +742,12 @@
       "id": "OPC_34-50-115_PG3412201",
       "tag": "34-50-115",
       "line_number": "14\"-PG-3412201-AA22"
+    },
+    {
+      "page": 91,
+      "id": "OPC_34-50-115_PG3411501",
+      "tag": "34-50-115",
+      "line_number": "34\"-PG-3411501-AA22"
     },
     {
       "page": 93,
@@ -1569,6 +1575,10 @@
       {
         "page": 89,
         "id": "OPC_34-50-115_PG3412201"
+      },
+      {
+        "page": 91,
+        "id": "OPC_34-50-115_PG3411501"
       }
     ],
     "34-50-131": [
@@ -1720,9 +1730,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 865,
-  "primitive_nodes": 865,
-  "edges_with_provenance": 893,
+  "nodes_with_provenance": 869,
+  "primitive_nodes": 869,
+  "edges_with_provenance": 897,
   "derived_edges": 0,
   "issues": [
     {
@@ -2068,6 +2078,14 @@
       "sheet": "SHEET:222-34-50-124",
       "page": 91,
       "node": "34-V-057"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "34-EA-049"
     },
     {
       "severity": "info",
