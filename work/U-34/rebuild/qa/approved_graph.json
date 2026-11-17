@@ -5,24 +5,36 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/priority_batch_020.json",
-  "reconciliation_sha256": "5d29061bbc9d0355d2fe9d665c260a780734179578758c3309959cbf9b5a38c3",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_021.json",
+  "reconciliation_sha256": "181497d96a871ffd9c6eadce34422039e451d6ad843d6f2273254cf7ea8e226b",
   "dispositions": {
-    "REVIEW_REQUIRED": 197,
-    "NEW_EXTRACTED": 8
+    "REVIEW_REQUIRED": 196,
+    "NEW_EXTRACTED": 9
   },
   "contributing_pages": [
+    {
+      "page": 2,
+      "drawing_number": "222-34-50-002",
+      "source_pdf": "docs/P&IDs/222-34-50-002.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_002.json",
+      "extraction_sha256": "ec3e916228907a8236184d7390928cb57f50bda921c546822aa161922657c93b",
+      "unresolved": [
+        "Only the sheet 003 feed connector is recorded. Filter connections, branches, other connectors, instruments and signal routes remain untraced.",
+        "Do not assert a filter-to-connector edge: arrows at the filter's two right-hand 8-inch connections appear to point into the filter, while the sheet 003 connector is labelled feed to 34-V-021; this apparent direction conflict requires further review."
+      ]
+    },
     {
       "page": 3,
       "drawing_number": "01990-34-50-003",
       "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_003.json",
-      "extraction_sha256": "3501b94bbce75adb9dd8b95ab6eb5e1b2accc001165b1095845c068048f0ea16",
+      "extraction_sha256": "8851bbe08538f7aeec878c48b4c5562efe33e522f0e212b19b7c7b57b98c43ed",
       "unresolved": [
         "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
         "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
-        "Connectors 34-50-002 on 10\\\"-PL-3400203-AA22 and 34-50-001 on 2\\\"-PL-3400110-AA22 are verified callouts, but their partner sheets have not been reviewed.",
+        "Connector 34-50-001 on 2\\\"-PL-3400110-AA22 is a verified callout, but its partner sheet has not been reviewed.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ]
     },
@@ -108,26 +120,20 @@
       ]
     }
   ],
-  "nodes": 88,
-  "edges": 64,
+  "nodes": 90,
+  "edges": 66,
   "edges_by_type": {
-    "FLOWS_TO": 52,
+    "FLOWS_TO": 53,
     "SIGNAL_TO": 4,
-    "PART_OF": 8
+    "PART_OF": 9
   },
-  "verified_connector_matches": 6,
+  "verified_connector_matches": 7,
   "unresolved_connectors": [
     {
       "page": 3,
       "id": "OPC_34-50-104_PL3410404",
       "tag": "34-50-104",
       "line_number": "8\"-PL-3410404-BA22"
-    },
-    {
-      "page": 3,
-      "id": "OPC_34-50-002_PL3400203",
-      "tag": "34-50-002",
-      "line_number": "10\"-PL-3400203-AA22"
     },
     {
       "page": 3,
@@ -233,17 +239,11 @@
     }
   ],
   "duplicate_connector_tags": {
-    "34-50-004": [
-      {
-        "page": 3,
-        "id": "OPC_34-50-004_PL3400402"
-      },
-      {
-        "page": 3,
-        "id": "OPC_34-50-004_PL3400304"
-      }
-    ],
     "34-50-003": [
+      {
+        "page": 2,
+        "id": "OPC_34-50-003_PL3400203"
+      },
       {
         "page": 4,
         "id": "OPC_34-50-003_PL3400402"
@@ -255,6 +255,16 @@
       {
         "page": 29,
         "id": "OPC_34-50-003_CH3402904"
+      }
+    ],
+    "34-50-004": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-004_PL3400402"
+      },
+      {
+        "page": 3,
+        "id": "OPC_34-50-004_PL3400304"
       }
     ],
     "34-50-020": [
@@ -322,9 +332,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 87,
-  "primitive_nodes": 87,
-  "edges_with_provenance": 64,
+  "nodes_with_provenance": 89,
+  "primitive_nodes": 89,
+  "edges_with_provenance": 66,
   "derived_edges": 0,
   "issues": [
     {

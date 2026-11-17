@@ -56,21 +56,26 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_02.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_002.json",
       "legacy_placeholder_path": "work/U-34/extract/page_02.json",
       "source_revision_evidence": {
         "drawing_number": "222-34-50-002",
         "revision": "10",
         "issue_status": "As Built",
-        "evidence_source": "work/U-34/extract/page_02.json"
+        "evidence_source": "docs/P&IDs/222-34-50-002.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r3c4 were inspected; title block records 222-34-50-002, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Feed Preheater, Piping & Instrument Diagram, revision 10, status: As Built.",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the sheet 003 feed connector is recorded. Filter connections, branches, other connectors, instruments and signal routes remain untraced.",
+        "Do not assert a filter-to-connector edge: arrows at the filter's two right-hand 8-inch connections appear to point into the filter, while the sheet 003 connector is labelled feed to 34-V-021; this apparent direction conflict requires further review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-003",
@@ -96,7 +101,7 @@
       "unreadable_unresolved_items": [
         "The feed to 34-V-021 and its bottom outlet through XV-165 to the sheet 004 connector are traced. Other equipment connections, branches, instrument measurement points, and signal routes remain untraced.",
         "Connector 34-50-104 on 8\\\"-PL-3410404-BA22 references the fractionation section; its partner sheet has not been reviewed.",
-        "Connectors 34-50-002 on 10\\\"-PL-3400203-AA22 and 34-50-001 on 2\\\"-PL-3400110-AA22 are verified callouts, but their partner sheets have not been reviewed.",
+        "Connector 34-50-001 on 2\\\"-PL-3400110-AA22 is a verified callout, but its partner sheet has not been reviewed.",
         "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
       ],
       "last_validation_result": {
