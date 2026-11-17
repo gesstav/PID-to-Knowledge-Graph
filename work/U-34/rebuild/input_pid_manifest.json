@@ -2647,7 +2647,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-124.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The sheet 115 overhead through EA-049 to the receiver and receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
+        "The sheet 115 overhead through EA-049 to the receiver, receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123, and receiver hydrocarbon through P-052A/B and FV-355 to sheet 130 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver sour-water circuit, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
       ],
       "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
@@ -2805,18 +2805,20 @@
       "title_crop_path": "work/U-34/extract/.review/page_97_title.png",
       "hints_path": "work/U-34/hints/page_97.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_097.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-130",
+        "revision": "6",
+        "issue_status": "As Built G.786 (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-130.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "The debutanizer bottoms through EA-051, XV-343 and FV-364 and the receiver light naphtha join before E-062; the process outlet is traced to PV-607 only. Downstream product distribution, heavy naphtha connections, cooling-water circuit, bypasses, other branches, connectors, equipment, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
     },
     {
       "pid_identifier": "222-34-50-131",
@@ -2840,7 +2842,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-131.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, light naphtha bottoms to sheet 130, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,

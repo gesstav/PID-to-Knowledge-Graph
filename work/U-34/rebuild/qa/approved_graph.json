@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_080.json",
-  "reconciliation_sha256": "39987cc42c404d944b8aa6a0c32228551db1bb0bd5ec6e18ee203f0b72921912",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_081.json",
+  "reconciliation_sha256": "09bdd428ca28219a59749855f44b8b087875808305a97026c928853380cc75e7",
   "dispositions": {
-    "NEW_EXTRACTED": 60,
-    "REVIEW_REQUIRED": 145
+    "NEW_EXTRACTED": 61,
+    "REVIEW_REQUIRED": 144
   },
   "contributing_pages": [
     {
@@ -509,9 +509,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-124.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_091.json",
-      "extraction_sha256": "1234a5746477ac4c33ebb52026be725ed70a3c437c2221edf6740b649aacfe39",
+      "extraction_sha256": "cdaaa00509a40c77cf4a1aba870857b990460421d2c0e86320edfd1448698e50",
       "unresolved": [
-        "The sheet 115 overhead through EA-049 to the receiver and receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver hydrocarbon and sour-water circuits, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
+        "The sheet 115 overhead through EA-049 to the receiver, receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123, and receiver hydrocarbon through P-052A/B and FV-355 to sheet 130 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver sour-water circuit, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
       ]
     },
     {
@@ -559,14 +559,25 @@
       ]
     },
     {
+      "page": 97,
+      "drawing_number": "01990-34-50-130",
+      "source_pdf": "docs/P&IDs/222-34-50-130.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_097.json",
+      "extraction_sha256": "ef93050d985be12f5a04554efd081c6a07fa33f3af7aa526b8f2d2edc11dad57",
+      "unresolved": [
+        "The debutanizer bottoms through EA-051, XV-343 and FV-364 and the receiver light naphtha join before E-062; the process outlet is traced to PV-607 only. Downstream product distribution, heavy naphtha connections, cooling-water circuit, bypasses, other branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
       "page": 98,
       "drawing_number": "01990-34-50-131",
       "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_098.json",
-      "extraction_sha256": "20432b46db74002a4960eac4c04c326be1178fa0748f731485ac4b3ca5e828f1",
+      "extraction_sha256": "98a8d60292a2e77b4d489700aa10c03b5a1e529456079598ff9afbf4b5ed059c",
       "unresolved": [
-        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, light naphtha bottoms to sheet 130, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
       ]
     },
     {
@@ -680,14 +691,14 @@
       ]
     }
   ],
-  "nodes": 870,
-  "edges": 897,
+  "nodes": 897,
+  "edges": 926,
   "edges_by_type": {
-    "FLOWS_TO": 831,
+    "FLOWS_TO": 859,
     "SIGNAL_TO": 6,
-    "PART_OF": 60
+    "PART_OF": 61
   },
-  "verified_connector_matches": 95,
+  "verified_connector_matches": 97,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1595,12 +1606,36 @@
         "id": "OPC_34-50-131_PL3413105"
       },
       {
+        "page": 97,
+        "id": "OPC_34-50-131_PL3413104"
+      },
+      {
         "page": 99,
         "id": "OPC_34-50-131_PG3413101"
       },
       {
         "page": 99,
         "id": "OPC_34-50-131_PL3413217"
+      }
+    ],
+    "34-50-124": [
+      {
+        "page": 90,
+        "id": "OPC_34-50-124_PL3412407"
+      },
+      {
+        "page": 97,
+        "id": "OPC_34-50-124_PL3412411"
+      }
+    ],
+    "34-50-130": [
+      {
+        "page": 91,
+        "id": "OPC_34-50-130_PL3412411"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-130_PL3413104"
       }
     ],
     "34-50-126": [
@@ -1730,9 +1765,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 869,
-  "primitive_nodes": 869,
-  "edges_with_provenance": 897,
+  "nodes_with_provenance": 896,
+  "primitive_nodes": 896,
+  "edges_with_provenance": 926,
   "derived_edges": 0,
   "issues": [
     {
@@ -2090,6 +2125,14 @@
     {
       "severity": "info",
       "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "XV-315"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
       "message": "equipment kind 'air_cooler' not in vocabulary",
       "sheet": "SHEET:01990-34-50-125",
       "page": 92,
@@ -2102,6 +2145,22 @@
       "sheet": "SHEET:01990-34-50-129",
       "page": 96,
       "node": "34-V-059"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-130",
+      "page": 97,
+      "node": "34-EA-051"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-130",
+      "page": 97,
+      "node": "XV-343"
     },
     {
       "severity": "info",

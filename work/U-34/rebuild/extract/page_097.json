@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "page": 97,
+  "sheet": {"drawing_type": "pid", "drawing_number": "01990-34-50-130", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Debutanizer Bottoms Cooler, Piping & Instrument Diagram", "revision": "6", "issue_status": "As Built G.786 (revision history; title-block approval box states Approved for Construction)"},
+  "equipment": [
+    {"id": "34-EA-051", "tag": "34-EA-051", "kind": "air_cooler", "name": "Debutanizer bottoms air cooler", "attributes": {"verified_single_circuit_lines": ["L_PL3413104_TO_EA051", "L_EA051_TO_XV343"]}, "notes": "Tag, symbol and process connections verified in source-render crop."},
+    {"id": "34-E-062", "tag": "34-E-062", "kind": "heat_exchanger", "name": "Debutanizer bottoms cooler", "attributes": {"verified_single_circuit_lines": ["L_FV364_TO_E062", "L_PL3412411_TO_E062", "L_E062_TO_PV607"]}, "notes": "Only the light naphtha circuit is emitted; the cooling-water circuit is excluded."}
+  ],
+  "components": [
+    {"id": "XV-343", "tag": "XV-343", "kind": "valve", "notes": "Shutdown valve on the EA-051 outlet, shown TSD."},
+    {"id": "FV-364", "tag": "FV-364", "kind": "control_valve", "fail_position": "FC", "notes": "Flow-control valve on the EA-051 outlet; bypass excluded."},
+    {"id": "PV-607", "tag": "PV-607", "kind": "control_valve", "fail_position": "FC", "notes": "Pressure-control valve on the E-062 outlet; other branches and bypass excluded."}
+  ],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PL3413104_TO_EA051", "line_number": "3\"-PL-3413104-AA22", "size": "3\"", "service": "PL", "from": "OPC_34-50-131_PL3413104", "to": "34-EA-051", "flow_direction": "shown", "notes": "Incoming debutanizer bottoms run left to the air cooler."},
+    {"id": "L_EA051_TO_XV343", "line_number": "3\"-PL-3413001-AA22", "size": "3\"", "service": "PL", "from": "34-EA-051", "to": "XV-343", "flow_direction": "shown", "notes": "The air cooler outlet runs left and down through XV-343."},
+    {"id": "L_XV343_TO_FV364", "line_number": "3\"-PL-3413001-AA22", "size": "3\"", "service": "PL", "from": "XV-343", "to": "FV-364", "flow_direction": "shown", "notes": "The line runs down and right through FV-364."},
+    {"id": "L_FV364_TO_E062", "line_number": "3\"-PL-3413002-BA22", "size": "3\"", "service": "PL", "from": "FV-364", "to": "34-E-062", "flow_direction": "shown", "notes": "The valve outlet runs right and joins receiver light naphtha before the cooler inlet; bypass excluded."},
+    {"id": "L_PL3412411_TO_E062", "line_number": "3\"-PL-3412411-BA22", "size": "3\"", "service": "PL", "from": "OPC_34-50-124_PL3412411", "to": "34-E-062", "flow_direction": "shown", "notes": "Incoming receiver light naphtha runs right and joins the air cooler outlet before E-062."},
+    {"id": "L_E062_TO_PV607", "line_number": "3\"-PL-3413003-BA22", "size": "3\"", "service": "PL", "from": "34-E-062", "to": "PV-607", "flow_direction": "shown", "notes": "The process outlet descends to PV-607; other outlet branches and bypass are excluded."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-131_PL3413104", "tag": "34-50-131", "name": "Light naphtha from 34-C-060", "direction": "in", "other_drawing": "34-50-131", "other_item": "34-C-060", "line_number": "3\"-PL-3413104-AA22", "notes": "Connector, source, line number and 146°C-PP condition verified in source-render crop."},
+    {"id": "OPC_34-50-124_PL3412411", "tag": "34-50-124", "name": "Light naphtha from 34-P-052A/B", "direction": "in", "other_drawing": "34-50-124", "other_item": "34-P-052A/B", "line_number": "3\"-PL-3412411-BA22", "notes": "Connector, source, line number and 74°C-PP condition verified in source-render crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "source_render_crop:blend (page.png, normalized x=0.01..0.83, y=0.07..0.84)", "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.78..0.995)"],
+  "unreadable": ["The debutanizer bottoms through EA-051, XV-343 and FV-364 and the receiver light naphtha join before E-062; the process outlet is traced to PV-607 only. Downstream product distribution, heavy naphtha connections, cooling-water circuit, bypasses, other branches, connectors, equipment, instruments and signals remain untraced."]
+}
