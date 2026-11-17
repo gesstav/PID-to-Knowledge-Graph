@@ -2980,7 +2980,7 @@
         "evidence_source": "docs/P&IDs/222-34-50-136.pdf (visually reviewed local overview/regions)"
       },
       "unreadable_unresolved_items": [
-        "The incoming depropanizer overhead through PV-346 and 34-E-067 to 34-V-065, and receiver liquid through XV-323, pumps 34-P-055A/B and FV-373 to sheet 135 are traced. Cooling-water circuit, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved."
+        "The incoming depropanizer overhead through PV-346 and 34-E-067 to 34-V-065, receiver liquid through XV-323 and pumps 34-P-055A/B, reflux through FV-373 to sheet 135, and propane through 34-E-068A/B to sheet 137 are traced. Cooling-water circuits, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -3000,18 +3000,25 @@
       "title_crop_path": "work/U-34/extract/.review/page_104_title.png",
       "hints_path": "work/U-34/hints/page_104.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_104.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "222-34-50-137",
+        "revision": "7",
+        "issue_status": "As Built for G/612 AF-4289 by Mallionda",
+        "evidence_source": "docs/P&IDs/222-34-50-137.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the incoming propane through 34-F-114 to 34-V-070 is traced. The prefilter bypass, coalescer outlets, other connections and branches, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-138",
