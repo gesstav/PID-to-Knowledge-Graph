@@ -24,7 +24,15 @@ From the repository root, build and run QA with the explicitly selected,
 source-verified connector reconciliation report:
 
 ```sh
-python tools/build_u34_approved.py --reconciliation work/U-34/rebuild/connector_reconciliation/corpus_batch_084.json
+python tools/build_u34_approved.py --reconciliation work/U-34/rebuild/connector_reconciliation/corpus_batch_105.json
+```
+
+Run the final corpus QA after the approved-only build:
+
+```sh
+python tools/qa_u34_corpus.py \
+  --reconciliation work/U-34/rebuild/connector_reconciliation/corpus_batch_105.json \
+  --output work/U-34/rebuild/qa/final_corpus.json
 ```
 
 The output is `kg/graph.json`, with QA in `qa/approved_graph.json`. Select or
