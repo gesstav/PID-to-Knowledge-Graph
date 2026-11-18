@@ -1,0 +1,110 @@
+{
+  "batch": "corpus_batch_089",
+  "page": 112,
+  "drawing_number": "01990-34-50-145",
+  "source_pdf": "docs/P&IDs/222-34-50-145.pdf",
+  "extraction_path": "work/U-34/rebuild/extract/page_112.json",
+  "extraction_sha256": "cf93462fb6bb278fae2155f96660fbfcd6c92084fa5c57754d3c08b7a90073ff",
+  "reviewed_regions": [
+    "overview.png",
+    "tiles/r2c5.png",
+    "tiles/r2c6.png",
+    "tiles/r2c7.png",
+    "tiles/r2c8.png",
+    "tiles/r3c5.png",
+    "tiles/r3c6.png",
+    "tiles/r3c7.png",
+    "tiles/r3c8.png",
+    "tiles/r6c8.png",
+    "tiles/r6c9.png"
+  ],
+  "primitives": [
+    {
+      "category": "components",
+      "id": "XV-352",
+      "notes": "The XV-352 shutdown valve is on the incoming HBG line; FC and TSD are printed next to its symbol."
+    },
+    {
+      "category": "components",
+      "id": "XV-353",
+      "notes": "The XV-353 shutdown valve is downstream of XV-352 on the incoming HBG line; FC and TSD are printed next to its symbol."
+    },
+    {
+      "category": "components",
+      "id": "XV-354",
+      "notes": "XV-354 is the FO TSD valve on the vent branch between XV-352 and XV-353; its local interlock output is drawn directly from IS-300."
+    },
+    {
+      "category": "components",
+      "id": "PV-676A",
+      "notes": "PV-676A is on the lower parallel HBG control-valve branch downstream of XV-353; FC is printed by the valve."
+    },
+    {
+      "category": "components",
+      "id": "PV-676B",
+      "notes": "PV-676B is on the upper parallel HBG control-valve branch downstream of XV-353; FC is printed by the valve."
+    },
+    {
+      "category": "instruments",
+      "id": "IS-300",
+      "notes": "IS-300 logic symbols and their local dashed outputs to XV-352, XV-353 and XV-354 are visible in source-rendered regions r2c6 and r3c6; repeated IS-300 symbols bear the same printed logic identifier."
+    },
+    {
+      "category": "instruments",
+      "id": "XHS-357",
+      "notes": "The XHS-357 RESET switch and its dashed lines to the IS-300 logic symbols are visible in source-rendered region r2c6."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-152_HBG3415232",
+      "notes": "The incoming connector, description, line number and 120°C-HC condition are visible in source-rendered region r3c8."
+    },
+    {
+      "category": "lines",
+      "id": "L_HBG3415232_FROM_152_TO_XV352",
+      "notes": "The incoming sheet-152 HBG line runs left past the flow element and enters XV-352; untagged isolation valves are not modeled."
+    },
+    {
+      "category": "lines",
+      "id": "L_HBG3415232_XV352_TO_XV353",
+      "notes": "The main HBG line runs left from XV-352 to XV-353; the intervening vent branch is not included in this line."
+    },
+    {
+      "category": "lines",
+      "id": "L_HBG3415232_XV353_TO_PV676B",
+      "notes": "Downstream of XV-353 the fuel-gas header divides into parallel valve branches; the upper branch runs left to PV-676B."
+    },
+    {
+      "category": "lines",
+      "id": "L_HBG3415232_XV353_TO_PV676A",
+      "notes": "Downstream of XV-353 the fuel-gas header divides into parallel valve branches; the lower 4-inch branch runs left to PV-676A. The manual bypass is excluded."
+    }
+  ],
+  "signals": [
+    {
+      "from": "XHS-357",
+      "to": "IS-300",
+      "notes": "The reset switch has a dashed connection to the IS-300 logic symbols in source-rendered region r2c6."
+    },
+    {
+      "from": "IS-300",
+      "to": "XV-352",
+      "notes": "A dashed signal runs down from IS-300 to the solenoid on shutdown valve XV-352."
+    },
+    {
+      "from": "IS-300",
+      "to": "XV-353",
+      "notes": "A dashed signal runs down from IS-300 to the solenoid on shutdown valve XV-353."
+    },
+    {
+      "from": "IS-300",
+      "to": "XV-354",
+      "notes": "A dashed signal runs left from IS-300 to the solenoid on vent shutdown valve XV-354."
+    }
+  ],
+  "unresolved": [
+    "Only the HBG inlet through XV-352 and XV-353 to the parallel PV-676A/B branches is traced. Downstream heater/burner circuits, pilot gas, LBG fuel gas and other physical branches remain untraced.",
+    "Vent valve XV-354 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
+    "Only the local XHS-357 reset and IS-300 outputs to XV-352/353/354 are traced; other logic, control and signal continuation routes remain untraced."
+  ]
+}

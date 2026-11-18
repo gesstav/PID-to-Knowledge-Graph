@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_088.json",
-  "reconciliation_sha256": "f4169616353b8f63f578938923f03469e1bf04dd21c6f06e3fee504e07025671",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_089.json",
+  "reconciliation_sha256": "4a9daab32eb5c5c62a20da247b1bd79fdbea8ef7b0801096e5a1c75665c56e58",
   "dispositions": {
-    "NEW_EXTRACTED": 68,
-    "REVIEW_REQUIRED": 137
+    "NEW_EXTRACTED": 69,
+    "REVIEW_REQUIRED": 136
   },
   "contributing_pages": [
     {
@@ -757,6 +757,19 @@
       ]
     },
     {
+      "page": 112,
+      "drawing_number": "01990-34-50-145",
+      "source_pdf": "docs/P&IDs/222-34-50-145.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_112.json",
+      "extraction_sha256": "cf93462fb6bb278fae2155f96660fbfcd6c92084fa5c57754d3c08b7a90073ff",
+      "unresolved": [
+        "Only the HBG inlet through XV-352 and XV-353 to the parallel PV-676A/B branches is traced. Downstream heater/burner circuits, pilot gas, LBG fuel gas and other physical branches remain untraced.",
+        "Vent valve XV-354 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
+        "Only the local XHS-357 reset and IS-300 outputs to XV-352/353/354 are traced; other logic, control and signal continuation routes remain untraced."
+      ]
+    },
+    {
       "page": 119,
       "drawing_number": "01990-34-50-152",
       "source_pdf": "docs/P&IDs/222-34-50-152.pdf",
@@ -782,14 +795,14 @@
       ]
     }
   ],
-  "nodes": 1009,
-  "edges": 1015,
+  "nodes": 1022,
+  "edges": 1029,
   "edges_by_type": {
-    "FLOWS_TO": 937,
-    "SIGNAL_TO": 10,
-    "PART_OF": 68
+    "FLOWS_TO": 946,
+    "SIGNAL_TO": 14,
+    "PART_OF": 69
   },
-  "verified_connector_matches": 105,
+  "verified_connector_matches": 106,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -952,12 +965,6 @@
       "id": "OPC_34-50-411_HBG3441106",
       "tag": "34-50-411",
       "line_number": "8\"-HBG-3441106-AA21"
-    },
-    {
-      "page": 119,
-      "id": "OPC_34-50-145_HBG3415232",
-      "tag": "34-50-145",
-      "line_number": "6\"-HBG-3415232-AK21"
     },
     {
       "page": 119,
@@ -1571,6 +1578,16 @@
         "id": "OPC_34-50-044_LC3403109"
       }
     ],
+    "34-50-152": [
+      {
+        "page": 32,
+        "id": "OPC_34-50-152_HBG3415233"
+      },
+      {
+        "page": 112,
+        "id": "OPC_34-50-152_HBG3415232"
+      }
+    ],
     "34-50-031": [
       {
         "page": 40,
@@ -2022,9 +2039,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1008,
-  "primitive_nodes": 1008,
-  "edges_with_provenance": 1015,
+  "nodes_with_provenance": 1021,
+  "primitive_nodes": 1021,
+  "edges_with_provenance": 1029,
   "derived_edges": 0,
   "issues": [
     {
@@ -2558,6 +2575,30 @@
     {
       "severity": "info",
       "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-352"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-353"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-354"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
       "message": "equipment kind 'vertical_vessel' not in vocabulary",
       "sheet": "SHEET:01990-34-50-203",
       "page": 122,
@@ -2802,6 +2843,30 @@
       "node": "XHS-206",
       "sheet": "SHEET:01990-34-50-032",
       "page": 32
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component XV-354 is not on any line (add it to a line 'path')",
+      "node": "XV-354",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-300 (switch) senses the process but has no 'measures' location",
+      "node": "IS-300",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "XHS-357 (switch) senses the process but has no 'measures' location",
+      "node": "XHS-357",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
     },
     {
       "severity": "warning",
