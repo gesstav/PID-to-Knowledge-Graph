@@ -1,0 +1,1798 @@
+{
+  "batch": "corpus_batch_085",
+  "status": "passed",
+  "page_validation": {
+    "page": 31,
+    "schema_valid": true,
+    "graph_approved": true,
+    "disposition": "NEW_EXTRACTED",
+    "processed_status": "verified_subset",
+    "equipment": 6,
+    "components": 2,
+    "instruments": 9,
+    "physical_lines": 1,
+    "signal_relationships": 0,
+    "off_page_connectors": 6
+  },
+  "approved_graph": {
+    "contributing_pages": 65,
+    "nodes": 970,
+    "edges": 980,
+    "edges_by_type": {
+      "FLOWS_TO": 909,
+      "SIGNAL_TO": 6,
+      "PART_OF": 65
+    },
+    "verified_connector_matches": 101,
+    "unresolved_connectors": 26,
+    "duplicate_connector_tags": {
+      "34-50-002": [
+        {
+          "page": 1,
+          "id": "OPC_34-50-002"
+        },
+        {
+          "page": 3,
+          "id": "OPC_34-50-002_PL3400203"
+        }
+      ],
+      "34-50-003": [
+        {
+          "page": 1,
+          "id": "OPC_34-50-003"
+        },
+        {
+          "page": 2,
+          "id": "OPC_34-50-003_PL3400203"
+        },
+        {
+          "page": 4,
+          "id": "OPC_34-50-003_PL3400402"
+        },
+        {
+          "page": 4,
+          "id": "OPC_34-50-003_PL3400304"
+        },
+        {
+          "page": 29,
+          "id": "OPC_34-50-003_CH3402904"
+        },
+        {
+          "page": 71,
+          "id": "OPC_34-50-003_PL3410404"
+        }
+      ],
+      "34-50-001": [
+        {
+          "page": 2,
+          "id": "OPC_34-50-001"
+        },
+        {
+          "page": 3,
+          "id": "OPC_34-50-001_PL3400110"
+        }
+      ],
+      "34-50-029": [
+        {
+          "page": 3,
+          "id": "OPC_34-50-029_CH3402904"
+        },
+        {
+          "page": 122,
+          "id": "OPC_34-50-029_CH3402908"
+        }
+      ],
+      "34-50-004": [
+        {
+          "page": 3,
+          "id": "OPC_34-50-004_PL3400402"
+        },
+        {
+          "page": 3,
+          "id": "OPC_34-50-004_PL3400304"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-004_PL3400401"
+        }
+      ],
+      "34-50-104": [
+        {
+          "page": 3,
+          "id": "OPC_34-50-104_PL3410404"
+        },
+        {
+          "page": 88,
+          "id": "OPC_34-50-104_PL3412105"
+        },
+        {
+          "page": 106,
+          "id": "OPC_34-50-104_PL3413909"
+        }
+      ],
+      "34-50-009": [
+        {
+          "page": 4,
+          "id": "OPC_34-50-009_PL3400401"
+        },
+        {
+          "page": 6,
+          "id": "OPC_34-50-009_PZ3400904"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-009_PZ3400807"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-009_PZ3400808"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-009_PZ3400906"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-009_PZ3400905"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-009_PG3400806"
+        },
+        {
+          "page": 10,
+          "id": "OPC_34-50-009_PZ3400907"
+        },
+        {
+          "page": 11,
+          "id": "OPC_34-50-009_PG3401114"
+        }
+      ],
+      "34-50-006": [
+        {
+          "page": 5,
+          "id": "OPC_34-50-006_PG3400509"
+        },
+        {
+          "page": 7,
+          "id": "OPC_34-50-006_PZ3400606"
+        },
+        {
+          "page": 7,
+          "id": "OPC_34-50-006_PG3402002"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-006_PZ3400904"
+        }
+      ],
+      "34-50-008": [
+        {
+          "page": 5,
+          "id": "OPC_34-50-008_PG3400804"
+        },
+        {
+          "page": 7,
+          "id": "OPC_34-50-008_PZ3400707"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-008_PZ3400807"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-008_PZ3400808"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-008_PZ3400906"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-008_PZ3400905"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-008_PG3400806"
+        },
+        {
+          "page": 10,
+          "id": "OPC_34-50-008_PZ3401001"
+        },
+        {
+          "page": 10,
+          "id": "OPC_34-50-008_PZ3400810"
+        },
+        {
+          "page": 11,
+          "id": "OPC_34-50-008_PZ3400809"
+        },
+        {
+          "page": 20,
+          "id": "OPC_34-50-008"
+        }
+      ],
+      "34-50-007": [
+        {
+          "page": 6,
+          "id": "OPC_34-50-007_PZ3400606"
+        },
+        {
+          "page": 6,
+          "id": "OPC_34-50-007_PG3402002"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-007_PZ3400707"
+        },
+        {
+          "page": 20,
+          "id": "OPC_34-50-007_PG3402002"
+        }
+      ],
+      "34-50-005": [
+        {
+          "page": 6,
+          "id": "OPC_34-50-005_PG3400509"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-005_PG3400804"
+        }
+      ],
+      "34-50-020": [
+        {
+          "page": 7,
+          "id": "OPC_34-50-020_PG3402002"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-020"
+        },
+        {
+          "page": 12,
+          "id": "OPC_34-50-020_PG3402003"
+        },
+        {
+          "page": 19,
+          "id": "OPC_34-50-020_PG3401901"
+        },
+        {
+          "page": 19,
+          "id": "OPC_34-50-020_PG3402004"
+        },
+        {
+          "page": 31,
+          "id": "OPC_34-50-020"
+        }
+      ],
+      "34-50-010": [
+        {
+          "page": 8,
+          "id": "OPC_34-50-010_PZ3401001"
+        },
+        {
+          "page": 8,
+          "id": "OPC_34-50-010_PZ3400810"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-010_PZ3400907"
+        },
+        {
+          "page": 12,
+          "id": "OPC_34-50-010_PZ3401002"
+        },
+        {
+          "page": 12,
+          "id": "OPC_34-50-010_PL3401210"
+        },
+        {
+          "page": 70,
+          "id": "OPC_34-50-010_PZ3401004"
+        }
+      ],
+      "34-50-011": [
+        {
+          "page": 8,
+          "id": "OPC_34-50-011_PZ3400809"
+        },
+        {
+          "page": 9,
+          "id": "OPC_34-50-011_PG3401114"
+        },
+        {
+          "page": 14,
+          "id": "OPC_34-50-011_PZ3401105"
+        }
+      ],
+      "34-50-012": [
+        {
+          "page": 10,
+          "id": "OPC_34-50-012_PZ3401002"
+        },
+        {
+          "page": 10,
+          "id": "OPC_34-50-012_PL3401210"
+        },
+        {
+          "page": 13,
+          "id": "OPC_34-50-012_PG3401201"
+        },
+        {
+          "page": 13,
+          "id": "OPC_34-50-012_PL3401205"
+        },
+        {
+          "page": 15,
+          "id": "OPC_34-50-012_PZ3401219"
+        },
+        {
+          "page": 20,
+          "id": "OPC_34-50-012_PG3402003"
+        },
+        {
+          "page": 90,
+          "id": "OPC_34-50-012_PW3412302"
+        }
+      ],
+      "34-50-014": [
+        {
+          "page": 11,
+          "id": "OPC_34-50-014_PZ3401105"
+        },
+        {
+          "page": 13,
+          "id": "OPC_34-50-014_PZ3401304"
+        },
+        {
+          "page": 15,
+          "id": "OPC_34-50-014_PZ3401407"
+        },
+        {
+          "page": 70,
+          "id": "OPC_34-50-014_PZ3401406"
+        }
+      ],
+      "34-50-013": [
+        {
+          "page": 12,
+          "id": "OPC_34-50-013_PG3401201"
+        },
+        {
+          "page": 12,
+          "id": "OPC_34-50-013_PL3401205"
+        },
+        {
+          "page": 14,
+          "id": "OPC_34-50-013_PZ3401304"
+        },
+        {
+          "page": 18,
+          "id": "OPC_34-50-013_PG3401201"
+        }
+      ],
+      "34-50-015": [
+        {
+          "page": 12,
+          "id": "OPC_34-50-015_PZ3401219"
+        },
+        {
+          "page": 14,
+          "id": "OPC_34-50-015_PZ3401407"
+        },
+        {
+          "page": 16,
+          "id": "OPC_34-50-015_PG3401501"
+        }
+      ],
+      "34-50-123": [
+        {
+          "page": 12,
+          "id": "OPC_34-50-123_PW3412302"
+        },
+        {
+          "page": 31,
+          "id": "OPC_34-50-123"
+        },
+        {
+          "page": 91,
+          "id": "OPC_34-50-123_PL3412407"
+        }
+      ],
+      "34-50-018": [
+        {
+          "page": 13,
+          "id": "OPC_34-50-018_PG3401201"
+        },
+        {
+          "page": 17,
+          "id": "OPC_34-50-018_PL3401704"
+        },
+        {
+          "page": 19,
+          "id": "OPC_34-50-018_PG3401801"
+        }
+      ],
+      "34-50-103": [
+        {
+          "page": 14,
+          "id": "OPC_34-50-103_PZ3401406"
+        },
+        {
+          "page": 72,
+          "id": "OPC_34-50-103_PL3410501"
+        },
+        {
+          "page": 73,
+          "id": "OPC_34-50-103_PG3410301"
+        },
+        {
+          "page": 79,
+          "id": "OPC_34-50-103_PZ3410319"
+        }
+      ],
+      "34-50-016": [
+        {
+          "page": 15,
+          "id": "OPC_34-50-016_PG3401501"
+        },
+        {
+          "page": 30,
+          "id": "OPC_34-50-016_PG3401602"
+        },
+        {
+          "page": 87,
+          "id": "OPC_34-50-016_PL3412009"
+        }
+      ],
+      "34-50-030": [
+        {
+          "page": 16,
+          "id": "OPC_34-50-030_PG3401602"
+        },
+        {
+          "page": 21,
+          "id": "OPC_34-50-030_H3403009"
+        }
+      ],
+      "34-50-120": [
+        {
+          "page": 16,
+          "id": "OPC_34-50-120_PL3412009"
+        },
+        {
+          "page": 85,
+          "id": "OPC_34-50-120_PL3411802"
+        },
+        {
+          "page": 86,
+          "id": "OPC_34-50-120_PL3411906"
+        }
+      ],
+      "34-50-019": [
+        {
+          "page": 18,
+          "id": "OPC_34-50-019_PG3401801"
+        },
+        {
+          "page": 20,
+          "id": "OPC_34-50-019_UNDESCRIBED"
+        },
+        {
+          "page": 20,
+          "id": "OPC_34-50-019"
+        }
+      ],
+      "34-50-022": [
+        {
+          "page": 21,
+          "id": "OPC_34-50-022"
+        },
+        {
+          "page": 23,
+          "id": "OPC_34-50-022"
+        },
+        {
+          "page": 23,
+          "id": "OPC_34-50-022_H3402220"
+        },
+        {
+          "page": 23,
+          "id": "OPC_34-50-022_H3402222"
+        }
+      ],
+      "34-50-024": [
+        {
+          "page": 21,
+          "id": "OPC_34-50-024_H3402114"
+        },
+        {
+          "page": 25,
+          "id": "OPC_34-50-024_H3402114"
+        },
+        {
+          "page": 25,
+          "id": "OPC_34-50-024_H3402420"
+        },
+        {
+          "page": 25,
+          "id": "OPC_34-50-024_H3402422"
+        }
+      ],
+      "34-50-026": [
+        {
+          "page": 21,
+          "id": "OPC_34-50-026_H3402115"
+        },
+        {
+          "page": 27,
+          "id": "OPC_34-50-026_H3402115"
+        },
+        {
+          "page": 27,
+          "id": "OPC_34-50-026_H3402620"
+        },
+        {
+          "page": 27,
+          "id": "OPC_34-50-026_H3402622"
+        }
+      ],
+      "34-50-021": [
+        {
+          "page": 22,
+          "id": "OPC_34-50-021_H3402129"
+        },
+        {
+          "page": 24,
+          "id": "OPC_34-50-021_H3402114"
+        },
+        {
+          "page": 26,
+          "id": "OPC_34-50-021_H3402115"
+        },
+        {
+          "page": 30,
+          "id": "OPC_34-50-021_H3403009"
+        }
+      ],
+      "34-50-023": [
+        {
+          "page": 22,
+          "id": "OPC_34-50-023_H3402129"
+        },
+        {
+          "page": 22,
+          "id": "OPC_34-50-023_H3402220"
+        },
+        {
+          "page": 22,
+          "id": "OPC_34-50-023_H3402222"
+        }
+      ],
+      "34-50-025": [
+        {
+          "page": 24,
+          "id": "OPC_34-50-025_H3402114"
+        },
+        {
+          "page": 24,
+          "id": "OPC_34-50-025_H3402420"
+        },
+        {
+          "page": 24,
+          "id": "OPC_34-50-025_H3402422"
+        }
+      ],
+      "34-50-027": [
+        {
+          "page": 26,
+          "id": "OPC_34-50-027_H3402115"
+        },
+        {
+          "page": 26,
+          "id": "OPC_34-50-027_H3402620"
+        },
+        {
+          "page": 26,
+          "id": "OPC_34-50-027_H3402622"
+        }
+      ],
+      "34-50-044": [
+        {
+          "page": 31,
+          "id": "OPC_34-50-044_LC3404450"
+        },
+        {
+          "page": 31,
+          "id": "OPC_34-50-044_LC3404461"
+        },
+        {
+          "page": 31,
+          "id": "OPC_34-50-044_LC3404460"
+        },
+        {
+          "page": 31,
+          "id": "OPC_34-50-044_LC3403109"
+        }
+      ],
+      "34-50-106": [
+        {
+          "page": 70,
+          "id": "OPC_34-50-106_PG3410301"
+        },
+        {
+          "page": 72,
+          "id": "OPC_34-50-106_PL3410603"
+        }
+      ],
+      "34-50-112": [
+        {
+          "page": 70,
+          "id": "OPC_34-50-112_PZ3410319"
+        },
+        {
+          "page": 80,
+          "id": "OPC_34-50-112_PL3411205"
+        },
+        {
+          "page": 83,
+          "id": "OPC_34-50-112_PG3411201"
+        },
+        {
+          "page": 88,
+          "id": "OPC_34-50-112_PL3411206"
+        }
+      ],
+      "34-50-105": [
+        {
+          "page": 70,
+          "id": "OPC_34-50-105_PL3410501"
+        },
+        {
+          "page": 73,
+          "id": "OPC_34-50-105_PL3410603"
+        },
+        {
+          "page": 92,
+          "id": "OPC_34-50-105_PL3410506"
+        }
+      ],
+      "34-50-121": [
+        {
+          "page": 71,
+          "id": "OPC_34-50-121_PL3412105"
+        },
+        {
+          "page": 86,
+          "id": "OPC_34-50-121_PL3412103"
+        }
+      ],
+      "34-50-139": [
+        {
+          "page": 71,
+          "id": "OPC_34-50-139_PL3413909"
+        },
+        {
+          "page": 92,
+          "id": "OPC_34-50-139_PL3412505"
+        },
+        {
+          "page": 105,
+          "id": "OPC_34-50-139_PG3413801"
+        }
+      ],
+      "34-50-125": [
+        {
+          "page": 72,
+          "id": "OPC_34-50-125_PL3410506"
+        },
+        {
+          "page": 89,
+          "id": "OPC_34-50-125_PL3412204"
+        },
+        {
+          "page": 93,
+          "id": "OPC_34-50-125_PL3412508"
+        },
+        {
+          "page": 106,
+          "id": "OPC_34-50-125_PL3412505"
+        }
+      ],
+      "34-50-114": [
+        {
+          "page": 74,
+          "id": "OPC_34-50-114_LS3411410"
+        },
+        {
+          "page": 80,
+          "id": "OPC_34-50-114_PL3411303"
+        },
+        {
+          "page": 83,
+          "id": "OPC_34-50-114_LS3411411"
+        }
+      ],
+      "34-50-108": [
+        {
+          "page": 74,
+          "id": "OPC_34-50-108_PG3410701"
+        },
+        {
+          "page": 74,
+          "id": "OPC_34-50-108_PL3410806"
+        }
+      ],
+      "34-50-107": [
+        {
+          "page": 75,
+          "id": "OPC_34-50-107_PG3410701"
+        },
+        {
+          "page": 75,
+          "id": "OPC_34-50-107_PL3410806"
+        },
+        {
+          "page": 81,
+          "id": "OPC_34-50-107_LS3411410"
+        }
+      ],
+      "34-50-116": [
+        {
+          "page": 79,
+          "id": "OPC_34-50-116_PG3411201"
+        },
+        {
+          "page": 80,
+          "id": "OPC_34-50-116_PZ3411302"
+        },
+        {
+          "page": 81,
+          "id": "OPC_34-50-116_LS3411411"
+        },
+        {
+          "page": 84,
+          "id": "OPC_34-50-116_PL3411601"
+        },
+        {
+          "page": 84,
+          "id": "OPC_34-50-116_PG3411701"
+        },
+        {
+          "page": 94,
+          "id": "OPC_34-50-116_PL3412701"
+        }
+      ],
+      "34-50-113": [
+        {
+          "page": 79,
+          "id": "OPC_34-50-113_PL3411205"
+        },
+        {
+          "page": 83,
+          "id": "OPC_34-50-113_PZ3411302"
+        }
+      ],
+      "34-50-117": [
+        {
+          "page": 83,
+          "id": "OPC_34-50-117_PL3411601"
+        },
+        {
+          "page": 83,
+          "id": "OPC_34-50-117_PG3411701"
+        },
+        {
+          "page": 85,
+          "id": "OPC_34-50-117_PL3411714"
+        },
+        {
+          "page": 89,
+          "id": "OPC_34-50-117_PL3411707"
+        },
+        {
+          "page": 107,
+          "id": "OPC_34-50-117_PL3411715"
+        },
+        {
+          "page": 107,
+          "id": "OPC_34-50-117_PZ3414002"
+        }
+      ],
+      "34-50-127": [
+        {
+          "page": 83,
+          "id": "OPC_34-50-127_PL3412701"
+        },
+        {
+          "page": 93,
+          "id": "OPC_34-50-127_PL3412607"
+        }
+      ],
+      "34-50-118": [
+        {
+          "page": 84,
+          "id": "OPC_34-50-118_PL3411714"
+        },
+        {
+          "page": 87,
+          "id": "OPC_34-50-118_PL3411802"
+        }
+      ],
+      "34-50-140": [
+        {
+          "page": 84,
+          "id": "OPC_34-50-140_PL3411715"
+        },
+        {
+          "page": 84,
+          "id": "OPC_34-50-140_PZ3414002"
+        }
+      ],
+      "34-50-122": [
+        {
+          "page": 84,
+          "id": "OPC_34-50-122_PL3411707"
+        },
+        {
+          "page": 92,
+          "id": "OPC_34-50-122_PL3412204"
+        },
+        {
+          "page": 98,
+          "id": "OPC_34-50-122_PL3412207"
+        }
+      ],
+      "34-50-119": [
+        {
+          "page": 87,
+          "id": "OPC_34-50-119_PL3411906"
+        },
+        {
+          "page": 88,
+          "id": "OPC_34-50-119_PL3412103"
+        }
+      ],
+      "34-50-115": [
+        {
+          "page": 88,
+          "id": "OPC_34-50-115_PL3411505"
+        },
+        {
+          "page": 88,
+          "id": "OPC_34-50-115_PG3412101"
+        },
+        {
+          "page": 89,
+          "id": "OPC_34-50-115_PL3411504"
+        },
+        {
+          "page": 89,
+          "id": "OPC_34-50-115_PG3412201"
+        },
+        {
+          "page": 91,
+          "id": "OPC_34-50-115_PG3411501"
+        }
+      ],
+      "34-50-131": [
+        {
+          "page": 89,
+          "id": "OPC_34-50-131_PL3412207"
+        },
+        {
+          "page": 93,
+          "id": "OPC_34-50-131_PL3412610"
+        },
+        {
+          "page": 93,
+          "id": "OPC_34-50-131_PL3413105"
+        },
+        {
+          "page": 97,
+          "id": "OPC_34-50-131_PL3413104"
+        },
+        {
+          "page": 99,
+          "id": "OPC_34-50-131_PG3413101"
+        },
+        {
+          "page": 99,
+          "id": "OPC_34-50-131_PL3413217"
+        }
+      ],
+      "34-50-124": [
+        {
+          "page": 90,
+          "id": "OPC_34-50-124_PL3412407"
+        },
+        {
+          "page": 97,
+          "id": "OPC_34-50-124_PL3412411"
+        }
+      ],
+      "34-50-130": [
+        {
+          "page": 91,
+          "id": "OPC_34-50-130_PL3412411"
+        },
+        {
+          "page": 98,
+          "id": "OPC_34-50-130_PL3413104"
+        }
+      ],
+      "34-50-126": [
+        {
+          "page": 92,
+          "id": "OPC_34-50-126_PL3412508"
+        },
+        {
+          "page": 94,
+          "id": "OPC_34-50-126_PL3412607"
+        },
+        {
+          "page": 96,
+          "id": "OPC_34-50-126_PG3412601"
+        },
+        {
+          "page": 96,
+          "id": "OPC_34-50-126_PL3412903"
+        },
+        {
+          "page": 98,
+          "id": "OPC_34-50-126_PL3412610"
+        },
+        {
+          "page": 98,
+          "id": "OPC_34-50-126_PL3413105"
+        }
+      ],
+      "34-50-129": [
+        {
+          "page": 93,
+          "id": "OPC_34-50-129_PG3412601"
+        },
+        {
+          "page": 93,
+          "id": "OPC_34-50-129_PL3412903"
+        },
+        {
+          "page": 105,
+          "id": "OPC_34-50-129_PG3412902"
+        }
+      ],
+      "34-50-138": [
+        {
+          "page": 96,
+          "id": "OPC_34-50-138_PG3412902"
+        },
+        {
+          "page": 106,
+          "id": "OPC_34-50-138_PG3413801"
+        }
+      ],
+      "34-50-132": [
+        {
+          "page": 98,
+          "id": "OPC_34-50-132_PG3413101"
+        },
+        {
+          "page": 98,
+          "id": "OPC_34-50-132_PL3413217"
+        },
+        {
+          "page": 100,
+          "id": "OPC_34-50-132_PL3413215"
+        }
+      ],
+      "34-50-133": [
+        {
+          "page": 99,
+          "id": "OPC_34-50-133_PL3413215"
+        },
+        {
+          "page": 101,
+          "id": "OPC_34-50-133_PL3413301"
+        }
+      ],
+      "34-50-134": [
+        {
+          "page": 100,
+          "id": "OPC_34-50-134_PL3413301"
+        },
+        {
+          "page": 102,
+          "id": "OPC_34-50-134_PL3413405"
+        },
+        {
+          "page": 104,
+          "id": "OPC_34-50-134_PL3413729"
+        }
+      ],
+      "34-50-135": [
+        {
+          "page": 101,
+          "id": "OPC_34-50-135_PL3413405"
+        },
+        {
+          "page": 103,
+          "id": "OPC_34-50-135_PG3413501"
+        },
+        {
+          "page": 103,
+          "id": "OPC_34-50-135_PL3413605"
+        }
+      ],
+      "34-50-137": [
+        {
+          "page": 101,
+          "id": "OPC_34-50-137_PL3413729"
+        },
+        {
+          "page": 103,
+          "id": "OPC_34-50-137_PL3413607"
+        }
+      ],
+      "34-50-136": [
+        {
+          "page": 102,
+          "id": "OPC_34-50-136_PG3413501"
+        },
+        {
+          "page": 102,
+          "id": "OPC_34-50-136_PL3413605"
+        },
+        {
+          "page": 104,
+          "id": "OPC_34-50-136_PL3413607"
+        }
+      ]
+    },
+    "primitive_nodes": 969,
+    "nodes_with_provenance": 969,
+    "edges_with_provenance": 980,
+    "derived_edges": 0,
+    "issues": [
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-003",
+        "page": 3,
+        "node": "34-V-021"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-004",
+        "page": 4,
+        "node": "MOV-151"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-004",
+        "page": 4,
+        "node": "MOV-152"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-004",
+        "page": 4,
+        "node": "XV-156"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-012",
+        "page": 12,
+        "node": "34-V-025"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-014",
+        "page": 14,
+        "node": "34-V-024"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-015",
+        "page": 15,
+        "node": "34-V-026"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:222-34-50-016",
+        "page": 16,
+        "node": "XV-180"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-018",
+        "page": 18,
+        "node": "34-V-030"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-019",
+        "page": 19,
+        "node": "34-V-033"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'steam_turbine_driver' not in vocabulary",
+        "sheet": "SHEET:222-34-50-020",
+        "page": 20,
+        "node": "34-KT-005"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'ejector' not in vocabulary",
+        "sheet": "SHEET:222-34-50-020",
+        "page": 20,
+        "node": "34-J-010"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-021",
+        "page": 21,
+        "node": "34-V-029"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-022",
+        "page": 22,
+        "node": "34-V-031A"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-022",
+        "page": 22,
+        "node": "34-V-032A"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-023",
+        "page": 23,
+        "node": "34-V-119A"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-023",
+        "page": 23,
+        "node": "34-V-121A"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-023",
+        "page": 23,
+        "node": "34-V-123A"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-024",
+        "page": 24,
+        "node": "34-V-031B"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-024",
+        "page": 24,
+        "node": "34-V-032B"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-025",
+        "page": 25,
+        "node": "34-V-119B"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-025",
+        "page": 25,
+        "node": "34-V-121B"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-025",
+        "page": 25,
+        "node": "34-V-123B"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-026",
+        "page": 26,
+        "node": "34-V-031C"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-026",
+        "page": 26,
+        "node": "34-V-032C"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-027",
+        "page": 27,
+        "node": "34-V-119C"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-027",
+        "page": 27,
+        "node": "34-V-121C"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-027",
+        "page": 27,
+        "node": "34-V-123C"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-029",
+        "page": 29,
+        "node": "34-V-036"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-030",
+        "page": 30,
+        "node": "34-V-110"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'package' not in vocabulary",
+        "sheet": "SHEET:222-34-50-030",
+        "page": 30,
+        "node": "34-PK-010"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'steam_turbine' not in vocabulary",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31,
+        "node": "34-TP-016"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'condenser' not in vocabulary",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31,
+        "node": "34-E-025"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'desuperheater' not in vocabulary",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31,
+        "node": "34-DS-100"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-104",
+        "page": 71,
+        "node": "HV-312"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-106",
+        "page": 73,
+        "node": "34-V-046"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-107",
+        "page": 74,
+        "node": "XV-338"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-108",
+        "page": 75,
+        "node": "34-EA-042"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-108",
+        "page": 75,
+        "node": "34-V-044"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-108",
+        "page": 75,
+        "node": "XV-332"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-112",
+        "page": 79,
+        "node": "34-V-051"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'desuperheater' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-114",
+        "page": 81,
+        "node": "34-DS-040"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:222-34-50-116",
+        "page": 83,
+        "node": "34-EA-044"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-117",
+        "page": 84,
+        "node": "XV-314"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-117",
+        "page": 84,
+        "node": "XV-339"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:222-34-50-119",
+        "page": 86,
+        "node": "34-EA-047"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:222-34-50-120",
+        "page": 87,
+        "node": "34-EA-046"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-122",
+        "page": 89,
+        "node": "XV-342"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-123",
+        "page": 90,
+        "node": "34-V-056"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-123",
+        "page": 90,
+        "node": "XV-324"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-124",
+        "page": 91,
+        "node": "34-V-057"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:222-34-50-124",
+        "page": 91,
+        "node": "34-EA-049"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:222-34-50-124",
+        "page": 91,
+        "node": "XV-315"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-125",
+        "page": 92,
+        "node": "34-EA-048"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-129",
+        "page": 96,
+        "node": "34-V-059"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'air_cooler' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-130",
+        "page": 97,
+        "node": "34-EA-051"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "component kind 'valve' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-130",
+        "page": 97,
+        "node": "XV-343"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-132",
+        "page": 99,
+        "node": "34-V-061"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-133",
+        "page": 100,
+        "node": "34-V-062"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-134",
+        "page": 101,
+        "node": "34-V-072"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-136",
+        "page": 103,
+        "node": "34-V-065"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-137",
+        "page": 104,
+        "node": "34-V-070"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:222-34-50-138",
+        "page": 105,
+        "node": "34-V-047"
+      },
+      {
+        "severity": "info",
+        "code": "unknown_kind",
+        "message": "equipment kind 'vertical_vessel' not in vocabulary",
+        "sheet": "SHEET:01990-34-50-203",
+        "page": 122,
+        "node": "34-V-002"
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "IS-151 (switch) senses the process but has no 'measures' location",
+        "node": "IS-151",
+        "sheet": "SHEET:01990-34-50-003",
+        "page": 3
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-KT-005 has no process connections",
+        "node": "34-KT-005",
+        "sheet": "SHEET:222-34-50-020",
+        "page": 20
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "IS-157 (switch) senses the process but has no 'measures' location",
+        "node": "IS-157",
+        "sheet": "SHEET:222-34-50-020",
+        "page": 20
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "IS-160 (switch) senses the process but has no 'measures' location",
+        "node": "IS-160",
+        "sheet": "SHEET:222-34-50-021",
+        "page": 21
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "IS-161 (switch) senses the process but has no 'measures' location",
+        "node": "IS-161",
+        "sheet": "SHEET:222-34-50-021",
+        "page": 21
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "IS-162 (switch) senses the process but has no 'measures' location",
+        "node": "IS-162",
+        "sheet": "SHEET:222-34-50-021",
+        "page": 21
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-P-016A has no process connections",
+        "node": "34-P-016A",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-P-016B has no process connections",
+        "node": "34-P-016B",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-V-118 has no process connections",
+        "node": "34-V-118",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-E-025 has no process connections",
+        "node": "34-E-025",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "equipment_not_connected",
+        "message": "equipment 34-DS-100 has no process connections",
+        "node": "34-DS-100",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "component_not_connected",
+        "message": "component LV-1608 is not on any line (add it to a line 'path')",
+        "node": "LV-1608",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FHS-185A (switch) senses the process but has no 'measures' location",
+        "node": "FHS-185A",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FHS-185A has no connections at all",
+        "node": "FHS-185A",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FHS-185B (switch) senses the process but has no 'measures' location",
+        "node": "FHS-185B",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FHS-185B has no connections at all",
+        "node": "FHS-185B",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FHS-185C (switch) senses the process but has no 'measures' location",
+        "node": "FHS-185C",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FHS-185C has no connections at all",
+        "node": "FHS-185C",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FHS-185 (switch) senses the process but has no 'measures' location",
+        "node": "FHS-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FHS-185 has no connections at all",
+        "node": "FHS-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FI-185 has no connections at all",
+        "node": "FI-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FT-185 (transmitter) senses the process but has no 'measures' location",
+        "node": "FT-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FT-185 has no connections at all",
+        "node": "FT-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "warning",
+        "code": "instrument_not_located",
+        "message": "FE-185 (element) senses the process but has no 'measures' location",
+        "node": "FE-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "FE-185 has no connections at all",
+        "node": "FE-185",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "IS-176 has no connections at all",
+        "node": "IS-176",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "isolated_instrument",
+        "message": "IS-177 has no connections at all",
+        "node": "IS-177",
+        "sheet": "SHEET:222-34-50-031",
+        "page": 31
+      },
+      {
+        "severity": "info",
+        "code": "inferred_flow_direction",
+        "message": "28 flow edges have inferred (not drawn) direction"
+      }
+    ]
+  },
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_085.json",
+  "reconciliation_sha256": "7a12c40c448c03d10b4ccaeea1724ecc67d113fd7110ce7e32db29fd0fec31ac",
+  "notes": [
+    "Physical and signal edges remain separate; page 31 asserts one physical flow line and no signal edges.",
+    "Page-31 connector partners remain unresolved; no cross-sheet match was inferred."
+  ]
+}

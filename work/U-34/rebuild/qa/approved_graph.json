@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_084.json",
-  "reconciliation_sha256": "bd38c2a1a8872bbb34e8c4cb1f3d1f6be5f7ff2f0a745ea3b03691b0db06b9b9",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_085.json",
+  "reconciliation_sha256": "7a12c40c448c03d10b4ccaeea1724ecc67d113fd7110ce7e32db29fd0fec31ac",
   "dispositions": {
-    "NEW_EXTRACTED": 64,
-    "REVIEW_REQUIRED": 141
+    "NEW_EXTRACTED": 65,
+    "REVIEW_REQUIRED": 140
   },
   "contributing_pages": [
     {
@@ -347,6 +347,21 @@
       "extraction_sha256": "e3921fcff8bb481fadefc13a7379b22af892ecfc1de2b238ea297310db0a2805",
       "unresolved": [
         "The feed gas route from sheet 016 to 34-V-110 and product route from package TP-2 to sheet 021 are traced. The visible coalescer-to-package TP-1 line is not emitted until the package's internal paths are verified and separated; other connections, circuits, branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 31,
+      "drawing_number": "222-34-50-031",
+      "source_pdf": "docs/P&IDs/222-34-50-031.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_031.json",
+      "extraction_sha256": "1c307061b9cf8262de2f1925537190327bb8d59ff44cc9c241e2f3a484ad6c59",
+      "unresolved": [
+        "The 4-inch MS segment upstream of FV-185 is not traced to a verified source or off-page connector.",
+        "The connector chains on sheets 020, 044, and 123 remain unresolved until their source-side line and endpoint identities are verified against those drawings; the identities on this sheet are preserved.",
+        "Additional connections within the vendor package boundaries for 34-V-118, 34-E-025, and 34-PSV-1613 are not traced; no internal vendor topology is asserted.",
+        "Dashed pump-start, stop, low-flow, low-level, and reset signal routes are only partially legible across multiple logic functions. No SIGNAL_TO relationships are emitted.",
+        "Other process lines, instruments, valves, and connector callouts outside the reviewed regions remain unextracted."
       ]
     },
     {
@@ -724,12 +739,12 @@
       ]
     }
   ],
-  "nodes": 945,
-  "edges": 977,
+  "nodes": 970,
+  "edges": 980,
   "edges_by_type": {
-    "FLOWS_TO": 907,
+    "FLOWS_TO": 909,
     "SIGNAL_TO": 6,
-    "PART_OF": 64
+    "PART_OF": 65
   },
   "verified_connector_matches": 101,
   "unresolved_connectors": [
@@ -743,6 +758,42 @@
       "page": 20,
       "id": "OPC_34-50-019_UNDESCRIBED",
       "tag": "34-50-019",
+      "line_number": null
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-020",
+      "tag": "34-50-020",
+      "line_number": null
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-044_LC3404450",
+      "tag": "34-50-044",
+      "line_number": "6\"-LC-3404450-AA51"
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-044_LC3404461",
+      "tag": "34-50-044",
+      "line_number": "3/4\"-LC-3404461-AA22"
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-044_LC3404460",
+      "tag": "34-50-044",
+      "line_number": "4\"-LC-3404460-AA22"
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-044_LC3403109",
+      "tag": "34-50-044",
+      "line_number": "6\"-LC-3403109-AA51"
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-123",
+      "tag": "34-50-123",
       "line_number": null
     },
     {
@@ -1089,6 +1140,10 @@
       {
         "page": 19,
         "id": "OPC_34-50-020_PG3402004"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-020"
       }
     ],
     "34-50-010": [
@@ -1215,6 +1270,10 @@
       {
         "page": 12,
         "id": "OPC_34-50-123_PW3412302"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-123"
       },
       {
         "page": 91,
@@ -1417,6 +1476,24 @@
       {
         "page": 26,
         "id": "OPC_34-50-027_H3402622"
+      }
+    ],
+    "34-50-044": [
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404450"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404461"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404460"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3403109"
       }
     ],
     "34-50-106": [
@@ -1852,9 +1929,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 944,
-  "primitive_nodes": 944,
-  "edges_with_provenance": 977,
+  "nodes_with_provenance": 969,
+  "primitive_nodes": 969,
+  "edges_with_provenance": 980,
   "derived_edges": 0,
   "issues": [
     {
@@ -2104,6 +2181,30 @@
       "sheet": "SHEET:222-34-50-030",
       "page": 30,
       "node": "34-PK-010"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'steam_turbine' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-TP-016"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'condenser' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-E-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'desuperheater' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-DS-100"
     },
     {
       "severity": "info",
@@ -2392,6 +2493,174 @@
       "node": "IS-162",
       "sheet": "SHEET:222-34-50-021",
       "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-P-016A has no process connections",
+      "node": "34-P-016A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-P-016B has no process connections",
+      "node": "34-P-016B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-V-118 has no process connections",
+      "node": "34-V-118",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-E-025 has no process connections",
+      "node": "34-E-025",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-DS-100 has no process connections",
+      "node": "34-DS-100",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component LV-1608 is not on any line (add it to a line 'path')",
+      "node": "LV-1608",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185A (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185A has no connections at all",
+      "node": "FHS-185A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185B (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185B has no connections at all",
+      "node": "FHS-185B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185C (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185C",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185C has no connections at all",
+      "node": "FHS-185C",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185 (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185 has no connections at all",
+      "node": "FHS-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FI-185 has no connections at all",
+      "node": "FI-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FT-185 (transmitter) senses the process but has no 'measures' location",
+      "node": "FT-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FT-185 has no connections at all",
+      "node": "FT-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FE-185 (element) senses the process but has no 'measures' location",
+      "node": "FE-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FE-185 has no connections at all",
+      "node": "FE-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "IS-176 has no connections at all",
+      "node": "IS-176",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "IS-177 has no connections at all",
+      "node": "IS-177",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
     },
     {
       "severity": "info",

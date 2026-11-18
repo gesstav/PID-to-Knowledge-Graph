@@ -1,0 +1,167 @@
+{
+  "batch": "corpus_batch_085",
+  "sources": [
+    {
+      "page": 31,
+      "pid_identifier": "222-34-50-031",
+      "drawing_number": "222-34-50-031",
+      "source_pdf_path": "docs/P&IDs/222-34-50-031.pdf",
+      "render_path": "work/U-34/pages/page_31/overview.png",
+      "extraction_path": "work/U-34/rebuild/extract/page_031.json",
+      "extraction_sha256": "1c307061b9cf8262de2f1925537190327bb8d59ff44cc9c241e2f3a484ad6c59",
+      "reviewed_regions": [
+        "overview.png",
+        "r1c1.png",
+        "r2c1.png",
+        "r2c2.png",
+        "r2c4.png",
+        "r3c1.png",
+        "r3c2.png",
+        "r3c4.png"
+      ]
+    }
+  ],
+  "verified_items": [
+    {
+      "category": "equipment",
+      "local_id": "34-TP-016",
+      "tag": "34-TP-016"
+    },
+    {
+      "category": "equipment",
+      "local_id": "34-P-016A",
+      "tag": "34-P-016A"
+    },
+    {
+      "category": "equipment",
+      "local_id": "34-P-016B",
+      "tag": "34-P-016B"
+    },
+    {
+      "category": "equipment",
+      "local_id": "34-V-118",
+      "tag": "34-V-118"
+    },
+    {
+      "category": "equipment",
+      "local_id": "34-E-025",
+      "tag": "34-E-025"
+    },
+    {
+      "category": "equipment",
+      "local_id": "34-DS-100",
+      "tag": "34-DS-100"
+    },
+    {
+      "category": "components",
+      "local_id": "FV-185",
+      "tag": "FV-185"
+    },
+    {
+      "category": "components",
+      "local_id": "LV-1608",
+      "tag": "LV-1608"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FHS-185A",
+      "tag": "FHS-185A"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FHS-185B",
+      "tag": "FHS-185B"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FHS-185C",
+      "tag": "FHS-185C"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FHS-185-RESET",
+      "tag": "FHS-185"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FI-185",
+      "tag": "FI-185"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FT-185",
+      "tag": "FT-185"
+    },
+    {
+      "category": "instruments",
+      "local_id": "FE-185",
+      "tag": "FE-185"
+    },
+    {
+      "category": "instruments",
+      "local_id": "IS-176",
+      "tag": "IS-176"
+    },
+    {
+      "category": "instruments",
+      "local_id": "IS-177",
+      "tag": "IS-177"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-020",
+      "tag": "34-50-020"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-044_LC3404450",
+      "tag": "34-50-044"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-044_LC3404461",
+      "tag": "34-50-044"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-044_LC3404460",
+      "tag": "34-50-044"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-044_LC3403109",
+      "tag": "34-50-044"
+    },
+    {
+      "category": "off_page_connectors",
+      "local_id": "OPC_34-50-123",
+      "tag": "34-50-123"
+    }
+  ],
+  "asserted_relationships": [
+    {
+      "category": "physical_line",
+      "local_id": "L_MS_3403117_FV185_TO_TP016",
+      "line_number": "4\"-MS-3403117-BA22",
+      "source_pdf_path": "docs/P&IDs/222-34-50-031.pdf",
+      "reviewed_regions": [
+        "overview.png",
+        "r1c1.png",
+        "r2c1.png",
+        "r2c2.png",
+        "r2c4.png",
+        "r3c1.png",
+        "r3c2.png",
+        "r3c4.png"
+      ]
+    }
+  ],
+  "signal_relationships": [],
+  "unresolved": [
+    "The 4-inch MS segment upstream of FV-185 is not traced to a verified source or off-page connector.",
+    "The connector chains on sheets 020, 044, and 123 remain unresolved until their source-side line and endpoint identities are verified against those drawings; the identities on this sheet are preserved.",
+    "Additional connections within the vendor package boundaries for 34-V-118, 34-E-025, and 34-PSV-1613 are not traced; no internal vendor topology is asserted.",
+    "Dashed pump-start, stop, low-flow, low-level, and reset signal routes are only partially legible across multiple logic functions. No SIGNAL_TO relationships are emitted.",
+    "Other process lines, instruments, valves, and connector callouts outside the reviewed regions remain unextracted."
+  ]
+}
