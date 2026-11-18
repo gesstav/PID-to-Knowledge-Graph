@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 71,
-    "REVIEW_REQUIRED": 134
+    "NEW_EXTRACTED": 74,
+    "REVIEW_REQUIRED": 131
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -1107,24 +1107,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_36/overview.png",
       "overview_grid_path": "work/U-34/pages/page_36/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_036_title_block.png",
       "hints_path": "work/U-34/hints/page_36.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: full overview reviewed; targeted native-source region verified for the sheet-043 coolant supply/return interconnections.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_036.json",
       "legacy_placeholder_path": "work/U-34/extract/page_36.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-040",
         "revision": "3",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_36.json"
+        "evidence_source": "work/U-34/rebuild/regions/page_036_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-040, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor 34-K-006A Interconnection, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified sheet-043 cylinder/packing coolant connector subset only; package-internal topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-041",
@@ -1134,24 +1139,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_37/overview.png",
       "overview_grid_path": "work/U-34/pages/page_37/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_037_title_block.png",
       "hints_path": "work/U-34/hints/page_37.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: full overview reviewed; targeted native-source region verified for the sheet-043 coolant supply/return interconnections.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_037.json",
       "legacy_placeholder_path": "work/U-34/extract/page_37.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-041",
         "revision": "3",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_37.json"
+        "evidence_source": "work/U-34/rebuild/regions/page_037_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-041, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor 34-K-006B Interconnection, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified sheet-043 cylinder/packing coolant connector subset only; package-internal topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-042",
@@ -1161,24 +1171,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_38/overview.png",
       "overview_grid_path": "work/U-34/pages/page_38/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_038_title_block.png",
       "hints_path": "work/U-34/hints/page_38.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: full overview reviewed; targeted native-source region verified for the sheet-043 coolant supply/return interconnections.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_038.json",
       "legacy_placeholder_path": "work/U-34/extract/page_38.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-042",
         "revision": "3",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_38.json"
+        "evidence_source": "work/U-34/rebuild/regions/page_038_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-042, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Makeup Gas Compressor 34-K-006C Package Interconnection, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified sheet-043 cylinder/packing coolant connector subset only; package-internal topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-043",
@@ -1203,8 +1218,7 @@
       },
       "unreadable_unresolved_items": [
         "The package-internal rod-packing and cylinder-jacket coolant routes, the detailed N301/N304/N311/N316 port paths, and intervening untagged components are not modeled; no connection between those circuits is inferred.",
-        "Other compressor-package interconnections, drains, vents, protection devices, and dashed control/signal routes remain untraced.",
-        "Reciprocal source connections on sheets 040, 041, and 042 have not yet been reviewed in the rebuilt extraction queue; all twelve off-page connectors remain unresolved pending that review."
+        "Other compressor-package interconnections, drains, vents, protection devices, and dashed control/signal routes remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
