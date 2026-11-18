@@ -959,21 +959,27 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_32.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_032.json",
       "legacy_placeholder_path": "work/U-34/extract/page_32.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-032",
         "revision": "4",
-        "issue_status": "Approved for Construction (title block)",
-        "evidence_source": "work/U-34/extract/page_32.json"
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-032.pdf (visually reviewed source-rendered title block and regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-032, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Gas Heater Fuel Gas Piping Details, Piping & Instrument Diagram, revision 4, status: Approved for Construction (title block).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Verified subset: incoming sheet-152 HBG supply through XV-201 and XV-202 to the parallel PV-757A/B branches, plus locally visible reset and interlock output signals.",
+        "Downstream heater/burner circuits, pilot and LBG gas, the vent endpoint, other branches and other control and signal routes remain untraced.",
+        "The reciprocal sheet-152 fuel-gas connector has not yet been reviewed."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; only source-verified HBG physical segments and local signal routes are asserted."
+      }
     },
     {
       "pid_identifier": "222-34-50-034",
