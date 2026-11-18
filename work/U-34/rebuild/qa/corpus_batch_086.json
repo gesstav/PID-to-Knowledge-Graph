@@ -1,0 +1,27 @@
+{
+  "batch": "corpus_batch_086",
+  "status": "passed",
+  "approved_graph_qa": "work/U-34/rebuild/qa/approved_graph.json",
+  "newly_extracted_pages": [
+    40
+  ],
+  "nodes": 979,
+  "edges": 986,
+  "edges_by_type": {
+    "FLOWS_TO": 914,
+    "SIGNAL_TO": 6,
+    "PART_OF": 66
+  },
+  "contributing_pages": 66,
+  "verified_connector_matches": 104,
+  "unresolved_connectors": 26,
+  "primitive_nodes": 978,
+  "nodes_with_provenance": 978,
+  "edges_with_provenance": 986,
+  "issues_by_severity": {
+    "info": 74,
+    "warning": 18
+  },
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_086.json",
+  "reconciliation_sha256": "a99a29f92e7bac019f6ada0b85c64db6f4b8df23fdb334ae969402df162b7646"
+}

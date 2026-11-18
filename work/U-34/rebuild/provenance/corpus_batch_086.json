@@ -1,0 +1,69 @@
+{
+  "batch": "corpus_batch_086",
+  "page": 40,
+  "drawing_number": "01990-34-50-044",
+  "source_pdf": "docs/P&IDs/222-34-50-044.pdf",
+  "extraction_path": "work/U-34/rebuild/extract/page_040.json",
+  "extraction_sha256": "cdbc296e517629f98737e28795610a70a8706cca3952b75e6abb4d1f941ededf",
+  "reviewed_regions": [
+    "overview.png",
+    "tiles/r1c1.png",
+    "tiles/r1c2.png",
+    "tiles/r2c1.png",
+    "tiles/r2c2.png",
+    "tiles/r2c3.png",
+    "tiles/r3c1.png",
+    "tiles/r3c2.png",
+    "tiles/r3c3.png",
+    "tiles/r6c9.png"
+  ],
+  "primitives": [
+    {
+      "category": "equipment",
+      "id": "34-E-113",
+      "notes": "The gland condenser package tag and TP-403 inlet connection are visible in source-rendered regions r1c1 and r1c2. Only the external incoming condensate connection is modeled; package internal circuits are not traced."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-031_LC3403109",
+      "notes": "Connector, source, line number and 47°C-NI condition are legible in source-rendered region r1c1."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-031_LC3404450",
+      "notes": "Connector, destination text, line number and 50°C-NI condition are legible in source-rendered region r1c1. The printed destination differs from the page-31 source description; internal package connectivity and the destination discrepancy require review."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-031_LC3404461",
+      "notes": "The sheet-031 callout, destination, line number and 381°C-PP condition are visible across source-rendered regions r3c1 through r3c3; the line connects at compressor package TP-453."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-031_LC3404460",
+      "notes": "The sheet-031 callout, destination, line number and 381°C-PP condition are visible in source-rendered regions r3c1 and r3c2; the full vendor connection is not traced."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-020_PG3402036",
+      "notes": "The sheet-020 callout, incoming direction, description and printed line are visible in source-rendered regions r2c1 through r2c3; reciprocal source has not been verified."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-019_PG3404431",
+      "notes": "The sheet-019 callout, destination, line number, 74°C-PP condition and leftward free-draining arrow are visible in source-rendered regions r3c1 and r3c2; reciprocal source has not been verified."
+    },
+    {
+      "category": "lines",
+      "id": "L_LC3403109_TO_E113",
+      "notes": "The incoming condensate line from sheet 031 runs right into the TP-403 connection of gland condenser 34-E-113; no internal condenser connections are asserted."
+    }
+  ],
+  "unresolved": [
+    "The gland-condenser package's internal circuits are not shown; no flow between its TP-403 and TP-404 connections is inferred.",
+    "Sheet 044 describes the 6-inch LC-3404450 return destination as 34-E-112, whereas sheet 031 describes condensate from 34-E-113; preserve the callouts and do not infer an internal condenser circuit or reconcile the equipment discrepancy without further source review.",
+    "The two turbine drain callouts to sheet 031 match line numbers and conditions on that sheet, but their vendor-package internal paths are not modeled.",
+    "The recycle-gas and knockout-drum connector counterparts, other vendor package ports, auxiliary systems, relief and drain lines remain untraced.",
+    "No instrument signal or interlock relationships have been verified on this sheet."
+  ]
+}

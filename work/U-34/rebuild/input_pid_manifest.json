@@ -1175,21 +1175,27 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_40.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_040.json",
       "legacy_placeholder_path": "work/U-34/extract/page_40.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-044",
         "revision": "3",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_40.json"
+        "evidence_source": "docs/P&IDs/222-34-50-044.pdf (visually reviewed source-rendered title block and regions)"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-044, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Charge Pumps and Pumps Auxiliary Details, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Verified subset: condensate from sheet 031 to gland condenser 34-E-113 TP-403, and readable connector identities from the reviewed regions.",
+        "Condenser and compressor vendor-package internal circuits, other equipment connections, relief and drain lines, instruments and signals remain untraced.",
+        "Sheet 044 identifies the LC-3404450 destination as 34-E-112; sheet 031 identifies its source as 34-E-113. Do not infer the condenser's internal connectivity or resolve the differing equipment descriptions without further source evidence."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; only the source-verified external condensate inlet is asserted. Unresolved package and connector topology remains explicit."
+      }
     },
     {
       "pid_identifier": "222-34-50-045",
