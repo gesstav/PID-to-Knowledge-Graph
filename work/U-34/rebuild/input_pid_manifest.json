@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 82,
-    "REVIEW_REQUIRED": 123
+    "NEW_EXTRACTED": 86,
+    "REVIEW_REQUIRED": 119
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -1413,9 +1413,9 @@
       "overview_grid_path": "work/U-34/pages/page_45/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_45.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_045.json",
       "legacy_placeholder_path": "work/U-34/extract/page_45.json",
       "source_revision_evidence": {
@@ -1425,12 +1425,15 @@
         "evidence_source": "work/U-34/extract/page_45.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was central compressor package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the explicitly labeled Crank #1, Distance Piece 1, ZE and PT subset is transcribed; suction/discharge stages, other cranks, trip transmitters, shutdown logic and vendor monitoring networks remain unresolved.",
+        "No physical line numbers or interlock signal paths were asserted where the reviewed source crop did not show a uniquely traceable endpoint pair."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-055",
@@ -1442,9 +1445,9 @@
       "overview_grid_path": "work/U-34/pages/page_46/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_46.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_046.json",
       "legacy_placeholder_path": "work/U-34/extract/page_46.json",
       "source_revision_evidence": {
@@ -1454,12 +1457,15 @@
         "evidence_source": "work/U-34/extract/page_46.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was central compressor package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the explicitly labeled Crank #1, Distance Piece 1, ZE and PT subset is transcribed; suction/discharge stages, other cranks, trip transmitters, shutdown logic and vendor monitoring networks remain unresolved.",
+        "No physical line numbers or interlock signal paths were asserted where the reviewed source crop did not show a uniquely traceable endpoint pair."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-055",
@@ -1471,9 +1477,9 @@
       "overview_grid_path": "work/U-34/pages/page_47/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_47.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_047.json",
       "legacy_placeholder_path": "work/U-34/extract/page_47.json",
       "source_revision_evidence": {
@@ -1483,12 +1489,15 @@
         "evidence_source": "work/U-34/extract/page_47.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was central compressor package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the explicitly labeled Crank #1, Distance Piece 1, ZE and PT subset is transcribed; suction/discharge stages, other cranks, trip transmitters, shutdown logic and vendor monitoring networks remain unresolved.",
+        "No physical line numbers or interlock signal paths were asserted where the reviewed source crop did not show a uniquely traceable endpoint pair."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-056",
@@ -1500,9 +1509,9 @@
       "overview_grid_path": "work/U-34/pages/page_48/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_48.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_048.json",
       "legacy_placeholder_path": "work/U-34/extract/page_48.json",
       "source_revision_evidence": {
@@ -1512,12 +1521,15 @@
         "evidence_source": "work/U-34/extract/page_48.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower lube-oil pump package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The reservoir branch connections, isolations and heater/control details are visible, but full line numbers and downstream pump/cylinder destinations are not asserted in this subset.",
+        "Remaining divider blocks, cycle-rate instruments, prefill/manual isolation circuitry and the package's pressure interlocks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-056",
@@ -1529,9 +1541,9 @@
       "overview_grid_path": "work/U-34/pages/page_49/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_49.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_049.json",
       "legacy_placeholder_path": "work/U-34/extract/page_49.json",
       "source_revision_evidence": {
@@ -1541,12 +1553,15 @@
         "evidence_source": "work/U-34/extract/page_49.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower lube-oil pump package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The reservoir branch connections, isolations and heater/control details are visible, but full line numbers and downstream pump/cylinder destinations are not asserted in this subset.",
+        "Remaining divider blocks, cycle-rate instruments, prefill/manual isolation circuitry and the package's pressure interlocks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-056",
@@ -1558,9 +1573,9 @@
       "overview_grid_path": "work/U-34/pages/page_50/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_50.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_050.json",
       "legacy_placeholder_path": "work/U-34/extract/page_50.json",
       "source_revision_evidence": {
@@ -1570,12 +1585,15 @@
         "evidence_source": "work/U-34/extract/page_50.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower lube-oil pump package.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The reservoir branch connections, isolations and heater/control details are visible, but full line numbers and downstream pump/cylinder destinations are not asserted in this subset.",
+        "Remaining divider blocks, cycle-rate instruments, prefill/manual isolation circuitry and the package's pressure interlocks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-057",
@@ -1587,9 +1605,9 @@
       "overview_grid_path": "work/U-34/pages/page_51/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_51.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_051.json",
       "legacy_placeholder_path": "work/U-34/extract/page_51.json",
       "source_revision_evidence": {
@@ -1599,12 +1617,15 @@
         "evidence_source": "work/U-34/extract/page_51.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower package hydraulic circuit.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The 8-inch AC03 header topology, cooler 34-E-121A/B branches, instrument loops, MCC/ESD permissives and header endpoints are not fully modeled in this narrow pump/motor subset.",
+        "Pump drain, flange-adapter and valve details remain unresolved as physical paths outside the emitted subset."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-058",
@@ -1616,9 +1637,9 @@
       "overview_grid_path": "work/U-34/pages/page_52/overview_grid.png",
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_52.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
+      "extraction_route": "Scanned vendor drawing: overview and targeted source crops reviewed; emitted primitive catalog is retained as REVIEW_REQUIRED because no physical or signal relationship was independently traceable.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "source_reviewed_topology_unresolved",
       "extraction_json_path": "work/U-34/rebuild/extract/page_052.json",
       "legacy_placeholder_path": "work/U-34/extract/page_52.json",
       "source_revision_evidence": {
@@ -1628,12 +1649,15 @@
         "evidence_source": "work/U-34/extract/page_52.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower package hydraulic circuit.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the labeled Crank #3 and N31-N34 connection points are transcribed; their complete line numbers and far-end destinations are not resolved in the selected crop.",
+        "The three-sheet cylinder-coolant system, jackets, heater/cooler branches, valves, drain/vent circuits and monitoring logic remain unresolved. The title block shows revision 2 but no separate issue-status wording was verified."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "source_reviewed_topology_unresolved",
+        "graph_approved": false,
+        "notes": "Source review identified nodes/instruments but no uniquely verified physical or signal relationship; excluded from graph pending endpoint-level extraction."
+      }
     },
     {
       "pid_identifier": "222-34-50-058",
@@ -2322,26 +2346,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_76/overview.png",
       "overview_grid_path": "work/U-34/pages/page_76/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_076_title.png",
       "hints_path": "work/U-34/hints/page_76.json",
-      "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Native-rendered vector page: overview plus targeted vessel/pump source crops verified for the main vessel and parallel pump suction subset.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_076.json",
       "legacy_placeholder_path": "work/U-34/extract/page_76.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_76.json"
+        "drawing_number": "222-34-50-109",
+        "revision": "2",
+        "issue_status": "As Built",
+        "evidence_source": "work/U-34/rebuild/regions/page_076_title.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was left-center vertical vessel.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The pump discharges, vacuum system, overhead line and equipment destinations are not traced beyond the verified source region.",
+        "Level and pressure instrumentation connections other than LC-308's direct vessel association, and all control/trip signals, remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified main PL inlet, dryer vessel and parallel pump suction subset only; vacuum/discharge and interlocks remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-110",
@@ -2351,26 +2378,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_77/overview.png",
       "overview_grid_path": "work/U-34/pages/page_77/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_077_title_block.png",
       "hints_path": "work/U-34/hints/page_77.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: overview and targeted pump-discharge crop verified for vessel-to-pump and pump-to-header paths.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_077.json",
       "legacy_placeholder_path": "work/U-34/extract/page_77.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_77.json"
+        "drawing_number": "01990-34-50-110",
+        "revision": "2",
+        "issue_status": "Approved for Construction",
+        "evidence_source": "work/U-34/rebuild/regions/page_077_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was left-center packaged equipment.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The common-header destination, vessel inlet/source, pump minimum-flow and recycle paths are not traced.",
+        "Local pressure, level, motor trip, control and interlock networks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified sour-water vessel and parallel pump paths only; recycles and signals remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-111",
@@ -2505,26 +2535,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_82/overview.png",
       "overview_grid_path": "work/U-34/pages/page_82/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_082_title_block.png",
       "hints_path": "work/U-34/hints/page_82.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: overview and targeted fractionator-top circuit crop reviewed for 34-EA-045 and 34-C-052.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_082.json",
       "legacy_placeholder_path": "work/U-34/extract/page_82.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_82.json"
+        "drawing_number": "01990-34-50-115",
+        "revision": "5",
+        "issue_status": "Approved for Construction",
+        "evidence_source": "work/U-34/rebuild/regions/page_082_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was center vertical column.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "The remaining exchanger, reflux, overhead, offgas, relief and side-stream circuits are not traced.",
+        "All tray/level/pressure/control and shutdown signal routes remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified exchanger-to-fractionator and overhead continuation subset only."
+      }
     },
     {
       "pid_identifier": "222-34-50-116",
@@ -3302,21 +3335,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_108/overview.png",
       "overview_grid_path": "work/U-34/pages/page_108/overview_grid.png",
-      "title_crop_path": "work/U-34/extract/.review/page_108_title.png",
+      "title_crop_path": "work/U-34/rebuild/regions/page_108_title_block.png",
       "hints_path": "work/U-34/hints/page_108.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "extraction_route": "Scanned image: overview and targeted main-circuit crop reviewed for 34-V-100/101 to 34-P-100A/B source-visible routes.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_108.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-141",
+        "revision": "4",
+        "issue_status": "Approved for Construction",
+        "evidence_source": "work/U-34/rebuild/regions/page_108_title_block.png"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "The inlet/from drawing identities above 34-V-100, discharge destinations beyond the pump manifold, drain/vent networks and the pump minimum-flow circuits remain untraced.",
+        "Level, pressure, control, trip and interlock relationships are not asserted."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified vessel-to-vessel and pump suction subsets only; control and peripheral circuits remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-142",

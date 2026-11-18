@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "page": 77,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-110",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Sour Water Pumping Instrument Diagram",
+    "revision": "2",
+    "issue_status": "Approved for Construction"
+  },
+  "equipment": [
+    {"id": "34-V-068", "tag": "34-V-068", "kind": "pressure_vessel", "name": "Sour-water vessel", "notes": "The large lower vessel and tag 34-V-068 are legible in the targeted source crop."},
+    {"id": "34-P-060A", "tag": "34-P-060A", "kind": "pump", "name": "Sour-water pump A", "notes": "Pump A and tag 34-P-060A are legible below the suction header."},
+    {"id": "34-P-060B", "tag": "34-P-060B", "kind": "pump", "name": "Sour-water pump B", "notes": "Pump B and tag 34-P-060B are legible beside pump A below the suction header."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_PV3410117_TO_P060A", "line_number": "2\u0022-PL-3411016-AK21", "size": "2\u0022", "service": "PL", "from": "34-V-068", "to": "34-P-060A", "flow_direction": "shown", "notes": "The lower source crop traces the vessel suction branch through the A-pump inlet to 34-P-060A."},
+    {"id": "L_PV3410117_TO_P060B", "line_number": "2\u0022-PL-3411016-AK21", "size": "2\u0022", "service": "PL", "from": "34-V-068", "to": "34-P-060B", "flow_direction": "shown", "notes": "The lower source crop traces the parallel vessel suction branch through the B-pump inlet to 34-P-060B."},
+    {"id": "L_P060A_DISCHARGE", "line_number": "2\u0022-PL-3411017-AC21", "size": "2\u0022", "service": "PL", "from": "34-P-060A", "to": "OPC_P060A_DISCHARGE", "flow_direction": "shown", "notes": "The horizontal pump-A discharge is traced from 34-P-060A to the off-page/header endpoint; valves and bypass details are not modeled."},
+    {"id": "L_P060B_DISCHARGE", "line_number": "2\u0022-PL-3411017-AC21", "size": "2\u0022", "service": "PL", "from": "34-P-060B", "to": "OPC_P060B_DISCHARGE", "flow_direction": "shown", "notes": "The horizontal pump-B discharge is traced from 34-P-060B to the same source-visible header endpoint; valves and bypass details are not modeled."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_P060A_DISCHARGE", "name": "Sour-water pump A discharge header", "direction": "out", "other_item": "34-P-060A", "line_number": "2\u0022-PL-3411017-AC21", "notes": "The outgoing pump-A discharge joins the common header; the far equipment/drawing is outside the verified crop."},
+    {"id": "OPC_P060B_DISCHARGE", "name": "Sour-water pump B discharge header", "direction": "out", "other_item": "34-P-060B", "line_number": "2\u0022-PL-3411017-AC21", "notes": "The outgoing pump-B discharge joins the common header; the far equipment/drawing is outside the verified crop."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r3c5.png", "tiles/r3c6.png", "tiles/r4c5.png", "tiles/r4c6.png", "tiles/r5c5.png", "tiles/r5c6.png", "tiles/r6c9.png", "regions/page_077_pump_discharge.png", "regions/page_077_title_block.png"],
+  "unreadable": [
+    "The common-header destination, vessel inlet/source, pump minimum-flow and recycle paths are not traced.",
+    "Local pressure, level, motor trip, control and interlock networks remain unresolved."
+  ]
+}

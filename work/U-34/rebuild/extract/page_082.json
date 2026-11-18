@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 82,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-115",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, 34-C-052 Fractionator Top Instrument Diagram",
+    "revision": "5",
+    "issue_status": "Approved for Construction"
+  },
+  "equipment": [
+    {
+      "id": "34-C-052",
+      "tag": "34-C-052",
+      "kind": "column",
+      "name": "Fractionator",
+      "notes": "The main column tag 34-C-052 is clearly printed on the large vertical vessel in the targeted crop; the exact equipment identity matches the fractionator on page 83.",
+      "attributes": {
+        "identity_verified_duplicate_of_page": 83,
+        "identity_verification_evidence": "Drawing 01990-34-50-115 labels the fractionator 34-C-052; approved page 83 independently identifies the same exact equipment tag on its adjacent fractionation sheet."
+      }
+    },
+    {"id": "34-EA-045", "tag": "34-EA-045", "kind": "heat_exchanger", "name": "Overhead trim cooler", "notes": "The 34-EA-045 exchanger symbol and tag are legible at the left side of the upper fractionator circuit.", "attributes": {"verified_single_circuit_lines": ["L_FC3440411_EA045_TO_C052"]}}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_FC3440411_EA045_TO_C052", "line_number": "4\u0022-FC-3440411-AA22", "size": "4\u0022", "service": "FC", "from": "34-EA-045", "to": "34-C-052", "flow_direction": "shown", "notes": "The 4-inch FC connection is visually traced from 34-EA-045 into the upper portion of column 34-C-052."},
+    {"id": "L_C052_TO_FC_HEADER", "service": "FC", "from": "34-C-052", "to": "OPC_FC_C052_OVERHEAD", "flow_direction": "shown", "notes": "The source-visible fractionator overhead line runs from 34-C-052 to the upper-right process connector; the destination is not yet source-reviewed."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_FC_C052_OVERHEAD", "name": "Fractionator overhead continuation", "direction": "out", "other_item": "34-C-052", "notes": "The outgoing FC process continuation leaves the verified region; the far drawing and full line number are not asserted."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r3c3.png", "tiles/r3c4.png", "tiles/r4c3.png", "tiles/r4c4.png", "tiles/r6c9.png", "regions/page_082_main_circuit.png", "regions/page_082_title_block.png"],
+  "unreadable": ["The remaining exchanger, reflux, overhead, offgas, relief and side-stream circuits are not traced.", "All tray/level/pressure/control and shutdown signal routes remain unresolved."]
+}

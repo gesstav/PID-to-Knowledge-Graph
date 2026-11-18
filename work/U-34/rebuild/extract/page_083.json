@@ -3,7 +3,7 @@
   "page": 83,
   "sheet": {"drawing_type": "pid", "drawing_number": "222-34-50-116", "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Product Fractionator Bottom, Piping & Instrument Diagram", "revision": "9", "issue_status": "G/000425 As Built (revision history; title-block approval box states Approved for Construction)"},
   "equipment": [
-    {"id": "34-C-052", "tag": "34-C-052", "kind": "column", "name": "Product fractionator", "notes": "Column tag, symbol and service verified in source render."},
+    {"id": "34-C-052", "tag": "34-C-052", "kind": "column", "name": "Product fractionator", "notes": "Column tag, symbol and service verified in source render. Same exact fractionator identity is independently verified on adjacent sheet 115, page 82.", "attributes": {"identity_verified_duplicate_of_page": 82, "identity_verification_evidence": "Adjacent drawing 01990-34-50-115 on page 82 independently labels the same 34-C-052 fractionator."}},
     {"id": "34-EA-044", "tag": "34-EA-044", "kind": "air_cooler", "name": "Diesel pumparound cooler", "notes": "Tag, symbol and diesel pumparound inlet and outlet verified in source-render crop."}
   ],
   "components": [

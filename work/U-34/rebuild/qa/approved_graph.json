@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_099.json",
-  "reconciliation_sha256": "a71fd3aefbfd85c7eaf8017a166571d95b2d11a1496d6d279a4f41ab812d7396",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_103.json",
+  "reconciliation_sha256": "56d2ba9c7ecd281bba7e3ef3745b51bca142d03f61abadbbb0a1503c62641060",
   "dispositions": {
-    "NEW_EXTRACTED": 82,
-    "REVIEW_REQUIRED": 123
+    "NEW_EXTRACTED": 86,
+    "REVIEW_REQUIRED": 119
   },
   "contributing_pages": [
     {
@@ -592,6 +592,30 @@
       ]
     },
     {
+      "page": 76,
+      "drawing_number": "222-34-50-109",
+      "source_pdf": "docs/P&IDs/222-34-50-109.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_076.json",
+      "extraction_sha256": "16a7f2cf3a6ef09b49c9d97dd136a9e506d79d91001aacf8bcd52169253f0cfe",
+      "unresolved": [
+        "The pump discharges, vacuum system, overhead line and equipment destinations are not traced beyond the verified source region.",
+        "The LC-308 and pressure-instrument signal endpoints, and all control/trip signals, remain unresolved."
+      ]
+    },
+    {
+      "page": 77,
+      "drawing_number": "01990-34-50-110",
+      "source_pdf": "docs/P&IDs/222-34-50-110.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_077.json",
+      "extraction_sha256": "5e6657023a7e4bf1b0e3cdc7aceeede89076ba53dfd32c86dee4c8c34934bd69",
+      "unresolved": [
+        "The common-header destination, vessel inlet/source, pump minimum-flow and recycle paths are not traced.",
+        "Local pressure, level, motor trip, control and interlock networks remain unresolved."
+      ]
+    },
+    {
       "page": 78,
       "drawing_number": "01990-34-50-111",
       "source_pdf": "docs/P&IDs/222-34-50-111.pdf",
@@ -637,12 +661,24 @@
       ]
     },
     {
+      "page": 82,
+      "drawing_number": "01990-34-50-115",
+      "source_pdf": "docs/P&IDs/222-34-50-115.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_082.json",
+      "extraction_sha256": "a553c3390d3697bafd33cf39a959722dfe68a358ac0e65d52e054b2cfa4013b5",
+      "unresolved": [
+        "The remaining exchanger, reflux, overhead, offgas, relief and side-stream circuits are not traced.",
+        "All tray/level/pressure/control and shutdown signal routes remain unresolved."
+      ]
+    },
+    {
       "page": 83,
       "drawing_number": "222-34-50-116",
       "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_083.json",
-      "extraction_sha256": "07159ac424ffe41175f6fec78be38d52a2dc0c8929f3bedd6b53902b4594f802",
+      "extraction_sha256": "49a20e6e401f188308ccd8227fca6a93866c775b5c404867f7fa4c6bec60d51f",
       "unresolved": [
         "The preflash overhead, heater feed and LP steam inlets, diesel side draw to sheet 117, diesel vapor return from sheet 117 and diesel pumparound return via FV-329 and EA-044 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
       ]
@@ -901,6 +937,18 @@
       ]
     },
     {
+      "page": 108,
+      "drawing_number": "01990-34-50-141",
+      "source_pdf": "docs/P&IDs/222-34-50-141.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_108.json",
+      "extraction_sha256": "42507c77be9a8ced49c1e27738ed779b06a0b1878282383a92b2ea1f5f328509",
+      "unresolved": [
+        "The inlet/from drawing identities above 34-V-100, discharge destinations beyond the pump manifold, drain/vent networks and the pump minimum-flow circuits remain untraced.",
+        "Level, pressure, control, trip and interlock relationships are not asserted."
+      ]
+    },
+    {
       "page": 112,
       "drawing_number": "01990-34-50-145",
       "source_pdf": "docs/P&IDs/222-34-50-145.pdf",
@@ -952,12 +1000,12 @@
       ]
     }
   ],
-  "nodes": 1165,
-  "edges": 1177,
+  "nodes": 1197,
+  "edges": 1205,
   "edges_by_type": {
-    "FLOWS_TO": 1077,
+    "FLOWS_TO": 1101,
     "SIGNAL_TO": 18,
-    "PART_OF": 82
+    "PART_OF": 86
   },
   "verified_connector_matches": 119,
   "unresolved_connectors": [
@@ -1136,6 +1184,24 @@
       "line_number": "6\"-PL-3410720-BA22"
     },
     {
+      "page": 76,
+      "id": "OPC_PL3411051_IN",
+      "tag": null,
+      "line_number": "8\"-PL-3411051-AA2"
+    },
+    {
+      "page": 77,
+      "id": "OPC_P060A_DISCHARGE",
+      "tag": null,
+      "line_number": "2\"-PL-3411017-AC21"
+    },
+    {
+      "page": 77,
+      "id": "OPC_P060B_DISCHARGE",
+      "tag": null,
+      "line_number": "2\"-PL-3411017-AC21"
+    },
+    {
       "page": 78,
       "id": "OPC_PG3411101_FROM_TSO",
       "tag": null,
@@ -1146,6 +1212,12 @@
       "id": "OPC_34-50-114_PL3411303",
       "tag": "34-50-114",
       "line_number": "6\"-PL-3411303-BA55"
+    },
+    {
+      "page": 82,
+      "id": "OPC_FC_C052_OVERHEAD",
+      "tag": null,
+      "line_number": null
     },
     {
       "page": 88,
@@ -1342,6 +1414,18 @@
         "page": 39,
         "id": "34-K-006C",
         "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006C as the compressor served by its coolant connections; page 27 independently identifies the same exact tag as HC makeup gas compressor C."
+      }
+    ],
+    "34-C-052": [
+      {
+        "page": 82,
+        "id": "34-C-052",
+        "identity_verification_evidence": "Drawing 01990-34-50-115 labels the fractionator 34-C-052; approved page 83 independently identifies the same exact equipment tag on its adjacent fractionation sheet."
+      },
+      {
+        "page": 83,
+        "id": "34-C-052",
+        "identity_verification_evidence": "Adjacent drawing 01990-34-50-115 on page 82 independently labels the same 34-C-052 fractionator."
       }
     ]
   },
@@ -2513,9 +2597,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1164,
-  "primitive_nodes": 1164,
-  "edges_with_provenance": 1177,
+  "nodes_with_provenance": 1196,
+  "primitive_nodes": 1196,
+  "edges_with_provenance": 1205,
   "derived_edges": 0,
   "issues": [
     {
@@ -3357,6 +3441,14 @@
       "node": "34-MEA-007B",
       "sheet": "SHEET:01990-34-50-034",
       "page": 33
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "LC-308 has no connections at all",
+      "node": "LC-308",
+      "sheet": "SHEET:222-34-50-109",
+      "page": 76
     },
     {
       "severity": "warning",

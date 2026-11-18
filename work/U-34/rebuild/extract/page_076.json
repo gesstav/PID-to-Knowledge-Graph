@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "page": 76,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "222-34-50-109",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Diesel Vacuum Dryer Process Instrument Diagram",
+    "revision": "2",
+    "issue_status": "As Built"
+  },
+  "equipment": [
+    {"id": "34-V-067", "tag": "34-V-067", "kind": "pressure_vessel", "name": "Diesel vacuum dryer", "notes": "The vertical-vessel symbol, 34-V-067 tag and vacuum-dryer title are legible in the source drawing."},
+    {"id": "34-P-062A", "tag": "34-P-062A", "kind": "pump", "name": "Vacuum pump A", "notes": "The lower pump A train and tag 34-P-062A are legible in the source drawing."},
+    {"id": "34-P-062B", "tag": "34-P-062B", "kind": "pump", "name": "Vacuum pump B", "notes": "The lower parallel pump B train and tag 34-P-062B are legible in the source drawing."}
+  ],
+  "components": [],
+  "instruments": [
+    {"id": "LC-308", "tag": "LC-308", "location": "local_panel", "notes": "The level-controller callout LC-308 is source-visible beside the vessel level branch; its complete control/signal endpoints are not asserted."}
+  ],
+  "lines": [
+    {"id": "L_VACUUM_INLET_TO_V067", "line_number": "8\u0022-PL-3411051-AA2", "size": "8\u0022", "service": "PL", "from": "OPC_PL3411051_IN", "to": "34-V-067", "flow_direction": "shown", "notes": "The incoming 8-inch PL line is traced downward to the lower nozzle of 34-V-067."},
+    {"id": "L_V067_BOTTOM_TO_P062A", "service": "PL", "from": "34-V-067", "to": "34-P-062A", "flow_direction": "shown", "notes": "The source-visible lower-vessel branch enters the suction of pump A; no full line number is asserted."},
+    {"id": "L_V067_BOTTOM_TO_P062B", "service": "PL", "from": "34-V-067", "to": "34-P-062B", "flow_direction": "shown", "notes": "The parallel lower-vessel branch enters the suction of pump B; no full line number is asserted."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_PL3411051_IN", "name": "Vacuum dryer PL inlet", "direction": "in", "line_number": "8\u0022-PL-3411051-AA2", "notes": "The incoming PL header is visible at the left sheet edge, but its source drawing is outside the verified region."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "overview_grid.png", "tiles/r2c1.png", "tiles/r2c2.png", "tiles/r3c1.png", "tiles/r3c2.png", "tiles/r3c3.png", "regions/page_076_main.png", "regions/page_076_pumps.png", "regions/page_076_title.png"],
+  "unreadable": [
+    "The pump discharges, vacuum system, overhead line and equipment destinations are not traced beyond the verified source region.",
+    "The LC-308 and pressure-instrument signal endpoints, and all control/trip signals, remain unresolved."
+  ]
+}

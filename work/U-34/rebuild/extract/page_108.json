@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "page": 108,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-141",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Aerator Blowdown Drum Instrument Diagram",
+    "revision": "4",
+    "issue_status": "Approved for Construction"
+  },
+  "equipment": [
+    {"id": "34-V-100", "tag": "34-V-100", "kind": "pressure_vessel", "name": "Aerator blowdown vessel", "notes": "The left vertical vessel is explicitly tagged 34-V-100 in the targeted source crop."},
+    {"id": "34-V-101", "tag": "34-V-101", "kind": "pressure_vessel", "name": "Aerator blowdown drum", "notes": "The right vertical vessel is explicitly tagged 34-V-101 in the targeted source crop."},
+    {"id": "34-P-100A", "tag": "34-P-100A", "kind": "pump", "name": "Aerator blowdown pump A", "notes": "The lower-right pump A symbol and tag 34-P-100A are legible."},
+    {"id": "34-P-100B", "tag": "34-P-100B", "kind": "pump", "name": "Aerator blowdown pump B", "notes": "The adjacent standby pump B symbol and tag 34-P-100B are legible."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_CW34014101_V100_TO_V101", "line_number": "4\u0022-CW-34014101-AK21", "size": "4\u0022", "service": "CW", "from": "34-V-100", "to": "34-V-101", "flow_direction": "shown", "notes": "The 4-inch CW line is visually traced from the lower outlet of 34-V-100 through the connecting line into 34-V-101."},
+    {"id": "L_CW_V101_TO_P100A", "service": "CW", "from": "34-V-101", "to": "34-P-100A", "flow_direction": "shown", "notes": "The suction line is source-traced from 34-V-101 down to pump 34-P-100A; the legible source crop does not establish a full line number."},
+    {"id": "L_CW_V101_TO_P100B", "service": "CW", "from": "34-V-101", "to": "34-P-100B", "flow_direction": "shown", "notes": "The parallel suction branch is source-traced from 34-V-101 to pump 34-P-100B; the legible source crop does not establish a full line number."}
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r2c2.png", "tiles/r2c3.png", "tiles/r3c2.png", "tiles/r3c3.png", "tiles/r4c3.png", "tiles/r6c9.png", "regions/page_108_main_circuit.png", "regions/page_108_title_block.png"],
+  "unreadable": [
+    "The inlet/from drawing identities above 34-V-100, discharge destinations beyond the pump manifold, drain/vent networks and the pump minimum-flow circuits remain untraced.",
+    "Level, pressure, control, trip and interlock relationships are not asserted."
+  ]
+}
