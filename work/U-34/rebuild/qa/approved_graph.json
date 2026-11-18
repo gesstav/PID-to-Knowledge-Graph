@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_092.json",
-  "reconciliation_sha256": "661376a3a545b2e102b63330259ffec2649fb92e13a8bb33c448ebdcd9263e55",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_094.json",
+  "reconciliation_sha256": "88abd9701000ad426e3ef0f1d07deaa99d4e04c7e7505d72144f8368c6cf1566",
   "dispositions": {
-    "NEW_EXTRACTED": 75,
-    "REVIEW_REQUIRED": 130
+    "NEW_EXTRACTED": 76,
+    "REVIEW_REQUIRED": 129
   },
   "contributing_pages": [
     {
@@ -376,6 +376,19 @@
         "The vent valve XV-203 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
         "Only the local XHS-206 reset and IS-155 outputs to XV-201/202/203 are traced; other logic, control and signal continuation routes remain untraced.",
         "Sheet 152 has not been reviewed to verify the reciprocal HBG connector."
+      ]
+    },
+    {
+      "page": 33,
+      "drawing_number": "01990-34-50-034",
+      "source_pdf": "docs/P&IDs/222-34-50-034.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_033.json",
+      "extraction_sha256": "ed758b26f283f6a5e77e02cb22da0e1ad5cbb5cbf6c92e279375a88c08e58ae5",
+      "unresolved": [
+        "The upper 10- and 8-inch process header manifold geometry is not fully transcribed beyond the single verified 12-inch inlet/outlet circuit for each condenser bundle.",
+        "The fan motor, temperature-indicator, switch, valve and interlock networks in the lower diagrams are not asserted because their dashed endpoints were not all traced.",
+        "The far drawing identity for the FROM 34-E-019A/B and TO 34-V-025 callouts is not printed on this detail; both connectors remain preserved but unresolved."
       ]
     },
     {
@@ -868,12 +881,12 @@
       ]
     }
   ],
-  "nodes": 1096,
-  "edges": 1116,
+  "nodes": 1107,
+  "edges": 1125,
   "edges_by_type": {
-    "FLOWS_TO": 1023,
+    "FLOWS_TO": 1031,
     "SIGNAL_TO": 18,
-    "PART_OF": 75
+    "PART_OF": 76
   },
   "verified_connector_matches": 119,
   "unresolved_connectors": [
@@ -906,6 +919,18 @@
       "id": "OPC_34-50-123",
       "tag": "34-50-123",
       "line_number": null
+    },
+    {
+      "page": 33,
+      "id": "OPC_34-E-019AB_PZ3401213",
+      "tag": null,
+      "line_number": "12\"-PZ-3401213-FA92"
+    },
+    {
+      "page": 33,
+      "id": "OPC_34-V-025_PZ3401214",
+      "tag": null,
+      "line_number": "12\"-PZ-3401214-FA92"
     },
     {
       "page": 40,
@@ -2315,9 +2340,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1095,
-  "primitive_nodes": 1095,
-  "edges_with_provenance": 1116,
+  "nodes_with_provenance": 1106,
+  "primitive_nodes": 1106,
+  "edges_with_provenance": 1125,
   "derived_edges": 0,
   "issues": [
     {
@@ -3143,6 +3168,22 @@
       "node": "XHS-206",
       "sheet": "SHEET:01990-34-50-032",
       "page": 32
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-MEA-007A has no process connections",
+      "node": "34-MEA-007A",
+      "sheet": "SHEET:01990-34-50-034",
+      "page": 33
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-MEA-007B has no process connections",
+      "node": "34-MEA-007B",
+      "sheet": "SHEET:01990-34-50-034",
+      "page": 33
     },
     {
       "severity": "warning",

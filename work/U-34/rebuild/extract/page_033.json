@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "page": 33,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-034",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Vapor Condenser Details, Instrument Diagram",
+    "revision": "2",
+    "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)"
+  },
+  "equipment": [
+    {
+      "id": "HC_VAPOR_CONDENSER_A",
+      "kind": "heat_exchanger",
+      "name": "HC vapor condenser bundle A",
+      "notes": "The left condenser bundle is identified by the local A marker and the 10-inch inlet/outlet process headers are visibly connected to it.",
+      "attributes": {
+        "verified_single_circuit_lines": [
+          "L_PZ3401213_TO_CONDENSER_A",
+          "L_PZ3401214_FROM_CONDENSER_A"
+        ]
+      }
+    },
+    {
+      "id": "HC_VAPOR_CONDENSER_B",
+      "kind": "heat_exchanger",
+      "name": "HC vapor condenser bundle B",
+      "notes": "The right condenser bundle is identified by the local B marker and the 10-inch inlet/outlet process headers are visibly connected to it.",
+      "attributes": {
+        "verified_single_circuit_lines": [
+          "L_PZ3401213_TO_CONDENSER_B",
+          "L_PZ3401214_FROM_CONDENSER_B"
+        ]
+      }
+    },
+    {
+      "id": "34-MEA-007A",
+      "tag": "34-MEA-007A",
+      "kind": "fan",
+      "name": "Vapor-condenser fan A",
+      "notes": "The motor/fan symbol and tag are legible immediately below condenser bundle A."
+    },
+    {
+      "id": "34-MEA-007B",
+      "tag": "34-MEA-007B",
+      "kind": "fan",
+      "name": "Vapor-condenser fan B",
+      "notes": "The motor/fan symbol and tag are legible immediately below condenser bundle B."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_PZ3401213_TO_CONDENSER_A",
+      "line_number": "12\u0022-PZ-3401213-FA92",
+      "size": "12\u0022",
+      "service": "PZ",
+      "from": "OPC_34-E-019AB_PZ3401213",
+      "to": "HC_VAPOR_CONDENSER_A",
+      "flow_direction": "shown",
+      "notes": "The 12-inch PZ header labeled FROM 34-E-019A/B is traced into bundle A through the 139\u00b0C-PP process line."
+    },
+    {
+      "id": "L_PZ3401213_TO_CONDENSER_B",
+      "line_number": "12\u0022-PZ-3401213-FA92",
+      "size": "12\u0022",
+      "service": "PZ",
+      "from": "OPC_34-E-019AB_PZ3401213",
+      "to": "HC_VAPOR_CONDENSER_B",
+      "flow_direction": "shown",
+      "notes": "The 12-inch PZ header labeled FROM 34-E-019A/B is traced into bundle B through the 139\u00b0C-PP process line."
+    },
+    {
+      "id": "L_PZ3401214_FROM_CONDENSER_A",
+      "line_number": "12\u0022-PZ-3401214-FA92",
+      "size": "12\u0022",
+      "service": "PZ",
+      "from": "HC_VAPOR_CONDENSER_A",
+      "to": "OPC_34-V-025_PZ3401214",
+      "flow_direction": "shown",
+      "notes": "The 12-inch outlet header leaving bundle A is traced to the callout TO 34-V-025 at 50\u00b0C-NI."
+    },
+    {
+      "id": "L_PZ3401214_FROM_CONDENSER_B",
+      "line_number": "12\u0022-PZ-3401214-FA92",
+      "size": "12\u0022",
+      "service": "PZ",
+      "from": "HC_VAPOR_CONDENSER_B",
+      "to": "OPC_34-V-025_PZ3401214",
+      "flow_direction": "shown",
+      "notes": "The 12-inch outlet header leaving bundle B is traced to the callout TO 34-V-025 at 50\u00b0C-NI."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_34-E-019AB_PZ3401213",
+      "name": "From 34-E-019A/B",
+      "direction": "in",
+      "other_item": "34-E-019A/B",
+      "line_number": "12\u0022-PZ-3401213-FA92",
+      "notes": "The source callout FROM 34-E-019A/B, incoming arrow, line number and 139\u00b0C-PP condition are legible on the targeted header render."
+    },
+    {
+      "id": "OPC_34-V-025_PZ3401214",
+      "name": "To 34-V-025",
+      "direction": "out",
+      "other_item": "34-V-025",
+      "line_number": "12\u0022-PZ-3401214-FA92",
+      "notes": "The source callout TO 34-V-025, outgoing direction, line number and 50\u00b0C-NI condition are legible on the targeted instrument render."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c2.png",
+    "tiles/r3c3.png",
+    "tiles/r4c2.png",
+    "tiles/r4c3.png",
+    "tiles/r5c2.png",
+    "tiles/r5c6.png",
+    "tiles/r6c9.png",
+    "regions/page_033_header.png",
+    "regions/page_033_condenser_a.png",
+    "regions/page_033_condenser_b.png",
+    "regions/page_033_instruments.png",
+    "regions/page_033_title_block.png"
+  ],
+  "unreadable": [
+    "The upper 10- and 8-inch process header manifold geometry is not fully transcribed beyond the single verified 12-inch inlet/outlet circuit for each condenser bundle.",
+    "The fan motor, temperature-indicator, switch, valve and interlock networks in the lower diagrams are not asserted because their dashed endpoints were not all traced.",
+    "The far drawing identity for the FROM 34-E-019A/B and TO 34-V-025 callouts is not printed on this detail; both connectors remain preserved but unresolved."
+  ]
+}
