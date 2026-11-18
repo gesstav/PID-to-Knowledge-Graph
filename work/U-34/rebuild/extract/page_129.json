@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "page": 129,
+  "sheet": {
+    "drawing_number": "01990-34-50-210",
+    "title": "HT effluent stripper feed exchanger and water circulation pumps piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-V-003",
+      "tag": "34-V-003",
+      "kind": "vessel",
+      "confidence": 0.88,
+      "bbox": [
+        0.38,
+        0.34,
+        0.55,
+        0.69
+      ],
+      "notes": "Item tag and symbol are readable in the reviewed source region; this item is retained only as reviewed evidence, not as a completed topology endpoint."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c2.png"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview, title, and pump-region tile r3c2 reviewed. Water-circulation pump A/B branches and headers are visible, but each branch crosses isolation/recirculation piping and the source/destination terminators are clipped."
+  ]
+}

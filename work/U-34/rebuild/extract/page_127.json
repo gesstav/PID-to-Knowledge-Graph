@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "page": 127,
+  "sheet": {
+    "drawing_number": "01990-34-50-208",
+    "title": "Hydrotreating reactor section piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-R-002",
+      "tag": "34-R-002",
+      "kind": "reactor",
+      "confidence": 0.9,
+      "bbox": [
+        0.41,
+        0.3,
+        0.61,
+        0.68
+      ],
+      "notes": "Item tag and symbol are readable in the reviewed source region; this item is retained only as reviewed evidence, not as a completed topology endpoint."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c3.png"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview, title, and reactor tiles including r3c3 reviewed. Reactor 34-R-002 and several adjacent control/impulse lines are readable; the process run continues off the crop before a second tagged endpoint."
+  ]
+}

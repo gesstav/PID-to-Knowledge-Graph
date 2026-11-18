@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "page": 123,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "222-34-50-204",
+    "title": "HT cold combined feed exchanger",
+    "revision": "6",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-E-002D",
+      "tag": "34-E-002D",
+      "kind": "heat_exchanger",
+      "name": "HT cold combined feed exchanger D",
+      "notes": "The exchanger tag, shell symbol, 10-inch PZ inlet nozzle, and connecting line are visible in source region tiles/r2c2.png.",
+      "attributes": {"verified_single_circuit_lines": ["L_PZ3420418_TO_E002D"]}
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_PZ3420418_TO_E002D",
+      "line_number": "10\"-PZ-3420418-EA21",
+      "size": "10\"",
+      "service": "PZ",
+      "from": "OPC_PZ3420418_INLET",
+      "to": "34-E-002D",
+      "flow_direction": "shown",
+      "notes": "The 10-inch PZ inlet line enters 34-E-002D from the left in tiles/r2c2.png; the arrow and uninterrupted nozzle connection are visible. Only this single endpoint pair is asserted."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_PZ3420418_INLET",
+      "name": "Incoming 10-inch PZ line to 34-E-002D",
+      "direction": "in",
+      "line_number": "10\"-PZ-3420418-EA21",
+      "notes": "The reviewed line originates at the left drawing edge/cross-sheet continuation; its remote drawing identifier is not legibly established in the targeted crop and is intentionally omitted."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r2c2.png",
+    "source_render_crop:title block"
+  ],
+  "unreadable": [
+    "Only the incoming 10-inch PZ line to exchanger 34-E-002D is traced. Other exchanger nozzles, outlets, branches, instruments, and connector counterparts remain unresolved.",
+    "The incoming connector has a visible local line identity but its reciprocal drawing number is not asserted."
+  ]
+}

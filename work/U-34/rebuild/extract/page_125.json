@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "page": 125,
+  "sheet": {
+    "drawing_number": "01990-34-50-206",
+    "title": "Diolefin reactor and HT hot combined feed exchanger piping and instrument diagram",
+    "revision": "6",
+    "drawing_type": "pid",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-R-001",
+      "tag": "34-R-001",
+      "kind": "reactor",
+      "name": "Diolefin reactor",
+      "confidence": 0.9,
+      "bbox": [
+        0.38,
+        0.32,
+        0.57,
+        0.69
+      ],
+      "notes": "Item tag and symbol are readable in the reviewed source region; this item is retained only as reviewed evidence, not as a completed topology endpoint."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c2.png"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — Overview, title, and engineering tile r3c2 reviewed. Reactor 34-R-001 and a 10-inch PZ run are readable, but the traced pipe exits the crop before an independently readable destination; no incomplete endpoint was inferred."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": 124,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-205",
+    "title": "Backwash surge drum piping and instrument diagram",
+    "revision": "7",
+    "issue_status": "as-built"
+  },
+  "equipment": [
+    {
+      "id": "34-V-010",
+      "tag": "34-V-010",
+      "kind": "vessel",
+      "name": "HT backwash surge drum",
+      "notes": "The vessel tag, bottom nozzles, and suction lines are visible in tiles/r3c3.png."
+    },
+    {
+      "id": "34-P-004A",
+      "tag": "34-P-004A",
+      "kind": "centrifugal_pump",
+      "name": "HT backwash pump A",
+      "notes": "The A pump symbol and its suction connection are visible in tiles/r3c3.png."
+    },
+    {
+      "id": "34-P-004B",
+      "tag": "34-P-004B",
+      "kind": "centrifugal_pump",
+      "name": "HT backwash pump B",
+      "notes": "The B pump symbol and its suction connection are visible in tiles/r3c3.png."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_V010_TO_P004A",
+      "size": "3\"",
+      "service": "PL",
+      "from": "34-V-010",
+      "to": "34-P-004A",
+      "flow_direction": "shown",
+      "notes": "The bottom-outlet suction branch is followed from 34-V-010 to the 34-P-004A suction symbol in tiles/r3c3.png; inline manual valves are intentionally omitted."
+    },
+    {
+      "id": "L_V010_TO_P004B",
+      "size": "3\"",
+      "service": "PL",
+      "from": "34-V-010",
+      "to": "34-P-004B",
+      "flow_direction": "shown",
+      "notes": "The adjacent bottom-outlet suction branch is followed from 34-V-010 to the 34-P-004B suction symbol in tiles/r3c3.png; inline manual valves are intentionally omitted."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r2c2.png",
+    "tiles/r3c3.png"
+  ],
+  "unreadable": [
+    "Only the two vessel-to-pump suction endpoint pairs are asserted. Additional inlet, pump-discharge, recirculation, minimum-flow, vent/drain, instruments, and off-sheet continuations remain untraced."
+  ]
+}
