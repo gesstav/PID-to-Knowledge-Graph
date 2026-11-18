@@ -17,21 +17,30 @@
   },
   "graph": {
     "path": "work/U-34/rebuild/kg/graph.json",
-    "sha256": "8c5070d7700ab2a787cb0d240cb2bfc6a628aa4c4bfca20f45b80983f4176b9e",
+    "sha256": "722ca425b95cf934d9ee028075b6e03e68c63b270a6f814b55f9e5109071b1a3",
     "nodes": 1228,
-    "edges": 1240,
+    "edges": 1249,
     "contributing_pages": 90,
     "primitive_nodes_with_provenance": 1227,
     "primitive_nodes": 1227,
-    "edges_with_provenance": 1240,
+    "edges_with_provenance": 1249,
     "edge_types": {
       "FLOWS_TO": 1132,
       "SIGNAL_TO": 18,
-      "PART_OF": 90
+      "PART_OF": 90,
+      "FEEDS": 9
     },
     "physical_edges": 1132,
     "signal_edges": 18,
-    "part_of_edges": 90
+    "part_of_edges": 90,
+    "semantic_relationship_edges": 9
+  },
+  "semantic_reconciliation": {
+    "relationships_enriched_with_pid": 9,
+    "relationships_enriched_with_line_number": 9,
+    "duplicate_semantic_relationships_merged": 0,
+    "relationships_remaining_text_only": 0,
+    "semantic_feeds_edges": 9
   },
   "connector_qa": {
     "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_106.json",

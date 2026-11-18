@@ -4,57 +4,121 @@
     {
       "connector_id": "34-50-107 / 34-50-101",
       "line_number": "8\"-PZ-3410112-AA55",
-      "outgoing": {"page": 68, "to": "34-C-042"},
-      "incoming": {"page": 74, "from": "34-C-040"},
-      "match_evidence": ["matching printed line number and 235°C-HC condition", "page 68 identifies drawing 34-50-107 as the HT HP stripper bottom destination", "page 74 identifies the reciprocal source as 34-C-040 on sheet 101"],
+      "outgoing": {
+        "page": 68,
+        "to": "34-C-042"
+      },
+      "incoming": {
+        "page": 74,
+        "from": "34-C-040"
+      },
+      "match_evidence": [
+        "matching printed line number and 235°C-HC condition",
+        "page 68 identifies drawing 34-50-107 as the HT HP stripper bottom destination",
+        "page 74 identifies the reciprocal source as 34-C-040 on sheet 101"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-121 / 34-50-112",
       "line_number": "8\"-PL-3411206-BA55",
-      "outgoing": {"page": 79, "to": "34-E-052"},
-      "incoming": {"page": 88, "from": "34-E-045"},
-      "match_evidence": ["matching printed line number and 263°C-HC condition", "reciprocal drawing references and 34-E-045/34-E-052 endpoint descriptions"],
+      "outgoing": {
+        "page": 79,
+        "to": "34-E-052"
+      },
+      "incoming": {
+        "page": 88,
+        "from": "34-E-045"
+      },
+      "match_evidence": [
+        "matching printed line number and 263°C-HC condition",
+        "reciprocal drawing references and 34-E-045/34-E-052 endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-124 / 34-50-115",
       "line_number": "34\"-PG-3411501-AA22",
-      "outgoing": {"page": 82, "to": "34-EA-049"},
-      "incoming": {"page": 91, "from": "34-C-052"},
-      "match_evidence": ["matching printed line number and 99°C-PP condition", "reciprocal fractionator/condenser endpoint descriptions"],
+      "outgoing": {
+        "page": 82,
+        "to": "34-EA-049"
+      },
+      "incoming": {
+        "page": 91,
+        "from": "34-C-052"
+      },
+      "match_evidence": [
+        "matching printed line number and 99°C-PP condition",
+        "reciprocal fractionator/condenser endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-121 / 34-50-115",
       "line_number": "14\"-PL-3411505-AA22",
-      "outgoing": {"page": 82, "to": "34-C-054"},
-      "incoming": {"page": 88, "from": "34-C-052"},
-      "match_evidence": ["matching printed line number and 181°C-HC condition", "reciprocal fractionator/kerosene-stripper endpoint descriptions"],
+      "outgoing": {
+        "page": 82,
+        "to": "34-C-054"
+      },
+      "incoming": {
+        "page": 88,
+        "from": "34-C-052"
+      },
+      "match_evidence": [
+        "matching printed line number and 181°C-HC condition",
+        "reciprocal fractionator/kerosene-stripper endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-115 / 34-50-121",
       "line_number": "12\"-PG-3412101-AA22",
-      "outgoing": {"page": 88, "to": "34-C-052"},
-      "incoming": {"page": 82, "from": "34-C-054"},
-      "match_evidence": ["matching printed line number and 188°C-HC condition", "reciprocal kerosene-stripper vapor/fractionator endpoint descriptions"],
+      "outgoing": {
+        "page": 88,
+        "to": "34-C-052"
+      },
+      "incoming": {
+        "page": 82,
+        "from": "34-C-054"
+      },
+      "match_evidence": [
+        "matching printed line number and 188°C-HC condition",
+        "reciprocal kerosene-stripper vapor/fractionator endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-122 / 34-50-115",
       "line_number": "10\"-PL-3411504-AA22",
-      "outgoing": {"page": 82, "to": "34-C-055"},
-      "incoming": {"page": 89, "from": "34-C-052"},
-      "match_evidence": ["matching printed line number and 135°C-HC condition", "reciprocal fractionator/heavy-naphtha-stripper endpoint descriptions"],
+      "outgoing": {
+        "page": 82,
+        "to": "34-C-055"
+      },
+      "incoming": {
+        "page": 89,
+        "from": "34-C-052"
+      },
+      "match_evidence": [
+        "matching printed line number and 135°C-HC condition",
+        "reciprocal fractionator/heavy-naphtha-stripper endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
       "connector_id": "34-50-115 / 34-50-122",
       "line_number": "14\"-PG-3412201-AA22",
-      "outgoing": {"page": 89, "to": "34-C-052"},
-      "incoming": {"page": 82, "from": "34-C-055"},
-      "match_evidence": ["matching printed line number and 139°C-HC condition", "reciprocal heavy-naphtha-stripper vapor/fractionator endpoint descriptions"],
+      "outgoing": {
+        "page": 89,
+        "to": "34-C-052"
+      },
+      "incoming": {
+        "page": 82,
+        "from": "34-C-055"
+      },
+      "match_evidence": [
+        "matching printed line number and 139°C-HC condition",
+        "reciprocal heavy-naphtha-stripper vapor/fractionator endpoint descriptions"
+      ],
       "status": "source_verified_match"
     },
     {
@@ -2277,5 +2341,121 @@
       ],
       "reason": "Signal routes and counterpart endpoints have not been traced."
     }
+  ],
+  "equipment_relationships": [
+    {
+      "upstream_equipment": "34-C-040",
+      "downstream_equipment": "34-C-042",
+      "line_number": "8\"-PZ-3410112-AA55",
+      "service": "PZ",
+      "pid_sheet": "01990-34-50-101 -> 01990-34-50-107",
+      "source_evidence": [
+        "Page 68, 34-C-040 bottom outlet line and drawing-34-50-107 callout, reviewed in the source-render crop.",
+        "Approved page 74 reciprocal connector identifies 34-C-040 as source."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-052",
+      "downstream_equipment": "34-EA-049",
+      "line_number": "34\"-PG-3411501-AA22",
+      "service": "PG",
+      "pid_sheet": "01990-34-50-115 -> 222-34-50-124",
+      "source_evidence": [
+        "Page 82 fractionator overhead line to drawing 34-50-124.",
+        "Approved page 91 reciprocal condenser inlet from 34-C-052."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-052",
+      "downstream_equipment": "34-C-054",
+      "line_number": "14\"-PL-3411505-AA22",
+      "service": "PL",
+      "pid_sheet": "01990-34-50-115 -> 01990-34-50-121",
+      "source_evidence": [
+        "Page 82 kerosene liquid draw from 34-C-052 to drawing 34-50-121.",
+        "Approved page 88 reciprocal feed identifies 34-C-052 as source."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-054",
+      "downstream_equipment": "34-C-052",
+      "line_number": "12\"-PG-3412101-AA22",
+      "service": "PG",
+      "pid_sheet": "01990-34-50-121 -> 01990-34-50-115",
+      "source_evidence": [
+        "Page 88 kerosene-stripper vapor return to 34-C-052 on sheet 115.",
+        "Page 82 reciprocal vapor inlet from sheet 121."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-052",
+      "downstream_equipment": "34-C-055",
+      "line_number": "10\"-PL-3411504-AA22",
+      "service": "PL",
+      "pid_sheet": "01990-34-50-115 -> 01990-34-50-122",
+      "source_evidence": [
+        "Page 82 heavy-naphtha liquid draw from 34-C-052 to drawing 34-50-122.",
+        "Approved page 89 reciprocal feed identifies 34-C-052 as source."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-055",
+      "downstream_equipment": "34-C-052",
+      "line_number": "14\"-PG-3412201-AA22",
+      "service": "PG",
+      "pid_sheet": "01990-34-50-122 -> 01990-34-50-115",
+      "source_evidence": [
+        "Page 89 heavy-naphtha-stripper vapor return to 34-C-052 on sheet 115.",
+        "Page 82 reciprocal vapor inlet from sheet 122."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-C-054",
+      "downstream_equipment": "34-E-052",
+      "line_number": "12\"-PL-3412107-AA22",
+      "service": "PL",
+      "pid_sheet": "01990-34-50-121",
+      "source_evidence": [
+        "Page 88 independently drawn kerosene-stripper process-side inlet to 34-E-052.",
+        "No shell/tube assignment is inferred."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-E-052",
+      "downstream_equipment": "34-C-054",
+      "line_number": "12\"-PL-3412104-AA22",
+      "service": "PL",
+      "pid_sheet": "01990-34-50-121",
+      "source_evidence": [
+        "Page 88 independently drawn reboiler process-side return to 34-C-054.",
+        "No shell/tube assignment is inferred."
+      ],
+      "existing_evidence": []
+    },
+    {
+      "upstream_equipment": "34-E-045",
+      "downstream_equipment": "34-E-052",
+      "line_number": "8\"-PL-3411206-BA55",
+      "service": "PL",
+      "pid_sheet": "01990-34-50-112 -> 01990-34-50-121",
+      "source_evidence": [
+        "Page 79 independently drawn 34-E-045 process-side outlet to drawing 34-50-121.",
+        "Approved page 88 reciprocal inlet identifies 34-E-045 as source.",
+        "The independent side's upstream/return and shell/tube pairing remain unresolved."
+      ],
+      "existing_evidence": []
+    }
+  ],
+  "equipment_relationship_unresolved": [
+    "34-E-054 kerosene/heavy-naphtha process side: drawing evidence not sufficiently clear for a source-verified ordered inlet/outlet pair in this pass.",
+    "Sheet 34-50-202 continuation from page 74: reciprocal line and equipment endpoint not confidently identified.",
+    "Temperature-discrepant deethanizer/fuel-gas/reflux connector candidates remain unresolved."
   ]
 }

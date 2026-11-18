@@ -6,7 +6,7 @@
     "queue_entries": 205
   },
   "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_106.json",
-  "reconciliation_sha256": "fcb7a5ed8ebaf39a4cc9f87d5ecb7f4645f764117aea8c7fcdd7dfafd9fa2a64",
+  "reconciliation_sha256": "0c088375a6c600fe13e7085c3417bfeb3109b616922169cae241fdcf0ec96ac2",
   "dispositions": {
     "NEW_EXTRACTED": 90,
     "REVIEW_REQUIRED": 115
@@ -1047,11 +1047,12 @@
     }
   ],
   "nodes": 1228,
-  "edges": 1240,
+  "edges": 1249,
   "edges_by_type": {
     "FLOWS_TO": 1132,
     "SIGNAL_TO": 18,
-    "PART_OF": 90
+    "PART_OF": 90,
+    "FEEDS": 9
   },
   "verified_connector_matches": 126,
   "unresolved_connectors": [
@@ -2637,8 +2638,15 @@
   },
   "nodes_with_provenance": 1227,
   "primitive_nodes": 1227,
-  "edges_with_provenance": 1240,
-  "derived_edges": 0,
+  "edges_with_provenance": 1249,
+  "derived_edges": 9,
+  "semantic_reconciliation": {
+    "relationships_enriched_with_pid": 9,
+    "relationships_enriched_with_line_number": 9,
+    "duplicate_semantic_relationships_merged": 0,
+    "relationships_remaining_text_only": 0,
+    "semantic_feeds_edges": 9
+  },
   "issues": [
     {
       "severity": "info",

@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "skills" / "pid-to-kg" / "scripts"))
 
 from pidkg.build import GraphBuilder  # noqa: E402
 from pidkg.isa import normalize_tag  # noqa: E402
-from pidkg.models import PageExtraction, Provenance  # noqa: E402
+from pidkg.models import Edge, PageExtraction, Provenance  # noqa: E402
 from pidkg.qa import run_qa  # noqa: E402
 
 APPROVED = {"NEW_EXTRACTED", "CARRIED_FORWARD_VERIFIED"}
@@ -325,11 +325,214 @@ def build_verified(
             edge.attributes["source_evidence"] = [evidence(entry, extraction, "sheet")]
         if not edge.attributes.get("source_evidence"):
             raise ValueError(f"Missing edge provenance: {edge.id}")
+    graph.stats["semantic_reconciliation"] = reconcile_equipment_relationships(
+        graph, reconciliation
+    )
     graph.issues.extend(run_qa(graph))
     if any(issue["severity"] == "error" for issue in graph.issues):
         raise ValueError(f"Graph QA errors: {graph.issues}")
     graph.stats["issues_by_severity"] = dict(Counter(issue["severity"] for issue in graph.issues))
     return graph, linked
+
+
+def reconcile_equipment_relationships(graph, reconciliation: dict) -> dict:
+    """Collapse source-traced routes to one evidence-rich equipment relationship."""
+
+    nodes = {node.id: node for node in graph.nodes}
+    records = reconciliation.get("equipment_relationships", [])
+    grouped: dict[tuple[str, str, str | None, str | None], list[dict]] = defaultdict(list)
+    for record in records:
+        key = (
+            record["upstream_equipment"],
+            record["downstream_equipment"],
+            record.get("service"),
+            record.get("line_number"),
+        )
+        grouped[key].append(record)
+
+    stats = {
+        "relationships_enriched_with_pid": 0,
+        "relationships_enriched_with_line_number": 0,
+        "duplicate_semantic_relationships_merged": 0,
+        "relationships_remaining_text_only": 0,
+        "semantic_feeds_edges": 0,
+    }
+    adjacency: dict[str, list[Edge]] = defaultdict(list)
+    for edge in graph.edges:
+        if edge.type == "FLOWS_TO":
+            adjacency[edge.source].append(edge)
+
+    def route(source: str, target: str, expected_line: str | None) -> list[Edge]:
+        queue: list[tuple[str, list[Edge]]] = [(source, [])]
+        seen = {source}
+        while queue:
+            current, path = queue.pop(0)
+            for edge in adjacency[current]:
+                next_node = edge.target
+                if next_node in seen:
+                    continue
+                next_path = [*path, edge]
+                if next_node == target:
+                    if not expected_line or any(
+                        item.attributes.get("line_number") == expected_line
+                        for item in next_path
+                    ):
+                        return next_path
+                node = nodes[next_node]
+                if node.type in {"Equipment", "Boundary"}:
+                    continue
+                seen.add(next_node)
+                queue.append((next_node, next_path))
+        return []
+
+    existing: dict[tuple[str, str, str | None, str | None], Edge] = {}
+    existing_by_endpoints: dict[tuple[str, str], list[Edge]] = defaultdict(list)
+    for edge in graph.edges:
+        if edge.type == "FEEDS":
+            key = (
+                edge.source,
+                edge.target,
+                edge.attributes.get("service"),
+                edge.attributes.get("line_number"),
+            )
+            if key in existing:
+                stats["duplicate_semantic_relationships_merged"] += 1
+                merge_relationship_evidence(existing[key], edge)
+                graph.edges.remove(edge)
+            else:
+                existing[key] = edge
+                existing_by_endpoints[(edge.source, edge.target)].append(edge)
+
+    for key, candidates in grouped.items():
+        source, target, service, line_number = key
+        if source not in nodes or target not in nodes:
+            raise ValueError(
+                f"Semantic reconciliation endpoints are undefined: {source} -> {target}"
+            )
+        if nodes[source].type != "Equipment" or nodes[target].type != "Equipment":
+            raise ValueError(
+                f"Semantic reconciliation requires equipment endpoints: {source} -> {target}"
+            )
+        path = route(source, target, line_number)
+        edge = existing.get(key)
+        if edge is None:
+            compatible = [
+                candidate
+                for candidate in existing_by_endpoints.get((source, target), [])
+                if (
+                    candidate.attributes.get("service") in (None, service)
+                    and candidate.attributes.get("line_number") in (None, line_number)
+                )
+            ]
+            if len(compatible) > 1:
+                edge = compatible[0]
+                for duplicate in compatible[1:]:
+                    merge_relationship_evidence(edge, duplicate)
+                    graph.edges.remove(duplicate)
+                    stats["duplicate_semantic_relationships_merged"] += 1
+            elif compatible:
+                edge = compatible[0]
+        if not path:
+            if edge is not None:
+                stats["relationships_remaining_text_only"] += 1
+            continue
+        evidence_items = []
+        evidence_sources = []
+        underlying_ids = []
+        drawings: set[str] = set()
+        line_numbers: list[str] = []
+        for path_edge in path:
+            underlying_ids.append(path_edge.id)
+            path_line = path_edge.attributes.get("line_number")
+            if path_line and path_line not in line_numbers:
+                line_numbers.append(path_line)
+            for item in path_edge.attributes.get("source_evidence", []):
+                marker = json.dumps(item, sort_keys=True)
+                if marker not in evidence_sources:
+                    evidence_sources.append(marker)
+                    evidence_items.append(item)
+                    if item.get("drawing_number"):
+                        drawings.add(item["drawing_number"])
+        relationship_evidence = []
+        existing_document_evidence = []
+        pid_sheets = []
+        for candidate in candidates:
+            relationship_evidence.extend(candidate.get("source_evidence", []))
+            existing_document_evidence.extend(candidate.get("existing_evidence", []))
+            if candidate.get("pid_sheet"):
+                for drawing in candidate["pid_sheet"].split(" -> "):
+                    if drawing not in pid_sheets:
+                        pid_sheets.append(drawing)
+                    drawings.add(drawing)
+        if not evidence_items:
+            raise ValueError(
+                f"Semantic reconciliation lacks P&ID provenance: {source} -> {target}"
+            )
+        attributes = {
+            "service": service,
+            "line_number": line_number,
+            "via_lines": line_numbers,
+            "pid_drawings": sorted(drawings),
+            "pid_sheets": pid_sheets,
+            "source_evidence": evidence_items,
+            "relationship_evidence": relationship_evidence,
+            "existing_document_evidence": existing_document_evidence,
+            "underlying_edge_ids": underlying_ids,
+            "semantic_relationship": True,
+        }
+        if edge is None:
+            edge = Edge(
+                id=f"E{len(graph.edges) + 1:05d}",
+                source=source,
+                target=target,
+                type="FEEDS",
+                confidence=1.0,
+                derived=True,
+                attributes=attributes,
+            )
+            graph.edges.append(edge)
+            existing[key] = edge
+        else:
+            enrich_relationship_evidence(edge, attributes)
+        stats["relationships_enriched_with_pid"] += 1
+        if line_number:
+            stats["relationships_enriched_with_line_number"] += 1
+        if len(candidates) > 1:
+            stats["duplicate_semantic_relationships_merged"] += len(candidates) - 1
+
+    stats["semantic_feeds_edges"] = len(
+        [edge for edge in graph.edges if edge.type == "FEEDS"]
+    )
+    return stats
+
+
+def merge_relationship_evidence(primary: Edge, duplicate: Edge) -> None:
+    for field in (
+        "source_evidence",
+        "relationship_evidence",
+        "existing_document_evidence",
+        "underlying_edge_ids",
+        "via_lines",
+        "pid_drawings",
+        "pid_sheets",
+    ):
+        values = list(primary.attributes.get(field, []))
+        for value in duplicate.attributes.get(field, []):
+            if value not in values:
+                values.append(value)
+        primary.attributes[field] = values
+
+
+def enrich_relationship_evidence(primary: Edge, attributes: dict) -> None:
+    for field, value in attributes.items():
+        if isinstance(value, list):
+            merged = list(primary.attributes.get(field, []))
+            for item in value:
+                if item not in merged:
+                    merged.append(item)
+            primary.attributes[field] = merged
+        else:
+            primary.attributes[field] = value
 
 
 def graph_node_page(builder: GraphBuilder, sheet: str) -> int:
@@ -428,6 +631,7 @@ def main() -> None:
         "primitive_nodes": sum(n.type != "Plant" for n in graph.nodes),
         "edges_with_provenance": sum(bool(e.attributes.get("source_evidence")) for e in graph.edges),
         "derived_edges": sum(edge.derived for edge in graph.edges),
+        "semantic_reconciliation": graph.stats["semantic_reconciliation"],
         "issues": graph.issues,
     }
     output = REBUILD / "kg" / "graph.json"

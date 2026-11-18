@@ -183,13 +183,15 @@ def main() -> None:
     if any(not edge.get("attributes", {}).get("source_evidence") for edge in graph["edges"]):
         errors.append("At least one graph edge lacks source provenance")
     forbidden_edges = [
-        edge["type"] for edge in graph["edges"] if edge["type"] not in {"FLOWS_TO", "SIGNAL_TO", "PART_OF"}
+        edge["type"]
+        for edge in graph["edges"]
+        if edge["type"] not in {"FLOWS_TO", "SIGNAL_TO", "PART_OF", "FEEDS"}
     ]
     if forbidden_edges:
         errors.append("Graph contains inferred/non-approved relationship types")
-    if any(edge.get("derived") for edge in graph["edges"]):
-        errors.append("Approved-only graph contains derived edges")
-    expected_edge_types = {"FLOWS_TO", "SIGNAL_TO", "PART_OF"}
+    if any(edge.get("derived") and edge["type"] != "FEEDS" for edge in graph["edges"]):
+        errors.append("Approved-only graph contains unsupported derived edges")
+    expected_edge_types = {"FLOWS_TO", "SIGNAL_TO", "PART_OF", "FEEDS"}
     edge_types = Counter(edge["type"] for edge in graph["edges"])
     if not set(edge_types) <= expected_edge_types:
         errors.append("Physical/signal relationship separation failed")
@@ -233,7 +235,9 @@ def main() -> None:
             "physical_edges": edge_types.get("FLOWS_TO", 0),
             "signal_edges": edge_types.get("SIGNAL_TO", 0),
             "part_of_edges": edge_types.get("PART_OF", 0),
+            "semantic_relationship_edges": edge_types.get("FEEDS", 0),
         },
+        "semantic_reconciliation": graph_qa.get("semantic_reconciliation", {}),
         "connector_qa": {
             "reconciliation_path": reconciliation_path.relative_to(ROOT).as_posix(),
             "verified_matches": graph_qa.get("verified_connector_matches"),

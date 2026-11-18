@@ -253,6 +253,102 @@ def test_does_not_infer_item_link_for_connector_with_an_explicit_line(tmp_path):
                for edge in builder.edges)
 
 
+def test_enriches_existing_semantic_relationship_without_duplicate(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    for entry in manifest["queue"][:2]:
+        extraction = json.loads((tmp_path / entry["extraction_json_path"]).read_text())
+        extraction["lines"][0]["line_number"] = '8"-PG-1'
+        extraction["lines"][0]["service"] = "PG"
+        (tmp_path / entry["extraction_json_path"]).write_text(json.dumps(extraction))
+    approved = build.load_approved(tmp_path, manifest)
+    graph, _ = build.build_verified(manifest, approved, {"matched": [{
+        "status": "source_verified_match",
+        "match_evidence": ["reviewed both drawings"],
+        "line_number": '8"-PG-1',
+        "outgoing": {"page": 1, "to": "P-002"},
+        "incoming": {"page": 2, "from": "P-001"},
+    }]})
+    existing = build.Edge(
+        id="DBPD-1",
+        source="P-001",
+        target="P-002",
+        type="FEEDS",
+        derived=False,
+        attributes={
+            "relationship_text": "P-001 feeds P-002",
+            "existing_document_evidence": [{
+                "source_type": "DBPD",
+                "document": "persisted_dbpd.json",
+            }],
+        },
+    )
+    graph.edges.append(existing)
+    stats = build.reconcile_equipment_relationships(graph, {
+        "equipment_relationships": [
+            {
+                "upstream_equipment": "P-001",
+                "downstream_equipment": "P-002",
+                "line_number": '8"-PG-1',
+                "service": "PG",
+                "pid_sheet": "sheet-1 -> sheet-2",
+                "source_evidence": ["both P&ID endpoints were reviewed"],
+                "existing_evidence": [{
+                    "source_type": "DBPD",
+                    "document": "persisted_dbpd.json",
+                }],
+            },
+            {
+                "upstream_equipment": "P-001",
+                "downstream_equipment": "P-002",
+                "line_number": '8"-PG-1',
+                "service": "PG",
+                "pid_sheet": "sheet-1 -> sheet-2",
+                "source_evidence": ["reciprocal connector verified"],
+            },
+        ],
+    })
+    feeds = [edge for edge in graph.edges if edge.type == "FEEDS"]
+    assert len(feeds) == 1
+    assert feeds[0].id == "DBPD-1"
+    assert feeds[0].attributes["line_number"] == '8"-PG-1'
+    assert feeds[0].attributes["relationship_text"] == "P-001 feeds P-002"
+    assert len(feeds[0].attributes["source_evidence"]) == 4
+    assert feeds[0].attributes["existing_document_evidence"] == [{
+        "source_type": "DBPD",
+        "document": "persisted_dbpd.json",
+    }]
+    assert stats["relationships_enriched_with_pid"] == 1
+    assert stats["relationships_enriched_with_line_number"] == 1
+    assert stats["duplicate_semantic_relationships_merged"] == 1
+
+
+def test_leaves_existing_text_only_relationship_when_pid_endpoints_do_not_match(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    approved = build.load_approved(tmp_path, manifest)
+    graph, _ = build.build_verified(manifest, approved, {"matched": []})
+    existing = build.Edge(
+        id="WALP-1",
+        source="P-001",
+        target="P-002",
+        type="FEEDS",
+        derived=False,
+        attributes={"relationship_text": "P-001 feeds P-002"},
+    )
+    graph.edges.append(existing)
+    stats = build.reconcile_equipment_relationships(graph, {
+        "equipment_relationships": [{
+            "upstream_equipment": "P-001",
+            "downstream_equipment": "P-002",
+            "line_number": '99"-PG-9',
+            "service": "PG",
+        }],
+    })
+    assert graph.edges[-1] == existing
+    assert "line_number" not in existing.attributes
+    assert stats["relationships_remaining_text_only"] == 1
+    assert stats["relationships_enriched_with_pid"] == 0
+
+
 def test_rejects_cross_page_endpoint_fallback(tmp_path):
     manifest = fixture_manifest(tmp_path)
     first = tmp_path / "page_1.json"
