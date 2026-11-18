@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 74,
-    "REVIEW_REQUIRED": 131
+    "NEW_EXTRACTED": 75,
+    "REVIEW_REQUIRED": 130
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -1268,24 +1268,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_41/overview.png",
       "overview_grid_path": "work/U-34/pages/page_41/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_041_title_block.png",
       "hints_path": "work/U-34/hints/page_41.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: overview and targeted package/source regions verified for four rundown-tank-to-pump lube-oil branches.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_041.json",
       "legacy_placeholder_path": "work/U-34/extract/page_41.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-045",
         "revision": "3",
-        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_41.json"
+        "issue_status": "Final issue (title-block approval box states Approved for Construction)",
+        "evidence_source": "work/U-34/rebuild/regions/page_041_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-045, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Charge Pumps and Pumps Auxiliary Details, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "Only the rundown-tank-to-main-pump lube-oil branches are traced for each of the four repeated package details. Console-lube-oil packages, connection boxes 11/12, drains, vents, and the many small tagged instruments are not modeled.",
+        "The repeated dashed control and protection networks, trip/interlock destinations and other package-internal paths are not verified; no signal relationships are asserted."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified rundown-tank-to-pump lube-oil branches only; package-internal circuits and signals remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-054",

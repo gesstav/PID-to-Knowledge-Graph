@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "page": 41,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-045",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HPU and Charge Pumps Auxiliary Pumps and Lube Oil Instrument Diagram",
+    "revision": "3",
+    "issue_status": "Final issue (title-block approval box states Approved for Construction)"
+  },
+  "equipment": [
+    {
+      "id": "34-P-012A",
+      "tag": "34-P-012A",
+      "kind": "pump",
+      "notes": "The package outline and tag are legible on the upper-left detail; this is the same tagged charge pump identified on page 4.",
+      "attributes": {
+        "identity_verified_duplicate_of_page": 4,
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012A; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    },
+    {
+      "id": "34-P-014A",
+      "tag": "34-P-014A",
+      "kind": "pump",
+      "notes": "The package outline and tag are legible on the upper-right detail; this is the same tagged pump identified on page 17.",
+      "attributes": {
+        "identity_verified_duplicate_of_page": 17,
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014A; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    },
+    {
+      "id": "34-P-012B",
+      "tag": "34-P-012B",
+      "kind": "pump",
+      "notes": "The package outline and tag are legible on the lower-left detail; this is the same tagged charge pump identified on page 4.",
+      "attributes": {
+        "identity_verified_duplicate_of_page": 4,
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012B; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    },
+    {
+      "id": "34-P-014B",
+      "tag": "34-P-014B",
+      "kind": "pump",
+      "notes": "The package outline and tag are legible on the lower-right detail; this is the same tagged pump identified on page 17.",
+      "attributes": {
+        "identity_verified_duplicate_of_page": 17,
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014B; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    },
+    {
+      "id": "34-TK-105A",
+      "tag": "34-TK-105A",
+      "kind": "tank",
+      "name": "Rundown tank",
+      "notes": "The rundown-tank tag and upper-left package position are legible in the targeted source region."
+    },
+    {
+      "id": "34-TK-107A",
+      "tag": "34-TK-107A",
+      "kind": "tank",
+      "name": "Rundown tank",
+      "notes": "The rundown-tank tag and upper-right package position are legible in the targeted source region."
+    },
+    {
+      "id": "34-TK-105B",
+      "tag": "34-TK-105B",
+      "kind": "tank",
+      "name": "Rundown tank",
+      "notes": "The rundown-tank tag and lower-left package position are legible in the targeted source region."
+    },
+    {
+      "id": "34-TK-107B",
+      "tag": "34-TK-107B",
+      "kind": "tank",
+      "name": "Rundown tank",
+      "notes": "The rundown-tank tag and lower-right package position are legible in the targeted source region."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_LD3404505_TK105A_TO_P012A",
+      "line_number": "2\u0022-LD-3404505-AK11",
+      "size": "2\u0022",
+      "service": "LD",
+      "from": "34-TK-105A",
+      "to": "34-P-012A",
+      "flow_direction": "shown",
+      "notes": "The lube-oil line is visibly traced from rundown tank 34-TK-105A into the 34-P-012A package free-draining branch."
+    },
+    {
+      "id": "L_LD3404533_TK107A_TO_P014A",
+      "line_number": "2\u0022-LD-3404533-AK11",
+      "size": "2\u0022",
+      "service": "LD",
+      "from": "34-TK-107A",
+      "to": "34-P-014A",
+      "flow_direction": "shown",
+      "notes": "The lube-oil line is visibly traced from rundown tank 34-TK-107A into the 34-P-014A package free-draining branch."
+    },
+    {
+      "id": "L_LD3404518_TK105B_TO_P012B",
+      "line_number": "2\u0022-LD-3404518-AK11",
+      "size": "2\u0022",
+      "service": "LD",
+      "from": "34-TK-105B",
+      "to": "34-P-012B",
+      "flow_direction": "shown",
+      "notes": "The lube-oil line is visibly traced from rundown tank 34-TK-105B into the 34-P-012B package free-draining branch."
+    },
+    {
+      "id": "L_LD3404548_TK107B_TO_P014B",
+      "line_number": "2\u0022-LD-3404548-AK11",
+      "size": "2\u0022",
+      "service": "LD",
+      "from": "34-TK-107B",
+      "to": "34-P-014B",
+      "flow_direction": "shown",
+      "notes": "The lube-oil line is visibly traced from rundown tank 34-TK-107B into the 34-P-014B package free-draining branch."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r2c2.png",
+    "tiles/r2c3.png",
+    "tiles/r2c4.png",
+    "tiles/r2c5.png",
+    "tiles/r3c2.png",
+    "tiles/r3c3.png",
+    "tiles/r3c4.png",
+    "tiles/r3c5.png",
+    "tiles/r4c2.png",
+    "tiles/r4c3.png",
+    "tiles/r4c4.png",
+    "tiles/r4c5.png",
+    "tiles/r6c9.png",
+    "regions/page_041_left_upper.png",
+    "regions/page_041_left_middle.png",
+    "regions/page_041_right_upper.png",
+    "regions/page_041_right_middle.png",
+    "regions/page_041_bottom.png",
+    "regions/page_041_title_block.png"
+  ],
+  "unreadable": [
+    "Only the rundown-tank-to-main-pump lube-oil branches are traced for each of the four repeated package details. Console-lube-oil packages, connection boxes 11/12, drains, vents, and the many small tagged instruments are not modeled.",
+    "The repeated dashed control and protection networks, trip/interlock destinations and other package-internal paths are not verified; no signal relationships are asserted."
+  ]
+}

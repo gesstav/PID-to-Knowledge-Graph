@@ -8,8 +8,8 @@
   "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_092.json",
   "reconciliation_sha256": "661376a3a545b2e102b63330259ffec2649fb92e13a8bb33c448ebdcd9263e55",
   "dispositions": {
-    "NEW_EXTRACTED": 74,
-    "REVIEW_REQUIRED": 131
+    "NEW_EXTRACTED": 75,
+    "REVIEW_REQUIRED": 130
   },
   "contributing_pages": [
     {
@@ -442,6 +442,18 @@
       ]
     },
     {
+      "page": 41,
+      "drawing_number": "01990-34-50-045",
+      "source_pdf": "docs/P&IDs/222-34-50-045.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_041.json",
+      "extraction_sha256": "1d824324ba2288da1b7d7885a09b0b28a91cad8206a891dc58cbfa4faf7fa72e",
+      "unresolved": [
+        "Only the rundown-tank-to-main-pump lube-oil branches are traced for each of the four repeated package details. Console-lube-oil packages, connection boxes 11/12, drains, vents, and the many small tagged instruments are not modeled.",
+        "The repeated dashed control and protection networks, trip/interlock destinations and other package-internal paths are not verified; no signal relationships are asserted."
+      ]
+    },
+    {
       "page": 70,
       "drawing_number": "222-34-50-103",
       "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
@@ -856,12 +868,12 @@
       ]
     }
   ],
-  "nodes": 1087,
-  "edges": 1107,
+  "nodes": 1096,
+  "edges": 1116,
   "edges_by_type": {
-    "FLOWS_TO": 1015,
+    "FLOWS_TO": 1023,
     "SIGNAL_TO": 18,
-    "PART_OF": 74
+    "PART_OF": 75
   },
   "verified_connector_matches": 119,
   "unresolved_connectors": [
@@ -1035,6 +1047,54 @@
     }
   ],
   "duplicate_item_tags": {
+    "34-P-012A": [
+      {
+        "page": 4,
+        "id": "34-P-012A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-012A",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012A; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    ],
+    "34-P-012B": [
+      {
+        "page": 4,
+        "id": "34-P-012B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-012B",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012B; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    ],
+    "34-P-014A": [
+      {
+        "page": 17,
+        "id": "34-P-014A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-014A",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014A; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    ],
+    "34-P-014B": [
+      {
+        "page": 17,
+        "id": "34-P-014B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-014B",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014B; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    ],
     "34-K-006A": [
       {
         "page": 23,
@@ -2255,9 +2315,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1086,
-  "primitive_nodes": 1086,
-  "edges_with_provenance": 1107,
+  "nodes_with_provenance": 1095,
+  "primitive_nodes": 1095,
+  "edges_with_provenance": 1116,
   "derived_edges": 0,
   "issues": [
     {
