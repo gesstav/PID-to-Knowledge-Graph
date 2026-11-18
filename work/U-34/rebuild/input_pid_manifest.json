@@ -5,13 +5,10 @@
   "source_of_truth": "work/U-34/source_map.csv",
   "pdf_count": 181,
   "page_count": 205,
-  "dispositions": [
-    "NEW_EXTRACTED",
-    "CARRIED_FORWARD_VERIFIED",
-    "REVIEW_REQUIRED",
-    "EXCLUDED_WITH_EVIDENCE",
-    "FAILED"
-  ],
+  "dispositions": {
+    "NEW_EXTRACTED": 71,
+    "REVIEW_REQUIRED": 134
+  },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
     "CARRIED_FORWARD_VERIFIED"
@@ -387,7 +384,12 @@
       "unreadable_unresolved_items": [
         "The hot-separator overhead, recycle-gas spillback and wash-water injection to the condenser inlet, wash-water branch to sheet 010, condenser outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-013",
@@ -413,7 +415,12 @@
       "unreadable_unresolved_items": [
         "The cold-separator gas and hydrocarbon continuations are traced. Individual control valve paths and signals, the gas controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-014",
@@ -439,7 +446,12 @@
       "unreadable_unresolved_items": [
         "The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, sheet 013 hydrocarbon and condenser outlet to sheet 015, and vessel liquid outlet through XV-207 and FV-188 to sheet 103 are traced. Other branches, valve bypasses, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-015",
@@ -465,7 +477,12 @@
       "unreadable_unresolved_items": [
         "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-016",
@@ -491,7 +508,12 @@
       "unreadable_unresolved_items": [
         "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 and incoming diesel through FV-174 and XV-180 to 34-C-035 are traced. Joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-017",
@@ -517,7 +539,12 @@
       "unreadable_unresolved_items": [
         "The pump discharge route through FV-175 and XV-168 to sheet 018 is traced. The FV-175 bypass, pump suction, other branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-018",
@@ -543,7 +570,12 @@
       "unreadable_unresolved_items": [
         "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 and the sheet 017 lean amine inlet to the scrubber are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-019",
@@ -912,7 +944,12 @@
       "unreadable_unresolved_items": [
         "The feed gas route from sheet 016 to 34-V-110 and product route from package TP-2 to sheet 021 are traced. The visible coalescer-to-package TP-1 line is not emitted until the package's internal paths are verified and separated; other connections, circuits, branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-031",
@@ -1151,24 +1188,30 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_39/overview.png",
       "overview_grid_path": "work/U-34/pages/page_39/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_039_title_block.png",
       "hints_path": "work/U-34/hints/page_39.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: full overview reviewed; targeted native-source regions verified for pack-coolant and cylinder-coolant interconnections.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_039.json",
       "legacy_placeholder_path": "work/U-34/extract/page_39.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-043",
         "revision": "3",
         "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_39.json"
+        "evidence_source": "work/U-34/rebuild/regions/page_039_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-043, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, HC Gas Compressors Package Interconnection, Instrument Diagram, revision 3, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The package-internal rod-packing and cylinder-jacket coolant routes, the detailed N301/N304/N311/N316 port paths, and intervening untagged components are not modeled; no connection between those circuits is inferred.",
+        "Other compressor-package interconnections, drains, vents, protection devices, and dashed control/signal routes remain untraced.",
+        "Reciprocal source connections on sheets 040, 041, and 042 have not yet been reviewed in the rebuilt extraction queue; all twelve off-page connectors remain unresolved pending that review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified pack- and cylinder-coolant interconnection subsets only; package-internal paths and other routes remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-044",
@@ -2097,7 +2140,12 @@
       "unreadable_unresolved_items": [
         "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Sheet 139 rich oil through E-071A/B is also traced, but its downstream E-044 rich-oil circuit is excluded to avoid merging it with the fractionator-bottoms circuit. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-105",
@@ -2185,7 +2233,12 @@
       "unreadable_unresolved_items": [
         "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-108",
@@ -2211,7 +2264,12 @@
       "unreadable_unresolved_items": [
         "The stripper overhead through EA-042 and V-044 and receiver hydrocarbon through P-042A/B and FV-317 back to sheet 107 are traced. Receiver boot and sour-water circuits, other hydrocarbon outlets, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-109",
@@ -2386,7 +2444,12 @@
       "unreadable_unresolved_items": [
         "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-115",
@@ -2472,7 +2535,12 @@
       "unreadable_unresolved_items": [
         "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, reboiler return from sheet 140, and feed branch through pumparound pumps to sheet 122 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-118",
@@ -2498,7 +2566,12 @@
       "unreadable_unresolved_items": [
         "Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-119",
@@ -2524,7 +2597,12 @@
       "unreadable_unresolved_items": [
         "Only kerosene product from sheet 121 through E-050B/A, EA-047, E-051B/051 and FV-342 to sheet 120 is traced. Steam and cooling-water circuits, storage and other branches, bypasses, package internals, other connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-119."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-120",
@@ -2550,7 +2628,12 @@
       "unreadable_unresolved_items": [
         "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced, as is the kerosene product joining the pump suction header downstream of E-049B. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-121",
@@ -2607,7 +2690,12 @@
       "unreadable_unresolved_items": [
         "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-123",
@@ -2633,7 +2721,12 @@
       "unreadable_unresolved_items": [
         "The wash-water tank bottom and incoming recovered water from sheet 124 feed the HC wash-water pump suction header; P-065A/B discharge through XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-124",
@@ -2659,7 +2752,12 @@
       "unreadable_unresolved_items": [
         "The sheet 115 overhead through EA-049 to the receiver, receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123, and receiver hydrocarbon through P-052A/B and FV-355 to sheet 130 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver sour-water circuit, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-125",
@@ -2747,7 +2845,12 @@
       "unreadable_unresolved_items": [
         "Only the diesel pumparound circuit through E-060 is traced. Steam, boiler-feedwater and other circuits, connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-128",
@@ -2828,7 +2931,12 @@
       "unreadable_unresolved_items": [
         "The debutanizer bottoms through EA-051, XV-343 and FV-364 and the receiver light naphtha join before E-062; the process outlet is traced to PV-607 only. Downstream product distribution, heavy naphtha connections, cooling-water circuit, bypasses, other branches, connectors, equipment, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-131",
@@ -3133,7 +3241,12 @@
       "unreadable_unresolved_items": [
         "Only the incoming diesel through FV-395A and the upper heater pass to the common return is traced. The lower pass, flue gas, bypasses, branches, other connectors, instruments and signals remain untraced."
       ],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-141",
@@ -3517,8 +3630,15 @@
         "issue_status": "As Built by Sanik Metal Ltd R.3806 (revision history; title-block approval box states Approved for Construction)",
         "evidence_source": "docs/P&IDs/222-34-50-203.pdf (visually reviewed local overview/regions)"
       },
-      "unreadable_unresolved_items": ["The sheet 029 sulfiding injection to the 34-V-002 outlet upstream of XV-011 is traced. Other equipment, branches, connectors, instruments and signals remain untraced."],
-      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "PageExtraction schema validation passed; unresolved items remain recorded."}
+      "unreadable_unresolved_items": [
+        "The sheet 029 sulfiding injection to the 34-V-002 outlet upstream of XV-011 is traced. Other equipment, branches, connectors, instruments and signals remain untraced."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; unresolved items remain recorded."
+      }
     },
     {
       "pid_identifier": "222-34-50-204",

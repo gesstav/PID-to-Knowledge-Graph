@@ -156,6 +156,49 @@ def test_rejects_duplicate_tags_and_mixed_exchanger_circuits(tmp_path):
     build.build_verified(manifest, approved, {"matched": []})
 
 
+def test_accepts_duplicate_tag_only_with_verified_identity_evidence(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    second = tmp_path / "page_2.json"
+    data = json.loads(second.read_text())
+    data["equipment"][0]["tag"] = "P-001"
+    second.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="Duplicate tag"):
+        build.load_approved(tmp_path, manifest)
+
+    data["equipment"][0]["attributes"] = {
+        "identity_verified_duplicate_of_page": 1,
+        "identity_verification_evidence": "The source explicitly identifies the same tagged pump.",
+    }
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    assert len(approved) == 2
+    graph, _ = build.build_verified(manifest, approved, {"matched": []})
+    merged = next(node for node in graph.nodes if node.id == "P-001")
+    assert {p.page for p in merged.provenance} == {1, 2}
+
+
+def test_does_not_infer_item_link_for_connector_with_an_explicit_line(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    second = tmp_path / "page_2.json"
+    data = json.loads(second.read_text())
+    data["off_page_connectors"] = []
+    data["lines"] = []
+    second.write_text(json.dumps(data))
+
+    approved = build.load_approved(tmp_path, manifest)
+    builder = build.GraphBuilder(manifest["plant_id"], manifest["plant_name"])
+    builder.add_items(approved[0][1])
+    builder.add_items(approved[1][1])
+    builder.add_connectivity(approved[0][1])
+    builder.link_off_page()
+    assert not any(
+        edge.derived and edge.attributes.get("linked_by") == "other_item"
+        for edge in builder.edges
+    )
+    assert any(edge.type == "FLOWS_TO" and edge.source == "P-001"
+               for edge in builder.edges)
+
+
 def test_rejects_cross_page_endpoint_fallback(tmp_path):
     manifest = fixture_manifest(tmp_path)
     first = tmp_path / "page_1.json"

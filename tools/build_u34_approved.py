@@ -35,7 +35,7 @@ def load_approved(root: Path, manifest: dict) -> list[tuple[dict, PageExtraction
         raise ValueError("Manifest PDF count is invalid")
 
     approved = []
-    seen_tags: dict[str, tuple[int, str]] = {}
+    seen_tags: dict[str, tuple[int, str, str, str]] = {}
     for entry in queue:
         if entry["disposition"] not in allowed:
             continue
@@ -56,18 +56,33 @@ def load_approved(root: Path, manifest: dict) -> list[tuple[dict, PageExtraction
             raise ValueError(f"Page {page}: drawing number does not match source evidence")
         if not extraction.tiles_reviewed:
             raise ValueError(f"Page {page}: no source review regions")
-        for group in (extraction.equipment, extraction.components, extraction.instruments):
+        for group_name, group in (
+            ("equipment", extraction.equipment),
+            ("components", extraction.components),
+            ("instruments", extraction.instruments),
+        ):
             for item in group:
                 if not item.notes:
                     raise ValueError(f"Page {page}: {item.id} has no source evidence note")
                 tag = normalize_tag(item.tag) if item.tag else None
+                item_kind = getattr(item, "kind", None)
                 if tag and tag in seen_tags:
-                    raise ValueError(
-                        f"Duplicate tag {tag} requires explicit identity review: "
-                        f"{seen_tags[tag]} and {(page, item.id)}"
-                    )
+                    prior_page, prior_group, prior_kind, _ = seen_tags[tag]
+                    duplicate_page = item.attributes.get("identity_verified_duplicate_of_page")
+                    identity_evidence = item.attributes.get("identity_verification_evidence")
+                    if (
+                        prior_group != group_name
+                        or prior_kind != item_kind
+                        or duplicate_page != prior_page
+                        or not isinstance(identity_evidence, str)
+                        or not identity_evidence.strip()
+                    ):
+                        raise ValueError(
+                            f"Duplicate tag {tag} requires explicit identity review: "
+                            f"{seen_tags[tag][:3]} and {(page, group_name, item_kind, item.id)}"
+                        )
                 if tag:
-                    seen_tags[tag] = (page, item.id)
+                    seen_tags.setdefault(tag, (page, group_name, item_kind, item.id))
         if extraction.boundaries:
             raise ValueError(f"Page {page}: boundary identity requires explicit review")
         if any(not item.notes for item in extraction.off_page_connectors + extraction.lines):
@@ -317,9 +332,21 @@ def main() -> None:
     ]
     tags: dict[str, list[dict]] = defaultdict(list)
     for _, page in approved:
+        for group in (page.equipment, page.components, page.instruments):
+            for item in group:
+                if item.tag:
+                    tags[normalize_tag(item.tag)].append(
+                        {
+                            "page": page.page,
+                            "id": item.id,
+                            "identity_verification_evidence": item.attributes.get(
+                                "identity_verification_evidence"
+                            ),
+                        }
+                    )
         for item in page.off_page_connectors:
             if item.tag:
-                tags[item.tag].append({"page": page.page, "id": item.id})
+                tags[f"connector:{item.tag}"].append({"page": page.page, "id": item.id})
     qa = {
         "status": "passed",
         "corpus": accounting,
@@ -341,7 +368,14 @@ def main() -> None:
         "edges_by_type": dict(Counter(edge.type for edge in graph.edges)),
         "verified_connector_matches": len(linked) // 2,
         "unresolved_connectors": unresolved,
-        "duplicate_connector_tags": {tag: items for tag, items in tags.items() if len(items) > 1},
+        "duplicate_item_tags": {
+            tag: items for tag, items in tags.items()
+            if not tag.startswith("connector:") and len(items) > 1
+        },
+        "duplicate_connector_tags": {
+            tag.removeprefix("connector:"): items for tag, items in tags.items()
+            if tag.startswith("connector:") and len(items) > 1
+        },
         "nodes_with_provenance": sum(bool(n.provenance) for n in graph.nodes if n.type != "Plant"),
         "primitive_nodes": sum(n.type != "Plant" for n in graph.nodes),
         "edges_with_provenance": sum(bool(e.attributes.get("source_evidence")) for e in graph.edges),

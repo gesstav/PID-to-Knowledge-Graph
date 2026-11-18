@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_090.json",
-  "reconciliation_sha256": "106e8fb26b81306484ffdf8360bab1aaeca1ef8e561aa4c144b8a3779e6a6c72",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_091.json",
+  "reconciliation_sha256": "754ebb50c17b9aecc4c61ba807b6b564f69745357fac50da92f352ce0e651fff",
   "dispositions": {
-    "NEW_EXTRACTED": 70,
-    "REVIEW_REQUIRED": 135
+    "NEW_EXTRACTED": 71,
+    "REVIEW_REQUIRED": 134
   },
   "contributing_pages": [
     {
@@ -376,6 +376,19 @@
         "The vent valve XV-203 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
         "Only the local XHS-206 reset and IS-155 outputs to XV-201/202/203 are traced; other logic, control and signal continuation routes remain untraced.",
         "Sheet 152 has not been reviewed to verify the reciprocal HBG connector."
+      ]
+    },
+    {
+      "page": 39,
+      "drawing_number": "01990-34-50-043",
+      "source_pdf": "docs/P&IDs/222-34-50-043.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_039.json",
+      "extraction_sha256": "efd7007d34102f55360ce79878e479ecfed4b7599164638d09bc640e109a8158",
+      "unresolved": [
+        "The package-internal rod-packing and cylinder-jacket coolant routes, the detailed N301/N304/N311/N316 port paths, and intervening untagged components are not modeled; no connection between those circuits is inferred.",
+        "Other compressor-package interconnections, drains, vents, protection devices, and dashed control/signal routes remain untraced.",
+        "Reciprocal source connections on sheets 040, 041, and 042 have not yet been reviewed in the rebuilt extraction queue; all twelve off-page connectors remain unresolved pending that review."
       ]
     },
     {
@@ -808,12 +821,12 @@
       ]
     }
   ],
-  "nodes": 1035,
-  "edges": 1043,
+  "nodes": 1060,
+  "edges": 1068,
   "edges_by_type": {
-    "FLOWS_TO": 955,
+    "FLOWS_TO": 979,
     "SIGNAL_TO": 18,
-    "PART_OF": 70
+    "PART_OF": 71
   },
   "verified_connector_matches": 107,
   "unresolved_connectors": [
@@ -846,6 +859,78 @@
       "id": "OPC_34-50-123",
       "tag": "34-50-123",
       "line_number": null
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-040_TW3404301",
+      "tag": "34-50-040",
+      "line_number": "1\"-TW-3404301-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-041_TW3404302",
+      "tag": "34-50-041",
+      "line_number": "1\"-TW-3404302-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-042_TW3404303",
+      "tag": "34-50-042",
+      "line_number": "1\"-TW-3404303-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-040_TW3404025",
+      "tag": "34-50-040",
+      "line_number": "1\"-TW-3404025-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-041_TW3404125",
+      "tag": "34-50-041",
+      "line_number": "1\"-TW-3404125-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-042_TW3404225",
+      "tag": "34-50-042",
+      "line_number": "1\"-TW-3404225-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-040_TW3404304",
+      "tag": "34-50-040",
+      "line_number": "3\"-TW-3404304-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-041_TW3404305",
+      "tag": "34-50-041",
+      "line_number": "3\"-TW-3404305-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-042_TW3404306",
+      "tag": "34-50-042",
+      "line_number": "3\"-TW-3404306-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-040_TW3404024",
+      "tag": "34-50-040",
+      "line_number": "3\"-TW-3404024-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-041_TW3404124",
+      "tag": "34-50-041",
+      "line_number": "3\"-TW-3404124-AA21"
+    },
+    {
+      "page": 39,
+      "id": "OPC_34-50-042_TW3404224",
+      "tag": "34-50-042",
+      "line_number": "3\"-TW-3404224-AA21"
     },
     {
       "page": 40,
@@ -986,6 +1071,44 @@
       "line_number": "4\"-HBG-3415230-AK21"
     }
   ],
+  "duplicate_item_tags": {
+    "34-K-006A": [
+      {
+        "page": 23,
+        "id": "34-K-006A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 39,
+        "id": "34-K-006A",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006A as the compressor served by its coolant connections; page 23 independently identifies the same exact tag as HC makeup gas compressor A."
+      }
+    ],
+    "34-K-006B": [
+      {
+        "page": 25,
+        "id": "34-K-006B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 39,
+        "id": "34-K-006B",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006B as the compressor served by its coolant connections; page 25 independently identifies the same exact tag as HC makeup gas compressor B."
+      }
+    ],
+    "34-K-006C": [
+      {
+        "page": 27,
+        "id": "34-K-006C",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 39,
+        "id": "34-K-006C",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006C as the compressor served by its coolant connections; page 27 independently identifies the same exact tag as HC makeup gas compressor C."
+      }
+    ]
+  },
   "duplicate_connector_tags": {
     "34-50-002": [
       {
@@ -1599,6 +1722,60 @@
         "id": "OPC_34-50-152_HBG3415231"
       }
     ],
+    "34-50-040": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404301"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404025"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404304"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404024"
+      }
+    ],
+    "34-50-041": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404302"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404125"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404305"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404124"
+      }
+    ],
+    "34-50-042": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404303"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404225"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404306"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404224"
+      }
+    ],
     "34-50-031": [
       {
         "page": 40,
@@ -2050,9 +2227,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1034,
-  "primitive_nodes": 1034,
-  "edges_with_provenance": 1043,
+  "nodes_with_provenance": 1059,
+  "primitive_nodes": 1059,
+  "edges_with_provenance": 1068,
   "derived_edges": 0,
   "issues": [
     {

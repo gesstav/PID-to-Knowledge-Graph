@@ -498,7 +498,11 @@ class GraphBuilder:
             o.attributes["linked_to"] = iid
             self.nodes[iid].attributes["linked_from"] = oid
         for n in outs + ins:
-            if n.id in used or self._link_opc_by_item(n):
+            has_explicit_line = any(
+                edge.type == "FLOWS_TO" and n.id in (edge.source, edge.target)
+                for edge in self.edges
+            )
+            if n.id in used or has_explicit_line or self._link_opc_by_item(n):
                 continue
             way = "to" if n.attributes.get("direction") == "out" else "from"
             self.issue("warning", "unmatched_off_page",
