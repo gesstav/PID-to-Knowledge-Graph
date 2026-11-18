@@ -1,0 +1,3423 @@
+{
+  "status": "passed",
+  "corpus": {
+    "pdf_count": 181,
+    "page_count": 205,
+    "queue_entries": 205
+  },
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_099.json",
+  "reconciliation_sha256": "a71fd3aefbfd85c7eaf8017a166571d95b2d11a1496d6d279a4f41ab812d7396",
+  "dispositions": {
+    "NEW_EXTRACTED": 82,
+    "REVIEW_REQUIRED": 123
+  },
+  "contributing_pages": [
+    {
+      "page": 1,
+      "drawing_number": "222-34-50-001",
+      "source_pdf": "docs/P&IDs/222-34-50-001.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_001.json",
+      "extraction_sha256": "2d947f3bea715bb8d380ec86286c720142035111994d7ffbc0a784d4453d19e1",
+      "unresolved": [
+        "Only the vessel outlets to sheets 002 and 003 are traced; other equipment, branches, physical lines and signals remain untraced.",
+        "The sheet 003 signal continuation from LC-152 is visible, but its local route and counterpart endpoint are not traced."
+      ]
+    },
+    {
+      "page": 2,
+      "drawing_number": "222-34-50-002",
+      "source_pdf": "docs/P&IDs/222-34-50-002.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_002.json",
+      "extraction_sha256": "eecbb46289861f2d1ec6150d4758c1607f9b33d63320905b5a0617780480cd9d",
+      "unresolved": [
+        "The incoming feed to 34-E-023C and the sheet 003 feed connector are recorded. Other exchanger circuits, filter connections, branches, other connectors, instruments and signal routes remain untraced.",
+        "Do not assert a filter-to-connector edge: arrows at the filter's two right-hand 8-inch connections appear to point into the filter, while the sheet 003 connector is labelled feed to 34-V-021; this apparent direction conflict requires further review."
+      ]
+    },
+    {
+      "page": 3,
+      "drawing_number": "01990-34-50-003",
+      "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_003.json",
+      "extraction_sha256": "f8f1038d8adf89d5d3dfb2f5e605f336b1789dee2fa362c244f1b6bfbf609aff",
+      "unresolved": [
+        "The feed to 34-V-021, its bottom outlet through XV-165, and the 001, 004, 029 and 104 connector junctions are traced. Other branches, instrument measurement points, and signal routes remain untraced.",
+        "A 34-50-001 signal continuation to LY-152 is visible; its route and counterpart endpoint are not traced."
+      ]
+    },
+    {
+      "page": 4,
+      "drawing_number": "01990-34-50-004",
+      "source_pdf": "docs/P&IDs/222-34-50-004.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_004.json",
+      "extraction_sha256": "980e7020d9c8552d518faa8e32163d168ac22e6a1acd5a6b8241bf4182a69f95",
+      "unresolved": [
+        "The sheet 003 feed through pumps 34-P-012A/B, MOV-151/152 and XV-156 to sheet 009 and pump discharge spillback branches to sheet 003 are traced. The controlled common-header spillback, other branches, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 5,
+      "drawing_number": "01990-34-50-005",
+      "source_pdf": "docs/P&IDs/222-34-50-005.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_005.json",
+      "extraction_sha256": "23722b060f986fb87b6f524f4e5ce5ace6934ab30e8c41a14ec88c5b43e045e3",
+      "unresolved": [
+        "The sheet 008 recycle-gas inlet through FV-160A and heater pass A to sheet 006 is traced. Other heater passes, branches, other connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 6,
+      "drawing_number": "01990-34-50-006",
+      "source_pdf": "docs/P&IDs/222-34-50-006.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_006.json",
+      "extraction_sha256": "1789d6ff35dd0447d870b07e252abc6d5819ee8693a61aecc1c2519f401d9f7e",
+      "unresolved": [
+        "The sheet 005 recycle gas and sheet 009 feed join at the reactor top inlet; the reactor effluent outlet and sheet 007 quench through TV-165 and TV-167 are traced. Other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 7,
+      "drawing_number": "01990-34-50-007",
+      "source_pdf": "docs/P&IDs/222-34-50-007.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_007.json",
+      "extraction_sha256": "51bc3617ce1b087e73ac92e7b9cc470fadb346ed58c8780a4417c10684126c95",
+      "unresolved": [
+        "The reactor effluent inlet and outlet, incoming quench through TV-180 and parallel TV-175A/B, and the quench continuation to sheet 006 are traced. Other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 8,
+      "drawing_number": "222-34-50-008",
+      "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_008.json",
+      "extraction_sha256": "7fab37a76a4dae59fd34b10d75b03240bd822823400c8e131eee6fec7e9653c3",
+      "unresolved": [
+        "The incoming recycle-gas path through E-018C/B/A and E-015/013/011 to sheet 005 and the branch to the E-016 connector are traced. The controlled bypass, other paths, instrument measurement points, signal routes, and connector partners remain untraced.",
+        "The exchanger gas and hot-separator circuits use separate connections; graph modeling must preserve circuit separation rather than merge flows through a single undifferentiated exchanger node."
+      ]
+    },
+    {
+      "page": 9,
+      "drawing_number": "01990-34-50-009",
+      "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_009.json",
+      "extraction_sha256": "53ed0a236e9ae62118c2dd4c1626278e6d0e7f7b5437015eb8341a7a36bb07d4",
+      "unresolved": [
+        "The sheet 004 charge feed through FV-166, TV-194, the E-016 feed circuit, parallel E-014A/B and parallel E-012A/B feed circuits to sheet 006 is traced; recycle gas from sheet 008 joins the feed upstream of E-016 through FV-168. Separate exchanger circuits, bypasses, other branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 10,
+      "drawing_number": "01990-34-50-010",
+      "source_pdf": "docs/P&IDs/222-34-50-010.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_010.json",
+      "extraction_sha256": "ee48fed03ef1763c8bd1ed5e66296733087bcc46a9b02fa0b4a841de32216a3a",
+      "unresolved": [
+        "The incoming overhead connections to E-017A and E-019, wash-water injection upstream of E-019, and the E-019 outlet to sheet 012 are traced. Other exchanger outlets and circuits, branches, other connectors, instruments and signals remain untraced.",
+        "Exchanger process circuits must remain separate; no paths between circuits are asserted."
+      ]
+    },
+    {
+      "page": 11,
+      "drawing_number": "222-34-50-011",
+      "source_pdf": "docs/P&IDs/222-34-50-011.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_011.json",
+      "extraction_sha256": "c6477ec502891fe066f47ab8b4d077e68c0dd10cc0a39bdbaf4418897bd6ac06",
+      "unresolved": [
+        "The incoming effluent, top overhead outlet and bottom liquid outlet to sheet 014 are traced. Individual control valve paths and signals, other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 12,
+      "drawing_number": "222-34-50-012",
+      "source_pdf": "docs/P&IDs/222-34-50-012.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_012.json",
+      "extraction_sha256": "c59ca4fcb4469c884c80509d1a4f00366ddd4a9ccb20eb5e26b33413b497a916",
+      "unresolved": [
+        "The hot-separator overhead, recycle-gas spillback and wash-water injection to the condenser inlet, wash-water branch to sheet 010, condenser outlet to 34-V-025 and the separator gas, hydrocarbon and sour-water outlets are traced. Other incoming lines, branches, separator outlets, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 13,
+      "drawing_number": "01990-34-50-013",
+      "source_pdf": "docs/P&IDs/222-34-50-013.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_013.json",
+      "extraction_sha256": "ec9bd5188ffbab597364873ce0278cb550ea3e35091f25753db7964817552f6b",
+      "unresolved": [
+        "The cold-separator gas and hydrocarbon continuations are traced. Individual control valve paths and signals, the gas controlled branch, other equipment, paths, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 14,
+      "drawing_number": "01990-34-50-014",
+      "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_014.json",
+      "extraction_sha256": "ad7f4fff3fa96593639ecb7afb6dfbe0e31e18dce16da3b37425576c611a3d40",
+      "unresolved": [
+        "The sheet 011 hydrocarbon inlet, hot flash overhead through the condenser, sheet 013 hydrocarbon and condenser outlet to sheet 015, and vessel liquid outlet through XV-207 and FV-188 to sheet 103 are traced. Other branches, valve bypasses, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 15,
+      "drawing_number": "222-34-50-015",
+      "source_pdf": "docs/P&IDs/222-34-50-015.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_015.json",
+      "extraction_sha256": "931929828fc03d9273e51a75105cee9b9560dae3f1a5725723699d510e69e09c",
+      "unresolved": [
+        "The sheet 014 hydrocarbon and sheet 012 sour water inlets, and the gas outlet to sheet 016, are traced. Joining and controlled branches, other equipment connections, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 16,
+      "drawing_number": "222-34-50-016",
+      "source_pdf": "docs/P&IDs/222-34-50-016.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_016.json",
+      "extraction_sha256": "6001565b2e20e1c2b5c7bd58a4d9c8862f1427de398595ed371383923522237b",
+      "unresolved": [
+        "The sour recycle gas path through 34-C-034 and 34-C-035 to sheet 030 and incoming diesel through FV-174 and XV-180 to 34-C-035 are traced. Joining and controlled branches, other connections, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 17,
+      "drawing_number": "01990-34-50-017",
+      "source_pdf": "docs/P&IDs/222-34-50-017.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_017.json",
+      "extraction_sha256": "6a8fb9ee0b94ca9b713e99d2badd1d892bd033c2563cb37618d7a7bf8b6cfaee",
+      "unresolved": [
+        "The pump discharge route through FV-175 and XV-168 to sheet 018 is traced. The FV-175 bypass, pump suction, other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 18,
+      "drawing_number": "01990-34-50-018",
+      "source_pdf": "docs/P&IDs/222-34-50-018.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_018.json",
+      "extraction_sha256": "12538b697479793fe6ee604d06078b3b63034fff2d3909e1cbbeac10d4056581",
+      "unresolved": [
+        "The gas path from sheet 013 through 34-V-030 and 34-C-028 to sheet 019 and the sheet 017 lean amine inlet to the scrubber are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 19,
+      "drawing_number": "222-34-50-019",
+      "source_pdf": "docs/P&IDs/222-34-50-019.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_019.json",
+      "extraction_sha256": "9caae88e09ff99bd51c359676cd0cd3b45937075ec71ca51d1c44562040806ba",
+      "unresolved": [
+        "The sheet 018 gas inlet, vessel top outlet and its 4-inch branch are traced. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced.",
+        "A second 34-50-020 callout is verified on 4\"-PG-3402004-AA22 and flows out of this sheet, but the destination description and partner endpoint are not printed."
+      ]
+    },
+    {
+      "page": 20,
+      "drawing_number": "222-34-50-020",
+      "source_pdf": "docs/P&IDs/222-34-50-020.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_020.json",
+      "extraction_sha256": "8cb92c007d2f1ab751de07dc089130923a7a7f8348ea9686d256962b041f9fcb",
+      "unresolved": [
+        "The 34-K-005 suction and discharge to sheets 008, 012 and 007, and the undescribed sheet 019 connector to 34-J-010, are traced. The ejector connector's partner is unconfirmed; other equipment connections, branches, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 21,
+      "drawing_number": "222-34-50-021",
+      "source_pdf": "docs/P&IDs/222-34-50-021.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_021.json",
+      "extraction_sha256": "cb3d27207a578d5594aa4b96b152970f6fee0342c0fcdb1eeba93e9f7615c0dd",
+      "unresolved": [
+        "The PSA hydrogen inlet and 34-V-029 top outlet through XV-157, XV-158 and XV-159 to the A, B and C first-stage suction connectors are traced. Other branches, equipment connections, instrument measurement points, and signal routes remain untraced.",
+        "Signal continuation callouts 34-50-026 to PY-183C, 34-50-022 to PY-177C, and 34-50-024 to PY-180C are visible in tile r1c4; their signal endpoints/routes are not traced."
+      ]
+    },
+    {
+      "page": 22,
+      "drawing_number": "01990-34-50-022",
+      "source_pdf": "docs/P&IDs/222-34-50-022.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_022.json",
+      "extraction_sha256": "64af524800d65d76da9a6fb41468cbabf984b8ceb01c395f8adce1895d6bf3eb",
+      "unresolved": [
+        "The first-stage continuation and second- and third-stage suction drum outlets are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 23,
+      "drawing_number": "01990-34-50-023",
+      "source_pdf": "docs/P&IDs/222-34-50-023.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_023.json",
+      "extraction_sha256": "77d8dd4818602550b6ac4ed1dde02d2d3da6d0b674ef82eb4aaaeac9fe02c90f",
+      "unresolved": [
+        "The sheet 022 makeup-gas connectors are traced through 34-V-119A, 34-V-121A, and 34-V-123A to the respective compressor stages. Other equipment connections, ordered line paths, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 24,
+      "drawing_number": "01990-34-50-024",
+      "source_pdf": "docs/P&IDs/222-34-50-024.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_024.json",
+      "extraction_sha256": "0617033b3919fcda6445ca9cf05849b2b09b00d3eee00e9e93525f2c9553c63a",
+      "unresolved": [
+        "The first-stage continuation and second- and third-stage suction drum outlets are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 25,
+      "drawing_number": "01990-34-50-025",
+      "source_pdf": "docs/P&IDs/222-34-50-025.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_025.json",
+      "extraction_sha256": "37831b7357aea7929eb3f563f879440f2bde34dc6e837d0014748cdc87c8d87b",
+      "unresolved": [
+        "The sheet 024 makeup-gas connectors are traced through 34-V-119B, 34-V-121B, and 34-V-123B to the respective compressor stages. Other equipment connections, ordered line paths, connectors, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 26,
+      "drawing_number": "01990-34-50-026",
+      "source_pdf": "docs/P&IDs/222-34-50-026.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_026.json",
+      "extraction_sha256": "6ea3094a99c1d95e73435a7772dcf982501582d727fa9fb8103e21e38a5a91c8",
+      "unresolved": [
+        "The first-stage continuation and second- and third-stage suction drum outlets are traced. Joining and controlled branches, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 27,
+      "drawing_number": "01990-34-50-027",
+      "source_pdf": "docs/P&IDs/222-34-50-027.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_027.json",
+      "extraction_sha256": "9c9920669aade07fba63e8bb6b74954048fa8121664bc5187e21b2b712046b16",
+      "unresolved": [
+        "The sheet 026 makeup-gas connectors are traced through 34-V-119C, 34-V-121C, and 34-V-123C to the respective compressor stages. Other equipment connections, ordered line paths, connectors, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 28,
+      "drawing_number": "01990-34-50-028",
+      "source_pdf": "docs/P&IDs/222-34-50-028.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_028.json",
+      "extraction_sha256": "fbe1092990326ff4b52e683c4308077e7fa74984538027a9269f9aef5002519e",
+      "unresolved": [
+        "Only the tank-to-filling-pump suction and pump recycle to the tank are traced. The distribution and return headers, equipment connections, drains, steam circuit, other equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 29,
+      "drawing_number": "01990-34-50-029",
+      "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_029.json",
+      "extraction_sha256": "0c359ff85a48db0f33f5eca83b8f67b8ca607ecd153d317b4011df528e1da819",
+      "unresolved": [
+        "The vessel-to-pump suction, discharge through FV-199 to sheet 003, and downstream branch to sheet 203 are traced. The bypass, other branches, instrument measurement points, and signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 30,
+      "drawing_number": "222-34-50-030",
+      "source_pdf": "docs/P&IDs/222-34-50-030.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_030.json",
+      "extraction_sha256": "e3921fcff8bb481fadefc13a7379b22af892ecfc1de2b238ea297310db0a2805",
+      "unresolved": [
+        "The feed gas route from sheet 016 to 34-V-110 and product route from package TP-2 to sheet 021 are traced. The visible coalescer-to-package TP-1 line is not emitted until the package's internal paths are verified and separated; other connections, circuits, branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 31,
+      "drawing_number": "222-34-50-031",
+      "source_pdf": "docs/P&IDs/222-34-50-031.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_031.json",
+      "extraction_sha256": "1c307061b9cf8262de2f1925537190327bb8d59ff44cc9c241e2f3a484ad6c59",
+      "unresolved": [
+        "The 4-inch MS segment upstream of FV-185 is not traced to a verified source or off-page connector.",
+        "The connector chains on sheets 020, 044, and 123 remain unresolved until their source-side line and endpoint identities are verified against those drawings; the identities on this sheet are preserved.",
+        "Additional connections within the vendor package boundaries for 34-V-118, 34-E-025, and 34-PSV-1613 are not traced; no internal vendor topology is asserted.",
+        "Dashed pump-start, stop, low-flow, low-level, and reset signal routes are only partially legible across multiple logic functions. No SIGNAL_TO relationships are emitted.",
+        "Other process lines, instruments, valves, and connector callouts outside the reviewed regions remain unextracted."
+      ]
+    },
+    {
+      "page": 32,
+      "drawing_number": "01990-34-50-032",
+      "source_pdf": "docs/P&IDs/222-34-50-032.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_032.json",
+      "extraction_sha256": "1fdfd8c66ed312cf0237fbee34d0c3fc08471037317ce8cc69559a195bd7126b",
+      "unresolved": [
+        "Only the HBG inlet through XV-201 and XV-202 to the parallel PV-757A/B branches is traced. Downstream heater/burner circuits, pilot gas, LBG fuel gas and other physical branches remain untraced.",
+        "The vent valve XV-203 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
+        "Only the local XHS-206 reset and IS-155 outputs to XV-201/202/203 are traced; other logic, control and signal continuation routes remain untraced.",
+        "Sheet 152 has not been reviewed to verify the reciprocal HBG connector."
+      ]
+    },
+    {
+      "page": 33,
+      "drawing_number": "01990-34-50-034",
+      "source_pdf": "docs/P&IDs/222-34-50-034.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_033.json",
+      "extraction_sha256": "ed758b26f283f6a5e77e02cb22da0e1ad5cbb5cbf6c92e279375a88c08e58ae5",
+      "unresolved": [
+        "The upper 10- and 8-inch process header manifold geometry is not fully transcribed beyond the single verified 12-inch inlet/outlet circuit for each condenser bundle.",
+        "The fan motor, temperature-indicator, switch, valve and interlock networks in the lower diagrams are not asserted because their dashed endpoints were not all traced.",
+        "The far drawing identity for the FROM 34-E-019A/B and TO 34-V-025 callouts is not printed on this detail; both connectors remain preserved but unresolved."
+      ]
+    },
+    {
+      "page": 34,
+      "drawing_number": "01990-34-50-037",
+      "source_pdf": "docs/P&IDs/222-34-50-037.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_034.json",
+      "extraction_sha256": "b868bd70ac1f8097fb740d7a7e1ab10f72cb0967c1199e6a24713cffa285225a",
+      "unresolved": [
+        "The vessel inlet headers are verified through their individual 3-inch connections, but their farther upstream source drawings and equipment are not printed in the reviewed regions.",
+        "The 3/4-inch drain branches are recorded as drain endpoints; their disposal destination is not identified.",
+        "Pressure gauges, switches, close-coupled valves, instrument-air details, local flare connections and signal/control relationships remain untraced."
+      ]
+    },
+    {
+      "page": 35,
+      "drawing_number": "01990-34-50-038",
+      "source_pdf": "docs/P&IDs/222-34-50-038.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_035.json",
+      "extraction_sha256": "f56218c8541f44273c2c0556d94d7a36a332fa1c150349e11220ad5a4a31b116",
+      "unresolved": [
+        "The farther upstream H-header sources and downstream drain disposal destinations are not identified.",
+        "Pressure instruments, valves, local flare connections and control/signal relationships remain untraced."
+      ]
+    },
+    {
+      "page": 36,
+      "drawing_number": "01990-34-50-040",
+      "source_pdf": "docs/P&IDs/222-34-50-040.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_036.json",
+      "extraction_sha256": "551fe574e01e8ed4af958a0830de2ff9060d04d822b2a2a08d1a8fb6b9ee4cfa",
+      "unresolved": [
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
+      ]
+    },
+    {
+      "page": 37,
+      "drawing_number": "01990-34-50-041",
+      "source_pdf": "docs/P&IDs/222-34-50-041.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_037.json",
+      "extraction_sha256": "d0a69a48b10d3d4f1aff7f26c073fded811df19625c143765aeae5d3dc65eabc",
+      "unresolved": [
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
+      ]
+    },
+    {
+      "page": 38,
+      "drawing_number": "01990-34-50-042",
+      "source_pdf": "docs/P&IDs/222-34-50-042.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_038.json",
+      "extraction_sha256": "dcf55998bfdfa666471cbcf8161e159726f344d6de84569b907299310bb5980b",
+      "unresolved": [
+        "Only the four externally labeled sheet-043 coolant supply/return lines are traced. Internal package circuitry, pumps, valves, instruments, lube-oil paths, drains, vents and other interconnections remain untraced.",
+        "No control or signal relationship is asserted from this sheet."
+      ]
+    },
+    {
+      "page": 39,
+      "drawing_number": "01990-34-50-043",
+      "source_pdf": "docs/P&IDs/222-34-50-043.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_039.json",
+      "extraction_sha256": "181e2674a5644bf79cdb15bc4334fb1a07ff25db3eb0e9ae926441c3c7d9b428",
+      "unresolved": [
+        "The package-internal rod-packing and cylinder-jacket coolant routes, the detailed N301/N304/N311/N316 port paths, and intervening untagged components are not modeled; no connection between those circuits is inferred.",
+        "Other compressor-package interconnections, drains, vents, protection devices, and dashed control/signal routes remain untraced."
+      ]
+    },
+    {
+      "page": 40,
+      "drawing_number": "01990-34-50-044",
+      "source_pdf": "docs/P&IDs/222-34-50-044.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_040.json",
+      "extraction_sha256": "cdbc296e517629f98737e28795610a70a8706cca3952b75e6abb4d1f941ededf",
+      "unresolved": [
+        "The gland-condenser package's internal circuits are not shown; no flow between its TP-403 and TP-404 connections is inferred.",
+        "Sheet 044 describes the 6-inch LC-3404450 return destination as 34-E-112, whereas sheet 031 describes condensate from 34-E-113; preserve the callouts and do not infer an internal condenser circuit or reconcile the equipment discrepancy without further source review.",
+        "The two turbine drain callouts to sheet 031 match line numbers and conditions on that sheet, but their vendor-package internal paths are not modeled.",
+        "The recycle-gas and knockout-drum connector counterparts, other vendor package ports, auxiliary systems, relief and drain lines remain untraced.",
+        "No instrument signal or interlock relationships have been verified on this sheet."
+      ]
+    },
+    {
+      "page": 41,
+      "drawing_number": "01990-34-50-045",
+      "source_pdf": "docs/P&IDs/222-34-50-045.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_041.json",
+      "extraction_sha256": "1d824324ba2288da1b7d7885a09b0b28a91cad8206a891dc58cbfa4faf7fa72e",
+      "unresolved": [
+        "Only the rundown-tank-to-main-pump lube-oil branches are traced for each of the four repeated package details. Console-lube-oil packages, connection boxes 11/12, drains, vents, and the many small tagged instruments are not modeled.",
+        "The repeated dashed control and protection networks, trip/interlock destinations and other package-internal paths are not verified; no signal relationships are asserted."
+      ]
+    },
+    {
+      "page": 42,
+      "drawing_number": "01990-34-50-054",
+      "source_pdf": "docs/P&IDs/222-34-50-054.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_042.json",
+      "extraction_sha256": "3fce4bf0cf7ed05102ff47383772d3238bf4b758c29ba611ee8cacdc62a2ac34",
+      "unresolved": [
+        "Only the two 3-inch AS04 cooler branches are traced. The 34-F-108A/B filters, bypasses, relief/vent lines, pumps and package connections are not modeled.",
+        "Instrument and interlock networks, including the 34-K-006A compressor signals, are not asserted."
+      ]
+    },
+    {
+      "page": 43,
+      "drawing_number": "01990-34-50-054",
+      "source_pdf": "docs/P&IDs/222-34-50-054.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_043.json",
+      "extraction_sha256": "122838063403474a5bc20d17bf5e1cf181c84ccd0670828af947902377ce7576",
+      "unresolved": [
+        "Only the two 3-inch AS04 cooler branches are traced. Filters, bypasses, pumps, relief/vent circuits and package-internal instruments and interlocks remain unresolved."
+      ]
+    },
+    {
+      "page": 44,
+      "drawing_number": "01990-34-50-054",
+      "source_pdf": "docs/P&IDs/222-34-50-054.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_044.json",
+      "extraction_sha256": "25121aece0bb765d41aed3d9980c9112092f1d8471128436928cfe637222b422",
+      "unresolved": [
+        "Only the two 3-inch AS04 cooler branches are traced. Filters, bypasses, pumps, relief/vent circuits and package-internal instruments and interlocks remain unresolved."
+      ]
+    },
+    {
+      "page": 70,
+      "drawing_number": "222-34-50-103",
+      "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_070.json",
+      "extraction_sha256": "f90c8bd91c05d0da505c6d4a325dc03ac0633d247d43f7b9209cda6f58b01989",
+      "unresolved": [
+        "The sheet 014 and sheet 010 liquid inlets, reflux from sheet 105, stripper overhead to sheet 106 and bottoms through FV-306 to sheet 112 are traced. The reciprocal sheet 010 connection, valve bypass, other connections and branches, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 71,
+      "drawing_number": "01990-34-50-104",
+      "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_071.json",
+      "extraction_sha256": "40b2f004f26c40e2f82841b788dd45a2d020613140f7daa762e64efa7bf9d4d2",
+      "unresolved": [
+        "The sheet 121 fractionator bottoms through HV-312, the E-044B/A bottoms circuit and FV-310 to sheet 003 are traced. Sheet 139 rich oil through E-071A/B is also traced, but its downstream E-044 rich-oil circuit is excluded to avoid merging it with the fractionator-bottoms circuit. Valve bypasses, joining branches, other exchanger circuits, equipment, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 72,
+      "drawing_number": "222-34-50-105",
+      "source_pdf": "docs/P&IDs/222-34-50-105.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_072.json",
+      "extraction_sha256": "93741209be711f5286114b62a703d3577f689d9260fa54e5bc67b664801b1ea9",
+      "unresolved": [
+        "The incoming receiver liquid through reflux pumps 34-P-058A/B and FV-313 to sheet 103, and through net-overhead pumps 34-P-043A/B and FV-312 to sheet 125 are traced. Other pumps, spillback, branches, valve bypasses, pump ancillary circuits, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 73,
+      "drawing_number": "222-34-50-106",
+      "source_pdf": "docs/P&IDs/222-34-50-106.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_073.json",
+      "extraction_sha256": "6d749ea5682b9ef52753565a1659265e47cd71503c763f10f6547f3713647589",
+      "unresolved": [
+        "The incoming stripper overhead through EA-043 and E-042A/B to receiver 34-V-046 and receiver outlet through XV-331 to sheet 105 are traced. Exchanger cooling circuits, other receiver outlets, branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 74,
+      "drawing_number": "01990-34-50-107",
+      "source_pdf": "docs/P&IDs/222-34-50-107.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_074.json",
+      "extraction_sha256": "47c6d3909ac44f4e53ae6d07af81d3e5850ae9c0034650c0d2422c4f41a9ab64",
+      "unresolved": [
+        "The feed, LP steam and reflux inlets, overhead outlet, and bottoms through P-041A/B to sheet 202 are traced. The reciprocal sheets 101 and 202 have not yet been reviewed. Bypasses, recirculation, other branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 75,
+      "drawing_number": "01990-34-50-108",
+      "source_pdf": "docs/P&IDs/222-34-50-108.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_075.json",
+      "extraction_sha256": "d116d56926450180baa5fa2659326d187d812ab21e3a802560c4a198140c9428",
+      "unresolved": [
+        "The stripper overhead through EA-042 and V-044 and receiver hydrocarbon through P-042A/B and FV-317 back to sheet 107 are traced. Receiver boot and sour-water circuits, other hydrocarbon outlets, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 78,
+      "drawing_number": "01990-34-50-111",
+      "source_pdf": "docs/P&IDs/222-34-50-111.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_078.json",
+      "extraction_sha256": "f5f056bb1f6fd3a6158963f1b676b082bb8e9a10542d45574a7ef8b475eef260",
+      "unresolved": [
+        "Only the main 2-inch PG inlet circuit is traced. Other vent-tank inlets, free-draining line, drain line and connected equipment are unresolved.",
+        "The XV-326, level alarm/switch network and all other control, trip and protection signals remain untraced."
+      ]
+    },
+    {
+      "page": 79,
+      "drawing_number": "01990-34-50-112",
+      "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_079.json",
+      "extraction_sha256": "a26aceb381338781fd2392cfecb721f083c33f76202a3e46a9c1d478938719b8",
+      "unresolved": [
+        "The sheet 103 hydrocarbons through 34-E-045 to 34-V-051, preflash overhead through PV-314 to sheet 116, and preflash bottoms through XV-312 and pumps 34-P-044A/B to sheet 113 are traced. The exchanger's other circuit, valve bypass, pump ancillary circuits, other branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 80,
+      "drawing_number": "01990-34-50-113",
+      "source_pdf": "docs/P&IDs/222-34-50-113.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_080.json",
+      "extraction_sha256": "4cf1667a2a29997478d44f99867f101ff31a92fa96cf1727dc85acd5895ae470",
+      "unresolved": [
+        "Incoming preflash bottoms through FV-323A to the sheet 114 pass 1 connector and the radiant coil outlet to sheet 116 are traced separately. The pass 1 route through sheet 114 and its connection to the radiant coil remain untraced; other heater passes, valve bypass, branches and connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 81,
+      "drawing_number": "01990-34-50-114",
+      "source_pdf": "docs/P&IDs/222-34-50-114.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_081.json",
+      "extraction_sha256": "c8684c4eb2f408f2cf180d68c127e047bfb55de95d9897ec1e8755983682d28a",
+      "unresolved": [
+        "Only the DS-040 outlet branches to sheets 107 and 116 are traced, under the normal steam-export operating mode. The heater process and steam coils, desuperheater inlet and water supply, MP steam, other utility circuits, bypasses, branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 83,
+      "drawing_number": "222-34-50-116",
+      "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_083.json",
+      "extraction_sha256": "07159ac424ffe41175f6fec78be38d52a2dc0c8929f3bedd6b53902b4594f802",
+      "unresolved": [
+        "The preflash overhead, heater feed and LP steam inlets, diesel side draw to sheet 117, diesel vapor return from sheet 117 and diesel pumparound return via FV-329 and EA-044 are traced. Other inlets, outlets, connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 84,
+      "drawing_number": "01990-34-50-117",
+      "source_pdf": "docs/P&IDs/222-34-50-117.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_084.json",
+      "extraction_sha256": "da30383bf132c15bd32b71a0a966da846922cb00c818c8b948b25f1a9b2e4525",
+      "unresolved": [
+        "The incoming diesel through LV-320, stripper overhead vapor to sheet 116, column bottoms through XV-314 and product pumps to sheets 118 and 140, reboiler return from sheet 140, and feed branch through pumparound pumps to sheet 122 are traced. Other column connections, pumparound routes, branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 85,
+      "drawing_number": "01990-34-50-118",
+      "source_pdf": "docs/P&IDs/222-34-50-118.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_085.json",
+      "extraction_sha256": "8a7bb6fbed0b798dd3ec084fcc47b5f27eb042133d3e9a6e93566af91071a84e",
+      "unresolved": [
+        "Only the incoming diesel-product circuit through 34-E-046 and 34-E-047 to the sheet 120 connector is traced. Steam and utility circuits, bypasses, branches, other connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 86,
+      "drawing_number": "222-34-50-119",
+      "source_pdf": "docs/P&IDs/222-34-50-119.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_086.json",
+      "extraction_sha256": "985ff5a244dc9b549bb8ff7d2bfe2e7769ec59d2e025fef9818e7d84406d4d50",
+      "unresolved": [
+        "Only kerosene product from sheet 121 through E-050B/A, EA-047, E-051B/051 and FV-342 to sheet 120 is traced. Steam and cooling-water circuits, storage and other branches, bypasses, package internals, other connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-119."
+      ]
+    },
+    {
+      "page": 87,
+      "drawing_number": "222-34-50-120",
+      "source_pdf": "docs/P&IDs/222-34-50-120.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_087.json",
+      "extraction_sha256": "48a3d41fd140f9db2dba00f6a1098878fba2f3badb4a19c01706d4f092141a2a",
+      "unresolved": [
+        "The incoming diesel product through E-048A/B, FV-405, EA-046, E-049A/B and sponge oil pumps to sheet 016 is traced, as is the kerosene product joining the pump suction header downstream of E-049B. Other downstream branches, exchanger utility and separate cooler circuits, bypasses, other equipment, connectors, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-120."
+      ]
+    },
+    {
+      "page": 88,
+      "drawing_number": "01990-34-50-121",
+      "source_pdf": "docs/P&IDs/222-34-50-121.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_088.json",
+      "extraction_sha256": "510486aae5965e2c90e17c02cd4b0da21dcd7780feed3c00bc28be0e444ad62b",
+      "unresolved": [
+        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, the kerosene stripper feed and vapor return to sheet 115, and the stripper bottom through P-049A/B to sheet 119 are traced. Their sheet 115 connections remain unlinked until the split-sheet fractionator identity is explicitly reviewed; the reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 89,
+      "drawing_number": "01990-34-50-122",
+      "source_pdf": "docs/P&IDs/222-34-50-122.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_089.json",
+      "extraction_sha256": "d9eebf439bcea813e810c7729e37bae086ff5a9ac5539a7c8e56f7016c0c0a78",
+      "unresolved": [
+        "The heavy naphtha feed, vapor return and product through P-050A/B to sheet 125, and diesel pumparound through the E-054 heating circuit to sheet 131 are traced. Sheet 115 continuations remain unlinked until the split-sheet fractionator identity is explicitly reviewed. The E-054 heavy naphtha circuit, bypasses, other branches, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 90,
+      "drawing_number": "01990-34-50-123",
+      "source_pdf": "docs/P&IDs/222-34-50-123.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_090.json",
+      "extraction_sha256": "404884569f46fb787ef0a1a35666cab4b7f3d7985a3c5d82d4e5fa0249824724",
+      "unresolved": [
+        "The wash-water tank bottom and incoming recovered water from sheet 124 feed the HC wash-water pump suction header; P-065A/B discharge through XV-324 to sheet 012 is traced. Tank makeup, other pumps and branches, bypasses, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 91,
+      "drawing_number": "222-34-50-124",
+      "source_pdf": "docs/P&IDs/222-34-50-124.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_091.json",
+      "extraction_sha256": "cdaaa00509a40c77cf4a1aba870857b990460421d2c0e86320edfd1448698e50",
+      "unresolved": [
+        "The sheet 115 overhead through EA-049 to the receiver, receiver boot water through P-066A/B, E-055 and LV-327A to sheet 123, and receiver hydrocarbon through P-052A/B and FV-355 to sheet 130 are traced. The reciprocal sheet 115 continuation remains unlinked until the split-sheet fractionator identity is explicitly reviewed. Receiver sour-water circuit, cooling-water circuit, bypasses, other branches, connectors, instruments and signals remain untraced. The title block identifies drawing file 01990-34-50-124."
+      ]
+    },
+    {
+      "page": 92,
+      "drawing_number": "01990-34-50-125",
+      "source_pdf": "docs/P&IDs/222-34-50-125.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_092.json",
+      "extraction_sha256": "b984995f5ec67c2211a4c27fd05bd438cf57371bd4f3e0d47aee155ca1f605d8",
+      "unresolved": [
+        "The sheet 105 deethanizer feed through the feed circuit of 34-E-057 to sheet 126 and the heavy-naphtha route via the TV-373 bypass, 34-EA-048 and 34-E-053 to sheet 139 are traced. The 34-E-057 heavy-naphtha circuit is excluded to avoid merging it with the deethanizer-feed circuit. Other exchanger circuits, branches and connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 93,
+      "drawing_number": "01990-34-50-126",
+      "source_pdf": "docs/P&IDs/222-34-50-126.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_093.json",
+      "extraction_sha256": "454df64fb334809d817a5f05a4d436d84a1bf7d3d1d6e4f45f4d2c9208bf2944",
+      "unresolved": [
+        "The sheet 125 feed and sheet 129 reflux inlets, overhead outlet to sheet 129, net bottoms through XV-316 and FV-358 to sheet 131, and diesel pumparound through the E-059 heating circuit to sheet 127 are traced. The candidate sheet 129 overhead continuation has a 45°C versus 56°C condition discrepancy and the candidate sheet 131 bottoms continuation has a 125°C versus 114°C discrepancy; both remain unmatched. The E-059 deethanizer circuit, other column connections, branches, valve bypasses, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 94,
+      "drawing_number": "01990-34-50-127",
+      "source_pdf": "docs/P&IDs/222-34-50-127.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_094.json",
+      "extraction_sha256": "2f4e6c053344e9480b9d1635cbba953462a985a01b21da9383bc03ca4d6b367b",
+      "unresolved": [
+        "Only the diesel pumparound circuit through E-060 is traced. Steam, boiler-feedwater and other circuits, connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 96,
+      "drawing_number": "01990-34-50-129",
+      "source_pdf": "docs/P&IDs/222-34-50-129.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_096.json",
+      "extraction_sha256": "64b8f161b0e3b917ad29d12da86bd8f31dca7095b5a6a80c438f14a4e352cd27",
+      "unresolved": [
+        "Incoming overhead through the condenser process circuit to 34-V-059, receiver liquid through XV-319, pumps 34-P-053A/B and FV-362 to sheet 126, and receiver gas through PV-333A to sheet 138 are traced. The candidate overhead continuation from sheet 126 has a 56°C versus 45°C condition discrepancy and the candidate fuel-gas continuation on sheet 138 has a 38°C versus 40°C discrepancy; both remain unmatched. The cooling-water circuit, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The title block prints client number 222-32-50-129 and identifies replacement drawing 01990-34-50-129."
+      ]
+    },
+    {
+      "page": 97,
+      "drawing_number": "01990-34-50-130",
+      "source_pdf": "docs/P&IDs/222-34-50-130.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_097.json",
+      "extraction_sha256": "ef93050d985be12f5a04554efd081c6a07fa33f3af7aa526b8f2d2edc11dad57",
+      "unresolved": [
+        "The debutanizer bottoms through EA-051, XV-343 and FV-364 and the receiver light naphtha join before E-062; the process outlet is traced to PV-607 only. Downstream product distribution, heavy naphtha connections, cooling-water circuit, bypasses, other branches, connectors, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 98,
+      "drawing_number": "01990-34-50-131",
+      "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_098.json",
+      "extraction_sha256": "98a8d60292a2e77b4d489700aa10c03b5a1e529456079598ff9afbf4b5ed059c",
+      "unresolved": [
+        "The incoming deethanizer bottoms and reflux to the debutanizer, its overhead to sheet 132, light naphtha bottoms to sheet 130, and diesel pumparound through the E-061 heating circuit to sheet 126 are traced. The candidate deethanizer bottoms continuation has a 114°C versus 125°C condition discrepancy and remains unmatched. The E-061 debutanizer circuit, bypasses, other column connections, branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 99,
+      "drawing_number": "01990-34-50-132",
+      "source_pdf": "docs/P&IDs/222-34-50-132.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_099.json",
+      "extraction_sha256": "29349222df462c3bea22aa18b88f3f71ddfba6bd2ae0d8d8673ef4b658748868",
+      "unresolved": [
+        "The incoming debutanizer overhead through PV-338 and 34-EA-050 to 34-V-061, receiver liquid through XV-321 and pumps 34-P-054A/B, reflux through FV-367 to sheet 131, and LPG through 34-E-063A/B to sheet 133 are traced. Cooling-water circuits, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 100,
+      "drawing_number": "222-34-50-133",
+      "source_pdf": "docs/P&IDs/222-34-50-133.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_100.json",
+      "extraction_sha256": "7446b704b67ecb42dd551cb344e58d718edd72b61458a090b5504c4c39b7a647",
+      "unresolved": [
+        "The incoming LPG feed to the lower 34-V-062 connection and top outlet to sheet 134 are traced. Its other inlet and bypass, other vessel outlets, connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 101,
+      "drawing_number": "222-34-50-134",
+      "source_pdf": "docs/P&IDs/222-34-50-134.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_101.json",
+      "extraction_sha256": "721c3a24d66a695d2b51b9bcaf16e0843d238f290849c1b302ed212ae842a9b3",
+      "unresolved": [
+        "The incoming LPG to the lower 34-V-072 connection, its top outlet to 34-V-063, and the sand filter outlet through FV-368 to sheet 135 are traced. The sheet 137 propane connector is recorded, but its downstream splitter boundary is not emitted. Other drum inlets, bypasses, other connections and branches, equipment, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 102,
+      "drawing_number": "222-34-50-135",
+      "source_pdf": "docs/P&IDs/222-34-50-135.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_102.json",
+      "extraction_sha256": "3d47540dc9437e05ccba3ef394bf177f2245c51a9518b63f7f1dcedf5003fe3f",
+      "unresolved": [
+        "The incoming LPG through the feed circuit of 34-E-064 to 34-C-064, its overhead to sheet 136, and incoming reflux are traced. Exchanger bottoms circuit, other column connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved. The title block identifies replacement drawing 01990-34-50-135."
+      ]
+    },
+    {
+      "page": 103,
+      "drawing_number": "01990-34-50-136",
+      "source_pdf": "docs/P&IDs/222-34-50-136.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_103.json",
+      "extraction_sha256": "ab2663350d5f2f57d0936b429c461909eac7d38005c2da8b3105dde057047f34",
+      "unresolved": [
+        "The incoming depropanizer overhead through PV-346 and 34-E-067 to 34-V-065, receiver liquid through XV-323 and pumps 34-P-055A/B, reflux through FV-373 to sheet 135, and propane through 34-E-068A/B to sheet 137 are traced. Cooling-water circuits, valve bypasses, pump ancillary circuits, other connections and branches, equipment, instruments and signals remain untraced. The reflux callouts on sheets 135 and 136 print 51°C-NI and 50°C-NI respectively; their continuation remains unresolved."
+      ]
+    },
+    {
+      "page": 104,
+      "drawing_number": "222-34-50-137",
+      "source_pdf": "docs/P&IDs/222-34-50-137.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_104.json",
+      "extraction_sha256": "1032f826343f9778d2c240c69060d9cd912d7d96951a3eb7a698b551dfb0bd09",
+      "unresolved": [
+        "The incoming propane through 34-F-114 to 34-V-070 and its outlet through FV-374 to sheet 134 are traced. The prefilter and valve bypasses, storage-boundary branch, other coalescer outlets, connections and branches, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 105,
+      "drawing_number": "222-34-50-138",
+      "source_pdf": "docs/P&IDs/222-34-50-138.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_105.json",
+      "extraction_sha256": "4170c35a48374cbc8734c09487c3886e1b689b71fac6b5fa6732682e170c79d9",
+      "unresolved": [
+        "The sheet 129 gas inlet to 34-V-047, drum overhead to 34-C-048 and scrubber overhead to sheet 139 are traced. The candidate sheet 129 gas continuation has a 40°C versus 38°C condition discrepancy and remains unmatched. Other drum and column connections, branches, equipment, instruments and signals remain untraced. The title block identifies client drawing 222-34-50-138 but prints replacement drawing 01990-34-50-139."
+      ]
+    },
+    {
+      "page": 106,
+      "drawing_number": "222-34-50-139",
+      "source_pdf": "docs/P&IDs/222-34-50-139.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_106.json",
+      "extraction_sha256": "7eedfb168453b414bb197a3e6f553f19a2ee977b60bfecfaf1dc622d027fc500",
+      "unresolved": [
+        "Incoming fuel gas, heavy naphtha through FV-377, the 34-P-063/34-E-070 intercooler loop, and the column bottoms through pumps 34-P-056A/B and LV-345 to sheet 104 are traced. Other column connections, branches, equipment, instruments and signals remain untraced. The title block identifies replacement drawing 01990-34-50-139."
+      ]
+    },
+    {
+      "page": 107,
+      "drawing_number": "01990-34-50-140",
+      "source_pdf": "docs/P&IDs/222-34-50-140.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_107.json",
+      "extraction_sha256": "f84dd2b7f7517414169f7610f49ade5810909c70512007f92b72d674b012ed23",
+      "unresolved": [
+        "Only the incoming diesel through FV-395A and the upper heater pass to the common return is traced. The lower pass, flue gas, bypasses, branches, other connectors, instruments and signals remain untraced."
+      ]
+    },
+    {
+      "page": 112,
+      "drawing_number": "01990-34-50-145",
+      "source_pdf": "docs/P&IDs/222-34-50-145.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_112.json",
+      "extraction_sha256": "cf93462fb6bb278fae2155f96660fbfcd6c92084fa5c57754d3c08b7a90073ff",
+      "unresolved": [
+        "Only the HBG inlet through XV-352 and XV-353 to the parallel PV-676A/B branches is traced. Downstream heater/burner circuits, pilot gas, LBG fuel gas and other physical branches remain untraced.",
+        "Vent valve XV-354 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
+        "Only the local XHS-357 reset and IS-300 outputs to XV-352/353/354 are traced; other logic, control and signal continuation routes remain untraced."
+      ]
+    },
+    {
+      "page": 113,
+      "drawing_number": "01990-34-50-146",
+      "source_pdf": "docs/P&IDs/222-34-50-146.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_113.json",
+      "extraction_sha256": "b0f4ea200ede3defaca6b21888ea256f5f0ed3d1e1fc0bcb3d29826b93851063",
+      "unresolved": [
+        "Only the HBG inlet through XV-364 and XV-365 to the parallel PV-693A/B branches is traced. Downstream heater/burner circuits, pilot gas, LBG fuel gas and other physical branches remain untraced.",
+        "Vent valve XV-366 is recorded as an instrumented component but its physical vent endpoint is not modeled.",
+        "Only the local XHS-369 reset and IS-301 outputs to XV-364/365/366 are traced; other logic, control and signal continuation routes remain untraced."
+      ]
+    },
+    {
+      "page": 119,
+      "drawing_number": "01990-34-50-152",
+      "source_pdf": "docs/P&IDs/222-34-50-152.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_119.json",
+      "extraction_sha256": "c03afb307117ef9bef38a4729fa9be0aec380a531f053414a3c9758af1967c50",
+      "unresolved": [
+        "The filter's normally-closed alternate flow route, reliefs, drains, instrument connections and other branches are not modeled.",
+        "The heater's steam and condensate connections are separate from the HBG circuit and are not modeled.",
+        "Temperature and pressure signal continuations to other sheets have not been traced end-to-end.",
+        "Connector counterparts on sheets 411, 145, 146 and 215 remain unreviewed."
+      ]
+    },
+    {
+      "page": 122,
+      "drawing_number": "01990-34-50-203",
+      "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_122.json",
+      "extraction_sha256": "71f38940cd6e1f0d5ed4d0b8fde892df119955db789cc9453500208307c49fba",
+      "unresolved": [
+        "The sheet 029 sulfiding injection to the 34-V-002 outlet upstream of XV-011 is traced. Other equipment, branches, connectors, instruments and signals remain untraced."
+      ]
+    }
+  ],
+  "nodes": 1165,
+  "edges": 1177,
+  "edges_by_type": {
+    "FLOWS_TO": 1077,
+    "SIGNAL_TO": 18,
+    "PART_OF": 82
+  },
+  "verified_connector_matches": 119,
+  "unresolved_connectors": [
+    {
+      "page": 19,
+      "id": "OPC_34-50-020_PG3402004",
+      "tag": "34-50-020",
+      "line_number": "4\"-PG-3402004-AA22"
+    },
+    {
+      "page": 20,
+      "id": "OPC_34-50-019_UNDESCRIBED",
+      "tag": "34-50-019",
+      "line_number": null
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-020",
+      "tag": "34-50-020",
+      "line_number": null
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-044_LC3404450",
+      "tag": "34-50-044",
+      "line_number": "6\"-LC-3404450-AA51"
+    },
+    {
+      "page": 31,
+      "id": "OPC_34-50-123",
+      "tag": "34-50-123",
+      "line_number": null
+    },
+    {
+      "page": 33,
+      "id": "OPC_34-E-019AB_PZ3401213",
+      "tag": null,
+      "line_number": "12\"-PZ-3401213-FA92"
+    },
+    {
+      "page": 33,
+      "id": "OPC_34-V-025_PZ3401214",
+      "tag": null,
+      "line_number": "12\"-PZ-3401214-FA92"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403710_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403710-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403720_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403720-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403730_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403730-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V111_DRAIN_PG3403714",
+      "tag": null,
+      "line_number": "4\"-PG-3403714-CS300"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V112_DRAIN_PG3403724",
+      "tag": null,
+      "line_number": "4\"-PG-3403724-CS300"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V113_DRAIN_PG3403734",
+      "tag": null,
+      "line_number": "4\"-PG-3403734-CS300"
+    },
+    {
+      "page": 35,
+      "id": "OPC_H3403840_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403840-CS30"
+    },
+    {
+      "page": 35,
+      "id": "OPC_H3403850_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403850-CS30"
+    },
+    {
+      "page": 35,
+      "id": "OPC_V114_DRAIN_PG3403844",
+      "tag": null,
+      "line_number": "4\"-PG-3403844-CS300"
+    },
+    {
+      "page": 35,
+      "id": "OPC_V115_DRAIN_PG3403854",
+      "tag": null,
+      "line_number": "4\"-PG-3403854-CS300"
+    },
+    {
+      "page": 40,
+      "id": "OPC_34-50-031_LC3404450",
+      "tag": "34-50-031",
+      "line_number": "6\"-LC-3404450-AA51"
+    },
+    {
+      "page": 40,
+      "id": "OPC_34-50-020_PG3402036",
+      "tag": "34-50-020",
+      "line_number": "1\"-PG-3402036-FA21"
+    },
+    {
+      "page": 40,
+      "id": "OPC_34-50-019_PG3404431",
+      "tag": "34-50-019",
+      "line_number": "3/4\"-PG-3404431-FA51"
+    },
+    {
+      "page": 42,
+      "id": "OPC_AS04_SUPPLY_K006A",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 42,
+      "id": "OPC_AS04_RETURN_K006A",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 43,
+      "id": "OPC_AS04_SUPPLY_K006B",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 43,
+      "id": "OPC_AS04_RETURN_K006B",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 44,
+      "id": "OPC_AS04_SUPPLY_K006C",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 44,
+      "id": "OPC_AS04_RETURN_K006C",
+      "tag": null,
+      "line_number": "3\"-AS04"
+    },
+    {
+      "page": 70,
+      "id": "OPC_34-50-010_PZ3401004",
+      "tag": "34-50-010",
+      "line_number": "10\"-PZ-3401004-FA52"
+    },
+    {
+      "page": 74,
+      "id": "OPC_34-50-101_PZ3410112",
+      "tag": "34-50-101",
+      "line_number": "8\"-PZ-3410112-AA55"
+    },
+    {
+      "page": 74,
+      "id": "OPC_34-50-202_PL3410720",
+      "tag": "34-50-202",
+      "line_number": "6\"-PL-3410720-BA22"
+    },
+    {
+      "page": 78,
+      "id": "OPC_PG3411101_FROM_TSO",
+      "tag": null,
+      "line_number": "2\"-PG-3411101-AA22"
+    },
+    {
+      "page": 80,
+      "id": "OPC_34-50-114_PL3411303",
+      "tag": "34-50-114",
+      "line_number": "6\"-PL-3411303-BA55"
+    },
+    {
+      "page": 88,
+      "id": "OPC_34-50-112_PL3411206",
+      "tag": "34-50-112",
+      "line_number": "8\"-PL-3411206-BA55"
+    },
+    {
+      "page": 88,
+      "id": "OPC_34-50-115_PL3411505",
+      "tag": "34-50-115",
+      "line_number": "14\"-PL-3411505-AA22"
+    },
+    {
+      "page": 88,
+      "id": "OPC_34-50-115_PG3412101",
+      "tag": "34-50-115",
+      "line_number": "12\"-PG-3412101-AA22"
+    },
+    {
+      "page": 89,
+      "id": "OPC_34-50-115_PL3411504",
+      "tag": "34-50-115",
+      "line_number": "10\"-PL-3411504-AA22"
+    },
+    {
+      "page": 89,
+      "id": "OPC_34-50-115_PG3412201",
+      "tag": "34-50-115",
+      "line_number": "14\"-PG-3412201-AA22"
+    },
+    {
+      "page": 91,
+      "id": "OPC_34-50-115_PG3411501",
+      "tag": "34-50-115",
+      "line_number": "34\"-PG-3411501-AA22"
+    },
+    {
+      "page": 93,
+      "id": "OPC_34-50-129_PG3412601",
+      "tag": "34-50-129",
+      "line_number": "6\"-PG-3412601-BB53"
+    },
+    {
+      "page": 93,
+      "id": "OPC_34-50-131_PL3412610",
+      "tag": "34-50-131",
+      "line_number": "4\"-PL-3412610-AA22"
+    },
+    {
+      "page": 96,
+      "id": "OPC_34-50-126_PG3412601",
+      "tag": "34-50-126",
+      "line_number": "6\"-PG-3412601-BB53"
+    },
+    {
+      "page": 96,
+      "id": "OPC_34-50-138_PG3412902",
+      "tag": "34-50-138",
+      "line_number": "3\"-PG-3412902-BA52"
+    },
+    {
+      "page": 98,
+      "id": "OPC_34-50-126_PL3412610",
+      "tag": "34-50-126",
+      "line_number": "4\"-PL-3412610-AA22"
+    },
+    {
+      "page": 102,
+      "id": "OPC_34-50-136_PL3413605",
+      "tag": "34-50-136",
+      "line_number": "3\"-PL-3413605-BB21"
+    },
+    {
+      "page": 103,
+      "id": "OPC_34-50-135_PL3413605",
+      "tag": "34-50-135",
+      "line_number": "3\"-PL-3413605-BB21"
+    },
+    {
+      "page": 105,
+      "id": "OPC_34-50-129_PG3412902",
+      "tag": "34-50-129",
+      "line_number": "3\"-PG-3412902-BA52"
+    },
+    {
+      "page": 119,
+      "id": "OPC_34-50-411_HBG3441106",
+      "tag": "34-50-411",
+      "line_number": "8\"-HBG-3441106-AA21"
+    },
+    {
+      "page": 119,
+      "id": "OPC_34-50-215_HBG3415230",
+      "tag": "34-50-215",
+      "line_number": "4\"-HBG-3415230-AK21"
+    }
+  ],
+  "duplicate_item_tags": {
+    "34-P-012A": [
+      {
+        "page": 4,
+        "id": "34-P-012A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-012A",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012A; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    ],
+    "34-P-012B": [
+      {
+        "page": 4,
+        "id": "34-P-012B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-012B",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-012B; drawing 01990-34-50-004 independently identifies the same exact charge-pump tag."
+      }
+    ],
+    "34-P-014A": [
+      {
+        "page": 17,
+        "id": "34-P-014A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-014A",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014A; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    ],
+    "34-P-014B": [
+      {
+        "page": 17,
+        "id": "34-P-014B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 41,
+        "id": "34-P-014B",
+        "identity_verification_evidence": "Drawing 01990-34-50-045 explicitly labels the package 34-P-014B; drawing 01990-34-50-017 independently identifies the same exact pump tag."
+      }
+    ],
+    "34-K-006A": [
+      {
+        "page": 23,
+        "id": "34-K-006A",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 36,
+        "id": "34-K-006A",
+        "identity_verification_evidence": "Drawing 01990-34-50-040 explicitly identifies the package as 34-K-006A; page 23 independently identifies the same exact tag as HC makeup gas compressor A."
+      },
+      {
+        "page": 39,
+        "id": "34-K-006A",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006A as the compressor served by its coolant connections; page 23 independently identifies the same exact tag as HC makeup gas compressor A."
+      }
+    ],
+    "34-K-006B": [
+      {
+        "page": 25,
+        "id": "34-K-006B",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 37,
+        "id": "34-K-006B",
+        "identity_verification_evidence": "Drawing 01990-34-50-041 explicitly identifies the package as 34-K-006B; page 25 independently identifies the same exact tag as HC makeup gas compressor B."
+      },
+      {
+        "page": 39,
+        "id": "34-K-006B",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006B as the compressor served by its coolant connections; page 25 independently identifies the same exact tag as HC makeup gas compressor B."
+      }
+    ],
+    "34-K-006C": [
+      {
+        "page": 27,
+        "id": "34-K-006C",
+        "identity_verification_evidence": null
+      },
+      {
+        "page": 38,
+        "id": "34-K-006C",
+        "identity_verification_evidence": "Drawing 01990-34-50-042 explicitly identifies the package as 34-K-006C; page 27 independently identifies the same exact tag as HC makeup gas compressor C."
+      },
+      {
+        "page": 39,
+        "id": "34-K-006C",
+        "identity_verification_evidence": "The source callouts on drawing 01990-34-50-043 name 34-K-006C as the compressor served by its coolant connections; page 27 independently identifies the same exact tag as HC makeup gas compressor C."
+      }
+    ]
+  },
+  "duplicate_connector_tags": {
+    "34-50-002": [
+      {
+        "page": 1,
+        "id": "OPC_34-50-002"
+      },
+      {
+        "page": 3,
+        "id": "OPC_34-50-002_PL3400203"
+      }
+    ],
+    "34-50-003": [
+      {
+        "page": 1,
+        "id": "OPC_34-50-003"
+      },
+      {
+        "page": 2,
+        "id": "OPC_34-50-003_PL3400203"
+      },
+      {
+        "page": 4,
+        "id": "OPC_34-50-003_PL3400402"
+      },
+      {
+        "page": 4,
+        "id": "OPC_34-50-003_PL3400304"
+      },
+      {
+        "page": 29,
+        "id": "OPC_34-50-003_CH3402904"
+      },
+      {
+        "page": 71,
+        "id": "OPC_34-50-003_PL3410404"
+      }
+    ],
+    "34-50-001": [
+      {
+        "page": 2,
+        "id": "OPC_34-50-001"
+      },
+      {
+        "page": 3,
+        "id": "OPC_34-50-001_PL3400110"
+      }
+    ],
+    "34-50-029": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-029_CH3402904"
+      },
+      {
+        "page": 122,
+        "id": "OPC_34-50-029_CH3402908"
+      }
+    ],
+    "34-50-004": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-004_PL3400402"
+      },
+      {
+        "page": 3,
+        "id": "OPC_34-50-004_PL3400304"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-004_PL3400401"
+      }
+    ],
+    "34-50-104": [
+      {
+        "page": 3,
+        "id": "OPC_34-50-104_PL3410404"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-104_PL3412105"
+      },
+      {
+        "page": 106,
+        "id": "OPC_34-50-104_PL3413909"
+      }
+    ],
+    "34-50-009": [
+      {
+        "page": 4,
+        "id": "OPC_34-50-009_PL3400401"
+      },
+      {
+        "page": 6,
+        "id": "OPC_34-50-009_PZ3400904"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400807"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400808"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400906"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PZ3400905"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-009_PG3400806"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-009_PZ3400907"
+      },
+      {
+        "page": 11,
+        "id": "OPC_34-50-009_PG3401114"
+      }
+    ],
+    "34-50-006": [
+      {
+        "page": 5,
+        "id": "OPC_34-50-006_PG3400509"
+      },
+      {
+        "page": 7,
+        "id": "OPC_34-50-006_PZ3400606"
+      },
+      {
+        "page": 7,
+        "id": "OPC_34-50-006_PG3402002"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-006_PZ3400904"
+      }
+    ],
+    "34-50-008": [
+      {
+        "page": 5,
+        "id": "OPC_34-50-008_PG3400804"
+      },
+      {
+        "page": 7,
+        "id": "OPC_34-50-008_PZ3400707"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400807"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400808"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400906"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PZ3400905"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-008_PG3400806"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-008_PZ3401001"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-008_PZ3400810"
+      },
+      {
+        "page": 11,
+        "id": "OPC_34-50-008_PZ3400809"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-008"
+      }
+    ],
+    "34-50-007": [
+      {
+        "page": 6,
+        "id": "OPC_34-50-007_PZ3400606"
+      },
+      {
+        "page": 6,
+        "id": "OPC_34-50-007_PG3402002"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-007_PZ3400707"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-007_PG3402002"
+      }
+    ],
+    "34-50-005": [
+      {
+        "page": 6,
+        "id": "OPC_34-50-005_PG3400509"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-005_PG3400804"
+      }
+    ],
+    "34-50-020": [
+      {
+        "page": 7,
+        "id": "OPC_34-50-020_PG3402002"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-020"
+      },
+      {
+        "page": 12,
+        "id": "OPC_34-50-020_PG3402003"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-020_PG3401901"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-020_PG3402004"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-020"
+      },
+      {
+        "page": 40,
+        "id": "OPC_34-50-020_PG3402036"
+      }
+    ],
+    "34-50-010": [
+      {
+        "page": 8,
+        "id": "OPC_34-50-010_PZ3401001"
+      },
+      {
+        "page": 8,
+        "id": "OPC_34-50-010_PZ3400810"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-010_PZ3400907"
+      },
+      {
+        "page": 12,
+        "id": "OPC_34-50-010_PZ3401002"
+      },
+      {
+        "page": 12,
+        "id": "OPC_34-50-010_PL3401210"
+      },
+      {
+        "page": 70,
+        "id": "OPC_34-50-010_PZ3401004"
+      }
+    ],
+    "34-50-011": [
+      {
+        "page": 8,
+        "id": "OPC_34-50-011_PZ3400809"
+      },
+      {
+        "page": 9,
+        "id": "OPC_34-50-011_PG3401114"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-011_PZ3401105"
+      }
+    ],
+    "34-50-012": [
+      {
+        "page": 10,
+        "id": "OPC_34-50-012_PZ3401002"
+      },
+      {
+        "page": 10,
+        "id": "OPC_34-50-012_PL3401210"
+      },
+      {
+        "page": 13,
+        "id": "OPC_34-50-012_PG3401201"
+      },
+      {
+        "page": 13,
+        "id": "OPC_34-50-012_PL3401205"
+      },
+      {
+        "page": 15,
+        "id": "OPC_34-50-012_PZ3401219"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-012_PG3402003"
+      },
+      {
+        "page": 90,
+        "id": "OPC_34-50-012_PW3412302"
+      }
+    ],
+    "34-50-014": [
+      {
+        "page": 11,
+        "id": "OPC_34-50-014_PZ3401105"
+      },
+      {
+        "page": 13,
+        "id": "OPC_34-50-014_PZ3401304"
+      },
+      {
+        "page": 15,
+        "id": "OPC_34-50-014_PZ3401407"
+      },
+      {
+        "page": 70,
+        "id": "OPC_34-50-014_PZ3401406"
+      }
+    ],
+    "34-50-013": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-013_PG3401201"
+      },
+      {
+        "page": 12,
+        "id": "OPC_34-50-013_PL3401205"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-013_PZ3401304"
+      },
+      {
+        "page": 18,
+        "id": "OPC_34-50-013_PG3401201"
+      }
+    ],
+    "34-50-015": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-015_PZ3401219"
+      },
+      {
+        "page": 14,
+        "id": "OPC_34-50-015_PZ3401407"
+      },
+      {
+        "page": 16,
+        "id": "OPC_34-50-015_PG3401501"
+      }
+    ],
+    "34-50-123": [
+      {
+        "page": 12,
+        "id": "OPC_34-50-123_PW3412302"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-123"
+      },
+      {
+        "page": 91,
+        "id": "OPC_34-50-123_PL3412407"
+      }
+    ],
+    "34-50-018": [
+      {
+        "page": 13,
+        "id": "OPC_34-50-018_PG3401201"
+      },
+      {
+        "page": 17,
+        "id": "OPC_34-50-018_PL3401704"
+      },
+      {
+        "page": 19,
+        "id": "OPC_34-50-018_PG3401801"
+      }
+    ],
+    "34-50-103": [
+      {
+        "page": 14,
+        "id": "OPC_34-50-103_PZ3401406"
+      },
+      {
+        "page": 72,
+        "id": "OPC_34-50-103_PL3410501"
+      },
+      {
+        "page": 73,
+        "id": "OPC_34-50-103_PG3410301"
+      },
+      {
+        "page": 79,
+        "id": "OPC_34-50-103_PZ3410319"
+      }
+    ],
+    "34-50-016": [
+      {
+        "page": 15,
+        "id": "OPC_34-50-016_PG3401501"
+      },
+      {
+        "page": 30,
+        "id": "OPC_34-50-016_PG3401602"
+      },
+      {
+        "page": 87,
+        "id": "OPC_34-50-016_PL3412009"
+      }
+    ],
+    "34-50-030": [
+      {
+        "page": 16,
+        "id": "OPC_34-50-030_PG3401602"
+      },
+      {
+        "page": 21,
+        "id": "OPC_34-50-030_H3403009"
+      }
+    ],
+    "34-50-120": [
+      {
+        "page": 16,
+        "id": "OPC_34-50-120_PL3412009"
+      },
+      {
+        "page": 85,
+        "id": "OPC_34-50-120_PL3411802"
+      },
+      {
+        "page": 86,
+        "id": "OPC_34-50-120_PL3411906"
+      }
+    ],
+    "34-50-019": [
+      {
+        "page": 18,
+        "id": "OPC_34-50-019_PG3401801"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-019_UNDESCRIBED"
+      },
+      {
+        "page": 20,
+        "id": "OPC_34-50-019"
+      },
+      {
+        "page": 40,
+        "id": "OPC_34-50-019_PG3404431"
+      }
+    ],
+    "34-50-022": [
+      {
+        "page": 21,
+        "id": "OPC_34-50-022"
+      },
+      {
+        "page": 23,
+        "id": "OPC_34-50-022"
+      },
+      {
+        "page": 23,
+        "id": "OPC_34-50-022_H3402220"
+      },
+      {
+        "page": 23,
+        "id": "OPC_34-50-022_H3402222"
+      }
+    ],
+    "34-50-024": [
+      {
+        "page": 21,
+        "id": "OPC_34-50-024_H3402114"
+      },
+      {
+        "page": 25,
+        "id": "OPC_34-50-024_H3402114"
+      },
+      {
+        "page": 25,
+        "id": "OPC_34-50-024_H3402420"
+      },
+      {
+        "page": 25,
+        "id": "OPC_34-50-024_H3402422"
+      }
+    ],
+    "34-50-026": [
+      {
+        "page": 21,
+        "id": "OPC_34-50-026_H3402115"
+      },
+      {
+        "page": 27,
+        "id": "OPC_34-50-026_H3402115"
+      },
+      {
+        "page": 27,
+        "id": "OPC_34-50-026_H3402620"
+      },
+      {
+        "page": 27,
+        "id": "OPC_34-50-026_H3402622"
+      }
+    ],
+    "34-50-021": [
+      {
+        "page": 22,
+        "id": "OPC_34-50-021_H3402129"
+      },
+      {
+        "page": 24,
+        "id": "OPC_34-50-021_H3402114"
+      },
+      {
+        "page": 26,
+        "id": "OPC_34-50-021_H3402115"
+      },
+      {
+        "page": 30,
+        "id": "OPC_34-50-021_H3403009"
+      }
+    ],
+    "34-50-023": [
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402129"
+      },
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402220"
+      },
+      {
+        "page": 22,
+        "id": "OPC_34-50-023_H3402222"
+      }
+    ],
+    "34-50-025": [
+      {
+        "page": 24,
+        "id": "OPC_34-50-025_H3402114"
+      },
+      {
+        "page": 24,
+        "id": "OPC_34-50-025_H3402420"
+      },
+      {
+        "page": 24,
+        "id": "OPC_34-50-025_H3402422"
+      }
+    ],
+    "34-50-027": [
+      {
+        "page": 26,
+        "id": "OPC_34-50-027_H3402115"
+      },
+      {
+        "page": 26,
+        "id": "OPC_34-50-027_H3402620"
+      },
+      {
+        "page": 26,
+        "id": "OPC_34-50-027_H3402622"
+      }
+    ],
+    "34-50-044": [
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404450"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404461"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3404460"
+      },
+      {
+        "page": 31,
+        "id": "OPC_34-50-044_LC3403109"
+      }
+    ],
+    "34-50-152": [
+      {
+        "page": 32,
+        "id": "OPC_34-50-152_HBG3415233"
+      },
+      {
+        "page": 112,
+        "id": "OPC_34-50-152_HBG3415232"
+      },
+      {
+        "page": 113,
+        "id": "OPC_34-50-152_HBG3415231"
+      }
+    ],
+    "34-50-043": [
+      {
+        "page": 36,
+        "id": "OPC_34-50-043_TW3404304"
+      },
+      {
+        "page": 36,
+        "id": "OPC_34-50-043_TW3404024"
+      },
+      {
+        "page": 36,
+        "id": "OPC_34-50-043_TW3404301"
+      },
+      {
+        "page": 36,
+        "id": "OPC_34-50-043_TW3404025"
+      },
+      {
+        "page": 37,
+        "id": "OPC_34-50-043_TW3404305"
+      },
+      {
+        "page": 37,
+        "id": "OPC_34-50-043_TW3404124"
+      },
+      {
+        "page": 37,
+        "id": "OPC_34-50-043_TW3404302"
+      },
+      {
+        "page": 37,
+        "id": "OPC_34-50-043_TW3404125"
+      },
+      {
+        "page": 38,
+        "id": "OPC_34-50-043_TW3404306"
+      },
+      {
+        "page": 38,
+        "id": "OPC_34-50-043_TW3404224"
+      },
+      {
+        "page": 38,
+        "id": "OPC_34-50-043_TW3404303"
+      },
+      {
+        "page": 38,
+        "id": "OPC_34-50-043_TW3404225"
+      }
+    ],
+    "34-50-040": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404301"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404025"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404304"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-040_TW3404024"
+      }
+    ],
+    "34-50-041": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404302"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404125"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404305"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-041_TW3404124"
+      }
+    ],
+    "34-50-042": [
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404303"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404225"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404306"
+      },
+      {
+        "page": 39,
+        "id": "OPC_34-50-042_TW3404224"
+      }
+    ],
+    "34-50-031": [
+      {
+        "page": 40,
+        "id": "OPC_34-50-031_LC3403109"
+      },
+      {
+        "page": 40,
+        "id": "OPC_34-50-031_LC3404450"
+      },
+      {
+        "page": 40,
+        "id": "OPC_34-50-031_LC3404461"
+      },
+      {
+        "page": 40,
+        "id": "OPC_34-50-031_LC3404460"
+      }
+    ],
+    "34-50-106": [
+      {
+        "page": 70,
+        "id": "OPC_34-50-106_PG3410301"
+      },
+      {
+        "page": 72,
+        "id": "OPC_34-50-106_PL3410603"
+      }
+    ],
+    "34-50-112": [
+      {
+        "page": 70,
+        "id": "OPC_34-50-112_PZ3410319"
+      },
+      {
+        "page": 80,
+        "id": "OPC_34-50-112_PL3411205"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-112_PG3411201"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-112_PL3411206"
+      }
+    ],
+    "34-50-105": [
+      {
+        "page": 70,
+        "id": "OPC_34-50-105_PL3410501"
+      },
+      {
+        "page": 73,
+        "id": "OPC_34-50-105_PL3410603"
+      },
+      {
+        "page": 92,
+        "id": "OPC_34-50-105_PL3410506"
+      }
+    ],
+    "34-50-121": [
+      {
+        "page": 71,
+        "id": "OPC_34-50-121_PL3412105"
+      },
+      {
+        "page": 86,
+        "id": "OPC_34-50-121_PL3412103"
+      }
+    ],
+    "34-50-139": [
+      {
+        "page": 71,
+        "id": "OPC_34-50-139_PL3413909"
+      },
+      {
+        "page": 92,
+        "id": "OPC_34-50-139_PL3412505"
+      },
+      {
+        "page": 105,
+        "id": "OPC_34-50-139_PG3413801"
+      }
+    ],
+    "34-50-125": [
+      {
+        "page": 72,
+        "id": "OPC_34-50-125_PL3410506"
+      },
+      {
+        "page": 89,
+        "id": "OPC_34-50-125_PL3412204"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-125_PL3412508"
+      },
+      {
+        "page": 106,
+        "id": "OPC_34-50-125_PL3412505"
+      }
+    ],
+    "34-50-114": [
+      {
+        "page": 74,
+        "id": "OPC_34-50-114_LS3411410"
+      },
+      {
+        "page": 80,
+        "id": "OPC_34-50-114_PL3411303"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-114_LS3411411"
+      }
+    ],
+    "34-50-108": [
+      {
+        "page": 74,
+        "id": "OPC_34-50-108_PG3410701"
+      },
+      {
+        "page": 74,
+        "id": "OPC_34-50-108_PL3410806"
+      }
+    ],
+    "34-50-107": [
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PG3410701"
+      },
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PL3410806"
+      },
+      {
+        "page": 81,
+        "id": "OPC_34-50-107_LS3411410"
+      }
+    ],
+    "34-50-116": [
+      {
+        "page": 79,
+        "id": "OPC_34-50-116_PG3411201"
+      },
+      {
+        "page": 80,
+        "id": "OPC_34-50-116_PZ3411302"
+      },
+      {
+        "page": 81,
+        "id": "OPC_34-50-116_LS3411411"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-116_PL3411601"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-116_PG3411701"
+      },
+      {
+        "page": 94,
+        "id": "OPC_34-50-116_PL3412701"
+      }
+    ],
+    "34-50-113": [
+      {
+        "page": 79,
+        "id": "OPC_34-50-113_PL3411205"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-113_PZ3411302"
+      }
+    ],
+    "34-50-117": [
+      {
+        "page": 83,
+        "id": "OPC_34-50-117_PL3411601"
+      },
+      {
+        "page": 83,
+        "id": "OPC_34-50-117_PG3411701"
+      },
+      {
+        "page": 85,
+        "id": "OPC_34-50-117_PL3411714"
+      },
+      {
+        "page": 89,
+        "id": "OPC_34-50-117_PL3411707"
+      },
+      {
+        "page": 107,
+        "id": "OPC_34-50-117_PL3411715"
+      },
+      {
+        "page": 107,
+        "id": "OPC_34-50-117_PZ3414002"
+      }
+    ],
+    "34-50-127": [
+      {
+        "page": 83,
+        "id": "OPC_34-50-127_PL3412701"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-127_PL3412607"
+      }
+    ],
+    "34-50-118": [
+      {
+        "page": 84,
+        "id": "OPC_34-50-118_PL3411714"
+      },
+      {
+        "page": 87,
+        "id": "OPC_34-50-118_PL3411802"
+      }
+    ],
+    "34-50-140": [
+      {
+        "page": 84,
+        "id": "OPC_34-50-140_PL3411715"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-140_PZ3414002"
+      }
+    ],
+    "34-50-122": [
+      {
+        "page": 84,
+        "id": "OPC_34-50-122_PL3411707"
+      },
+      {
+        "page": 92,
+        "id": "OPC_34-50-122_PL3412204"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-122_PL3412207"
+      }
+    ],
+    "34-50-119": [
+      {
+        "page": 87,
+        "id": "OPC_34-50-119_PL3411906"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-119_PL3412103"
+      }
+    ],
+    "34-50-115": [
+      {
+        "page": 88,
+        "id": "OPC_34-50-115_PL3411505"
+      },
+      {
+        "page": 88,
+        "id": "OPC_34-50-115_PG3412101"
+      },
+      {
+        "page": 89,
+        "id": "OPC_34-50-115_PL3411504"
+      },
+      {
+        "page": 89,
+        "id": "OPC_34-50-115_PG3412201"
+      },
+      {
+        "page": 91,
+        "id": "OPC_34-50-115_PG3411501"
+      }
+    ],
+    "34-50-131": [
+      {
+        "page": 89,
+        "id": "OPC_34-50-131_PL3412207"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-131_PL3412610"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-131_PL3413105"
+      },
+      {
+        "page": 97,
+        "id": "OPC_34-50-131_PL3413104"
+      },
+      {
+        "page": 99,
+        "id": "OPC_34-50-131_PG3413101"
+      },
+      {
+        "page": 99,
+        "id": "OPC_34-50-131_PL3413217"
+      }
+    ],
+    "34-50-124": [
+      {
+        "page": 90,
+        "id": "OPC_34-50-124_PL3412407"
+      },
+      {
+        "page": 97,
+        "id": "OPC_34-50-124_PL3412411"
+      }
+    ],
+    "34-50-130": [
+      {
+        "page": 91,
+        "id": "OPC_34-50-130_PL3412411"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-130_PL3413104"
+      }
+    ],
+    "34-50-126": [
+      {
+        "page": 92,
+        "id": "OPC_34-50-126_PL3412508"
+      },
+      {
+        "page": 94,
+        "id": "OPC_34-50-126_PL3412607"
+      },
+      {
+        "page": 96,
+        "id": "OPC_34-50-126_PG3412601"
+      },
+      {
+        "page": 96,
+        "id": "OPC_34-50-126_PL3412903"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-126_PL3412610"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-126_PL3413105"
+      }
+    ],
+    "34-50-129": [
+      {
+        "page": 93,
+        "id": "OPC_34-50-129_PG3412601"
+      },
+      {
+        "page": 93,
+        "id": "OPC_34-50-129_PL3412903"
+      },
+      {
+        "page": 105,
+        "id": "OPC_34-50-129_PG3412902"
+      }
+    ],
+    "34-50-138": [
+      {
+        "page": 96,
+        "id": "OPC_34-50-138_PG3412902"
+      },
+      {
+        "page": 106,
+        "id": "OPC_34-50-138_PG3413801"
+      }
+    ],
+    "34-50-132": [
+      {
+        "page": 98,
+        "id": "OPC_34-50-132_PG3413101"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-132_PL3413217"
+      },
+      {
+        "page": 100,
+        "id": "OPC_34-50-132_PL3413215"
+      }
+    ],
+    "34-50-133": [
+      {
+        "page": 99,
+        "id": "OPC_34-50-133_PL3413215"
+      },
+      {
+        "page": 101,
+        "id": "OPC_34-50-133_PL3413301"
+      }
+    ],
+    "34-50-134": [
+      {
+        "page": 100,
+        "id": "OPC_34-50-134_PL3413301"
+      },
+      {
+        "page": 102,
+        "id": "OPC_34-50-134_PL3413405"
+      },
+      {
+        "page": 104,
+        "id": "OPC_34-50-134_PL3413729"
+      }
+    ],
+    "34-50-135": [
+      {
+        "page": 101,
+        "id": "OPC_34-50-135_PL3413405"
+      },
+      {
+        "page": 103,
+        "id": "OPC_34-50-135_PG3413501"
+      },
+      {
+        "page": 103,
+        "id": "OPC_34-50-135_PL3413605"
+      }
+    ],
+    "34-50-137": [
+      {
+        "page": 101,
+        "id": "OPC_34-50-137_PL3413729"
+      },
+      {
+        "page": 103,
+        "id": "OPC_34-50-137_PL3413607"
+      }
+    ],
+    "34-50-136": [
+      {
+        "page": 102,
+        "id": "OPC_34-50-136_PG3413501"
+      },
+      {
+        "page": 102,
+        "id": "OPC_34-50-136_PL3413605"
+      },
+      {
+        "page": 104,
+        "id": "OPC_34-50-136_PL3413607"
+      }
+    ]
+  },
+  "nodes_with_provenance": 1164,
+  "primitive_nodes": 1164,
+  "edges_with_provenance": 1177,
+  "derived_edges": 0,
+  "issues": [
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-003",
+      "page": 3,
+      "node": "34-V-021"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "MOV-151"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "MOV-152"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-004",
+      "page": 4,
+      "node": "XV-156"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-012",
+      "page": 12,
+      "node": "34-V-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-014",
+      "page": 14,
+      "node": "34-V-024"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-015",
+      "page": 15,
+      "node": "34-V-026"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:222-34-50-016",
+      "page": 16,
+      "node": "XV-180"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-018",
+      "page": 18,
+      "node": "34-V-030"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-019",
+      "page": 19,
+      "node": "34-V-033"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'steam_turbine_driver' not in vocabulary",
+      "sheet": "SHEET:222-34-50-020",
+      "page": 20,
+      "node": "34-KT-005"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'ejector' not in vocabulary",
+      "sheet": "SHEET:222-34-50-020",
+      "page": 20,
+      "node": "34-J-010"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21,
+      "node": "34-V-029"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-022",
+      "page": 22,
+      "node": "34-V-031A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-022",
+      "page": 22,
+      "node": "34-V-032A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-023",
+      "page": 23,
+      "node": "34-V-119A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-023",
+      "page": 23,
+      "node": "34-V-121A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-023",
+      "page": 23,
+      "node": "34-V-123A"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-024",
+      "page": 24,
+      "node": "34-V-031B"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-024",
+      "page": 24,
+      "node": "34-V-032B"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-025",
+      "page": 25,
+      "node": "34-V-119B"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-025",
+      "page": 25,
+      "node": "34-V-121B"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-025",
+      "page": 25,
+      "node": "34-V-123B"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-026",
+      "page": 26,
+      "node": "34-V-031C"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-026",
+      "page": 26,
+      "node": "34-V-032C"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-027",
+      "page": 27,
+      "node": "34-V-119C"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-027",
+      "page": 27,
+      "node": "34-V-121C"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'pulsation_dampener' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-027",
+      "page": 27,
+      "node": "34-V-123C"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-029",
+      "page": 29,
+      "node": "34-V-036"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-030",
+      "page": 30,
+      "node": "34-V-110"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'package' not in vocabulary",
+      "sheet": "SHEET:222-34-50-030",
+      "page": 30,
+      "node": "34-PK-010"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'steam_turbine' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-TP-016"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'condenser' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-E-025"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'desuperheater' not in vocabulary",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31,
+      "node": "34-DS-100"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32,
+      "node": "XV-201"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32,
+      "node": "XV-202"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32,
+      "node": "XV-203"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-104",
+      "page": 71,
+      "node": "HV-312"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-106",
+      "page": 73,
+      "node": "34-V-046"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-107",
+      "page": 74,
+      "node": "XV-338"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "34-EA-042"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "34-V-044"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-108",
+      "page": 75,
+      "node": "XV-332"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-112",
+      "page": 79,
+      "node": "34-V-051"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'desuperheater' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-114",
+      "page": 81,
+      "node": "34-DS-040"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-116",
+      "page": 83,
+      "node": "34-EA-044"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-117",
+      "page": 84,
+      "node": "XV-314"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-117",
+      "page": 84,
+      "node": "XV-339"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-119",
+      "page": 86,
+      "node": "34-EA-047"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-120",
+      "page": 87,
+      "node": "34-EA-046"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-122",
+      "page": 89,
+      "node": "XV-342"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-123",
+      "page": 90,
+      "node": "34-V-056"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-123",
+      "page": 90,
+      "node": "XV-324"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "34-V-057"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "34-EA-049"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:222-34-50-124",
+      "page": 91,
+      "node": "XV-315"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-125",
+      "page": 92,
+      "node": "34-EA-048"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-129",
+      "page": 96,
+      "node": "34-V-059"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'air_cooler' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-130",
+      "page": 97,
+      "node": "34-EA-051"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-130",
+      "page": 97,
+      "node": "XV-343"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-132",
+      "page": 99,
+      "node": "34-V-061"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-133",
+      "page": 100,
+      "node": "34-V-062"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-134",
+      "page": 101,
+      "node": "34-V-072"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-136",
+      "page": 103,
+      "node": "34-V-065"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'horizontal_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-137",
+      "page": 104,
+      "node": "34-V-070"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:222-34-50-138",
+      "page": 105,
+      "node": "34-V-047"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-352"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-353"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112,
+      "node": "XV-354"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113,
+      "node": "XV-364"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113,
+      "node": "XV-365"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "component kind 'valve' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113,
+      "node": "XV-366"
+    },
+    {
+      "severity": "info",
+      "code": "unknown_kind",
+      "message": "equipment kind 'vertical_vessel' not in vocabulary",
+      "sheet": "SHEET:01990-34-50-203",
+      "page": 122,
+      "node": "34-V-002"
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-151 (switch) senses the process but has no 'measures' location",
+      "node": "IS-151",
+      "sheet": "SHEET:01990-34-50-003",
+      "page": 3
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-KT-005 has no process connections",
+      "node": "34-KT-005",
+      "sheet": "SHEET:222-34-50-020",
+      "page": 20
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-157 (switch) senses the process but has no 'measures' location",
+      "node": "IS-157",
+      "sheet": "SHEET:222-34-50-020",
+      "page": 20
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-160 (switch) senses the process but has no 'measures' location",
+      "node": "IS-160",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-161 (switch) senses the process but has no 'measures' location",
+      "node": "IS-161",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-162 (switch) senses the process but has no 'measures' location",
+      "node": "IS-162",
+      "sheet": "SHEET:222-34-50-021",
+      "page": 21
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-P-016A has no process connections",
+      "node": "34-P-016A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-P-016B has no process connections",
+      "node": "34-P-016B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-V-118 has no process connections",
+      "node": "34-V-118",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-E-025 has no process connections",
+      "node": "34-E-025",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-DS-100 has no process connections",
+      "node": "34-DS-100",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component LV-1608 is not on any line (add it to a line 'path')",
+      "node": "LV-1608",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185A (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185A has no connections at all",
+      "node": "FHS-185A",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185B (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185B has no connections at all",
+      "node": "FHS-185B",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185C (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185C",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185C has no connections at all",
+      "node": "FHS-185C",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FHS-185 (switch) senses the process but has no 'measures' location",
+      "node": "FHS-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FHS-185 has no connections at all",
+      "node": "FHS-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FI-185 has no connections at all",
+      "node": "FI-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FT-185 (transmitter) senses the process but has no 'measures' location",
+      "node": "FT-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FT-185 has no connections at all",
+      "node": "FT-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "FE-185 (element) senses the process but has no 'measures' location",
+      "node": "FE-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "FE-185 has no connections at all",
+      "node": "FE-185",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "IS-176 has no connections at all",
+      "node": "IS-176",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "info",
+      "code": "isolated_instrument",
+      "message": "IS-177 has no connections at all",
+      "node": "IS-177",
+      "sheet": "SHEET:222-34-50-031",
+      "page": 31
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component XV-203 is not on any line (add it to a line 'path')",
+      "node": "XV-203",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-155 (switch) senses the process but has no 'measures' location",
+      "node": "IS-155",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "XHS-206 (switch) senses the process but has no 'measures' location",
+      "node": "XHS-206",
+      "sheet": "SHEET:01990-34-50-032",
+      "page": 32
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-MEA-007A has no process connections",
+      "node": "34-MEA-007A",
+      "sheet": "SHEET:01990-34-50-034",
+      "page": 33
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-MEA-007B has no process connections",
+      "node": "34-MEA-007B",
+      "sheet": "SHEET:01990-34-50-034",
+      "page": 33
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component XV-354 is not on any line (add it to a line 'path')",
+      "node": "XV-354",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-300 (switch) senses the process but has no 'measures' location",
+      "node": "IS-300",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "XHS-357 (switch) senses the process but has no 'measures' location",
+      "node": "XHS-357",
+      "sheet": "SHEET:01990-34-50-145",
+      "page": 112
+    },
+    {
+      "severity": "warning",
+      "code": "component_not_connected",
+      "message": "component XV-366 is not on any line (add it to a line 'path')",
+      "node": "XV-366",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "IS-301 (switch) senses the process but has no 'measures' location",
+      "node": "IS-301",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113
+    },
+    {
+      "severity": "warning",
+      "code": "instrument_not_located",
+      "message": "XHS-369 (switch) senses the process but has no 'measures' location",
+      "node": "XHS-369",
+      "sheet": "SHEET:01990-34-50-146",
+      "page": 113
+    },
+    {
+      "severity": "warning",
+      "code": "equipment_not_connected",
+      "message": "equipment 34-F-115 has no process connections",
+      "node": "34-F-115",
+      "sheet": "SHEET:01990-34-50-152",
+      "page": 119
+    },
+    {
+      "severity": "info",
+      "code": "inferred_flow_direction",
+      "message": "28 flow edges have inferred (not drawn) direction"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "page": 78,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-111",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Vent Tank Instrument Diagram",
+    "revision": "5",
+    "issue_status": "As Built (title-block approval box states Approved for Construction)"
+  },
+  "equipment": [
+    {
+      "id": "34-V-073",
+      "tag": "34-V-073",
+      "kind": "tank",
+      "name": "Vent tank",
+      "notes": "The main vent-tank symbol and tag 34-V-073 are legible in the lower-center source region."
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_PG3411101_TO_V073",
+      "line_number": "2\u0022-PG-3411101-AA22",
+      "size": "2\u0022",
+      "service": "PG",
+      "from": "OPC_PG3411101_FROM_TSO",
+      "to": "34-V-073",
+      "flow_direction": "shown",
+      "notes": "The 2-inch PG line at 40\u00b0C-W is visibly traced from the note-2 TSO/CL300 inlet connection to the upper side connection of vent tank 34-V-073."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_PG3411101_FROM_TSO",
+      "name": "TSO process-gas inlet",
+      "direction": "in",
+      "line_number": "2\u0022-PG-3411101-AA22",
+      "notes": "The incoming TSO/CL300 note-2 connector and 2-inch PG line number are legible; the reciprocal drawing is not identified in the reviewed region."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r3c4.png",
+    "tiles/r3c5.png",
+    "tiles/r4c4.png",
+    "tiles/r4c5.png",
+    "tiles/r4c6.png",
+    "tiles/r6c9.png",
+    "regions/page_078_vent_tank_main.png",
+    "regions/page_078_title_block.png"
+  ],
+  "unreadable": [
+    "Only the main 2-inch PG inlet circuit is traced. Other vent-tank inlets, free-draining line, drain line and connected equipment are unresolved.",
+    "The XV-326, level alarm/switch network and all other control, trip and protection signals remain untraced."
+  ]
+}
