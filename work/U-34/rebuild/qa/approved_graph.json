@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_094.json",
-  "reconciliation_sha256": "88abd9701000ad426e3ef0f1d07deaa99d4e04c7e7505d72144f8368c6cf1566",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_096.json",
+  "reconciliation_sha256": "d117f19e73fcd89ea7ec247db838ccfeb2969da4813646220baecc559a136f60",
   "dispositions": {
-    "NEW_EXTRACTED": 76,
-    "REVIEW_REQUIRED": 129
+    "NEW_EXTRACTED": 78,
+    "REVIEW_REQUIRED": 127
   },
   "contributing_pages": [
     {
@@ -389,6 +389,31 @@
         "The upper 10- and 8-inch process header manifold geometry is not fully transcribed beyond the single verified 12-inch inlet/outlet circuit for each condenser bundle.",
         "The fan motor, temperature-indicator, switch, valve and interlock networks in the lower diagrams are not asserted because their dashed endpoints were not all traced.",
         "The far drawing identity for the FROM 34-E-019A/B and TO 34-V-025 callouts is not printed on this detail; both connectors remain preserved but unresolved."
+      ]
+    },
+    {
+      "page": 34,
+      "drawing_number": "01990-34-50-037",
+      "source_pdf": "docs/P&IDs/222-34-50-037.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_034.json",
+      "extraction_sha256": "b868bd70ac1f8097fb740d7a7e1ab10f72cb0967c1199e6a24713cffa285225a",
+      "unresolved": [
+        "The vessel inlet headers are verified through their individual 3-inch connections, but their farther upstream source drawings and equipment are not printed in the reviewed regions.",
+        "The 3/4-inch drain branches are recorded as drain endpoints; their disposal destination is not identified.",
+        "Pressure gauges, switches, close-coupled valves, instrument-air details, local flare connections and signal/control relationships remain untraced."
+      ]
+    },
+    {
+      "page": 35,
+      "drawing_number": "01990-34-50-038",
+      "source_pdf": "docs/P&IDs/222-34-50-038.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_035.json",
+      "extraction_sha256": "f56218c8541f44273c2c0556d94d7a36a332fa1c150349e11220ad5a4a31b116",
+      "unresolved": [
+        "The farther upstream H-header sources and downstream drain disposal destinations are not identified.",
+        "Pressure instruments, valves, local flare connections and control/signal relationships remain untraced."
       ]
     },
     {
@@ -881,12 +906,12 @@
       ]
     }
   ],
-  "nodes": 1107,
-  "edges": 1125,
+  "nodes": 1134,
+  "edges": 1147,
   "edges_by_type": {
-    "FLOWS_TO": 1031,
+    "FLOWS_TO": 1051,
     "SIGNAL_TO": 18,
-    "PART_OF": 76
+    "PART_OF": 78
   },
   "verified_connector_matches": 119,
   "unresolved_connectors": [
@@ -931,6 +956,66 @@
       "id": "OPC_34-V-025_PZ3401214",
       "tag": null,
       "line_number": "12\"-PZ-3401214-FA92"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403710_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403710-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403720_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403720-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_H3403730_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403730-CS30"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V111_DRAIN_PG3403714",
+      "tag": null,
+      "line_number": "4\"-PG-3403714-CS300"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V112_DRAIN_PG3403724",
+      "tag": null,
+      "line_number": "4\"-PG-3403724-CS300"
+    },
+    {
+      "page": 34,
+      "id": "OPC_V113_DRAIN_PG3403734",
+      "tag": null,
+      "line_number": "4\"-PG-3403734-CS300"
+    },
+    {
+      "page": 35,
+      "id": "OPC_H3403840_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403840-CS30"
+    },
+    {
+      "page": 35,
+      "id": "OPC_H3403850_IN",
+      "tag": null,
+      "line_number": "3\"-H-3403850-CS30"
+    },
+    {
+      "page": 35,
+      "id": "OPC_V114_DRAIN_PG3403844",
+      "tag": null,
+      "line_number": "4\"-PG-3403844-CS300"
+    },
+    {
+      "page": 35,
+      "id": "OPC_V115_DRAIN_PG3403854",
+      "tag": null,
+      "line_number": "4\"-PG-3403854-CS300"
     },
     {
       "page": 40,
@@ -2340,9 +2425,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1106,
-  "primitive_nodes": 1106,
-  "edges_with_provenance": 1125,
+  "nodes_with_provenance": 1133,
+  "primitive_nodes": 1133,
+  "edges_with_provenance": 1147,
   "derived_edges": 0,
   "issues": [
     {

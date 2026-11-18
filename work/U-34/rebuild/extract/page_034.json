@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "page": 34,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-037",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Rig Valve Skid Instrument Diagram",
+    "revision": "1",
+    "issue_status": "Approved for Construction"
+  },
+  "equipment": [
+    {"id": "34-V-111", "tag": "34-V-111", "kind": "pressure_vessel", "name": "Rig valve skid vessel 111", "notes": "The vessel symbol and tag 34-V-111 are legible in the left third of the drawing."},
+    {"id": "34-V-112", "tag": "34-V-112", "kind": "pressure_vessel", "name": "Rig valve skid vessel 112", "notes": "The vessel symbol and tag 34-V-112 are legible in the center third of the drawing."},
+    {"id": "34-V-113", "tag": "34-V-113", "kind": "pressure_vessel", "name": "Rig valve skid vessel 113", "notes": "The vessel symbol and tag 34-V-113 are legible in the right third of the drawing."}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_H3403710_TO_V111", "line_number": "3\u0022-H-3403710-CS30", "size": "3\u0022", "service": "H", "from": "OPC_H3403710_IN", "to": "34-V-111", "flow_direction": "shown", "notes": "The source-rendered 3-inch H line is traced downward into 34-V-111 at 43\u00b0C-NI."},
+    {"id": "L_H3403720_TO_V112", "line_number": "3\u0022-H-3403720-CS30", "size": "3\u0022", "service": "H", "from": "OPC_H3403720_IN", "to": "34-V-112", "flow_direction": "shown", "notes": "The source-rendered 3-inch H line is traced downward into 34-V-112 at 43\u00b0C-NI."},
+    {"id": "L_H3403730_TO_V113", "line_number": "3\u0022-H-3403730-CS30", "size": "3\u0022", "service": "H", "from": "OPC_H3403730_IN", "to": "34-V-113", "flow_direction": "shown", "notes": "The source-rendered 3-inch H line is traced downward into 34-V-113 at 43\u00b0C-NI."},
+    {"id": "L_PG3403714_V111_TO_DRAIN", "line_number": "4\u0022-PG-3403714-CS300", "size": "4\u0022", "service": "PG", "from": "34-V-111", "to": "OPC_V111_DRAIN_PG3403714", "flow_direction": "shown", "notes": "The 4-inch PG outlet from 34-V-111 is traced downward through the 3/4-inch branch to the labeled drain."},
+    {"id": "L_PG3403724_V112_TO_DRAIN", "line_number": "4\u0022-PG-3403724-CS300", "size": "4\u0022", "service": "PG", "from": "34-V-112", "to": "OPC_V112_DRAIN_PG3403724", "flow_direction": "shown", "notes": "The 4-inch PG outlet from 34-V-112 is traced downward through the 3/4-inch branch to the labeled drain."},
+    {"id": "L_PG3403734_V113_TO_DRAIN", "line_number": "4\u0022-PG-3403734-CS300", "size": "4\u0022", "service": "PG", "from": "34-V-113", "to": "OPC_V113_DRAIN_PG3403734", "flow_direction": "shown", "notes": "The 4-inch PG outlet from 34-V-113 is traced downward through the 3/4-inch branch to the labeled drain."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_H3403710_IN", "name": "H supply to 34-V-111", "direction": "in", "line_number": "3\u0022-H-3403710-CS30", "notes": "The incoming H header enters from the left/top and descends to 34-V-111; its source drawing is not printed in the reviewed region."},
+    {"id": "OPC_H3403720_IN", "name": "H supply to 34-V-112", "direction": "in", "line_number": "3\u0022-H-3403720-CS30", "notes": "The incoming H header enters from the left/top and descends to 34-V-112; its source drawing is not printed in the reviewed region."},
+    {"id": "OPC_H3403730_IN", "name": "H supply to 34-V-113", "direction": "in", "line_number": "3\u0022-H-3403730-CS30", "notes": "The incoming H header enters from the left/top and descends to 34-V-113; its source drawing is not printed in the reviewed region."},
+    {"id": "OPC_V111_DRAIN_PG3403714", "name": "Drain", "direction": "out", "line_number": "4\u0022-PG-3403714-CS300", "notes": "The 34-V-111 outlet continues to the explicit DRAIN callout; no destination drawing is printed."},
+    {"id": "OPC_V112_DRAIN_PG3403724", "name": "Drain", "direction": "out", "line_number": "4\u0022-PG-3403724-CS300", "notes": "The 34-V-112 outlet continues to the explicit DRAIN callout; no destination drawing is printed."},
+    {"id": "OPC_V113_DRAIN_PG3403734", "name": "Drain", "direction": "out", "line_number": "4\u0022-PG-3403734-CS300", "notes": "The 34-V-113 outlet continues to the explicit DRAIN callout; no destination drawing is printed."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r3c3.png", "tiles/r3c4.png", "tiles/r3c5.png", "tiles/r3c6.png", "tiles/r3c8.png", "tiles/r4c3.png", "tiles/r4c4.png", "tiles/r4c5.png", "tiles/r4c6.png", "tiles/r4c8.png", "tiles/r6c9.png", "regions/page_034_v111.png", "regions/page_034_v112.png", "regions/page_034_v113.png", "regions/page_034_title_block.png"],
+  "unreadable": [
+    "The vessel inlet headers are verified through their individual 3-inch connections, but their farther upstream source drawings and equipment are not printed in the reviewed regions.",
+    "The 3/4-inch drain branches are recorded as drain endpoints; their disposal destination is not identified.",
+    "Pressure gauges, switches, close-coupled valves, instrument-air details, local flare connections and signal/control relationships remain untraced."
+  ]
+}

@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 76,
-    "REVIEW_REQUIRED": 129
+    "NEW_EXTRACTED": 78,
+    "REVIEW_REQUIRED": 127
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -1059,24 +1059,30 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_34/overview.png",
       "overview_grid_path": "work/U-34/pages/page_34/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_034_title_block.png",
       "hints_path": "work/U-34/hints/page_34.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: overview and targeted native-source regions verified for three H feed and PG drain circuits.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_034.json",
       "legacy_placeholder_path": "work/U-34/extract/page_34.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-037",
         "revision": "1",
-        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_34.json"
+        "issue_status": "Approved for Construction",
+        "evidence_source": "work/U-34/rebuild/regions/page_034_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-037, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Unit RDG Valve Skid, Instrument Diagram, revision 1, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The vessel inlet headers are verified through their individual 3-inch connections, but their farther upstream source drawings and equipment are not printed in the reviewed regions.",
+        "The 3/4-inch drain branches are recorded as drain endpoints; their disposal destination is not identified.",
+        "Pressure gauges, switches, close-coupled valves, instrument-air details, local flare connections and signal/control relationships remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified H feed and PG drain subsets for vessels 34-V-111/112/113; local instrumentation remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-038",
@@ -1086,24 +1092,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_35/overview.png",
       "overview_grid_path": "work/U-34/pages/page_35/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_035_title_block.png",
       "hints_path": "work/U-34/hints/page_35.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned image: overview and targeted vessel regions verified for two distinct H feed and PG drain circuits.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_035.json",
       "legacy_placeholder_path": "work/U-34/extract/page_35.json",
       "source_revision_evidence": {
         "drawing_number": "01990-34-50-038",
         "revision": "1",
-        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
-        "evidence_source": "work/U-34/extract/page_35.json"
+        "issue_status": "Approved for Construction",
+        "evidence_source": "work/U-34/rebuild/regions/page_035_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: the overview grid and title-block tile r6c9 were inspected; title block records 01990-34-50-038, Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Unit RDG Valve Skid, Instrument Diagram, revision 1, status: As Built (revision history; title-block approval box states Approved for Construction).",
-        "Engineering-region extraction remains incomplete: equipment and tagged/untagged inline items, ordered physical line paths/endpoints/directions, off-page connector ids/references, and signal routes have not been exhaustively transcribed. The empty or partial graph is not complete; review all remaining engineering regions before accepting this page."
+        "The farther upstream H-header sources and downstream drain disposal destinations are not identified.",
+        "Pressure instruments, valves, local flare connections and control/signal relationships remain untraced."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified H feed and PG drain subsets for vessels 34-V-114/115; local instrumentation remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-040",
