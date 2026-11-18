@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 86,
-    "REVIEW_REQUIRED": 119
+    "NEW_EXTRACTED": 87,
+    "REVIEW_REQUIRED": 118
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -2939,21 +2939,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_95/overview.png",
       "overview_grid_path": "work/U-34/pages/page_95/overview_grid.png",
-      "title_crop_path": "work/U-34/extract/.review/page_95_title.png",
+      "title_crop_path": "work/U-34/rebuild/regions/page_095_title_block.png",
       "hints_path": "work/U-34/hints/page_95.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "extraction_route": "Scanned source reviewed with overview and targeted pump/drain regions; pump-B closed-drain branch independently traced.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_095.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-128",
+        "revision": "5",
+        "issue_status": "As Built (source revision table)",
+        "evidence_source": "work/U-34/rebuild/regions/page_095_title_block.png"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Only the source-visible P-067B closed-drain branch is traced. The intercooler process circuits, companion pump, vessels, relief paths, control valves and off-page destinations remain untraced.",
+        "FG-654 is retained as a component without a signal edge because no complete signal endpoint pair was verified. Other instrument, control, interlock and trip routes remain unresolved."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Only the verified 1-inch CD branch from P-067B is contributed; all other process/control topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-129",
@@ -4049,7 +4057,7 @@
       "hints_path": "work/U-34/hints/page_135.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_135.json",
       "legacy_placeholder_path": "work/U-34/extract/page_135.json",
       "source_revision_evidence": {
@@ -4059,9 +4067,15 @@
         "evidence_source": "work/U-34/extract/page_135.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A process run marked from 34-E-005 and a 24-inch line identifier are visible; complete continuation and ordered path are outside this region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit piping and instrument diagram”: the full-sheet overview, title crop, and source region r3c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-217",
@@ -4075,7 +4089,7 @@
       "hints_path": "work/U-34/hints/page_136.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_136.json",
       "legacy_placeholder_path": "work/U-34/extract/page_136.json",
       "source_revision_evidence": {
@@ -4085,9 +4099,15 @@
         "evidence_source": "work/U-34/extract/page_136.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A tagged vessel and connected process runs are visible; line numbers, endpoints and inline valve order are incomplete. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-218",
@@ -4101,7 +4121,7 @@
       "hints_path": "work/U-34/hints/page_137.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_137.json",
       "legacy_placeholder_path": "work/U-34/extract/page_137.json",
       "source_revision_evidence": {
@@ -4111,9 +4131,15 @@
         "evidence_source": "work/U-34/extract/page_137.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Seal-gas runs, valves and off-sheet continuation markers are visible; connector identities and continuity need further tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Seal gas system piping and instrument diagram”: the full-sheet overview, title crop, and source region r4c5 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-219",
@@ -4127,7 +4153,7 @@
       "hints_path": "work/U-34/hints/page_138.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_138.json",
       "legacy_placeholder_path": "work/U-34/extract/page_138.json",
       "source_revision_evidence": {
@@ -4137,9 +4163,15 @@
         "evidence_source": "work/U-34/extract/page_138.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Lube-oil linework, exchanger/pump-related instruments and valves are visible; several branches cross the crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Lube oil system piping and instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-220",
@@ -4153,7 +4185,7 @@
       "hints_path": "work/U-34/hints/page_139.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_139.json",
       "legacy_placeholder_path": "work/U-34/extract/page_139.json",
       "source_revision_evidence": {
@@ -4163,9 +4195,15 @@
         "evidence_source": "work/U-34/extract/page_139.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Instrumented oil-system branches and equipment connections are visible; label-to-run relationships are not fully legible. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Lube oil system piping and instrument diagram”: the full-sheet overview, title crop, and source region r3c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-221",
@@ -4179,7 +4217,7 @@
       "hints_path": "work/U-34/hints/page_140.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_140.json",
       "legacy_placeholder_path": "work/U-34/extract/page_140.json",
       "source_revision_evidence": {
@@ -4189,9 +4227,15 @@
         "evidence_source": "work/U-34/extract/page_140.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: A process-line section with tagged instruments/valves and line continuation is visible; direction and endpoints across sheet joins are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Process line 02 piping and instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-222",
@@ -4205,7 +4249,7 @@
       "hints_path": "work/U-34/hints/page_141.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_141.json",
       "legacy_placeholder_path": "work/U-34/extract/page_141.json",
       "source_revision_evidence": {
@@ -4215,9 +4259,15 @@
         "evidence_source": "work/U-34/extract/page_141.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Vibration/temperature instrument symbols and their signal/wire paths are visible; these are not physical process lines. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Vibration and temperature instrument diagram”: the full-sheet overview, title crop, and source region r4c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-223-01",
@@ -4231,7 +4281,7 @@
       "hints_path": "work/U-34/hints/page_142.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_142.json",
       "legacy_placeholder_path": "work/U-34/extract/page_142.json",
       "source_revision_evidence": {
@@ -4241,9 +4291,15 @@
         "evidence_source": "work/U-34/extract/page_142.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical sample-connection details are visible; LINE 1/2/3 are generic detail references, not identified plant line numbers. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for sample connections piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-223-02",
@@ -4257,7 +4313,7 @@
       "hints_path": "work/U-34/hints/page_143.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_143.json",
       "legacy_placeholder_path": "work/U-34/extract/page_143.json",
       "source_revision_evidence": {
@@ -4267,9 +4323,15 @@
         "evidence_source": "work/U-34/extract/page_143.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Sample connection examples and pressure-gauge schedules are visible; generic example details are not safely attributable to live process paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for sample connections piping and instrument diagram”: the full-sheet overview, title crop, and source region r1c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-301",
@@ -4283,7 +4345,7 @@
       "hints_path": "work/U-34/hints/page_144.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_144.json",
       "legacy_placeholder_path": "work/U-34/extract/page_144.json",
       "source_revision_evidence": {
@@ -4293,9 +4355,15 @@
         "evidence_source": "work/U-34/extract/page_144.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: A typical sample connection and instrument schedule are visible; generic LINE references do not establish actual endpoints or installed scope. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for sample connections piping and instrument diagram”: the full-sheet overview, title crop, and source region r4c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-301",
@@ -4309,7 +4377,7 @@
       "hints_path": "work/U-34/hints/page_145.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_145.json",
       "legacy_placeholder_path": "work/U-34/extract/page_145.json",
       "source_revision_evidence": {
@@ -4319,9 +4387,15 @@
         "evidence_source": "work/U-34/extract/page_145.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical motorized-pump control diagrams show signal/control wiring and pump symbols; actual tagged equipment and physical line endpoints are not identified here. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for motorized pumps instrument diagram”: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-301",
@@ -4335,7 +4409,7 @@
       "hints_path": "work/U-34/hints/page_146.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_146.json",
       "legacy_placeholder_path": "work/U-34/extract/page_146.json",
       "source_revision_evidence": {
@@ -4345,9 +4419,15 @@
         "evidence_source": "work/U-34/extract/page_146.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c3 inspected. Visible evidence: Pump-control detail with motor, interlock and status signals is visible; control edges are distinct from process piping and require separate tracing. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for motorized pumps instrument diagram”: the full-sheet overview, title crop, and source region r4c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-302",
@@ -4361,7 +4441,7 @@
       "hints_path": "work/U-34/hints/page_147.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_147.json",
       "legacy_placeholder_path": "work/U-34/extract/page_147.json",
       "source_revision_evidence": {
@@ -4371,9 +4451,15 @@
         "evidence_source": "work/U-34/extract/page_147.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Typical isolation-valve/control symbols and signal wiring are visible; generic details do not identify a live tagged process run. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for isolation valves instrument diagram”: the full-sheet overview, title crop, and source region r5c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-302",
@@ -4387,7 +4473,7 @@
       "hints_path": "work/U-34/hints/page_148.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_148.json",
       "legacy_placeholder_path": "work/U-34/extract/page_148.json",
       "source_revision_evidence": {
@@ -4397,9 +4483,15 @@
         "evidence_source": "work/U-34/extract/page_148.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c3 inspected. Visible evidence: Typical pump start/stop and status/control arrangements are visible; signals are not physical process lines and no site-specific line number is confirmed. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for motorized pumps instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-303",
@@ -4413,7 +4505,7 @@
       "hints_path": "work/U-34/hints/page_149.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_149.json",
       "legacy_placeholder_path": "work/U-34/extract/page_149.json",
       "source_revision_evidence": {
@@ -4423,9 +4515,15 @@
         "evidence_source": "work/U-34/extract/page_149.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Typical valve and limit-switch arrangement is visible; no site-specific valve tag or process-line endpoint is shown in this detail region. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for isolation valves instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-304",
@@ -4439,7 +4537,7 @@
       "hints_path": "work/U-34/hints/page_150.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_150.json",
       "legacy_placeholder_path": "work/U-34/extract/page_150.json",
       "source_revision_evidence": {
@@ -4449,9 +4547,15 @@
         "evidence_source": "work/U-34/extract/page_150.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical motorized-valve actuator/control detail is visible; generic signal and valve symbols are not tied to a confirmed installed line. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical detail for motorized valves instrument diagram”: the full-sheet overview, title crop, and source region r4c5 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-305",
@@ -4465,7 +4569,7 @@
       "hints_path": "work/U-34/hints/page_151.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_151.json",
       "legacy_placeholder_path": "work/U-34/extract/page_151.json",
       "source_revision_evidence": {
@@ -4475,9 +4579,15 @@
         "evidence_source": "work/U-34/extract/page_151.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown on/off valve control/interlock detail is visible; signal wiring is separate and no full physical path is established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for shutdown on-off valves instrument diagram”: the full-sheet overview, title crop, and source region r5c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-305",
@@ -4491,7 +4601,7 @@
       "hints_path": "work/U-34/hints/page_152.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_152.json",
       "legacy_placeholder_path": "work/U-34/extract/page_152.json",
       "source_revision_evidence": {
@@ -4501,9 +4611,15 @@
         "evidence_source": "work/U-34/extract/page_152.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c4 inspected. Visible evidence: Typical shutdown-valve details and signal lines are visible; example symbols cannot be assigned to actual equipment or line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for shutdown on-off valves instrument diagram”: the full-sheet overview, title crop, and source region r5c5 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-306",
@@ -4517,7 +4633,7 @@
       "hints_path": "work/U-34/hints/page_153.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_153.json",
       "legacy_placeholder_path": "work/U-34/extract/page_153.json",
       "source_revision_evidence": {
@@ -4527,9 +4643,15 @@
         "evidence_source": "work/U-34/extract/page_153.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r1c2 inspected. Visible evidence: Typical air-cooler piping/instrument detail is visible; repeated cooler connections and generic line ends are not uniquely traceable from this tile. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Typical details for air coolers piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c1 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-307",
@@ -4543,7 +4665,7 @@
       "hints_path": "work/U-34/hints/page_154.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_154.json",
       "legacy_placeholder_path": "work/U-34/extract/page_154.json",
       "source_revision_evidence": {
@@ -4553,9 +4675,15 @@
         "evidence_source": "work/U-34/extract/page_154.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Reactor-section instrument connection/schematic detail is visible, including paired temperature elements; wiring/connector references are not process endpoints. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracking reactor section schematic and connection diagram instrument diagram”: the full-sheet overview, title crop, and source region r3c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-307",
@@ -4569,7 +4697,7 @@
       "hints_path": "work/U-34/hints/page_155.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_155.json",
       "legacy_placeholder_path": "work/U-34/extract/page_155.json",
       "source_revision_evidence": {
@@ -4579,9 +4707,15 @@
         "evidence_source": "work/U-34/extract/page_155.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument junction-box and signal connection detail is visible; signal destinations and cable references are not fully traceable across the sheet. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracking reactor section schematic and connection diagram instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-308",
@@ -4595,7 +4729,7 @@
       "hints_path": "work/U-34/hints/page_156.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_156.json",
       "legacy_placeholder_path": "work/U-34/extract/page_156.json",
       "source_revision_evidence": {
@@ -4605,9 +4739,15 @@
         "evidence_source": "work/U-34/extract/page_156.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument interconnection detail with paired temperature-element tags is visible; wiring edges are separate from physical process piping. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracking reactor section schematic and connection diagram instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-308",
@@ -4621,7 +4761,7 @@
       "hints_path": "work/U-34/hints/page_157.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_157.json",
       "legacy_placeholder_path": "work/U-34/extract/page_157.json",
       "source_revision_evidence": {
@@ -4631,9 +4771,15 @@
         "evidence_source": "work/U-34/extract/page_157.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c4 inspected. Visible evidence: Instrument connection and terminal details are visible; complete signal endpoints and tag mappings remain unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracking reactor section schematic and connection diagram instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-310",
@@ -4647,7 +4793,7 @@
       "hints_path": "work/U-34/hints/page_158.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_158.json",
       "legacy_placeholder_path": "work/U-34/extract/page_158.json",
       "source_revision_evidence": {
@@ -4657,9 +4803,15 @@
         "evidence_source": "work/U-34/extract/page_158.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: PSA logic/control diagram shows pressure-selection and PLC control/signal blocks; these are not physical pipe connections. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “PSA unit 34-PK-010 piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-311",
@@ -4673,7 +4825,7 @@
       "hints_path": "work/U-34/hints/page_159.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_159.json",
       "legacy_placeholder_path": "work/U-34/extract/page_159.json",
       "source_revision_evidence": {
@@ -4683,9 +4835,15 @@
         "evidence_source": "work/U-34/extract/page_159.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A package piping region includes pump 34-P-122 and pressure-protection details; complete line-numbered endpoints and valve order are not traced. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Nitrogen seal gas package 34-PK-106 piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-320",
@@ -4699,7 +4857,7 @@
       "hints_path": "work/U-34/hints/page_160.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_160.json",
       "legacy_placeholder_path": "work/U-34/extract/page_160.json",
       "source_revision_evidence": {
@@ -4709,9 +4867,15 @@
         "evidence_source": "work/U-34/extract/page_160.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r6c4 inspected. Visible evidence: Pump-detail line schedule and continuation marks are visible; equipment identities and line endpoints are distributed across uninspected regions. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit refinery pumps details instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-321",
@@ -4725,7 +4889,7 @@
       "hints_path": "work/U-34/hints/page_161.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_161.json",
       "legacy_placeholder_path": "work/U-34/extract/page_161.json",
       "source_revision_evidence": {
@@ -4735,9 +4899,15 @@
         "evidence_source": "work/U-34/extract/page_161.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r3c2 inspected. Visible evidence: Pump schedule identifies 34-P-045A/B with P&ID reference 34-50-117; the selected detail region does not establish process-line paths. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit refinery pumps details instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-322",
@@ -4751,7 +4921,7 @@
       "hints_path": "work/U-34/hints/page_162.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_162.json",
       "legacy_placeholder_path": "work/U-34/extract/page_162.json",
       "source_revision_evidence": {
@@ -4761,9 +4931,15 @@
         "evidence_source": "work/U-34/extract/page_162.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: Pump-detail piping and instrument connections are visible; equipment tags and full start/end points are not legible in this crop. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit refinery pumps details instrument diagram”: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-323",
@@ -4777,7 +4953,7 @@
       "hints_path": "work/U-34/hints/page_163.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_163.json",
       "legacy_placeholder_path": "work/U-34/extract/page_163.json",
       "source_revision_evidence": {
@@ -4787,9 +4963,15 @@
         "evidence_source": "work/U-34/extract/page_163.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A heat-exchanger-shaped pump-detail element and line connections are visible; tag identity, line numbers and complete path order are unresolved. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit refinery pumps details instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-324",
@@ -4803,7 +4985,7 @@
       "hints_path": "work/U-34/hints/page_164.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_164.json",
       "legacy_placeholder_path": "work/U-34/extract/page_164.json",
       "source_revision_evidence": {
@@ -4813,9 +4995,15 @@
         "evidence_source": "work/U-34/extract/page_164.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Overview grid and sheet title block reviewed; selected engineering tile r2c2 inspected. Visible evidence: A vendor fill/quick-connection detail and adjacent line are visible; line identity, off-page reference and full endpoint are not established. Additional engineering tiles were not all traced: line numbers and direction markers are clipped at tile boundaries, several intersections/branches and inline valves are ambiguous, and off-page connector identities/signals are not established. No incomplete line paths or signal edges were inferred."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit refinery pumps details instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-325",
@@ -4829,7 +5017,7 @@
       "hints_path": "work/U-34/hints/page_165.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_165.json",
       "legacy_placeholder_path": "work/U-34/extract/page_165.json",
       "source_revision_evidence": {
@@ -4839,9 +5027,15 @@
         "evidence_source": "work/U-34/extract/page_165.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The selected engineering crop is nearly blank; it does not resolve the pump detail topology. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit auxiliary pumps details instrument diagram”: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-326",
@@ -4855,7 +5049,7 @@
       "hints_path": "work/U-34/hints/page_166.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_166.json",
       "legacy_placeholder_path": "work/U-34/extract/page_166.json",
       "source_revision_evidence": {
@@ -4865,9 +5059,15 @@
         "evidence_source": "work/U-34/extract/page_166.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a pump-detail instrument/component schedule (including PSV and TE entries), but not enough of the associated piping to establish component order or physical line endpoints. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit auxiliary pumps details instrument diagram”: the full-sheet overview, title crop, and source region r3c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-327",
@@ -4881,7 +5081,7 @@
       "hints_path": "work/U-34/hints/page_167.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_167.json",
       "legacy_placeholder_path": "work/U-34/extract/page_167.json",
       "source_revision_evidence": {
@@ -4891,9 +5091,15 @@
         "evidence_source": "work/U-34/extract/page_167.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows pump/detail references and a table, not a fully traceable process path; table associations are not treated as physical connections. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Unit 34 - Hydrocracker unit auxiliary pumps details piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c1 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-328",
@@ -4907,7 +5113,7 @@
       "hints_path": "work/U-34/hints/page_168.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_168.json",
       "legacy_placeholder_path": "work/U-34/extract/page_168.json",
       "source_revision_evidence": {
@@ -4917,9 +5123,15 @@
         "evidence_source": "work/U-34/extract/page_168.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a pump assembly and associated nozzle/instrument connections, but connections run beyond the crop and line identities are incomplete. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Hydrocracker unit auxiliary pumps details instrument diagram”: the full-sheet overview, title crop, and source region r2c1 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-329",
@@ -4933,7 +5145,7 @@
       "hints_path": "work/U-34/hints/page_169.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_169.json",
       "legacy_placeholder_path": "work/U-34/extract/page_169.json",
       "source_revision_evidence": {
@@ -4943,9 +5155,15 @@
         "evidence_source": "work/U-34/extract/page_169.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop contains schedule/table content and only partial engineering context; table associations cannot establish piping paths. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-329 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-330",
@@ -4959,7 +5177,7 @@
       "hints_path": "work/U-34/hints/page_170.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_170.json",
       "legacy_placeholder_path": "work/U-34/extract/page_170.json",
       "source_revision_evidence": {
@@ -4969,9 +5187,15 @@
         "evidence_source": "work/U-34/extract/page_170.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows linework and endpoint labels, but the related branches and their upstream/downstream continuations fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-330 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-401",
@@ -4985,7 +5209,7 @@
       "hints_path": "work/U-34/hints/page_171.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_171.json",
       "legacy_placeholder_path": "work/U-34/extract/page_171.json",
       "source_revision_evidence": {
@@ -4995,9 +5219,15 @@
         "evidence_source": "work/U-34/extract/page_171.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Multiple service branches and equipment references are visible, but line intersections and complete continuations are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-401 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-402",
@@ -5011,7 +5241,7 @@
       "hints_path": "work/U-34/hints/page_172.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_172.json",
       "legacy_placeholder_path": "work/U-34/extract/page_172.json",
       "source_revision_evidence": {
@@ -5021,9 +5251,15 @@
         "evidence_source": "work/U-34/extract/page_172.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Equipment/nozzle and instrument details are visible, but individual physical line identities and complete ordered paths are clipped. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-402 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-403",
@@ -5037,7 +5273,7 @@
       "hints_path": "work/U-34/hints/page_173.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_173.json",
       "legacy_placeholder_path": "work/U-34/extract/page_173.json",
       "source_revision_evidence": {
@@ -5047,9 +5283,15 @@
         "evidence_source": "work/U-34/extract/page_173.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: A distribution manifold with several drops and service labels is visible; the full run termini, line numbers, and off-page identities are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-403 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-404",
@@ -5063,7 +5305,7 @@
       "hints_path": "work/U-34/hints/page_174.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_174.json",
       "legacy_placeholder_path": "work/U-34/extract/page_174.json",
       "source_revision_evidence": {
@@ -5073,9 +5315,15 @@
         "evidence_source": "work/U-34/extract/page_174.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Several line-to-equipment references and inline symbols are visible, but the crop does not show both ends of a complete run or establish every valve order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-404 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-405",
@@ -5089,7 +5337,7 @@
       "hints_path": "work/U-34/hints/page_175.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_175.json",
       "legacy_placeholder_path": "work/U-34/extract/page_175.json",
       "source_revision_evidence": {
@@ -5099,9 +5347,15 @@
         "evidence_source": "work/U-34/extract/page_175.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Only a limited, disconnected portion of the drawing is visible in this crop; no complete line path or confirmed component order is established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-405 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-406",
@@ -5115,7 +5369,7 @@
       "hints_path": "work/U-34/hints/page_176.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_176.json",
       "legacy_placeholder_path": "work/U-34/extract/page_176.json",
       "source_revision_evidence": {
@@ -5125,9 +5379,15 @@
         "evidence_source": "work/U-34/extract/page_176.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows utility piping and parallel connections, but multiple lines continue beyond the crop and are not traceable end-to-end. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-406 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-406",
@@ -5141,7 +5401,7 @@
       "hints_path": "work/U-34/hints/page_177.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_177.json",
       "legacy_placeholder_path": "work/U-34/extract/page_177.json",
       "source_revision_evidence": {
@@ -5151,9 +5411,15 @@
         "evidence_source": "work/U-34/extract/page_177.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r6c8: A densely detailed area with revision clouds, linework, and inline symbols is visible; the crop does not resolve complete paths or off-page identities. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-406 whose full title remains unverified: the full-sheet overview, title crop, and source region r6c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-407",
@@ -5167,7 +5433,7 @@
       "hints_path": "work/U-34/hints/page_178.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_178.json",
       "legacy_placeholder_path": "work/U-34/extract/page_178.json",
       "source_revision_evidence": {
@@ -5177,9 +5443,15 @@
         "evidence_source": "work/U-34/extract/page_178.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Several connected streams and equipment boxes are visible, but full upstream/downstream endpoints and all line numbers are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-407 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-408",
@@ -5193,7 +5465,7 @@
       "hints_path": "work/U-34/hints/page_179.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_179.json",
       "legacy_placeholder_path": "work/U-34/extract/page_179.json",
       "source_revision_evidence": {
@@ -5203,9 +5475,15 @@
         "evidence_source": "work/U-34/extract/page_179.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-408 whose full title remains unverified: the full-sheet overview, title crop, and source region r1c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-409",
@@ -5219,7 +5497,7 @@
       "hints_path": "work/U-34/hints/page_180.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_180.json",
       "legacy_placeholder_path": "work/U-34/extract/page_180.json",
       "source_revision_evidence": {
@@ -5229,9 +5507,15 @@
         "evidence_source": "work/U-34/extract/page_180.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains only limited drawing content and does not establish a complete process path. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-409 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-410",
@@ -5245,7 +5529,7 @@
       "hints_path": "work/U-34/hints/page_181.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_181.json",
       "legacy_placeholder_path": "work/U-34/extract/page_181.json",
       "source_revision_evidence": {
@@ -5255,9 +5539,15 @@
         "evidence_source": "work/U-34/extract/page_181.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop contains little or no legible engineering topology; other line-bearing areas were not traceable here. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-410 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-411",
@@ -5271,7 +5561,7 @@
       "hints_path": "work/U-34/hints/page_182.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_182.json",
       "legacy_placeholder_path": "work/U-34/extract/page_182.json",
       "source_revision_evidence": {
@@ -5281,9 +5571,15 @@
         "evidence_source": "work/U-34/extract/page_182.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Multiple pipe branches and tag boxes are visible, but full line identifiers/endpoints and ordered inline components are not all inside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-411 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-412",
@@ -5297,7 +5593,7 @@
       "hints_path": "work/U-34/hints/page_183.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_183.json",
       "legacy_placeholder_path": "work/U-34/extract/page_183.json",
       "source_revision_evidence": {
@@ -5307,9 +5603,15 @@
         "evidence_source": "work/U-34/extract/page_183.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: The crop shows stream labels and branches to equipment, but it does not contain both ends of the streams or all off-page references. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-412 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-414",
@@ -5323,7 +5625,7 @@
       "hints_path": "work/U-34/hints/page_184.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_184.json",
       "legacy_placeholder_path": "work/U-34/extract/page_184.json",
       "source_revision_evidence": {
@@ -5333,9 +5635,15 @@
         "evidence_source": "work/U-34/extract/page_184.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r5c4: A distribution run and multiple branches are visible, but the crop alone cannot establish complete endpoints or all line numbers. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-414 whose full title remains unverified: the full-sheet overview, title crop, and source region r10c15 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-416",
@@ -5349,7 +5657,7 @@
       "hints_path": "work/U-34/hints/page_185.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_185.json",
       "legacy_placeholder_path": "work/U-34/extract/page_185.json",
       "source_revision_evidence": {
@@ -5359,9 +5667,15 @@
         "evidence_source": "work/U-34/extract/page_185.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: A service header, vertical drops, and equipment references are visible; complete paths, endpoint identities, and inline components are not resolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-416 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-416",
@@ -5375,7 +5689,7 @@
       "hints_path": "work/U-34/hints/page_186.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_186.json",
       "legacy_placeholder_path": "work/U-34/extract/page_186.json",
       "source_revision_evidence": {
@@ -5385,9 +5699,15 @@
         "evidence_source": "work/U-34/extract/page_186.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: A shared header, multiple branches, and equipment references are visible, but lines continue beyond the crop and many line identities are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-416 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-417",
@@ -5401,7 +5721,7 @@
       "hints_path": "work/U-34/hints/page_187.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_187.json",
       "legacy_placeholder_path": "work/U-34/extract/page_187.json",
       "source_revision_evidence": {
@@ -5411,9 +5731,15 @@
         "evidence_source": "work/U-34/extract/page_187.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Several control/valve and drain connections are visible, but the cropped area does not establish complete piping paths or signal-vs-process relationships. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-417 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-419",
@@ -5427,7 +5753,7 @@
       "hints_path": "work/U-34/hints/page_188.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_188.json",
       "legacy_placeholder_path": "work/U-34/extract/page_188.json",
       "source_revision_evidence": {
@@ -5437,9 +5763,15 @@
         "evidence_source": "work/U-34/extract/page_188.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Relief/drain headers and multiple tagged branches are visible, but full destinations and ordered inline components fall outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-419 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-420",
@@ -5453,7 +5785,7 @@
       "hints_path": "work/U-34/hints/page_189.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_189.json",
       "legacy_placeholder_path": "work/U-34/extract/page_189.json",
       "source_revision_evidence": {
@@ -5463,9 +5795,15 @@
         "evidence_source": "work/U-34/extract/page_189.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows instrument symbols and associated piping, but does not establish complete physical line endpoints; control/measurement indications are not converted to process edges. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-420 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-421",
@@ -5479,7 +5817,7 @@
       "hints_path": "work/U-34/hints/page_190.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_190.json",
       "legacy_placeholder_path": "work/U-34/extract/page_190.json",
       "source_revision_evidence": {
@@ -5489,9 +5827,15 @@
         "evidence_source": "work/U-34/extract/page_190.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows tagged process branches and control-valve references, but complete endpoints and line paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-421 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-422",
@@ -5505,7 +5849,7 @@
       "hints_path": "work/U-34/hints/page_191.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_191.json",
       "legacy_placeholder_path": "work/U-34/extract/page_191.json",
       "source_revision_evidence": {
@@ -5515,9 +5859,15 @@
         "evidence_source": "work/U-34/extract/page_191.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: Several distribution branches are visible, but stream identifiers and complete endpoints cannot be resolved from this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-422 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-423",
@@ -5531,7 +5881,7 @@
       "hints_path": "work/U-34/hints/page_192.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_192.json",
       "legacy_placeholder_path": "work/U-34/extract/page_192.json",
       "source_revision_evidence": {
@@ -5541,9 +5891,15 @@
         "evidence_source": "work/U-34/extract/page_192.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c4: A manifold with multiple tagged drops and equipment connections is visible, but not all line numbers/endpoints or component sequences are contained in this crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-423 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c5 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-425-01",
@@ -5557,7 +5913,7 @@
       "hints_path": "work/U-34/hints/page_193.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_193.json",
       "legacy_placeholder_path": "work/U-34/extract/page_193.json",
       "source_revision_evidence": {
@@ -5567,9 +5923,15 @@
         "evidence_source": "work/U-34/extract/page_193.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows multiple header/branch connections and line labels, but the full path endpoints and cross-sheet identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-425-01 whose full title remains unverified: the full-sheet overview, title crop, and source region r1c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-425-02",
@@ -5583,7 +5945,7 @@
       "hints_path": "work/U-34/hints/page_194.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_194.json",
       "legacy_placeholder_path": "work/U-34/extract/page_194.json",
       "source_revision_evidence": {
@@ -5593,9 +5955,15 @@
         "evidence_source": "work/U-34/extract/page_194.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: Several parallel streams and branches are visible, but destinations and complete component order are clipped beyond the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-425-02 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c1 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-425-03",
@@ -5609,7 +5977,7 @@
       "hints_path": "work/U-34/hints/page_195.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_195.json",
       "legacy_placeholder_path": "work/U-34/extract/page_195.json",
       "source_revision_evidence": {
@@ -5619,9 +5987,15 @@
         "evidence_source": "work/U-34/extract/page_195.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a large header network, but the full direction and all endpoint identities cannot be established from this selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-425-03 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-426-02",
@@ -5635,7 +6009,7 @@
       "hints_path": "work/U-34/hints/page_196.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_196.json",
       "legacy_placeholder_path": "work/U-34/extract/page_196.json",
       "source_revision_evidence": {
@@ -5645,9 +6019,15 @@
         "evidence_source": "work/U-34/extract/page_196.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a complex header and branches; multiple lines are clipped and exact cross-sheet continuation remains unresolved. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-426-02 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-426",
@@ -5661,7 +6041,7 @@
       "hints_path": "work/U-34/hints/page_197.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_197.json",
       "legacy_placeholder_path": "work/U-34/extract/page_197.json",
       "source_revision_evidence": {
@@ -5671,9 +6051,15 @@
         "evidence_source": "work/U-34/extract/page_197.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The crop shows a dense set of process branches, but endpoint identities and component sequences are incomplete. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-426 whose full title remains unverified: the full-sheet overview, title crop, and source region r1c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-426",
@@ -5687,7 +6073,7 @@
       "hints_path": "work/U-34/hints/page_198.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_198.json",
       "legacy_placeholder_path": "work/U-34/extract/page_198.json",
       "source_revision_evidence": {
@@ -5697,9 +6083,15 @@
         "evidence_source": "work/U-34/extract/page_198.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Tagged lines and equipment references are visible, but the selected area does not establish complete paths or component order. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-426 whose full title remains unverified: the full-sheet overview, title crop, and source region r5c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-427",
@@ -5713,7 +6105,7 @@
       "hints_path": "work/U-34/hints/page_199.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_199.json",
       "legacy_placeholder_path": "work/U-34/extract/page_199.json",
       "source_revision_evidence": {
@@ -5723,9 +6115,15 @@
         "evidence_source": "work/U-34/extract/page_199.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Multiple streams, inline items, and equipment references are visible, but their complete end-to-end paths are outside the crop. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-427 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-430",
@@ -5739,7 +6137,7 @@
       "hints_path": "work/U-34/hints/page_200.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_200.json",
       "legacy_placeholder_path": "work/U-34/extract/page_200.json",
       "source_revision_evidence": {
@@ -5749,9 +6147,15 @@
         "evidence_source": "work/U-34/extract/page_200.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: A header/branch arrangement is visible, but endpoints and line-number associations are incomplete in the selected region. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-430 whose full title remains unverified: the full-sheet overview, title crop, and source region r5c8 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-431",
@@ -5765,7 +6169,7 @@
       "hints_path": "work/U-34/hints/page_201.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_201.json",
       "legacy_placeholder_path": "work/U-34/extract/page_201.json",
       "source_revision_evidence": {
@@ -5775,9 +6179,15 @@
         "evidence_source": "work/U-34/extract/page_201.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a dense utility distribution with numerous branch labels; full routes and off-page identities are not established. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-431 whose full title remains unverified: the full-sheet overview, title crop, and source region r2c3 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-432",
@@ -5791,7 +6201,7 @@
       "hints_path": "work/U-34/hints/page_202.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_202.json",
       "legacy_placeholder_path": "work/U-34/extract/page_202.json",
       "source_revision_evidence": {
@@ -5801,9 +6211,15 @@
         "evidence_source": "work/U-34/extract/page_202.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows many parallel line branches and equipment references, but endpoints and ordered components are not all visible. Overview-grid and title-block images were requested but not delivered by the image viewer; drawing identity, title, revision, and sheet identity remain unverified and are intentionally not inferred. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-432 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-433",
@@ -5817,7 +6233,7 @@
       "hints_path": "work/U-34/hints/page_203.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_203.json",
       "legacy_placeholder_path": "work/U-34/extract/page_203.json",
       "source_revision_evidence": {
@@ -5827,9 +6243,15 @@
         "evidence_source": "work/U-34/extract/page_203.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: The crop shows a utility distribution manifold and multiple drops; complete line paths and off-page identities remain unresolved. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Unit 34 - Hydrocracker unit utilities distribution, steam piping and instrument diagram”: the full-sheet overview, title crop, and source region r2c6 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-434",
@@ -5843,7 +6265,7 @@
       "hints_path": "work/U-34/hints/page_204.json",
       "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_204.json",
       "legacy_placeholder_path": "work/U-34/extract/page_204.json",
       "source_revision_evidence": {
@@ -5853,9 +6275,15 @@
         "evidence_source": "work/U-34/extract/page_204.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r3c5: Multiple condensate lines and equipment branches are visible, but full endpoints and line/component ordering are outside the crop. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Unit 34 - Hydrocracker unit utilities distribution, LP condensate piping and instrument diagram”: the full-sheet overview, title crop, and source region r5c5 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     },
     {
       "pid_identifier": "222-34-50-435",
@@ -5869,7 +6297,7 @@
       "hints_path": "work/U-34/hints/page_205.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
       "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "processed_status": "reviewed_no_verified_topology",
       "extraction_json_path": "work/U-34/rebuild/extract/page_205.json",
       "legacy_placeholder_path": "work/U-34/extract/page_205.json",
       "source_revision_evidence": {
@@ -5879,9 +6307,15 @@
         "evidence_source": "work/U-34/extract/page_205.json"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED — Inspected engineering tile r2c2: The selected crop shows steam/condensate branches, but does not resolve complete paths, endpoints, or all inline components. Title-block crop visually confirms drawing identity and revision; overview-grid image was not delivered by the viewer, so overall topology coverage is incomplete. Other nonblank regions were not individually traced. Line numbers and endpoint labels are incomplete at crop boundaries, so no physical line or ordered component path is asserted. Any visible instrument/control/trip indications are not promoted to process connectivity; signal edges and off-page connections remain unverified."
+        "REVIEW_REQUIRED — independent targeted source review completed for the page identified as “Unit 34 - Hydrocracker unit utilities distribution, LP condensate piping and instrument diagram”: the full-sheet overview, title crop, and source region r1c2 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+        "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "reviewed_no_verified_topology",
+        "graph_approved": false,
+        "notes": "Targeted source review and evidence crop completed; no physical or signal endpoint relationship was verified, so page remains REVIEW_REQUIRED and excluded from graph."
+      }
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "page": 51,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-057",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, 34-K-006A/B/C Cylinder Jacket Cooling System Piping & Instrument Diagram",
+    "revision": "1",
+    "issue_status": "Issue for Construction"
+  },
+  "equipment": [
+    {
+      "id": "34-P-111A",
+      "tag": "34-P-111A",
+      "kind": "pump",
+      "notes": "The pump symbol and 34-P-111A tag are clearly printed with its 8-inch AC03 discharge branch. Evidence reviewed in docs/P&IDs/222-34-50-057.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r4c5.png, tiles/r4c6.png, tiles/r5c5.png, tiles/r5c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_051_title_block.png, regions/page_051_cooler_pump_subset.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-P-111B",
+      "tag": "34-P-111B",
+      "kind": "pump",
+      "notes": "The pump symbol and 34-P-111B tag are clearly printed with its 8-inch AC03 discharge branch. Evidence reviewed in docs/P&IDs/222-34-50-057.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r4c5.png, tiles/r4c6.png, tiles/r5c5.png, tiles/r5c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_051_title_block.png, regions/page_051_cooler_pump_subset.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "components": [
+    {
+      "id": "34-MP-111A",
+      "tag": "34-MP-111A",
+      "kind": "electric_motor",
+      "notes": "34-MP-111A is printed directly below pump 34-P-111A and is connected to the pump electrical-motor block. Evidence reviewed in docs/P&IDs/222-34-50-057.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r4c5.png, tiles/r4c6.png, tiles/r5c5.png, tiles/r5c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_051_title_block.png, regions/page_051_cooler_pump_subset.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-MP-111B",
+      "tag": "34-MP-111B",
+      "kind": "electric_motor",
+      "notes": "34-MP-111B is printed directly below pump 34-P-111B and is connected to the pump electrical-motor block. Evidence reviewed in docs/P&IDs/222-34-50-057.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r4c5.png, tiles/r4c6.png, tiles/r5c5.png, tiles/r5c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_051_title_block.png, regions/page_051_cooler_pump_subset.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "docs/P&IDs/222-34-50-057.pdf (PDF page 1)",
+    "overview.png",
+    "overview_grid.png",
+    "tiles/r4c5.png",
+    "tiles/r4c6.png",
+    "tiles/r5c5.png",
+    "tiles/r5c6.png",
+    "tiles/r6c7.png",
+    "tiles/r6c8.png",
+    "tiles/r6c9.png",
+    "regions/page_051_title_block.png",
+    "regions/page_051_cooler_pump_subset.png"
+  ],
+  "unreadable": [
+    "The 8-inch AC03 header topology, cooler 34-E-121A/B branches, instrument loops, MCC/ESD permissives and header endpoints are not fully modeled in this narrow pump/motor subset.",
+    "Pump drain, flange-adapter and valve details remain unresolved as physical paths outside the emitted subset."
+  ]
+}

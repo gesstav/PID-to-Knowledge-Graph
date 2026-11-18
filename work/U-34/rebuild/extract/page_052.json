@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "page": 52,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "222-34-50-058",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, 34-K-006A Cylinder Coolant Piping & Instrument Diagram",
+    "revision": "2"
+  },
+  "equipment": [
+    {
+      "id": "34-K-006A",
+      "tag": "34-K-006A",
+      "kind": "reciprocating_compressor",
+      "name": "Cylinder-coolant system subject compressor",
+      "notes": "The title block explicitly identifies 34-K-006A as the subject of this cylinder-coolant P&ID. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "components": [
+    {
+      "id": "34-K-006A_CRANK_3",
+      "kind": "compressor_crank",
+      "name": "Crank #3, 26 inch bore",
+      "notes": "The source outline is explicitly labeled BORE: 26\", CRANK #3, with flow data 13.6 m3/hr, 227 LPM, 25.6 C inlet and 91 C outlet. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-K-006A_CRANK_3_N31",
+      "tag": "N31",
+      "kind": "nozzle",
+      "name": "Nozzle N31",
+      "notes": "Nozzle label N31 is printed at the left lower connection of the Crank #3 outline in the reviewed crop. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-K-006A_CRANK_3_N32",
+      "tag": "N32",
+      "kind": "nozzle",
+      "name": "Nozzle N32",
+      "notes": "Nozzle label N32 is printed at the right lower connection of the Crank #3 outline in the reviewed crop. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-K-006A_CRANK_3_N33",
+      "tag": "N33",
+      "kind": "nozzle",
+      "name": "Nozzle N33",
+      "notes": "Nozzle label N33 is printed at the upper left connection of the Crank #3 outline in the reviewed crop. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-K-006A_CRANK_3_N34",
+      "tag": "N34",
+      "kind": "nozzle",
+      "name": "Nozzle N34",
+      "notes": "Nozzle label N34 is printed at the upper right connection of the Crank #3 outline in the reviewed crop. Evidence reviewed in docs/P&IDs/222-34-50-058.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r8c8.png, tiles/r8c9.png, tiles/r9c8.png, tiles/r9c9.png, tiles/r11c13.png, tiles/r11c14.png, tiles/r11c15.png, tiles/r11c16.png, regions/page_052_title_block.png, regions/page_052_crank3_monitoring.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "docs/P&IDs/222-34-50-058.pdf (PDF page 1)",
+    "overview.png",
+    "overview_grid.png",
+    "tiles/r8c8.png",
+    "tiles/r8c9.png",
+    "tiles/r9c8.png",
+    "tiles/r9c9.png",
+    "tiles/r11c13.png",
+    "tiles/r11c14.png",
+    "tiles/r11c15.png",
+    "tiles/r11c16.png",
+    "regions/page_052_title_block.png",
+    "regions/page_052_crank3_monitoring.png"
+  ],
+  "unreadable": [
+    "Only the labeled Crank #3 and N31-N34 connection points are transcribed; their complete line numbers and far-end destinations are not resolved in the selected crop.",
+    "The three-sheet cylinder-coolant system, jackets, heater/cooler branches, valves, drain/vent circuits and monitoring logic remain unresolved. The title block shows revision 2 but no separate issue-status wording was verified."
+  ]
+}

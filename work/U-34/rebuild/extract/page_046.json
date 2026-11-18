@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "page": 46,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-055",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, 34-K-006B Frame & Drive Train Monitoring Piping & Instrument Diagram",
+    "revision": "1",
+    "issue_status": "Issue for Construction"
+  },
+  "equipment": [
+    {
+      "id": "34-K-006B",
+      "tag": "34-K-006B",
+      "kind": "reciprocating_compressor",
+      "name": "Frame and drive train",
+      "notes": "The title block explicitly identifies the subject train as 34-K-006B and the source diagram is its monitoring sheet. Evidence reviewed in docs/P&IDs/222-34-50-055.pdf (PDF page 2), overview.png, overview_grid.png, tiles/r5c3.png, tiles/r5c4.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_046_title_block.png, regions/page_046_crank1_instruments.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "components": [
+    {
+      "id": "34-K-006B_CRANK_1",
+      "kind": "compressor_crank",
+      "name": "Crank #1",
+      "notes": "The dashed crank package boundary and printed label CRANK #1 are legible in the targeted source crop. Evidence reviewed in docs/P&IDs/222-34-50-055.pdf (PDF page 2), overview.png, overview_grid.png, tiles/r5c3.png, tiles/r5c4.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_046_title_block.png, regions/page_046_crank1_instruments.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-K-006B_DISTANCE_PIECE_1",
+      "kind": "distance_piece",
+      "name": "Distance Piece 1",
+      "notes": "The adjacent source rectangle is explicitly labeled DISTANCE PIECE 1 and is part of the reviewed crank train. Evidence reviewed in docs/P&IDs/222-34-50-055.pdf (PDF page 2), overview.png, overview_grid.png, tiles/r5c3.png, tiles/r5c4.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_046_title_block.png, regions/page_046_crank1_instruments.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "ZE-1814",
+      "tag": "ZE-1814",
+      "location": "field",
+      "measures": {
+        "item": "34-K-006B_DISTANCE_PIECE_1"
+      },
+      "notes": "ZE-1814 is printed at the sensor connected to Distance Piece 1; the direct sensing attachment is source-visible. Evidence reviewed in docs/P&IDs/222-34-50-055.pdf (PDF page 2), overview.png, overview_grid.png, tiles/r5c3.png, tiles/r5c4.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_046_title_block.png, regions/page_046_crank1_instruments.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "PT-1868",
+      "tag": "PT-1868",
+      "location": "field",
+      "measures": {
+        "item": "34-K-006B_CRANK_1"
+      },
+      "notes": "PT-1868 is printed at a pressure tap attached to the Crank #1 package. Evidence reviewed in docs/P&IDs/222-34-50-055.pdf (PDF page 2), overview.png, overview_grid.png, tiles/r5c3.png, tiles/r5c4.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_046_title_block.png, regions/page_046_crank1_instruments.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "docs/P&IDs/222-34-50-055.pdf (PDF page 2)",
+    "overview.png",
+    "overview_grid.png",
+    "tiles/r5c3.png",
+    "tiles/r5c4.png",
+    "tiles/r6c7.png",
+    "tiles/r6c8.png",
+    "tiles/r6c9.png",
+    "regions/page_046_title_block.png",
+    "regions/page_046_crank1_instruments.png"
+  ],
+  "unreadable": [
+    "Only the explicitly labeled Crank #1, Distance Piece 1, ZE and PT subset is transcribed; suction/discharge stages, other cranks, trip transmitters, shutdown logic and vendor monitoring networks remain unresolved.",
+    "No physical line numbers or interlock signal paths were asserted where the reviewed source crop did not show a uniquely traceable endpoint pair."
+  ]
+}

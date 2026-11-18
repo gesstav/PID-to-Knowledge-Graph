@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "page": 95,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-128",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, Deethanizer Intercooler Cla, Piping & Instrument Diagram",
+    "revision": "5",
+    "issue_status": "As Built (source revision table)"
+  },
+  "equipment": [
+    {
+      "id": "34-P-067B",
+      "tag": "34-P-067B",
+      "kind": "pump",
+      "name": "Deethanizer intercooler pump B",
+      "notes": "The lower pump-B symbol and underlined tag 34-P-067B are legible in the targeted source crop."
+    }
+  ],
+  "components": [
+    {
+      "id": "FG-654",
+      "tag": "FG-654",
+      "kind": "flow_element",
+      "notes": "FG-654 is legible on the pump-area 1-inch PL circuit. No controller or signal endpoint is asserted."
+    }
+  ],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_P067B_TO_CD3412827",
+      "line_number": "1\"-CD-3412827-AA53",
+      "size": "1\"",
+      "service": "CD",
+      "from": "34-P-067B",
+      "to": "OPC_CD3412827",
+      "flow_direction": "shown",
+      "notes": "The targeted crop traces the pump-B closed-drain branch to the labeled 1-inch CD header endpoint; the branch is not promoted beyond that verified endpoint."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_CD3412827",
+      "name": "Pump-B CD branch endpoint",
+      "direction": "out",
+      "line_number": "1\"-CD-3412827-AA53",
+      "notes": "The labeled CD branch exits the reviewed pump region. Its destination drawing and receiving item were not verified."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "overview.png",
+    "tiles/r4c4.png",
+    "tiles/r5c5.png",
+    "tiles/r5c6.png",
+    "tiles/r5c7.png",
+    "tiles/r6c8.png",
+    "regions/page_095_main_circuit.png",
+    "regions/page_095_vessel_controls.png",
+    "regions/page_095_bottom_circuit.png",
+    "regions/page_095_title_block.png"
+  ],
+  "unreadable": [
+    "Only the source-visible P-067B closed-drain branch is traced. The intercooler process circuits, companion pump, vessels, relief paths, control valves and off-page destinations remain untraced.",
+    "FG-654 is retained as a component without a signal edge because no complete signal endpoint pair was verified. Other instrument, control, interlock and trip routes remain unresolved."
+  ]
+}

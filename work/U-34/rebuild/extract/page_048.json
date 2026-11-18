@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "page": 48,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-056",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, 34-K-006A Cylinder Lube Oil Piping & Instrument Diagram",
+    "revision": "1",
+    "issue_status": "Issue for Construction"
+  },
+  "equipment": [
+    {
+      "id": "34-E-124",
+      "tag": "34-E-124",
+      "kind": "tank",
+      "name": "8 litre minimum-capacity cylinder-lube-oil reservoir",
+      "notes": "The vessel outline, 34-E-124, and MIN. 8 LITRE CAPACITY text are printed together in the reviewed crop. Evidence reviewed in docs/P&IDs/222-34-50-056.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r2c5.png, tiles/r2c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_048_title_block.png, regions/page_048_reservoir_strainers.png; each path is included in tiles_reviewed.",
+      "attributes": {
+        "minimum_capacity_litres": 8
+      }
+    }
+  ],
+  "components": [
+    {
+      "id": "34-E-124_STRAINER_L",
+      "kind": "strainer",
+      "name": "Y-type strainer, 100 mesh, left branch",
+      "notes": "The left diamond strainer symbol is explicitly marked Y TYPE STRAINER 100 MESH and is connected to the reservoir outlet header. Evidence reviewed in docs/P&IDs/222-34-50-056.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r2c5.png, tiles/r2c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_048_title_block.png, regions/page_048_reservoir_strainers.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "34-E-124_STRAINER_R",
+      "kind": "strainer",
+      "name": "Y-type strainer, 100 mesh, right branch",
+      "notes": "The right diamond strainer symbol is explicitly marked Y TYPE STRAINER 100 MESH and is connected to the reservoir outlet header. Evidence reviewed in docs/P&IDs/222-34-50-056.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r2c5.png, tiles/r2c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_048_title_block.png, regions/page_048_reservoir_strainers.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "TSHH-1789",
+      "tag": "TSHH-1789",
+      "location": "field",
+      "measures": {
+        "item": "34-E-124"
+      },
+      "notes": "TSHH-1789 is printed on the upper heater/temperature-switch connection shown against reservoir 34-E-124. Evidence reviewed in docs/P&IDs/222-34-50-056.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r2c5.png, tiles/r2c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_048_title_block.png, regions/page_048_reservoir_strainers.png; each path is included in tiles_reviewed."
+    },
+    {
+      "id": "TSHL-1790",
+      "tag": "TSHL-1790",
+      "location": "field",
+      "measures": {
+        "item": "34-E-124"
+      },
+      "notes": "TSHL-1790 is printed on the lower heater/temperature-switch connection shown against reservoir 34-E-124. Evidence reviewed in docs/P&IDs/222-34-50-056.pdf (PDF page 1), overview.png, overview_grid.png, tiles/r2c5.png, tiles/r2c6.png, tiles/r6c7.png, tiles/r6c8.png, tiles/r6c9.png, regions/page_048_title_block.png, regions/page_048_reservoir_strainers.png; each path is included in tiles_reviewed."
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "docs/P&IDs/222-34-50-056.pdf (PDF page 1)",
+    "overview.png",
+    "overview_grid.png",
+    "tiles/r2c5.png",
+    "tiles/r2c6.png",
+    "tiles/r6c7.png",
+    "tiles/r6c8.png",
+    "tiles/r6c9.png",
+    "regions/page_048_title_block.png",
+    "regions/page_048_reservoir_strainers.png"
+  ],
+  "unreadable": [
+    "The reservoir branch connections, isolations and heater/control details are visible, but full line numbers and downstream pump/cylinder destinations are not asserted in this subset.",
+    "Remaining divider blocks, cycle-rate instruments, prefill/manual isolation circuitry and the package's pressure interlocks remain unresolved."
+  ]
+}

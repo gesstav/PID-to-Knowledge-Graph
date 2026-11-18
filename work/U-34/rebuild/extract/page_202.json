@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "page": 202,
+  "sheet": {
+    "drawing_type": "pid"
+  },
+  "equipment": [],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "docs/P&IDs/222-34-50-432.pdf (PDF page 1)",
+    "page_202/overview.png",
+    "page_202/overview_grid.png",
+    "tiles/r3c4.png",
+    "rebuild/regions/page_202_target_r3c4.png",
+    "rebuild/regions/page_202_title_block.png"
+  ],
+  "unreadable": [
+    "REVIEW_REQUIRED — independent targeted source review completed for source sheet 222-34-50-432 whose full title remains unverified: the full-sheet overview, title crop, and source region r3c4 were inspected. No physical endpoint pair, ordered inline path, or signal relationship could be followed with sufficient source certainty in the reviewed region; none is approved or inferred.",
+    "The targeted crop is retained as evidence under rebuild/regions. Additional branches, off-page continuations, line-number crossings, controls, and title/revision details not legibly traceable in that crop remain unresolved pending endpoint-level review."
+  ]
+}
