@@ -177,6 +177,60 @@ def test_accepts_duplicate_tag_only_with_verified_identity_evidence(tmp_path):
     assert {p.page for p in merged.provenance} == {1, 2}
 
 
+def test_validates_independent_exchanger_process_sides(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    second = tmp_path / "page_2.json"
+    data = json.loads(second.read_text())
+    data["equipment"] = [
+        {"id": "P-002", "tag": "P-002", "kind": "heat_exchanger", "notes": "visible"},
+        *[
+            {"id": tag, "tag": tag, "kind": "pump", "notes": "visible"}
+            for tag in ("P-002A", "P-002B", "P-002C", "P-002D")
+        ],
+    ]
+    data["off_page_connectors"] = []
+    data["lines"] = [
+        {"id": "side_a_in", "from": "P-002A", "to": "P-002", "service": "PL", "notes": "traced"},
+        {"id": "side_a_out", "from": "P-002", "to": "P-002B", "service": "PL", "notes": "traced"},
+        {"id": "side_b_in", "from": "P-002C", "to": "P-002", "service": "PL", "notes": "traced"},
+        {"id": "side_b_out", "from": "P-002", "to": "P-002D", "service": "PL", "notes": "traced"},
+    ]
+    data["equipment"][0]["attributes"] = {
+        "verified_single_circuit_lines": [
+            "side_a_in", "side_a_out", "side_b_in", "side_b_out",
+        ],
+        "verified_process_sides": {
+            "process_a": {"inlet": "side_a_in", "outlet": "side_a_out"},
+            "process_b": {"inlet": "side_b_in", "outlet": "side_b_out"},
+        },
+    }
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    graph, _ = build.build_verified(manifest, approved, {"matched": []})
+    exchanger = next(node for node in graph.nodes if node.id == "P-002")
+    assert set(exchanger.attributes["verified_process_sides"]) == {"process_a", "process_b"}
+
+    data["equipment"][0]["attributes"]["verified_process_sides"]["process_b"] = {
+        "inlet": "side_b_out", "outlet": "side_b_in",
+    }
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    with pytest.raises(ValueError, match="invalid process_b process side"):
+        build.build_verified(manifest, approved, {"matched": []})
+
+    data["equipment"][0]["attributes"] = {
+        "verified_single_circuit_lines": ["side_a_in", "side_a_out"],
+        "verified_independent_process_lines": ["side_b_in", "side_b_out"],
+    }
+    second.write_text(json.dumps(data))
+    approved = build.load_approved(tmp_path, manifest)
+    graph, _ = build.build_verified(manifest, approved, {"matched": []})
+    exchanger = next(node for node in graph.nodes if node.id == "P-002")
+    assert exchanger.attributes["verified_independent_process_lines"] == [
+        "side_b_in", "side_b_out",
+    ]
+
+
 def test_does_not_infer_item_link_for_connector_with_an_explicit_line(tmp_path):
     manifest = fixture_manifest(tmp_path)
     second = tmp_path / "page_2.json"

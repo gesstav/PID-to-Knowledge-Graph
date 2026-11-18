@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 89,
-    "REVIEW_REQUIRED": 116
+    "NEW_EXTRACTED": 90,
+    "REVIEW_REQUIRED": 115
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -2165,27 +2165,20 @@
       "title_crop_path": null,
       "hints_path": "work/U-34/hints/page_68.json",
       "extraction_route": "Vector drawing whose text was converted to outlines (no text layer): render from vectors at high resolution, OCR the render for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "reviewed_no_verified_topology",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_068.json",
       "legacy_placeholder_path": "work/U-34/extract/page_68.json",
       "source_revision_evidence": {
-        "drawing_number": "222-34-50-101",
-        "revision": "2",
-        "issue_status": null,
-        "evidence_source": "work/U-34/rebuild/extract/page_068.json"
+        "drawing_number": "01990-34-50-101",
+        "revision": "9",
+        "issue_status": "As Built (revision history)",
+        "evidence_source": "docs/P&IDs/222-34-50-101.pdf (visually reviewed targeted outlet and title regions)"
       },
       "unreadable_unresolved_items": [
-        "Relationship status: NONE APPROVED. The overview and targeted title/main source regions were reviewed, but no physical line endpoint pair was source-traced with sufficient confidence for a topology assertion.",
-        "No physical or signal relationships are inferred from tag proximity, parallel appearance, line continuity across dense vendor detail, or neighboring sheets.",
-        "The drawing contains dense equipment, valve, instrument, connector and package-detail content. Endpoints, flow paths, reciprocal off-page references and signal destinations require further targeted tracing before any relationship-bearing extraction can be approved."
+        "Only the 34-C-040 bottom outlet to sheet 107 is traced. Overhead, feed, pumps, exchangers, branches, connectors, instruments and signals remain unresolved."
       ],
-      "last_validation_result": {
-        "schema_valid": true,
-        "status": "reviewed_no_verified_topology",
-        "graph_approved": false,
-        "notes": "Independent targeted source review completed; no safely traceable physical or signal endpoint relationship was verified, so topology remains REVIEW_REQUIRED."
-      }
+      "last_validation_result": {"schema_valid": true, "status": "verified_subset", "graph_approved": true, "notes": "Targeted source review verified the C-040-to-sheet-107 equipment relationship; remaining content stays unresolved."}
     },
     {
       "pid_identifier": "222-34-50-102",
@@ -2524,7 +2517,7 @@
         "evidence_source": "work/U-34/rebuild/extract/page_079.json"
       },
       "unreadable_unresolved_items": [
-        "The sheet 103 hydrocarbons through 34-E-045 to 34-V-051, preflash overhead through PV-314 to sheet 116, and preflash bottoms through XV-312 and pumps 34-P-044A/B to sheet 113 are traced. The exchanger's other circuit, valve bypass, pump ancillary circuits, other branches and connectors, instruments and signals remain untraced."
+        "The sheet 103 hydrocarbons through 34-E-045 to 34-V-051, the independent 34-E-045 outlet to 34-E-052 on sheet 121, preflash overhead through PV-314 to sheet 116, and preflash bottoms through XV-312 and pumps 34-P-044A/B to sheet 113 are traced. The independent exchanger side's upstream/return path and shell/tube pairing, valve bypass, pump ancillary circuits, other branches and connectors, instruments and signals remain untraced."
       ],
       "last_validation_result": {
         "schema_valid": true,
@@ -2617,7 +2610,7 @@
         "evidence_source": "work/U-34/rebuild/extract/page_082.json"
       },
       "unreadable_unresolved_items": [
-        "The remaining exchanger, reflux, overhead, offgas, relief and side-stream circuits are not traced.",
+        "The fractionator overhead to sheet 124, kerosene side draw and vapor return to sheet 121, and heavy-naphtha side draw and vapor return to sheet 122 are traced. Remaining reflux, offgas, relief, side-stream and exchanger circuits are unresolved.",
         "All tray/level/pressure/control and shutdown signal routes remain unresolved."
       ],
       "last_validation_result": {
@@ -2804,7 +2797,7 @@
         "evidence_source": "work/U-34/rebuild/extract/page_088.json"
       },
       "unreadable_unresolved_items": [
-        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, the kerosene stripper feed and vapor return to sheet 115, and the stripper bottom through P-049A/B to sheet 119 are traced. Their sheet 115 connections remain unlinked until the split-sheet fractionator identity is explicitly reviewed; the reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."
+        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, both independent 34-E-052 process sides, the kerosene stripper feed and vapor return to sheet 115, and the stripper bottom through P-049A/B to sheet 119 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler branches, equipment, connectors, instruments and signals remain untraced. No E-052 shell/tube assignment is inferred."
       ],
       "last_validation_result": {
         "schema_valid": true,

@@ -5,11 +5,11 @@
     "page_count": 205,
     "queue_entries": 205
   },
-  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_105.json",
-  "reconciliation_sha256": "3ac66f49f496cbbafb6952ba6c5e65a592553a3693a7ec4b6883b543c86525a9",
+  "reconciliation_path": "work/U-34/rebuild/connector_reconciliation/corpus_batch_106.json",
+  "reconciliation_sha256": "fcb7a5ed8ebaf39a4cc9f87d5ecb7f4645f764117aea8c7fcdd7dfafd9fa2a64",
   "dispositions": {
-    "NEW_EXTRACTED": 89,
-    "REVIEW_REQUIRED": 116
+    "NEW_EXTRACTED": 90,
+    "REVIEW_REQUIRED": 115
   },
   "contributing_pages": [
     {
@@ -526,6 +526,17 @@
       ]
     },
     {
+      "page": 68,
+      "drawing_number": "01990-34-50-101",
+      "source_pdf": "docs/P&IDs/222-34-50-101.pdf",
+      "disposition": "NEW_EXTRACTED",
+      "extraction_path": "work/U-34/rebuild/extract/page_068.json",
+      "extraction_sha256": "08d3bd282d09030a38911f766530016f30dba2bb968af9c06e00813ee4930285",
+      "unresolved": [
+        "Only the 34-C-040 bottom outlet to sheet 107 is traced. Overhead, feed, pumps, exchangers, branches, connectors, instruments and signals remain unresolved."
+      ]
+    },
+    {
       "page": 70,
       "drawing_number": "222-34-50-103",
       "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
@@ -633,9 +644,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_079.json",
-      "extraction_sha256": "a26aceb381338781fd2392cfecb721f083c33f76202a3e46a9c1d478938719b8",
+      "extraction_sha256": "911f13797e277ea62cc0c174e3dd9283f280c608a90158471db707536e12ced4",
       "unresolved": [
-        "The sheet 103 hydrocarbons through 34-E-045 to 34-V-051, preflash overhead through PV-314 to sheet 116, and preflash bottoms through XV-312 and pumps 34-P-044A/B to sheet 113 are traced. The exchanger's other circuit, valve bypass, pump ancillary circuits, other branches and connectors, instruments and signals remain untraced."
+        "The sheet 103 hydrocarbons through 34-E-045 to 34-V-051, the independent 34-E-045 outlet to 34-E-052 on sheet 121, preflash overhead through PV-314 to sheet 116, and preflash bottoms through XV-312 and pumps 34-P-044A/B to sheet 113 are traced. The independent exchanger side's upstream/return path and shell/tube pairing, valve bypass, pump ancillary circuits, other branches and connectors, instruments and signals remain untraced."
       ]
     },
     {
@@ -666,9 +677,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-115.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_082.json",
-      "extraction_sha256": "a553c3390d3697bafd33cf39a959722dfe68a358ac0e65d52e054b2cfa4013b5",
+      "extraction_sha256": "e995990c6ce684b1533f115062ee60e4df0466460a43b65bea83ff96597364ea",
       "unresolved": [
-        "The remaining exchanger, reflux, overhead, offgas, relief and side-stream circuits are not traced.",
+        "The fractionator overhead to sheet 124, kerosene side draw and vapor return to sheet 121, and heavy-naphtha side draw and vapor return to sheet 122 are traced. Remaining reflux, offgas, relief, side-stream and exchanger circuits are unresolved.",
         "All tray/level/pressure/control and shutdown signal routes remain unresolved."
       ]
     },
@@ -733,9 +744,9 @@
       "source_pdf": "docs/P&IDs/222-34-50-121.pdf",
       "disposition": "NEW_EXTRACTED",
       "extraction_path": "work/U-34/rebuild/extract/page_088.json",
-      "extraction_sha256": "510486aae5965e2c90e17c02cd4b0da21dcd7780feed3c00bc28be0e444ad62b",
+      "extraction_sha256": "28d0a9c0588452b9a76f47e4bc1941b03dcecaf6d9cba163c80dce18532baa00",
       "unresolved": [
-        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, the kerosene stripper feed and vapor return to sheet 115, and the stripper bottom through P-049A/B to sheet 119 are traced. Their sheet 115 connections remain unlinked until the split-sheet fractionator identity is explicitly reviewed; the reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler circuits, other equipment and branches, connectors, instruments and signals remain untraced."
+        "Fractionator bottoms through the heating circuit of 34-E-052 and FV-345 to sheet 104, both independent 34-E-052 process sides, the kerosene stripper feed and vapor return to sheet 115, and the stripper bottom through P-049A/B to sheet 119 are traced. The reciprocal sheet 112 exchanger circuit, bypasses, other kerosene stripper and reboiler branches, equipment, connectors, instruments and signals remain untraced. No E-052 shell/tube assignment is inferred."
       ]
     },
     {
@@ -1035,14 +1046,14 @@
       ]
     }
   ],
-  "nodes": 1212,
-  "edges": 1216,
+  "nodes": 1228,
+  "edges": 1240,
   "edges_by_type": {
-    "FLOWS_TO": 1109,
+    "FLOWS_TO": 1132,
     "SIGNAL_TO": 18,
-    "PART_OF": 89
+    "PART_OF": 90
   },
-  "verified_connector_matches": 119,
+  "verified_connector_matches": 126,
   "unresolved_connectors": [
     {
       "page": 19,
@@ -1208,12 +1219,6 @@
     },
     {
       "page": 74,
-      "id": "OPC_34-50-101_PZ3410112",
-      "tag": "34-50-101",
-      "line_number": "8\"-PZ-3410112-AA55"
-    },
-    {
-      "page": 74,
       "id": "OPC_34-50-202_PL3410720",
       "tag": "34-50-202",
       "line_number": "6\"-PL-3410720-BA22"
@@ -1247,48 +1252,6 @@
       "id": "OPC_34-50-114_PL3411303",
       "tag": "34-50-114",
       "line_number": "6\"-PL-3411303-BA55"
-    },
-    {
-      "page": 82,
-      "id": "OPC_FC_C052_OVERHEAD",
-      "tag": null,
-      "line_number": null
-    },
-    {
-      "page": 88,
-      "id": "OPC_34-50-112_PL3411206",
-      "tag": "34-50-112",
-      "line_number": "8\"-PL-3411206-BA55"
-    },
-    {
-      "page": 88,
-      "id": "OPC_34-50-115_PL3411505",
-      "tag": "34-50-115",
-      "line_number": "14\"-PL-3411505-AA22"
-    },
-    {
-      "page": 88,
-      "id": "OPC_34-50-115_PG3412101",
-      "tag": "34-50-115",
-      "line_number": "12\"-PG-3412101-AA22"
-    },
-    {
-      "page": 89,
-      "id": "OPC_34-50-115_PL3411504",
-      "tag": "34-50-115",
-      "line_number": "10\"-PL-3411504-AA22"
-    },
-    {
-      "page": 89,
-      "id": "OPC_34-50-115_PG3412201",
-      "tag": "34-50-115",
-      "line_number": "14\"-PG-3412201-AA22"
-    },
-    {
-      "page": 91,
-      "id": "OPC_34-50-115_PG3411501",
-      "tag": "34-50-115",
-      "line_number": "34\"-PG-3411501-AA22"
     },
     {
       "page": 93,
@@ -2211,6 +2174,24 @@
         "id": "OPC_34-50-031_LC3404460"
       }
     ],
+    "34-50-107": [
+      {
+        "page": 68,
+        "id": "OPC_34-50-107_PZ3410112"
+      },
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PG3410701"
+      },
+      {
+        "page": 75,
+        "id": "OPC_34-50-107_PL3410806"
+      },
+      {
+        "page": 81,
+        "id": "OPC_34-50-107_LS3411410"
+      }
+    ],
     "34-50-106": [
       {
         "page": 70,
@@ -2257,6 +2238,18 @@
       {
         "page": 71,
         "id": "OPC_34-50-121_PL3412105"
+      },
+      {
+        "page": 79,
+        "id": "OPC_34-50-121_PL3411206"
+      },
+      {
+        "page": 82,
+        "id": "OPC_34-50-121_PL3411505"
+      },
+      {
+        "page": 82,
+        "id": "OPC_34-50-121_PG3412101"
       },
       {
         "page": 86,
@@ -2319,20 +2312,6 @@
         "id": "OPC_34-50-108_PL3410806"
       }
     ],
-    "34-50-107": [
-      {
-        "page": 75,
-        "id": "OPC_34-50-107_PG3410701"
-      },
-      {
-        "page": 75,
-        "id": "OPC_34-50-107_PL3410806"
-      },
-      {
-        "page": 81,
-        "id": "OPC_34-50-107_LS3411410"
-      }
-    ],
     "34-50-116": [
       {
         "page": 79,
@@ -2367,6 +2346,42 @@
       {
         "page": 83,
         "id": "OPC_34-50-113_PZ3411302"
+      }
+    ],
+    "34-50-124": [
+      {
+        "page": 82,
+        "id": "OPC_34-50-124_PG3411501"
+      },
+      {
+        "page": 90,
+        "id": "OPC_34-50-124_PL3412407"
+      },
+      {
+        "page": 97,
+        "id": "OPC_34-50-124_PL3412411"
+      }
+    ],
+    "34-50-122": [
+      {
+        "page": 82,
+        "id": "OPC_34-50-122_PL3411504"
+      },
+      {
+        "page": 82,
+        "id": "OPC_34-50-122_PG3412201"
+      },
+      {
+        "page": 84,
+        "id": "OPC_34-50-122_PL3411707"
+      },
+      {
+        "page": 92,
+        "id": "OPC_34-50-122_PL3412204"
+      },
+      {
+        "page": 98,
+        "id": "OPC_34-50-122_PL3412207"
       }
     ],
     "34-50-117": [
@@ -2425,20 +2440,6 @@
         "id": "OPC_34-50-140_PZ3414002"
       }
     ],
-    "34-50-122": [
-      {
-        "page": 84,
-        "id": "OPC_34-50-122_PL3411707"
-      },
-      {
-        "page": 92,
-        "id": "OPC_34-50-122_PL3412204"
-      },
-      {
-        "page": 98,
-        "id": "OPC_34-50-122_PL3412207"
-      }
-    ],
     "34-50-119": [
       {
         "page": 87,
@@ -2495,16 +2496,6 @@
       {
         "page": 99,
         "id": "OPC_34-50-131_PL3413217"
-      }
-    ],
-    "34-50-124": [
-      {
-        "page": 90,
-        "id": "OPC_34-50-124_PL3412407"
-      },
-      {
-        "page": 97,
-        "id": "OPC_34-50-124_PL3412411"
       }
     ],
     "34-50-130": [
@@ -2644,9 +2635,9 @@
       }
     ]
   },
-  "nodes_with_provenance": 1211,
-  "primitive_nodes": 1211,
-  "edges_with_provenance": 1216,
+  "nodes_with_provenance": 1227,
+  "primitive_nodes": 1227,
+  "edges_with_provenance": 1240,
   "derived_edges": 0,
   "issues": [
     {

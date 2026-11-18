@@ -235,18 +235,66 @@ def build_verified(
         for item in extraction.equipment:
             if item.id in exchangers and incident_lines[item.id]:
                 reviewed = item.attributes.get("verified_single_circuit_lines")
+                independent = item.attributes.get("verified_independent_process_lines", [])
                 if (
                     not isinstance(reviewed, list)
                     or not all(isinstance(line_id, str) for line_id in reviewed)
-                    or set(reviewed) != incident_lines[item.id]
-                    or None in services[item.id]
+                    or not isinstance(independent, list)
+                    or not all(isinstance(line_id, str) for line_id in independent)
+                    or set(reviewed) & set(independent)
+                    or set(reviewed) | set(independent) != incident_lines[item.id]
+                    or any(
+                        circuit_ends[item.id][line_id][0] is None
+                        for line_id in set(reviewed) | set(independent)
+                    )
                 ):
                     raise ValueError(
                         f"Page {extraction.page}: exchanger {item.id} needs circuit separation"
                     )
-                if len(services[item.id]) > 1:
+                sides = item.attributes.get("verified_process_sides")
+                if sides is not None:
+                    if not isinstance(sides, dict) or not sides:
+                        raise ValueError(
+                            f"Page {extraction.page}: exchanger {item.id} has invalid process sides"
+                        )
+                    side_lines: list[str] = []
+                    for side_name, side in sides.items():
+                        if (
+                            not isinstance(side_name, str)
+                            or not side_name.strip()
+                            or not isinstance(side, dict)
+                            or set(side) != {"inlet", "outlet"}
+                        ):
+                            raise ValueError(
+                                f"Page {extraction.page}: exchanger {item.id} "
+                                "has incomplete process-side evidence"
+                            )
+                        inlet, outlet = side["inlet"], side["outlet"]
+                        if (
+                            inlet not in circuit_ends[item.id]
+                            or outlet not in circuit_ends[item.id]
+                            or circuit_ends[item.id][inlet][1] != "in"
+                            or circuit_ends[item.id][outlet][1] != "out"
+                        ):
+                            raise ValueError(
+                                f"Page {extraction.page}: exchanger {item.id} "
+                                f"has an invalid {side_name} process side"
+                            )
+                        side_lines.extend((inlet, outlet))
+                    if len(side_lines) != len(set(side_lines)) or set(side_lines) != set(reviewed):
+                        raise ValueError(
+                            f"Page {extraction.page}: exchanger {item.id} process sides "
+                            "must partition the verified circuit lines"
+                        )
+                reviewed_services = {
+                    circuit_ends[item.id][line_id][0] for line_id in reviewed
+                }
+                if len(reviewed_services) > 1:
                     transition = item.attributes.get("verified_service_transition")
-                    ends = circuit_ends[item.id]
+                    ends = {
+                        line_id: circuit_ends[item.id][line_id]
+                        for line_id in reviewed
+                    }
                     if (
                         not isinstance(transition, dict)
                         or not isinstance(transition.get("evidence"), str)

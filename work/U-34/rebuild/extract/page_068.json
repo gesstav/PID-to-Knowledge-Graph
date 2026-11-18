@@ -3,27 +3,34 @@
   "page": 68,
   "sheet": {
     "drawing_type": "pid",
-    "drawing_number": "222-34-50-101",
-    "title": null,
-    "revision": "2"
+    "drawing_number": "01990-34-50-101",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Fractionation Section, HT HP Stripper & Overhead Pumps, Piping & Instrument Diagram",
+    "revision": "9",
+    "issue_status": "As Built (revision history)"
   },
-  "equipment": [],
+  "equipment": [
+    {"id": "34-C-040", "tag": "34-C-040", "kind": "column", "name": "HT HP stripper", "notes": "The column tag and symbol, and its lower process outlet to sheet 107, are verified in the source-render region."}
+  ],
   "components": [],
   "instruments": [],
-  "lines": [],
+  "lines": [
+    {"id": "L_C040_TO_107", "line_number": "8\"-PZ-3410112-AA55", "size": "8\"", "service": "PZ", "from": "34-C-040", "to": "OPC_34-50-107_PZ3410112", "flow_direction": "shown", "notes": "The HT HP stripper bottom outlet is traced down and left to drawing 34-50-107; the 235°C-HC condition is printed at the outlet."}
+  ],
   "signals": [],
-  "off_page_connectors": [],
+  "off_page_connectors": [
+    {"id": "OPC_34-50-107_PZ3410112", "tag": "34-50-107", "name": "HT HP stripper bottoms to 34-C-042", "direction": "out", "other_drawing": "34-50-107", "other_item": "34-C-042", "line_number": "8\"-PZ-3410112-AA55", "notes": "Connector, destination drawing, destination equipment, line number and 235°C-HC condition are verified against the reciprocal approved sheet 107 record."}
+  ],
   "boundaries": [],
   "tiles_reviewed": [
     "docs/P&IDs/222-34-50-101.pdf (PDF page 1)",
     "work/U-34/pages/page_68/overview.png",
     "work/U-34/pages/page_68/overview_grid.png",
     "work/U-34/pages/page_68/regions/page_068_title.png",
-    "work/U-34/pages/page_68/regions/page_068_main.png"
+    "work/U-34/pages/page_68/regions/page_068_main.png",
+    "source_render_crop:HT HP stripper outlet (page.png, normalized x=0.02..0.52, y=0.42..0.97)",
+    "source_render_crop:title (page.png, normalized x=0.81..0.997, y=0.78..0.995)"
   ],
   "unreadable": [
-    "Relationship status: NONE APPROVED. The overview and targeted title/main source regions were reviewed, but no physical line endpoint pair was source-traced with sufficient confidence for a topology assertion.",
-    "No physical or signal relationships are inferred from tag proximity, parallel appearance, line continuity across dense vendor detail, or neighboring sheets.",
-    "The drawing contains dense equipment, valve, instrument, connector and package-detail content. Endpoints, flow paths, reciprocal off-page references and signal destinations require further targeted tracing before any relationship-bearing extraction can be approved."
+    "Only the 34-C-040 bottom outlet to sheet 107 is traced. Overhead, feed, pumps, exchangers, branches, connectors, instruments and signals remain unresolved."
   ]
 }
