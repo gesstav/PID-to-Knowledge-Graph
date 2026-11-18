@@ -1,0 +1,109 @@
+{
+  "batch": "corpus_batch_088",
+  "page": 119,
+  "drawing_number": "01990-34-50-152",
+  "source_pdf": "docs/P&IDs/222-34-50-152.pdf",
+  "extraction_path": "work/U-34/rebuild/extract/page_119.json",
+  "extraction_sha256": "c03afb307117ef9bef38a4729fa9be0aec380a531f053414a3c9758af1967c50",
+  "reviewed_regions": [
+    "overview.png",
+    "tiles/r1c1.png",
+    "tiles/r1c2.png",
+    "tiles/r1c3.png",
+    "tiles/r1c4.png",
+    "tiles/r2c1.png",
+    "tiles/r2c2.png",
+    "tiles/r2c3.png",
+    "tiles/r3c2.png",
+    "tiles/r3c3.png",
+    "tiles/r3c4.png"
+  ],
+  "primitives": [
+    {
+      "category": "equipment",
+      "id": "34-V-104",
+      "notes": "Tag, inlet, overhead outlet and vessel symbol are visible in source-rendered regions r1c2 and r2c2."
+    },
+    {
+      "category": "equipment",
+      "id": "34-V-105",
+      "notes": "Tag and vessel symbol are visible in source-rendered region r3c3; the main gas inlet and outlet are shown on its upper connections."
+    },
+    {
+      "category": "equipment",
+      "id": "34-F-115",
+      "notes": "Tag and filter symbol are visible in source-rendered region r2c3; its valved alternate flow route is not modeled."
+    },
+    {
+      "category": "equipment",
+      "id": "34-E-102",
+      "notes": "The heater's HBG inlet and outlet are visible in source-rendered regions r1c3 and r2c3; only the HBG circuit is modeled, not its steam circuit."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-411_HBG3441106",
+      "notes": "The incoming connector, description, line number and 45°C-ST condition are visible in source-rendered region r2c1; its counterpart is unreviewed."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-032_HBG3415233",
+      "notes": "The outgoing connector, destination, line number and 120°C-HC condition are visible in source-rendered region r1c1."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-145_HBG3415232",
+      "notes": "The outgoing connector, destination, line number and 120°C-HC condition are visible in source-rendered region r1c1; its counterpart is unreviewed."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-146_HBG3415231",
+      "notes": "The outgoing connector, destination, line number and 120°C-HC condition are visible in source-rendered region r1c1; its counterpart is unreviewed."
+    },
+    {
+      "category": "off_page_connectors",
+      "id": "OPC_34-50-215_HBG3415230",
+      "notes": "The outgoing connector, destination, line number and 120°C-HC condition are visible in source-rendered region r1c4; its counterpart is unreviewed."
+    },
+    {
+      "category": "lines",
+      "id": "L_411_TO_V104",
+      "notes": "The incoming HBG header line runs right through an isolation valve and reducer to the knock-out drum inlet."
+    },
+    {
+      "category": "lines",
+      "id": "L_V104_TO_V105",
+      "notes": "The knock-out drum overhead runs right and down to the coalescer inlet; the normally-closed filter branch is excluded."
+    },
+    {
+      "category": "lines",
+      "id": "L_V105_TO_E102",
+      "notes": "The coalescer outlet rises and joins the horizontal fuel gas line to the left-hand connection of 34-E-102; the normally-closed filter branch is excluded."
+    },
+    {
+      "category": "lines",
+      "id": "L_E102_TO_032",
+      "notes": "The heater gas outlet runs right and up the 10-inch HBG header; a leftward 6-inch branch continues to sheet 032."
+    },
+    {
+      "category": "lines",
+      "id": "L_E102_TO_145",
+      "notes": "A leftward 6-inch branch from the heater outlet header continues to sheet 145."
+    },
+    {
+      "category": "lines",
+      "id": "L_E102_TO_146",
+      "notes": "A leftward 4-inch branch from the heater outlet header continues to sheet 146."
+    },
+    {
+      "category": "lines",
+      "id": "L_E102_TO_215",
+      "notes": "A rightward 4-inch branch from the heater outlet header continues to sheet 215."
+    }
+  ],
+  "unresolved": [
+    "The filter's normally-closed alternate flow route, reliefs, drains, instrument connections and other branches are not modeled.",
+    "The heater's steam and condensate connections are separate from the HBG circuit and are not modeled.",
+    "Temperature and pressure signal continuations to other sheets have not been traced end-to-end.",
+    "Connector counterparts on sheets 411, 145, 146 and 215 remain unreviewed."
+  ]
+}

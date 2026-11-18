@@ -3410,18 +3410,27 @@
       "title_crop_path": "work/U-34/extract/.review/page_119_title.png",
       "hints_path": "work/U-34/hints/page_119.json",
       "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "not_started",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_119.json",
       "legacy_placeholder_path": null,
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": null
+        "drawing_number": "01990-34-50-152",
+        "revision": "3",
+        "issue_status": "As Built (revision history; title-block approval box states Approved for Construction)",
+        "evidence_source": "docs/P&IDs/222-34-50-152.pdf (visually reviewed source-rendered title block and regions)"
       },
-      "unreadable_unresolved_items": [],
-      "last_validation_result": null
+      "unreadable_unresolved_items": [
+        "Verified subset: HBG from sheet 411 through 34-V-104, 34-V-105 and the gas circuit of 34-E-102 to sheets 032, 145, 146 and 215.",
+        "Filter alternate route, reliefs, drains, steam and condensate circuit, instruments and signal continuations remain untraced.",
+        "The counterparts on sheets 411, 145, 146 and 215 remain unreviewed."
+      ],
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "PageExtraction schema validation passed; only the source-verified HBG circuit is asserted."
+      }
     },
     {
       "pid_identifier": "222-34-50-201",
