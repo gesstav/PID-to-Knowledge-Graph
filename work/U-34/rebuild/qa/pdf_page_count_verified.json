@@ -1,0 +1,915 @@
+{
+  "status": "passed",
+  "method": "Opened each local PDF with pypdfium2 and compared its page count with the authoritative source map.",
+  "source_map": "work/U-34/source_map.csv",
+  "source_map_sha256": "93dce7145a3b9271e67046cfb7436040a8294c383e0c3ef3de7b36625bb4987a",
+  "discovered_pdf_count": 181,
+  "discovered_page_count": 205,
+  "pdfs": [
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-001.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 1
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-002.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 2
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-003.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 3
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-004.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 4
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-005.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 5
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-006.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 6
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-007.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 7
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-008.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 8
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-009.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 9
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-010.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 10
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-011.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 11
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-012.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 12
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-013.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 13
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-014.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 14
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-015.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 15
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-016.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 16
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-017.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 17
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-018.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 18
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-019.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 19
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-020.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 20
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-021.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 21
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-022.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 22
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-023.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 23
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-024.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 24
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-025.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 25
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-026.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 26
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-027.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 27
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-028.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 28
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-029.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 29
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-030.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 30
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-031.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 31
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-032.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 32
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-034.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 33
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-037.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 34
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-038.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 35
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-040.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 36
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-041.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 37
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-042.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 38
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-043.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 39
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-044.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 40
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-045.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 41
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-054.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 42
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-055.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 45
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-056.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 48
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-057.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 51
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-058.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 52
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-059.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 55
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-060.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 58
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-063.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 61
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-064.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 62
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-065-01.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 65
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-065.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 66
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-101.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 68
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-102.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 69
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-103.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 70
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-104.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 71
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-105.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 72
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-106.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 73
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-107.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 74
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-108.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 75
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-109.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 76
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-110.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 77
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-111.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 78
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-112.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 79
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-113.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 80
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-114.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 81
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-115.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 82
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-116.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 83
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-117.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 84
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-118.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 85
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-119.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 86
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-120.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 87
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-121.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 88
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-122.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 89
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-123.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 90
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-124.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 91
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-125.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 92
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-126.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 93
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-127.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 94
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-128.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 95
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-129.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 96
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-130.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 97
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-131.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 98
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-132.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 99
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-133.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 100
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-134.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 101
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-135.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 102
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-136.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 103
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-137.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 104
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-138.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 105
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-139.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 106
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-140.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 107
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-141.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 108
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-142.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 109
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-143.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 110
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-144.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 111
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-145.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 112
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-146.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 113
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-147.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 114
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-148.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 115
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-149.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 116
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-150.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 117
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-151.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 118
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-152.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 119
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-201.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 120
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-202.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 121
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-203.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 122
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-204.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 123
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-205.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 124
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-206.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 125
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-207.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 126
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-208.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 127
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-209.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 128
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-210.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 129
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-211.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 130
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-212.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 131
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-213.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 132
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-214.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 133
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-215.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 134
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-216.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 135
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-217.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 136
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-218.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 137
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-219.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 138
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-220.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 139
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-221.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 140
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-222.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 141
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-223-01.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 142
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-223-02.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 143
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-301.pdf",
+      "discovered_pages": 3,
+      "mapped_first_page": 144
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-302.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 147
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-303.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 149
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-304.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 150
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-305.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 151
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-306.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 153
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-307.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 154
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-308.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 156
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-310.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 158
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-311.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 159
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-320.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 160
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-321.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 161
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-322.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 162
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-323.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 163
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-324.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 164
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-325.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 165
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-326.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 166
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-327.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 167
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-328.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 168
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-329.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 169
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-330.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 170
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-401.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 171
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-402.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 172
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-403.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 173
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-404.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 174
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-405.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 175
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-406.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 176
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-407.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 178
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-408.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 179
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-409.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 180
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-410.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 181
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-411.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 182
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-412.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 183
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-414.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 184
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-416.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 185
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-417.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 187
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-419.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 188
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-420.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 189
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-421.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 190
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-422.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 191
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-423.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 192
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-425-01.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 193
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-425-02.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 194
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-425-03.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 195
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-426-02.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 196
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-426.pdf",
+      "discovered_pages": 2,
+      "mapped_first_page": 197
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-427.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 199
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-430.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 200
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-431.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 201
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-432.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 202
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-433.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 203
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-434.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 204
+    },
+    {
+      "source_pdf": "docs/P&IDs/222-34-50-435.pdf",
+      "discovered_pages": 1,
+      "mapped_first_page": 205
+    }
+  ]
+}
