@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "page": 43,
+  "sheet": {
+    "drawing_type": "pid",
+    "drawing_number": "01990-34-50-054",
+    "title": "Unit 34-Hydrocracker Unit, Unicracking Reactor Section, Frame Lube Oil Compressor Train 34-K-006B Instrument Diagram",
+    "revision": "1",
+    "issue_status": "Dresser-Rand order 019900504"
+  },
+  "equipment": [
+    {"id": "34-E-119A", "tag": "34-E-119A", "kind": "heat_exchanger", "name": "Frame lube-oil cooler A", "notes": "The left exchanger symbol and tag 34-E-119A are legible on this sheet's AS04 branch.", "attributes": {"verified_single_circuit_lines": ["L_AS04_IN_TO_E119A", "L_AS04_E119A_TO_OUT"]}},
+    {"id": "34-E-119B", "tag": "34-E-119B", "kind": "heat_exchanger", "name": "Frame lube-oil cooler B", "notes": "The right exchanger symbol and tag 34-E-119B are legible on this sheet's AS04 branch.", "attributes": {"verified_single_circuit_lines": ["L_AS04_IN_TO_E119B", "L_AS04_E119B_TO_OUT"]}}
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {"id": "L_AS04_IN_TO_E119A", "line_number": "3\u0022-AS04", "size": "3\u0022", "service": "AS04", "from": "OPC_AS04_SUPPLY_K006B", "to": "34-E-119A", "flow_direction": "shown", "notes": "The 3-inch AS04 header is traced from the package connection into cooler 34-E-119A."},
+    {"id": "L_AS04_IN_TO_E119B", "line_number": "3\u0022-AS04", "size": "3\u0022", "service": "AS04", "from": "OPC_AS04_SUPPLY_K006B", "to": "34-E-119B", "flow_direction": "shown", "notes": "The 3-inch AS04 header is traced through the parallel branch into cooler 34-E-119B."},
+    {"id": "L_AS04_E119A_TO_OUT", "line_number": "3\u0022-AS04", "size": "3\u0022", "service": "AS04", "from": "34-E-119A", "to": "OPC_AS04_RETURN_K006B", "flow_direction": "shown", "notes": "The cooler 34-E-119A outlet is traced into the returning 3-inch AS04 header."},
+    {"id": "L_AS04_E119B_TO_OUT", "line_number": "3\u0022-AS04", "size": "3\u0022", "service": "AS04", "from": "34-E-119B", "to": "OPC_AS04_RETURN_K006B", "flow_direction": "shown", "notes": "The cooler 34-E-119B outlet is traced into the returning 3-inch AS04 header."}
+  ],
+  "signals": [],
+  "off_page_connectors": [
+    {"id": "OPC_AS04_SUPPLY_K006B", "name": "AS04 supply into 34-K-006B frame lube-oil cooler circuit", "direction": "in", "other_item": "34-K-006B", "line_number": "3\u0022-AS04", "notes": "The 3-inch AS04 package supply and direction into the two cooler branches are source-verified; the reciprocal drawing is not identified."},
+    {"id": "OPC_AS04_RETURN_K006B", "name": "AS04 return from 34-K-006B frame lube-oil cooler circuit", "direction": "out", "other_item": "34-K-006B", "line_number": "3\u0022-AS04", "notes": "The returning 3-inch AS04 header and package direction are source-verified; the reciprocal drawing is not identified."}
+  ],
+  "boundaries": [],
+  "tiles_reviewed": ["overview.png", "tiles/r4c3.png", "tiles/r4c4.png", "tiles/r6c9.png", "regions/page_043_as04_coolers.png", "regions/page_043_title_block.png"],
+  "unreadable": ["Only the two 3-inch AS04 cooler branches are traced. Filters, bypasses, pumps, relief/vent circuits and package-internal instruments and interlocks remain unresolved."]
+}

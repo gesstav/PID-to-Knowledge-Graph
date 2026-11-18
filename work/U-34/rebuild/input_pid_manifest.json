@@ -6,8 +6,8 @@
   "pdf_count": 181,
   "page_count": 205,
   "dispositions": {
-    "NEW_EXTRACTED": 78,
-    "REVIEW_REQUIRED": 127
+    "NEW_EXTRACTED": 81,
+    "REVIEW_REQUIRED": 124
   },
   "approved_graph_dispositions": [
     "NEW_EXTRACTED",
@@ -1317,26 +1317,29 @@
       "source_map_pdf_page": 1,
       "render_path": "work/U-34/pages/page_42/overview.png",
       "overview_grid_path": "work/U-34/pages/page_42/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_042_title_block.png",
       "hints_path": "work/U-34/hints/page_42.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned vendor image: overview and targeted source crop reviewed for the two 3-inch AS04 cooler branches only.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_042.json",
       "legacy_placeholder_path": "work/U-34/extract/page_42.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_42.json"
+        "drawing_number": "01990-34-50-054",
+        "revision": "1",
+        "issue_status": "Dresser-Rand order 013900504",
+        "evidence_source": "work/U-34/rebuild/regions/page_042_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower central lube-oil circuit.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the two 3-inch AS04 cooler branches are traced. The 34-F-108A/B filters, bypasses, relief/vent lines, pumps and package connections are not modeled.",
+        "Instrument and interlock networks, including the 34-K-006A compressor signals, are not asserted."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified AS04 cooler branches for 34-E-118A/B only; filters, instruments and package-internal paths remain unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-054",
@@ -1346,26 +1349,28 @@
       "source_map_pdf_page": 2,
       "render_path": "work/U-34/pages/page_43/overview.png",
       "overview_grid_path": "work/U-34/pages/page_43/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_043_title_block.png",
       "hints_path": "work/U-34/hints/page_43.json",
-      "extraction_route": "Scanned image: render at the scan's native resolution, upscale and enhance contrast, OCR for hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned vendor image: overview and targeted AS04 cooler regions reviewed independently for the exact local cooler tags.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_043.json",
       "legacy_placeholder_path": "work/U-34/extract/page_43.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_43.json"
+        "drawing_number": "01990-34-50-054",
+        "revision": "1",
+        "issue_status": "Dresser-Rand order 019900504",
+        "evidence_source": "work/U-34/rebuild/regions/page_043_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower central lube-oil circuit.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the two 3-inch AS04 cooler branches are traced. Filters, bypasses, pumps, relief/vent circuits and package-internal instruments and interlocks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified parallel AS04 cooler branches only; package-internal topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-054",
@@ -1375,26 +1380,28 @@
       "source_map_pdf_page": 3,
       "render_path": "work/U-34/pages/page_44/overview.png",
       "overview_grid_path": "work/U-34/pages/page_44/overview_grid.png",
-      "title_crop_path": null,
+      "title_crop_path": "work/U-34/rebuild/regions/page_044_title_block.png",
       "hints_path": "work/U-34/hints/page_44.json",
-      "extraction_route": "Vector drawing with a text layer: render from vectors, take exact text and positions from the text layer as hints, then read visually.",
-      "disposition": "REVIEW_REQUIRED",
-      "processed_status": "placeholder_present",
+      "extraction_route": "Scanned vendor image: overview and targeted AS04 cooler regions reviewed independently for the exact local cooler tags.",
+      "disposition": "NEW_EXTRACTED",
+      "processed_status": "verified_subset",
       "extraction_json_path": "work/U-34/rebuild/extract/page_044.json",
       "legacy_placeholder_path": "work/U-34/extract/page_44.json",
       "source_revision_evidence": {
-        "drawing_number": null,
-        "revision": null,
-        "issue_status": null,
-        "evidence_source": "work/U-34/extract/page_44.json"
+        "drawing_number": "01990-34-50-054",
+        "revision": "1",
+        "issue_status": "Dresser-Rand order 019900504",
+        "evidence_source": "work/U-34/rebuild/regions/page_044_title_block.png"
       },
       "unreadable_unresolved_items": [
-        "REVIEW_REQUIRED: overview grid was inspected; nonblank tiles listed in tiles_reviewed were reviewed at overview scale only. The prominent region checked was lower central lube-oil circuit.",
-        "The lower-right title block was inspected, but drawing number, exact title, revision, and issue status cannot be transcribed confidently from the available overview; they are left unset rather than guessed.",
-        "Tagged inline valves/fittings, line numbers, arrowheads, and off-page connector identities are too small to resolve reliably in the overview. No physical line paths or off-page edges are asserted until their endpoints and ordered in-line items can be checked at tile scale.",
-        "Signal/control/trip line endpoints and styles are not sufficiently legible to assert signal edges; none are inferred from tag similarity or proximity."
+        "Only the two 3-inch AS04 cooler branches are traced. Filters, bypasses, pumps, relief/vent circuits and package-internal instruments and interlocks remain unresolved."
       ],
-      "last_validation_result": null
+      "last_validation_result": {
+        "schema_valid": true,
+        "status": "verified_subset",
+        "graph_approved": true,
+        "notes": "Source-verified parallel AS04 cooler branches only; package-internal topology remains unresolved."
+      }
     },
     {
       "pid_identifier": "222-34-50-055",
