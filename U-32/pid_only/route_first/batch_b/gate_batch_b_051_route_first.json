@@ -1,0 +1,3618 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    51
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": true,
+  "page_results": [
+    {
+      "page": 51,
+      "drawing_number": "222-32-50-044-01",
+      "canonical_drawing": "222-32-50-044-01",
+      "page_state": "PARTIAL_ADMISSION",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": true,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 30,
+        "signals": 9,
+        "connectors": 9,
+        "endpoints": 22,
+        "endpoints_complete_provenance": 22,
+        "unresolved_routes": 13,
+        "candidate_edges": 26,
+        "admitted_edges": 26,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [],
+        "spatial_unmeasured_connectors": [],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P51-C-042-OVHD",
+          "P51-C-042-SPILL",
+          "P51-C-043-PL",
+          "P51-C-043-PW",
+          "P51-C-044-V009",
+          "P51-C-045-ASIN",
+          "P51-C-045-NAPH2",
+          "P51-C-046",
+          "P51-C-055"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P51-RT-01-PL-IN",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-C-043-PL",
+          "to": "P51-MF-PLPW",
+          "stored_candidate_order": [
+            "P51-C-043-PL",
+            "P51-MF-PLPW"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-043-PL: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "3in-PL-3204302-AA52",
+            "service": "naphtha/flushing and distillate (PL), sour water (PW); line codes printed",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: swing check near x 1060.",
+            "endpoints": [
+              {
+                "id": "P51-C-043-PL",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  188,
+                  1423,
+                  392,
+                  1452
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag at 3in-PL-3204302-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.0376,
+                  0.4022,
+                  0.0784,
+                  0.4104
+                ]
+              },
+              {
+                "id": "P51-MF-PLPW",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(PL/PW merge tee)",
+                "bbox": [
+                  1140,
+                  1530,
+                  1166,
+                  1600
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.228,
+                  0.43245,
+                  0.2332,
+                  0.45223
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-02-PW-IN",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-C-043-PW",
+          "to": "P51-MF-PLPW",
+          "stored_candidate_order": [
+            "P51-C-043-PW",
+            "P51-MF-PLPW"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-043-PW: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "3in-PW-3204306-AA52",
+            "service": "naphtha/flushing and distillate (PL), sour water (PW); line codes printed",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: swing check near x 1060.",
+            "endpoints": [
+              {
+                "id": "P51-C-043-PW",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  188,
+                  1667,
+                  392,
+                  1697
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag at 3in-PW-3204306-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.0376,
+                  0.47117,
+                  0.0784,
+                  0.47965
+                ]
+              },
+              {
+                "id": "P51-MF-PLPW",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(PL/PW merge tee)",
+                "bbox": [
+                  1140,
+                  1530,
+                  1166,
+                  1600
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.228,
+                  0.43245,
+                  0.2332,
+                  0.45223
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-03-PW-TO-DISCH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-MF-PLPW",
+          "to": "P51-MF-DISCH",
+          "stored_candidate_order": [
+            "P51-MF-PLPW",
+            "P51-MF-DISCH"
+          ],
+          "notes": [
+            "P51-MF-PLPW, P51-MF-DISCH is a shared manifold/junction anchor; the drawn branch is recorded as non-directional CONNECTED_TO, not serial flow"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "4in-PW-3204306-AA52",
+            "service": "naphtha/flushing and distillate (PL), sour water (PW); line codes printed",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-MF-PLPW",
+              "target_endpoint": "P51-MF-DISCH",
+              "drawing_evidence": "Solid arrowheads at the corner (1478,1566), at the lower corner (1478,2562) and into the spine at (2505,2562), all pointing along the PL/PW merge to discharge-spine direction."
+            },
+            "direction_evidence": "Solid arrowheads at the corner (1478,1566), at the lower corner (1478,2562) and into the spine at (2505,2562), all pointing along the PL/PW merge to discharge-spine direction.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 3 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-MF-PLPW",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(PL/PW merge tee)",
+                "bbox": [
+                  1140,
+                  1530,
+                  1166,
+                  1600
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.228,
+                  0.43245,
+                  0.2332,
+                  0.45223
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-04-OVHD-TO-SUCTION",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-C-042-OVHD",
+          "to": "P51-MF-SUCTION",
+          "stored_candidate_order": [
+            "P51-C-042-OVHD",
+            "P51-MF-SUCTION"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-042-OVHD: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "20in-PG-3204201-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: PV-232, FE-241 orifice, EBV-204 valve, several instrument stub tees.",
+            "endpoints": [
+              {
+                "id": "P51-C-042-OVHD",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  188,
+                  2332,
+                  392,
+                  2362
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag; line 20in-PG-3204201-AA52 leaves its flat right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.0376,
+                  0.65913,
+                  0.0784,
+                  0.66761
+                ]
+              },
+              {
+                "id": "P51-MF-SUCTION",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(suction corner / N2 purge tee)",
+                "bbox": [
+                  1872,
+                  2300,
+                  1892,
+                  2352
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3744,
+                  0.65008,
+                  0.3784,
+                  0.66478
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-05-SUCTION-TO-STRAINER",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-SUCTION",
+          "to": "P51-STRAINER-START-UP",
+          "stored_candidate_order": [
+            "P51-MF-SUCTION",
+            "P51-STRAINER-START-UP"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "20in-PG-3204201-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-MF-SUCTION",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(suction corner / N2 purge tee)",
+                "bbox": [
+                  1872,
+                  2300,
+                  1892,
+                  2352
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3744,
+                  0.65008,
+                  0.3784,
+                  0.66478
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-STRAINER-START-UP",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "START-UP STRAINER",
+                "bbox": [
+                  1872,
+                  2199,
+                  1898,
+                  2228
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Conical start-up strainer symbol on the suction vertical, inside the dashed START-UP STRAINER box that carries PDT-502.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3744,
+                  0.62154,
+                  0.3796,
+                  0.62973
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-06-STRAINER-TO-K002",
+          "page": 51,
+          "type": "FLOWS_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-STRAINER-START-UP",
+          "to": "32-K-002",
+          "stored_candidate_order": [
+            "P51-STRAINER-START-UP",
+            "32-K-002"
+          ],
+          "notes": [],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "20in-PG-3204201-AA52 (20in CL300 nozzle)",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-STRAINER-START-UP",
+              "target_endpoint": "32-K-002",
+              "drawing_evidence": "Solid arrowhead at about (2100,945) pointing up into the 20in CL300 nozzle of 32-K-002; the line carries no other arrowhead."
+            },
+            "direction_evidence": "Solid arrowhead at about (2100,945) pointing up into the 20in CL300 nozzle of 32-K-002; the line carries no other arrowhead.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 3 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-STRAINER-START-UP",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "START-UP STRAINER",
+                "bbox": [
+                  1872,
+                  2199,
+                  1898,
+                  2228
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Conical start-up strainer symbol on the suction vertical, inside the dashed START-UP STRAINER box that carries PDT-502.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3744,
+                  0.62154,
+                  0.3796,
+                  0.62973
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "32-K-002",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-K-002",
+                "bbox": [
+                  2078,
+                  777,
+                  2345,
+                  928
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed STAGE 1 casing of the light ends compressor with 20in CL300 suction (left) and 16in CL300 discharge (right) nozzles. Driver M box and nozzle flanges are outside the box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4156,
+                  0.21962,
+                  0.469,
+                  0.2623
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-07-K002-TO-DISCH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "32-K-002",
+          "to": "P51-MF-DISCH",
+          "stored_candidate_order": [
+            "32-K-002",
+            "P51-MF-DISCH"
+          ],
+          "notes": [
+            "P51-MF-DISCH is a shared manifold/junction anchor; the drawn branch is recorded as non-directional CONNECTED_TO, not serial flow"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "16in-PG-3204402-AA52 (16in CL300 nozzle)",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "32-K-002",
+              "target_endpoint": "P51-MF-DISCH",
+              "drawing_evidence": "Solid arrowhead at about (2322,1056) pointing down away from the 16in CL300 nozzle and a second arrowhead at the spine corner (2505,1062) pointing east."
+            },
+            "direction_evidence": "Solid arrowhead at about (2322,1056) pointing down away from the 16in CL300 nozzle and a second arrowhead at the spine corner (2505,1062) pointing east.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "32-K-002",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-K-002",
+                "bbox": [
+                  2078,
+                  777,
+                  2345,
+                  928
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed STAGE 1 casing of the light ends compressor with 20in CL300 suction (left) and 16in CL300 discharge (right) nozzles. Driver M box and nozzle flanges are outside the box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4156,
+                  0.21962,
+                  0.469,
+                  0.2623
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-08-DISCH-TO-E014",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-DISCH",
+          "to": "32-E-014A/B",
+          "stored_candidate_order": [
+            "P51-MF-DISCH",
+            "32-E-014A/B"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "16in/18in-PG-3204402-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: EBV-205, check valve, reducer.",
+            "endpoints": [
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "32-E-014A/B",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-E-014A/B",
+                "bbox": [
+                  2466,
+                  2806,
+                  2549,
+                  3058
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4932,
+                  0.7931,
+                  0.5098,
+                  0.86433
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-09-SPILL-OUT",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-C-042-SPILL",
+          "to": "P51-FV-292",
+          "stored_candidate_order": [
+            "P51-C-042-SPILL",
+            "P51-FV-292"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-042-SPILL: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "12in-PG-3204401-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 3 leg(s). Components on the run: FE-240 orifice tee, FV-292 control valve.",
+            "endpoints": [
+              {
+                "id": "P51-C-042-SPILL",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  188,
+                  927,
+                  392,
+                  957
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag; 12in-PG-3204401-AA52 (110C-ST) runs east from its right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.0376,
+                  0.26201,
+                  0.0784,
+                  0.27049
+                ]
+              },
+              {
+                "id": "P51-FV-292",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "FV-292",
+                "bbox": [
+                  1975,
+                  1941,
+                  2015,
+                  2001
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Control valve with diaphragm actuator on the 12in spill-back leg to the discharge spine; FO printed below; FV-292 bubble to the left.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.395,
+                  0.54862,
+                  0.403,
+                  0.56557
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-10-FV292-TO-DISCH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-FV-292",
+          "to": "P51-MF-DISCH",
+          "stored_candidate_order": [
+            "P51-FV-292",
+            "P51-MF-DISCH"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "12in-PG-3204401-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: check valves (NOTE 15).",
+            "endpoints": [
+              {
+                "id": "P51-FV-292",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "FV-292",
+                "bbox": [
+                  1975,
+                  1941,
+                  2015,
+                  2001
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Control valve with diaphragm actuator on the 12in spill-back leg to the discharge spine; FO printed below; FV-292 bubble to the left.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.395,
+                  0.54862,
+                  0.403,
+                  0.56557
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-11-ASIN-TO-DISCH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-C-045-ASIN",
+          "to": "P51-MF-DISCH",
+          "stored_candidate_order": [
+            "P51-C-045-ASIN",
+            "P51-MF-DISCH"
+          ],
+          "notes": [
+            "P51-MF-DISCH is a shared manifold/junction anchor; the drawn branch is recorded as non-directional CONNECTED_TO, not serial flow",
+            "connector P51-C-045-ASIN: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "10in-PG-3204501-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-C-045-ASIN",
+              "target_endpoint": "P51-MF-DISCH",
+              "drawing_evidence": "Solid arrowhead at about (2512,2194) pointing west into the discharge spine; flag text reads ANTI-SURGE SPILL BACK FROM 2ND STAGE."
+            },
+            "direction_evidence": "Solid arrowhead at about (2512,2194) pointing west into the discharge spine; flag text reads ANTI-SURGE SPILL BACK FROM 2ND STAGE.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-C-045-ASIN",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3916,
+                  2180,
+                  4118,
+                  2209
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag at the east margin; 10in-PG-3204501-AA52 (109C-ST) runs west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7832,
+                  0.61617,
+                  0.8236,
+                  0.62436
+                ]
+              },
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-12-DISCH-TO-PSV211",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-DISCH",
+          "to": "P51-PSV-211",
+          "stored_candidate_order": [
+            "P51-MF-DISCH",
+            "P51-PSV-211"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "10in-PG-3204445-AA52",
+            "service": "process gas (line codes PG, suction 43C-ST & IA / discharge 110C-IA printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: PSV-211 inlet block valves (CSO/FP).",
+            "endpoints": [
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-PSV-211",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "PSV-211",
+                "bbox": [
+                  2798,
+                  1504,
+                  2840,
+                  1579
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Spring relief symbol; spec box PSV-211 4.5 kg/cm2g IN 6in CL150 ORIFICE R OUT 8in CL150 (printed). Inlet below on 10in-PG-3204445, outlet right to 18in-BD-3204411.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.5596,
+                  0.4251,
+                  0.568,
+                  0.4463
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-13-PSV211-TO-FLARE",
+          "page": 51,
+          "type": "FLOWS_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-PSV-211",
+          "to": "P51-BND-34-PSV211",
+          "stored_candidate_order": [
+            "P51-PSV-211",
+            "P51-BND-34-PSV211"
+          ],
+          "notes": [],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "18in-BD-3204411-AA52",
+            "service": "flare relief (BD)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-PSV-211",
+              "target_endpoint": "P51-BND-34-PSV211",
+              "drawing_evidence": "Solid arrowhead at about (3220,1534) entering boxed 34 at the end of 18in-BD-3204411-AA52 (a thin SLOPE arrow beside it is an annotation)."
+            },
+            "direction_evidence": "Solid arrowhead at about (3220,1534) entering boxed 34 at the end of 18in-BD-3204411-AA52 (a thin SLOPE arrow beside it is an annotation).",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: CSO/FP valve.",
+            "endpoints": [
+              {
+                "id": "P51-PSV-211",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "PSV-211",
+                "bbox": [
+                  2798,
+                  1504,
+                  2840,
+                  1579
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Spring relief symbol; spec box PSV-211 4.5 kg/cm2g IN 6in CL150 ORIFICE R OUT 8in CL150 (printed). Inlet below on 10in-PG-3204445, outlet right to 18in-BD-3204411.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.5596,
+                  0.4251,
+                  0.568,
+                  0.4463
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-BND-34-PSV211",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "34 (FLARE HYDROCARBON, legend)",
+                "bbox": [
+                  3222,
+                  1518,
+                  3259,
+                  1551
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 34 at the end of 18in-BD-3204411-AA52 (PSV-211 outlet).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6444,
+                  0.42906,
+                  0.6518,
+                  0.43838
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-14-C055-TO-F033",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-C-055",
+          "to": "32-F-033",
+          "stored_candidate_order": [
+            "P51-C-055",
+            "32-F-033"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-055: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1.5in-PL-3205515-BA22",
+            "service": "heavy naphtha (PL), 40C-HC",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: valve, swing check, 3/4in drain tee.",
+            "endpoints": [
+              {
+                "id": "P51-C-055",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3916,
+                  1918,
+                  4118,
+                  1948
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Left-pointing flag at the east margin; 1.5in-PL-3205515-BA22 (40C-HC) runs west past 2inx1.5in reducer. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7832,
+                  0.54211,
+                  0.8236,
+                  0.55059
+                ]
+              },
+              {
+                "id": "32-F-033",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-F-033",
+                "bbox": [
+                  3268,
+                  1869,
+                  3382,
+                  2024
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vessel-shaped LE compressor flushing naphtha strainer (design data row 32-F-033). Window excludes the top flange double line and side nozzle stubs.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6536,
+                  0.52826,
+                  0.6764,
+                  0.57207
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-15-F033-TO-FLUSH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "32-F-033",
+          "to": "P51-MF-FLUSH",
+          "stored_candidate_order": [
+            "32-F-033",
+            "P51-MF-FLUSH"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1in-PL-3205515-BA22",
+            "service": "heavy naphtha (PL), 40C-HC",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: gate valve, PG-519 tee.",
+            "endpoints": [
+              {
+                "id": "32-F-033",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-F-033",
+                "bbox": [
+                  3268,
+                  1869,
+                  3382,
+                  2024
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vessel-shaped LE compressor flushing naphtha strainer (design data row 32-F-033). Window excludes the top flange double line and side nozzle stubs.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6536,
+                  0.52826,
+                  0.6764,
+                  0.57207
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-FLUSH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(flush naphtha header after 32-F-033)",
+                "bbox": [
+                  3058,
+                  1926,
+                  3122,
+                  1934
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6116,
+                  0.54438,
+                  0.6244,
+                  0.54664
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-16-FLUSH-TO-DISCH",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-FLUSH",
+          "to": "P51-MF-DISCH",
+          "stored_candidate_order": [
+            "P51-MF-FLUSH",
+            "P51-MF-DISCH"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1in-PL-3205515-BA22",
+            "service": "heavy naphtha (PL), 40C-HC",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: reducer, valve, FI-363, HV-218.",
+            "endpoints": [
+              {
+                "id": "P51-MF-FLUSH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(flush naphtha header after 32-F-033)",
+                "bbox": [
+                  3058,
+                  1926,
+                  3122,
+                  1934
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6116,
+                  0.54438,
+                  0.6244,
+                  0.54664
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-DISCH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(16in/18in-PG-3204402 discharge spine)",
+                "bbox": [
+                  2498,
+                  1061,
+                  2522,
+                  2800
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4996,
+                  0.29989,
+                  0.5044,
+                  0.79141
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-17-FLUSH-TO-045-2ND",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-FLUSH",
+          "to": "P51-C-045-NAPH2",
+          "stored_candidate_order": [
+            "P51-MF-FLUSH",
+            "P51-C-045-NAPH2"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-045-NAPH2: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1in-PL-3204442-BA22",
+            "service": "heavy naphtha (PL), 40C-HC (new line, grey highlight)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-MF-FLUSH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(flush naphtha header after 32-F-033)",
+                "bbox": [
+                  3058,
+                  1926,
+                  3122,
+                  1934
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6116,
+                  0.54438,
+                  0.6244,
+                  0.54664
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-C-045-NAPH2",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3916,
+                  1648,
+                  4117,
+                  1678
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Right-pointing flag; grey (new line) 1in-PL-3204442-BA22 arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7832,
+                  0.4658,
+                  0.8234,
+                  0.47428
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-18-FLUSH-TO-046",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-MF-FLUSH",
+          "to": "P51-C-046",
+          "stored_candidate_order": [
+            "P51-MF-FLUSH",
+            "P51-C-046"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-046: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1in-PL-3204443-BA22",
+            "service": "heavy naphtha (PL), 40C-HC (new line, grey highlight)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-MF-FLUSH",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(flush naphtha header after 32-F-033)",
+                "bbox": [
+                  3058,
+                  1926,
+                  3122,
+                  1934
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6116,
+                  0.54438,
+                  0.6244,
+                  0.54664
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-C-046",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3916,
+                  1721,
+                  4117,
+                  1751
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Right-pointing flag; grey (new line) 1in-PL-3204443-BA22 arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7832,
+                  0.48643,
+                  0.8234,
+                  0.49491
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-19-F033-TO-PSV242",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "32-F-033",
+          "to": "P51-PSV-242",
+          "stored_candidate_order": [
+            "32-F-033",
+            "P51-PSV-242"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "1in (CL300) relief branch",
+            "service": "relief branch on strainer top",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: CSO/FP valves.",
+            "endpoints": [
+              {
+                "id": "32-F-033",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-F-033",
+                "bbox": [
+                  3268,
+                  1869,
+                  3382,
+                  2024
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vessel-shaped LE compressor flushing naphtha strainer (design data row 32-F-033). Window excludes the top flange double line and side nozzle stubs.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6536,
+                  0.52826,
+                  0.6764,
+                  0.57207
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-PSV-242",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "32-PSV-242",
+                "bbox": [
+                  3306,
+                  1331,
+                  3372,
+                  1409
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Spring relief symbol; spec box 32-PSV-242 20.5 kg/cm2g IN 1in CL300 ORIFICE D OUT 2in CL150 (printed). Inlet below on the vertical from 32-F-033 top, outlet right to 3in(HOLD)-BD-3204490.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6612,
+                  0.3762,
+                  0.6744,
+                  0.39825
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-20-PSV242-TO-FLARE",
+          "page": 51,
+          "type": "FLOWS_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-PSV-242",
+          "to": "P51-BND-34-PSV242",
+          "stored_candidate_order": [
+            "P51-PSV-242",
+            "P51-BND-34-PSV242"
+          ],
+          "notes": [],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "3in(HOLD)-BD-3204490-AA52",
+            "service": "flare relief (BD)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-PSV-242",
+              "target_endpoint": "P51-BND-34-PSV242",
+              "drawing_evidence": "Solid arrowhead entering boxed 34 at about (3930,1364); a thin SLOPE arrow is an annotation."
+            },
+            "direction_evidence": "Solid arrowhead entering boxed 34 at about (3930,1364); a thin SLOPE arrow is an annotation.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: FP/CSO valve.",
+            "endpoints": [
+              {
+                "id": "P51-PSV-242",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "32-PSV-242",
+                "bbox": [
+                  3306,
+                  1331,
+                  3372,
+                  1409
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Spring relief symbol; spec box 32-PSV-242 20.5 kg/cm2g IN 1in CL300 ORIFICE D OUT 2in CL150 (printed). Inlet below on the vertical from 32-F-033 top, outlet right to 3in(HOLD)-BD-3204490.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6612,
+                  0.3762,
+                  0.6744,
+                  0.39825
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-BND-34-PSV242",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "34 (FLARE HYDROCARBON, legend)",
+                "bbox": [
+                  3928,
+                  1347,
+                  3963,
+                  1381
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 34 at the end of 3in(HOLD)-BD-3204490-AA52 (PSV-242 outlet).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7856,
+                  0.38072,
+                  0.7926,
+                  0.39033
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-21-CWS-TO-E014",
+          "page": 51,
+          "type": "FLOWS_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-BND-11-CWS",
+          "to": "32-E-014A/B",
+          "stored_candidate_order": [
+            "P51-BND-11-CWS",
+            "32-E-014A/B"
+          ],
+          "notes": [],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "8in-CS-3204422-AA58",
+            "service": "cooling water supply (box 11)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-BND-11-CWS",
+              "target_endpoint": "32-E-014A/B",
+              "drawing_evidence": "Solid arrowhead at about (2958,3033) pointing west on the 8in-CS-3204422-AA58 line leaving boxed 11 toward the exchanger."
+            },
+            "direction_evidence": "Solid arrowhead at about (2958,3033) pointing west on the 8in-CS-3204422-AA58 line leaving boxed 11 toward the exchanger.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: butterfly valve.",
+            "endpoints": [
+              {
+                "id": "P51-BND-11-CWS",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "11 (COOLING WATER SUPPLY, legend)",
+                "bbox": [
+                  2959,
+                  3016,
+                  2994,
+                  3049
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 11 at the end of 8in-CS-3204422-AA58.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.5918,
+                  0.85246,
+                  0.5988,
+                  0.86179
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "32-E-014A/B",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-E-014A/B",
+                "bbox": [
+                  2466,
+                  2806,
+                  2549,
+                  3058
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4932,
+                  0.7931,
+                  0.5098,
+                  0.86433
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-22-E014-TO-CWR",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "32-E-014A/B",
+          "to": "P51-BND-12-CWR",
+          "stored_candidate_order": [
+            "32-E-014A/B",
+            "P51-BND-12-CWR"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "8in-CR-3204413-AA58",
+            "service": "cooling water return (box 12)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: TG-122 tee, butterfly valve.",
+            "endpoints": [
+              {
+                "id": "32-E-014A/B",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-E-014A/B",
+                "bbox": [
+                  2466,
+                  2806,
+                  2549,
+                  3058
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4932,
+                  0.7931,
+                  0.5098,
+                  0.86433
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-BND-12-CWR",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "12 (COOLING WATER RETURN, legend)",
+                "bbox": [
+                  3414,
+                  2812,
+                  3452,
+                  2846
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 12 at the end of 8in-CR-3204413-AA58.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6828,
+                  0.7948,
+                  0.6904,
+                  0.80441
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-23-PSV210-TO-SEWER",
+          "page": 51,
+          "type": "FLOWS_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-PSV-210",
+          "to": "P51-BND-26-OWS",
+          "stored_candidate_order": [
+            "P51-PSV-210",
+            "P51-BND-26-OWS"
+          ],
+          "notes": [],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2in-D-3204414-AA51",
+            "service": "drain to oily water sewer (box 26)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-PSV-210",
+              "target_endpoint": "P51-BND-26-OWS",
+              "drawing_evidence": "Solid arrowhead at about (3438,2640) pointing down toward the Y funnel above boxed 26."
+            },
+            "direction_evidence": "Solid arrowhead at about (3438,2640) pointing down toward the Y funnel above boxed 26.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-PSV-210",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "PSV-210",
+                "bbox": [
+                  3095,
+                  2586,
+                  3145,
+                  2633
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Spring relief symbol; spec box PSV-210 12 kg/cm2g IN 3/4in MNPT ORIFICE D OUT 1in FNPT (printed). Outlet right to 2in-D-3204414-AA51.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.619,
+                  0.73092,
+                  0.629,
+                  0.74421
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-BND-26-OWS",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "26 (OILY WATER SEWER, legend)",
+                "bbox": [
+                  3421,
+                  2692,
+                  3455,
+                  2727
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 26 below the Y funnel at the end of 2in-D-3204414-AA51.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.6842,
+                  0.76088,
+                  0.691,
+                  0.77077
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-24-E014-TO-V009",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "32-E-014A/B",
+          "to": "P51-C-044-V009",
+          "stored_candidate_order": [
+            "32-E-014A/B",
+            "P51-C-044-V009"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P51-C-044-V009: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "18in-PZ-3204409-AA52",
+            "service": "process gas (PZ), 41C-NI",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "32-E-014A/B",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "equipment",
+                "tag": "32-E-014A/B",
+                "bbox": [
+                  2466,
+                  2806,
+                  2549,
+                  3058
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4932,
+                  0.7931,
+                  0.5098,
+                  0.86433
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-C-044-V009",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3916,
+                  3105,
+                  4117,
+                  3135
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R3"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Right-pointing flag at the south-east; 18in-PZ-3204409-AA52 (41C-NI) arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7832,
+                  0.87761,
+                  0.8234,
+                  0.88609
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-25-N2-TO-SUCTION",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "FLOWS_TO",
+          "from": "P51-BND-32-N2",
+          "to": "P51-MF-SUCTION",
+          "stored_candidate_order": [
+            "P51-BND-32-N2",
+            "P51-MF-SUCTION"
+          ],
+          "notes": [
+            "P51-MF-SUCTION is a shared manifold/junction anchor; the drawn branch is recorded as non-directional CONNECTED_TO, not serial flow"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2in-N-3204427-AA21 / 2in-N-3204426-AA52",
+            "service": "nitrogen purge (box 32)",
+            "direction": "shown",
+            "orientation": {
+              "state": "SHOWN",
+              "source_endpoint": "P51-BND-32-N2",
+              "target_endpoint": "P51-MF-SUCTION",
+              "drawing_evidence": "Solid arrowhead at about (1888,2318) pointing west into the suction vertical on 2in-N-3204426-AA52."
+            },
+            "direction_evidence": "Solid arrowhead at about (1888,2318) pointing west into the suction vertical on 2in-N-3204426-AA52.",
+            "confidence": 0.85,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: valve, check, blind, spec break.",
+            "endpoints": [
+              {
+                "id": "P51-BND-32-N2",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "boundary",
+                "tag": "32 (NITROGEN, legend)",
+                "bbox": [
+                  2458,
+                  2299,
+                  2489,
+                  2333
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R2"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed 32 at the end of 2in-N-3204427-AA21 (nitrogen supply).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4916,
+                  0.6498,
+                  0.4978,
+                  0.65941
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-MF-SUCTION",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "(suction corner / N2 purge tee)",
+                "bbox": [
+                  1872,
+                  2300,
+                  1892,
+                  2352
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3744,
+                  0.65008,
+                  0.3784,
+                  0.66478
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P51-RT-26-PERF-ASC",
+          "page": 51,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P51-CTRL-PERF",
+          "to": "P51-CTRL-ANTISURGE",
+          "stored_candidate_order": [
+            "P51-CTRL-PERF",
+            "P51-CTRL-ANTISURGE"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "(dashed signal)",
+            "service": "dashed signal between controllers (type not printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence. SLOPE and FREE DRAINING arrows are annotations.",
+            "confidence": 0.8,
+            "evidence_note": "Visual topology trace first; continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+            "endpoints": [
+              {
+                "id": "P51-CTRL-PERF",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "PERFORMANCE CONTROLLER",
+                "bbox": [
+                  570,
+                  1988,
+                  871,
+                  2075
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Rectangle labelled PERFORMANCE CONTROLLER.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.114,
+                  0.5619,
+                  0.1742,
+                  0.58649
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P51-CTRL-ANTISURGE",
+                "page": 51,
+                "drawing": "222-32-50-044-01",
+                "category": "component",
+                "tag": "ANTI-SURGE CONTROLLER",
+                "bbox": [
+                  987,
+                  1988,
+                  1271,
+                  2075
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P51_R1"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Rectangle labelled ANTI-SURGE CONTROLLER.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.1974,
+                  0.5619,
+                  0.2542,
+                  0.58649
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "derived_edges": [
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "32-K-002",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "P51-C-045-ASIN",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "P51-FV-292",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "P51-MF-FLUSH",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "P51-MF-PLPW",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-E-014A/B",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-K-002",
+          "to": "P51-C-045-ASIN",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-K-002",
+          "to": "P51-FV-292",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-K-002",
+          "to": "P51-MF-FLUSH",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-K-002",
+          "to": "P51-MF-PLPW",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-K-002",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-ASIN",
+          "to": "P51-FV-292",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-ASIN",
+          "to": "P51-MF-FLUSH",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-ASIN",
+          "to": "P51-MF-PLPW",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-ASIN",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-FV-292",
+          "to": "P51-MF-FLUSH",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-FV-292",
+          "to": "P51-MF-PLPW",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-FV-292",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-MF-FLUSH",
+          "to": "P51-MF-PLPW",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-MF-FLUSH",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-MF-PLPW",
+          "to": "P51-PSV-211",
+          "manifold": "P51-MF-DISCH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-F-033",
+          "to": "P51-C-045-NAPH2",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-F-033",
+          "to": "P51-C-046",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "32-F-033",
+          "to": "P51-MF-DISCH",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-NAPH2",
+          "to": "P51-C-046",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-045-NAPH2",
+          "to": "P51-MF-DISCH",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-046",
+          "to": "P51-MF-DISCH",
+          "manifold": "P51-MF-FLUSH",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-043-PL",
+          "to": "P51-C-043-PW",
+          "manifold": "P51-MF-PLPW",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-043-PL",
+          "to": "P51-MF-DISCH",
+          "manifold": "P51-MF-PLPW",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-043-PW",
+          "to": "P51-MF-DISCH",
+          "manifold": "P51-MF-PLPW",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-BND-32-N2",
+          "to": "P51-C-042-OVHD",
+          "manifold": "P51-MF-SUCTION",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-BND-32-N2",
+          "to": "P51-STRAINER-START-UP",
+          "manifold": "P51-MF-SUCTION",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        },
+        {
+          "type": "SHARES_MANIFOLD_WITH",
+          "from": "P51-C-042-OVHD",
+          "to": "P51-STRAINER-START-UP",
+          "manifold": "P51-MF-SUCTION",
+          "derived": true,
+          "source": "derived from admitted CONNECTED_TO links; does not replace them"
+        }
+      ],
+      "admitted_nodes": [
+        {
+          "id": "32-E-014A/B",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "equipment",
+          "tag": "32-E-014A/B",
+          "bbox": [
+            2466,
+            2806,
+            2549,
+            3058
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4932,
+            0.7931,
+            0.5098,
+            0.86433
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "32-F-033",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "equipment",
+          "tag": "32-F-033",
+          "bbox": [
+            3268,
+            1869,
+            3382,
+            2024
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Vessel-shaped LE compressor flushing naphtha strainer (design data row 32-F-033). Window excludes the top flange double line and side nozzle stubs.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6536,
+            0.52826,
+            0.6764,
+            0.57207
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "32-K-002",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "equipment",
+          "tag": "32-K-002",
+          "bbox": [
+            2078,
+            777,
+            2345,
+            928
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed STAGE 1 casing of the light ends compressor with 20in CL300 suction (left) and 16in CL300 discharge (right) nozzles. Driver M box and nozzle flanges are outside the box.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4156,
+            0.21962,
+            0.469,
+            0.2623
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-11-CWS",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "11 (COOLING WATER SUPPLY, legend)",
+          "bbox": [
+            2959,
+            3016,
+            2994,
+            3049
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 11 at the end of 8in-CS-3204422-AA58.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.5918,
+            0.85246,
+            0.5988,
+            0.86179
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-12-CWR",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "12 (COOLING WATER RETURN, legend)",
+          "bbox": [
+            3414,
+            2812,
+            3452,
+            2846
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 12 at the end of 8in-CR-3204413-AA58.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6828,
+            0.7948,
+            0.6904,
+            0.80441
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-26-OWS",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "26 (OILY WATER SEWER, legend)",
+          "bbox": [
+            3421,
+            2692,
+            3455,
+            2727
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 26 below the Y funnel at the end of 2in-D-3204414-AA51.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6842,
+            0.76088,
+            0.691,
+            0.77077
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-32-N2",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "32 (NITROGEN, legend)",
+          "bbox": [
+            2458,
+            2299,
+            2489,
+            2333
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 32 at the end of 2in-N-3204427-AA21 (nitrogen supply).",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4916,
+            0.6498,
+            0.4978,
+            0.65941
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-34-PSV211",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "34 (FLARE HYDROCARBON, legend)",
+          "bbox": [
+            3222,
+            1518,
+            3259,
+            1551
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 34 at the end of 18in-BD-3204411-AA52 (PSV-211 outlet).",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6444,
+            0.42906,
+            0.6518,
+            0.43838
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-BND-34-PSV242",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "boundary",
+          "tag": "34 (FLARE HYDROCARBON, legend)",
+          "bbox": [
+            3928,
+            1347,
+            3963,
+            1381
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Boxed 34 at the end of 3in(HOLD)-BD-3204490-AA52 (PSV-242 outlet).",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7856,
+            0.38072,
+            0.7926,
+            0.39033
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-C-042-OVHD",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            188,
+            2332,
+            392,
+            2362
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag; line 20in-PG-3204201-AA52 leaves its flat right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.0376,
+            0.65913,
+            0.0784,
+            0.66761
+          ]
+        },
+        {
+          "id": "P51-C-042-SPILL",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            188,
+            927,
+            392,
+            957
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag; 12in-PG-3204401-AA52 (110C-ST) runs east from its right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.0376,
+            0.26201,
+            0.0784,
+            0.27049
+          ]
+        },
+        {
+          "id": "P51-C-043-PL",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            188,
+            1423,
+            392,
+            1452
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag at 3in-PL-3204302-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.0376,
+            0.4022,
+            0.0784,
+            0.4104
+          ]
+        },
+        {
+          "id": "P51-C-043-PW",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            188,
+            1667,
+            392,
+            1697
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag at 3in-PW-3204306-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.0376,
+            0.47117,
+            0.0784,
+            0.47965
+          ]
+        },
+        {
+          "id": "P51-C-044-V009",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3916,
+            3105,
+            4117,
+            3135
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Right-pointing flag at the south-east; 18in-PZ-3204409-AA52 (41C-NI) arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7832,
+            0.87761,
+            0.8234,
+            0.88609
+          ]
+        },
+        {
+          "id": "P51-C-045-ASIN",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3916,
+            2180,
+            4118,
+            2209
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag at the east margin; 10in-PG-3204501-AA52 (109C-ST) runs west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7832,
+            0.61617,
+            0.8236,
+            0.62436
+          ]
+        },
+        {
+          "id": "P51-C-045-NAPH2",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3916,
+            1648,
+            4117,
+            1678
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Right-pointing flag; grey (new line) 1in-PL-3204442-BA22 arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7832,
+            0.4658,
+            0.8234,
+            0.47428
+          ]
+        },
+        {
+          "id": "P51-C-046",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3916,
+            1721,
+            4117,
+            1751
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Right-pointing flag; grey (new line) 1in-PL-3204443-BA22 arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7832,
+            0.48643,
+            0.8234,
+            0.49491
+          ]
+        },
+        {
+          "id": "P51-C-055",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3916,
+            1918,
+            4118,
+            1948
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Left-pointing flag at the east margin; 1.5in-PL-3205515-BA22 (40C-HC) runs west past 2inx1.5in reducer. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7832,
+            0.54211,
+            0.8236,
+            0.55059
+          ]
+        },
+        {
+          "id": "P51-CTRL-ANTISURGE",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "ANTI-SURGE CONTROLLER",
+          "bbox": [
+            987,
+            1988,
+            1271,
+            2075
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Rectangle labelled ANTI-SURGE CONTROLLER.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.1974,
+            0.5619,
+            0.2542,
+            0.58649
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-CTRL-PERF",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "PERFORMANCE CONTROLLER",
+          "bbox": [
+            570,
+            1988,
+            871,
+            2075
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Rectangle labelled PERFORMANCE CONTROLLER.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.114,
+            0.5619,
+            0.1742,
+            0.58649
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-FV-292",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "FV-292",
+          "bbox": [
+            1975,
+            1941,
+            2015,
+            2001
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Control valve with diaphragm actuator on the 12in spill-back leg to the discharge spine; FO printed below; FV-292 bubble to the left.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.395,
+            0.54862,
+            0.403,
+            0.56557
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-MF-DISCH",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "(16in/18in-PG-3204402 discharge spine)",
+          "bbox": [
+            2498,
+            1061,
+            2522,
+            2800
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4996,
+            0.29989,
+            0.5044,
+            0.79141
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-MF-FLUSH",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "(flush naphtha header after 32-F-033)",
+          "bbox": [
+            3058,
+            1926,
+            3122,
+            1934
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6116,
+            0.54438,
+            0.6244,
+            0.54664
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-MF-PLPW",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "(PL/PW merge tee)",
+          "bbox": [
+            1140,
+            1530,
+            1166,
+            1600
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.228,
+            0.43245,
+            0.2332,
+            0.45223
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-MF-SUCTION",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "(suction corner / N2 purge tee)",
+          "bbox": [
+            1872,
+            2300,
+            1892,
+            2352
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.3744,
+            0.65008,
+            0.3784,
+            0.66478
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-PSV-210",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "PSV-210",
+          "bbox": [
+            3095,
+            2586,
+            3145,
+            2633
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R3"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Spring relief symbol; spec box PSV-210 12 kg/cm2g IN 3/4in MNPT ORIFICE D OUT 1in FNPT (printed). Outlet right to 2in-D-3204414-AA51.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.619,
+            0.73092,
+            0.629,
+            0.74421
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-PSV-211",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "PSV-211",
+          "bbox": [
+            2798,
+            1504,
+            2840,
+            1579
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Spring relief symbol; spec box PSV-211 4.5 kg/cm2g IN 6in CL150 ORIFICE R OUT 8in CL150 (printed). Inlet below on 10in-PG-3204445, outlet right to 18in-BD-3204411.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.5596,
+            0.4251,
+            0.568,
+            0.4463
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-PSV-242",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "32-PSV-242",
+          "bbox": [
+            3306,
+            1331,
+            3372,
+            1409
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R2"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Spring relief symbol; spec box 32-PSV-242 20.5 kg/cm2g IN 1in CL300 ORIFICE D OUT 2in CL150 (printed). Inlet below on the vertical from 32-F-033 top, outlet right to 3in(HOLD)-BD-3204490.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.6612,
+            0.3762,
+            0.6744,
+            0.39825
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P51-STRAINER-START-UP",
+          "page": 51,
+          "drawing": "222-32-50-044-01",
+          "category": "component",
+          "tag": "START-UP STRAINER",
+          "bbox": [
+            1872,
+            2199,
+            1898,
+            2228
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P51_R1"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Conical start-up strainer symbol on the suction vertical, inside the dashed START-UP STRAINER box that carries PDT-502.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.3744,
+            0.62154,
+            0.3796,
+            0.62973
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        }
+      ]
+    }
+  ],
+  "topology_approved": false,
+  "gate_basis": "Unchanged route_first_gate.py evaluated reviews/page_051.json and qa/page_051_endpoint_measurements.json. Production records, graph JSON, DuckDB and explorer outputs were not touched."
+}

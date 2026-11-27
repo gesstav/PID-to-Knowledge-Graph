@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "051_complete",
+  "supersedes": null,
+  "resume_from": "checkpoint_050_complete.json",
+  "completed_pages": {
+    "51": "ROUTE_FIRST_TOPOLOGY_FIRST_PARTIAL_ADMISSION_NOT_FINAL"
+  },
+  "current_page": {
+    "page": 51,
+    "drawing_number": "222-32-50-044-01",
+    "source": "work/U-32/incoming/pids-process/222-32-50-044-01.pdf#page=1",
+    "native_raster": "work/U-32/rebuild_p51/pages/page_01/page.png (5000x3538, not committed)",
+    "state": "PARTIAL_ADMISSION",
+    "page_disposition": "NOT_FINAL",
+    "tiles": {
+      "total": 12,
+      "nonblank": 12,
+      "reviewed": 12
+    },
+    "regions": 3,
+    "metrics": {
+      "lines": 30,
+      "signals": 9,
+      "connectors": 9,
+      "endpoints": 22,
+      "endpoints_complete_provenance": 22,
+      "unresolved_routes": 13,
+      "candidate_edges": 26,
+      "admitted_edges": 26,
+      "rejected_edges": 0,
+      "unresolved_edges": 0
+    },
+    "decisions": {
+      "topology_review_complete": false,
+      "spatial_provenance_complete": true,
+      "identifier_provenance_complete": true,
+      "connector_reconciliation_complete": false,
+      "semantic_validation_complete": true
+    },
+    "native_measurements": {
+      "endpoints": 22,
+      "connectors": 9,
+      "of_inventoried_unmeasured": 73
+    },
+    "derived_edges": 33
+  },
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 52 = 222-32-50-044-02.pdf PDF page 1. Probe and render only that page, then triage. Resume from checkpoint_051_complete.json."
+}

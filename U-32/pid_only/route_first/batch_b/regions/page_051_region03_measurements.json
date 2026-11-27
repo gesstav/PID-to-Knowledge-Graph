@@ -1,0 +1,273 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 51,
+  "region": 3,
+  "native_image": "work/U-32/rebuild_p51/pages/page_01/page.png",
+  "native_region_px": [
+    2400,
+    2480,
+    4130,
+    3450
+  ],
+  "endpoints": [
+    {
+      "endpoint_id": "32-E-014A/B",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2466,
+        2806,
+        2549,
+        3058
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-PSV-210",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        3095,
+        2586,
+        3145,
+        2633
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-BND-11-CWS",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2959,
+        3016,
+        2994,
+        3049
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-BND-12-CWR",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        3414,
+        2812,
+        3452,
+        2846
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-BND-26-OWS",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        3421,
+        2692,
+        3455,
+        2727
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    }
+  ],
+  "connectors": [
+    {
+      "connector_id": "P51-C-044-V009",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        3916,
+        3105,
+        4117,
+        3135
+      ]
+    }
+  ],
+  "leg_checks": [
+    {
+      "route_id": "P51-RT-03-PW-TO-DISCH",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1160,
+            1563
+          ],
+          "to": [
+            1476,
+            1563
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1476,
+            1563
+          ],
+          "to": [
+            1476,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1476,
+            2559
+          ],
+          "to": [
+            2509,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-08-DISCH-TO-E014",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2507,
+            1062
+          ],
+          "to": [
+            2507,
+            2800
+          ],
+          "coverage": 0.9873,
+          "gaps": [
+            {
+              "span": [
+                2094,
+                2103
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2483,
+                2060,
+                2532,
+                2138
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-21-CWS-TO-E014",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2962,
+            3030
+          ],
+          "to": [
+            2557,
+            3030
+          ],
+          "coverage": 0.9828,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-22-E014-TO-CWR",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2557,
+            2831
+          ],
+          "to": [
+            3414,
+            2831
+          ],
+          "coverage": 0.9953,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-23-PSV210-TO-SEWER",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3160,
+            2605
+          ],
+          "to": [
+            3436,
+            2605
+          ],
+          "coverage": 0.9928,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            3436,
+            2605
+          ],
+          "to": [
+            3436,
+            2650
+          ],
+          "coverage": 0.9565,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-24-E014-TO-V009",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2507,
+            3056
+          ],
+          "to": [
+            2507,
+            3117
+          ],
+          "coverage": 0.9355,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2507,
+            3117
+          ],
+          "to": [
+            3913,
+            3117
+          ],
+          "coverage": 0.9993,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

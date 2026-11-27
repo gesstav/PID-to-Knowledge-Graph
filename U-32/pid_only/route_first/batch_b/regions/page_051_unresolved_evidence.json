@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "source_page": 51,
+  "drawing_number": "222-32-50-044-01",
+  "topology_approved": false,
+  "graph_approved": false,
+  "items": [
+    {
+      "id": "U51-01",
+      "category": "topology",
+      "description": "13 signal/process groups traced visually but not promoted (see review unresolved_routes); topology_review_complete is false.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-02",
+      "category": "spatial",
+      "description": "73 inventoried instruments/components keep approximate tile positions only; not native-measured and not in any candidate.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-03",
+      "category": "connector",
+      "description": "9 candidate connectors and 7 dashed/drain flags unpaired; connector_reconciliation_complete is false.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-04",
+      "category": "identity",
+      "description": "32-E-014A/B A vs B shell identity is not drawn; one endpoint covers both shells.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-05",
+      "category": "identity",
+      "description": "PL/PW merge tee is not tagged as the spray nozzle of note 14; kept as an untyped junction anchor.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-06",
+      "category": "source",
+      "description": "Page text is outlined (probe class vector_text but only 10 text runs); no OCR hints were available; tags read visually.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U51-07",
+      "category": "title_block",
+      "description": "AF DWG 222-32-50-044-01 REV 8 and replacement number 01990-32-50-044 SHEET 1 OF 2 recorded separately; equivalence not asserted.",
+      "status": "OPEN"
+    }
+  ]
+}

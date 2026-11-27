@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "plant_id": "u-32",
+  "source_map": "work/U-32/source_map.csv",
+  "process_after_page": 51,
+  "output_dir": "U-32/pid_only/route_first/bulk/output",
+  "overview_dir": "U-32/pid_only/route_first/bulk/output/evidence/overview",
+  "checkpoint_dir": "U-32/pid_only/route_first/bulk/checkpoints",
+  "render_temp_dir": "work/U-32/bulk_temp",
+  "page_checkpoint_interval": 10,
+  "render": {
+    "long_edge": 2800,
+    "tile": 1600,
+    "overlap": 200,
+    "rotation": 0
+  },
+  "ocr": {
+    "enabled": true,
+    "minimum_confidence": 0.35
+  },
+  "admission": {
+    "auto_admit_edges": false,
+    "reason": "The deterministic bulk extractor does not create frozen-gate canonical reviews or native endpoint measurement sidecars; candidates remain unadmitted."
+  },
+  "excluded_sources": [
+    "PFDs and all PFD-derived topology"
+  ]
+}

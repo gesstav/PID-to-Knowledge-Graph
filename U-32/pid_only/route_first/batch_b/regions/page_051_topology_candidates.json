@@ -1,0 +1,789 @@
+{
+  "schema_version": "1.0",
+  "page": 51,
+  "drawing_number": "222-32-50-044-01",
+  "phase": "PASS1_TOPOLOGY_CANDIDATES_BEFORE_MEASUREMENT",
+  "native_image": "work/U-32/rebuild_p51/pages/page_01/page.png",
+  "graph_approved": false,
+  "topology_approved": false,
+  "tiles_reviewed": {
+    "total": 12,
+    "nonblank": 12,
+    "reviewed": [
+      "r1c1",
+      "r1c2",
+      "r1c3",
+      "r1c4",
+      "r2c1",
+      "r2c2",
+      "r2c3",
+      "r2c4",
+      "r3c1",
+      "r3c2",
+      "r3c3",
+      "r3c4"
+    ],
+    "reviewed_by": "primary reviewer (all 12 viewed visually)"
+  },
+  "equipment_and_components_in_candidates": [
+    "32-E-014A/B",
+    "32-F-033",
+    "32-K-002",
+    "P51-CTRL-ANTISURGE",
+    "P51-CTRL-PERF",
+    "P51-EBV-204",
+    "P51-FV-292",
+    "P51-MF-DISCH",
+    "P51-MF-FLUSH",
+    "P51-MF-PLPW",
+    "P51-MF-SUCTION",
+    "P51-PSV-210",
+    "P51-PSV-211",
+    "P51-PSV-242",
+    "P51-PV-232",
+    "P51-STRAINER-START-UP"
+  ],
+  "boundary_endpoints_in_candidates": [
+    "P51-BND-11-CWS",
+    "P51-BND-12-CWR",
+    "P51-BND-26-OWS",
+    "P51-BND-32-N2",
+    "P51-BND-34-PSV211",
+    "P51-BND-34-PSV242"
+  ],
+  "connectors_in_candidates": [
+    "P51-C-042-OVHD",
+    "P51-C-042-SPILL",
+    "P51-C-043-PL",
+    "P51-C-043-PW",
+    "P51-C-044-V009",
+    "P51-C-045-ASIN",
+    "P51-C-045-NAPH2",
+    "P51-C-046",
+    "P51-C-055"
+  ],
+  "routes": [
+    {
+      "id": "P51-RT-01-PL-IN",
+      "kind": "process",
+      "from": "P51-C-043-PL",
+      "to": "P51-MF-PLPW",
+      "line": "3in-PL-3204302-AA52",
+      "approx_pts": [
+        [
+          393,
+          1437
+        ],
+        [
+          1152,
+          1437
+        ],
+        [
+          1152,
+          1550
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Leaves the flat end of the 32-50-043 flag at y~1437 and runs east.",
+        "Swing check and a MIN. branch stub near x~1075 (thin line, not followed).",
+        "Turns down at x~1152 into the merge with a facing reducer."
+      ]
+    },
+    {
+      "id": "P51-RT-02-PW-IN",
+      "kind": "process",
+      "from": "P51-C-043-PW",
+      "to": "P51-MF-PLPW",
+      "line": "3in-PW-3204306-AA52",
+      "approx_pts": [
+        [
+          393,
+          1682
+        ],
+        [
+          1152,
+          1682
+        ],
+        [
+          1152,
+          1580
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Leaves the flat end of the 32-50-043 flag at y~1682 and runs east.",
+        "Swing check and a MIN. branch stub near x~1075 (not followed).",
+        "Turns up at x~1152 into the merge with a facing reducer."
+      ]
+    },
+    {
+      "id": "P51-RT-03-PW-TO-DISCH",
+      "kind": "process",
+      "from": "P51-MF-PLPW",
+      "to": "P51-MF-DISCH",
+      "line": "4in-PW-3204306-AA52",
+      "approx_pts": [
+        [
+          1160,
+          1566
+        ],
+        [
+          1478,
+          1566
+        ],
+        [
+          1478,
+          2562
+        ],
+        [
+          2509,
+          2562
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "4in line leaves the merge east at y~1566, solid arrowhead at the corner x~1478.",
+        "Runs down x~1478 (crosses the 20in suction line at y~2347 with a gap in the suction line).",
+        "Turns east at y~2562 with an arrowhead and ends with an arrowhead into the discharge spine at x~2509 (15DIA MIN dimension nearby)."
+      ]
+    },
+    {
+      "id": "P51-RT-04-OVHD-TO-SUCTION",
+      "kind": "process",
+      "from": "P51-C-042-OVHD",
+      "to": "P51-MF-SUCTION",
+      "line": "20in-PG-3204201-AA52",
+      "approx_pts": [
+        [
+          393,
+          2347
+        ],
+        [
+          1875,
+          2347
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Leaves the 32-50-042 flag at y~2347; PV-232 (with FO, reducers 20inx14in), PT-229/PT-230/TT-255/TT-254 stubs, FE-241 orifice with FT-241A/B, EBV-204 on the run.",
+        "Crosses the 4in PW vertical at x~1478 (gap in the 20in line).",
+        "Arrives at the suction corner x~1881."
+      ]
+    },
+    {
+      "id": "P51-RT-05-SUCTION-TO-STRAINER",
+      "kind": "process",
+      "from": "P51-MF-SUCTION",
+      "to": "P51-STRAINER-START-UP",
+      "line": "20in-PG-3204201-AA52",
+      "approx_pts": [
+        [
+          1881,
+          2300
+        ],
+        [
+          1881,
+          2229
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Suction vertical x~1881 rises from the corner/N2 tee to the conical start-up strainer."
+      ]
+    },
+    {
+      "id": "P51-RT-06-STRAINER-TO-K002",
+      "kind": "process",
+      "from": "P51-STRAINER-START-UP",
+      "to": "32-K-002",
+      "line": "20in-PG-3204201-AA52 (20in CL300 nozzle)",
+      "approx_pts": [
+        [
+          1881,
+          2199
+        ],
+        [
+          1881,
+          1022
+        ],
+        [
+          2100,
+          1022
+        ],
+        [
+          2100,
+          940
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "Vertical x~1881 up to y~1022 (AT LOW POINT, drain tee at x~2008 not followed).",
+        "East along y~1022 to x~2100.",
+        "Up x~2100 to the 20in CL300 suction nozzle with a solid arrowhead pointing up into the compressor."
+      ]
+    },
+    {
+      "id": "P51-RT-07-K002-TO-DISCH",
+      "kind": "process",
+      "from": "32-K-002",
+      "to": "P51-MF-DISCH",
+      "line": "16in-PG-3204402-AA52 (16in CL300 nozzle)",
+      "approx_pts": [
+        [
+          2322,
+          930
+        ],
+        [
+          2322,
+          1062
+        ],
+        [
+          2509,
+          1062
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "From the 16in CL300 discharge nozzle a solid arrowhead points down at about (2322,1056).",
+        "Turns east at y~1062 with an arrowhead at the corner x~2509 into the discharge spine."
+      ]
+    },
+    {
+      "id": "P51-RT-08-DISCH-TO-E014",
+      "kind": "process",
+      "from": "P51-MF-DISCH",
+      "to": "32-E-014A/B",
+      "line": "16in/18in-PG-3204402-AA52",
+      "approx_pts": [
+        [
+          2509,
+          1062
+        ],
+        [
+          2509,
+          2800
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Spine x~2509 runs south from y~1062 through EBV-205, a check valve (NOTE 1) and the 18inx16in reducer to the top nozzle of the first shell of 32-E-014A/B.",
+        "Tees on this run (12in spill back, 10in to PSV-211, 1in flush, 10in spill-back in, 4in PW) are separate routes."
+      ]
+    },
+    {
+      "id": "P51-RT-09-SPILL-OUT",
+      "kind": "process",
+      "from": "P51-C-042-SPILL",
+      "to": "P51-FV-292",
+      "line": "12in-PG-3204401-AA52",
+      "approx_pts": [
+        [
+          393,
+          941
+        ],
+        [
+          1522,
+          941
+        ],
+        [
+          1522,
+          1993
+        ],
+        [
+          1970,
+          1993
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "12in line leaves the 32-50-042 flag at y~941 east, FT-240/FE-240 orifice tee at x~1130.",
+        "Down x~1522 (dashed trace beside) to y~1993, east to FV-292 (FO)."
+      ]
+    },
+    {
+      "id": "P51-RT-10-FV292-TO-DISCH",
+      "kind": "process",
+      "from": "P51-FV-292",
+      "to": "P51-MF-DISCH",
+      "line": "12in-PG-3204401-AA52",
+      "approx_pts": [
+        [
+          2018,
+          1993
+        ],
+        [
+          2509,
+          1993
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From FV-292 east along y~1993 (NO POCKETS, two check symbols NOTE 15 near x~2400-2470) to the discharge spine tee."
+      ]
+    },
+    {
+      "id": "P51-RT-11-ASIN-TO-DISCH",
+      "kind": "process",
+      "from": "P51-C-045-ASIN",
+      "to": "P51-MF-DISCH",
+      "line": "10in-PG-3204501-AA52",
+      "approx_pts": [
+        [
+          3913,
+          2194
+        ],
+        [
+          2518,
+          2194
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "From the 32-50-045 1/2 flag west along y~2194 (dashed trace beside) to the discharge spine; solid arrowhead at the spine pointing west into the spine."
+      ]
+    },
+    {
+      "id": "P51-RT-12-DISCH-TO-PSV211",
+      "kind": "process",
+      "from": "P51-MF-DISCH",
+      "to": "P51-PSV-211",
+      "line": "10in-PG-3204445-AA52",
+      "approx_pts": [
+        [
+          2518,
+          1786
+        ],
+        [
+          2808,
+          1786
+        ],
+        [
+          2808,
+          1579
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "10in line leaves the spine east at y~1786 (110C-PP), turns up x~2808 to the PSV-211 inlet; a 2in CSC bypass loop and 3/4in drain valves sit beside the PSV (not followed)."
+      ]
+    },
+    {
+      "id": "P51-RT-13-PSV211-TO-FLARE",
+      "kind": "process",
+      "from": "P51-PSV-211",
+      "to": "P51-BND-34-PSV211",
+      "line": "18in-BD-3204411-AA52",
+      "approx_pts": [
+        [
+          2842,
+          1534
+        ],
+        [
+          3224,
+          1534
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "PSV-211 outlet east along y~1534 through CSO/FP valve, 2in tee at x~2958 not followed, then a solid arrowhead into the boxed 34."
+      ]
+    },
+    {
+      "id": "P51-RT-14-C055-TO-F033",
+      "kind": "process",
+      "from": "P51-C-055",
+      "to": "32-F-033",
+      "line": "1.5in-PL-3205515-BA22",
+      "approx_pts": [
+        [
+          3913,
+          1932
+        ],
+        [
+          3382,
+          1932
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the 32-50-055 flag west along y~1932 through valve, swing check and the 3/4in drain tee to the right nozzle of 32-F-033."
+      ]
+    },
+    {
+      "id": "P51-RT-15-F033-TO-FLUSH",
+      "kind": "process",
+      "from": "32-F-033",
+      "to": "P51-MF-FLUSH",
+      "line": "1in-PL-3205515-BA22",
+      "approx_pts": [
+        [
+          3268,
+          1932
+        ],
+        [
+          3122,
+          1932
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the left nozzle of 32-F-033 west through a gate valve and the PG-519 tee to the flush header."
+      ]
+    },
+    {
+      "id": "P51-RT-16-FLUSH-TO-DISCH",
+      "kind": "process",
+      "from": "P51-MF-FLUSH",
+      "to": "P51-MF-DISCH",
+      "line": "1in-PL-3205515-BA22",
+      "approx_pts": [
+        [
+          3058,
+          1932
+        ],
+        [
+          2518,
+          1932
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the flush header west through 1.5inx1in reducer, 1in valve, FI-363 and HV-218 (READABLE) to a tee on the discharge spine."
+      ]
+    },
+    {
+      "id": "P51-RT-17-FLUSH-TO-045-2ND",
+      "kind": "process",
+      "from": "P51-MF-FLUSH",
+      "to": "P51-C-045-NAPH2",
+      "line": "1in-PL-3204442-BA22",
+      "approx_pts": [
+        [
+          3065,
+          1932
+        ],
+        [
+          3065,
+          1666
+        ],
+        [
+          3913,
+          1666
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Grey band vertical x~3065 up to y~1666 then east to the 32-50-045 1/2 flag."
+      ]
+    },
+    {
+      "id": "P51-RT-18-FLUSH-TO-046",
+      "kind": "process",
+      "from": "P51-MF-FLUSH",
+      "to": "P51-C-046",
+      "line": "1in-PL-3204443-BA22",
+      "approx_pts": [
+        [
+          3115,
+          1932
+        ],
+        [
+          3115,
+          1735
+        ],
+        [
+          3913,
+          1735
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Grey band vertical x~3115 up to y~1735 then east to the 32-50-046 flag."
+      ]
+    },
+    {
+      "id": "P51-RT-19-F033-TO-PSV242",
+      "kind": "process",
+      "from": "32-F-033",
+      "to": "P51-PSV-242",
+      "line": "1in (CL300) relief branch",
+      "approx_pts": [
+        [
+          3322,
+          1866
+        ],
+        [
+          3322,
+          1409
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the top flange of 32-F-033 up x~3322 through CSO/FP valves to the 32-PSV-242 inlet; the 2in-PL-3204489 label arrow and the 3/4in drain are branches (not followed)."
+      ]
+    },
+    {
+      "id": "P51-RT-20-PSV242-TO-FLARE",
+      "kind": "process",
+      "from": "P51-PSV-242",
+      "to": "P51-BND-34-PSV242",
+      "line": "3in(HOLD)-BD-3204490-AA52",
+      "approx_pts": [
+        [
+          3372,
+          1364
+        ],
+        [
+          3930,
+          1364
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "PSV-242 outlet east along y~1364 through FP/CSO valve and 3/4in tee to a solid arrowhead into the boxed 34."
+      ]
+    },
+    {
+      "id": "P51-RT-21-CWS-TO-E014",
+      "kind": "utility",
+      "from": "P51-BND-11-CWS",
+      "to": "32-E-014A/B",
+      "line": "8in-CS-3204422-AA58",
+      "approx_pts": [
+        [
+          2962,
+          3033
+        ],
+        [
+          2557,
+          3033
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "From boxed 11 west along y~3033 with a solid arrowhead at the box end, butterfly valve at x~2700, to the lower tube-side nozzle."
+      ]
+    },
+    {
+      "id": "P51-RT-22-E014-TO-CWR",
+      "kind": "utility",
+      "from": "32-E-014A/B",
+      "to": "P51-BND-12-CWR",
+      "line": "8in-CR-3204413-AA58",
+      "approx_pts": [
+        [
+          2557,
+          2828
+        ],
+        [
+          3414,
+          2828
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the upper tube-side nozzle east along y~2828 with TG-122 tee, PSV-210 vertical tee at x~3105 and butterfly valve to boxed 12."
+      ]
+    },
+    {
+      "id": "P51-RT-23-PSV210-TO-SEWER",
+      "kind": "utility",
+      "from": "P51-PSV-210",
+      "to": "P51-BND-26-OWS",
+      "line": "2in-D-3204414-AA51",
+      "approx_pts": [
+        [
+          3160,
+          2608
+        ],
+        [
+          3438,
+          2608
+        ],
+        [
+          3438,
+          2650
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "PSV-210 outlet east along y~2608 to x~3438, then down with a solid arrowhead toward the Y funnel and boxed 26."
+      ]
+    },
+    {
+      "id": "P51-RT-24-E014-TO-V009",
+      "kind": "process",
+      "from": "32-E-014A/B",
+      "to": "P51-C-044-V009",
+      "line": "18in-PZ-3204409-AA52",
+      "approx_pts": [
+        [
+          2510,
+          3056
+        ],
+        [
+          2510,
+          3120
+        ],
+        [
+          3913,
+          3120
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "From the bottom nozzle of the lower shell down x~2510 to y~3120 then east to the 32-50-044 2/2 TO 32-V-009 flag."
+      ]
+    },
+    {
+      "id": "P51-RT-25-N2-TO-SUCTION",
+      "kind": "utility",
+      "from": "P51-BND-32-N2",
+      "to": "P51-MF-SUCTION",
+      "line": "2in-N-3204427-AA21 / 2in-N-3204426-AA52",
+      "approx_pts": [
+        [
+          2455,
+          2318
+        ],
+        [
+          1888,
+          2318
+        ]
+      ],
+      "candidate": "FLOWS_TO",
+      "orientation": "SHOWN",
+      "evidence": [
+        "From boxed 32 west through gate valve, swing check, spectacle blind with 3/4in drains, ST/NI spec break (AA21 to AA52) to a solid arrowhead on the suction vertical at x~1885."
+      ]
+    },
+    {
+      "id": "P51-RT-26-PERF-ASC",
+      "kind": "signal",
+      "from": "P51-CTRL-PERF",
+      "to": "P51-CTRL-ANTISURGE",
+      "line": "(dashed signal)",
+      "approx_pts": [
+        [
+          868,
+          2031
+        ],
+        [
+          990,
+          2031
+        ]
+      ],
+      "candidate": "CONNECTED_TO",
+      "orientation": "UNKNOWN",
+      "evidence": [
+        "Dashed line between PERFORMANCE CONTROLLER and ANTI-SURGE CONTROLLER at y~2031 with arrowheads at both ends."
+      ]
+    }
+  ],
+  "traced_not_promoted": [
+    {
+      "id": "P51-UR-SIG-01",
+      "kind": "signal",
+      "description": "Compressor driver and trip network: HS-1500 (EMERGENCY S/P), IP interlock diamond, XA-201 (COMMON PROCESS TRIP FROM ESD), HS-1503 RESET, HS-1501 STOP, EMMS diamond, driver M box, YL-1501 RUNNING, YA-1500 FAULT, XS-201-1E/2E/3E dashed line east.",
+      "blocking_reason": "Directional arrowheads exist on several dashed legs but instrument endpoints and the interlock diamond were not natively measured (topology-first); the XS-201 dashed line leaves the area to the east and is not traced to a measured endpoint."
+    },
+    {
+      "id": "P51-UR-SIG-02",
+      "kind": "signal",
+      "description": "Instrument-to-controller bus: PI-225/FZLH/FZLL/FZI-232/FI-241A/B/TI-254/PI-229/TI-253/PI-228/TAH-253/FAL-241B/A indicator row on a dashed/circle bus to PERFORMANCE and ANTI-SURGE CONTROLLERs.",
+      "blocking_reason": "Dotted-circle bus with many taps; endpoints not natively measured; bus junction semantics unresolved."
+    },
+    {
+      "id": "P51-UR-SIG-03",
+      "kind": "signal",
+      "description": "Transmitters FT-241A/B, TT-254, PT-229 with arrowheads up into ANTI-SURGE CONTROLLER; TT-255/PT-230 to TI-255/PI-230.",
+      "blocking_reason": "Arrowheads seen but transmitter bubbles were not natively measured; signal type not printed."
+    },
+    {
+      "id": "P51-UR-SIG-04",
+      "kind": "signal",
+      "description": "PV-232 solenoid/trip: FZSH/FZSL/FZT-232 to PERFORMANCE CONTROLLER, XA-1500T, S solenoid, instrument air 19 to the three-way valve (NOTE 23).",
+      "blocking_reason": "Instrument endpoints and solenoid valve not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-05",
+      "kind": "signal",
+      "description": "FV-292 group: FZLH/FZLL/FZI/FZSH/FZSL/FZT-292, three-way valve, XA-1500T, FHC-1540 dashed from ANTI-SURGE CONTROLLER, instrument air 19.",
+      "blocking_reason": "Instrument endpoints not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-06",
+      "kind": "signal",
+      "description": "IS-201 dashed connectors: 32-50-044 2/2 TO IS-201, 32-50-045 2/2 FROM IS-201 (x2 at east), 32-50-044 2/2 dashed flag, 32-50-042 FROM IS-201 (south-west) and their long dashed runs; SIGNAL FROM PT-225 (32-50-042).",
+      "blocking_reason": "Dashed legs are long and meander; connector flags not natively measured; destinations beyond the flags are off sheet."
+    },
+    {
+      "id": "P51-UR-SIG-07",
+      "kind": "signal",
+      "description": "EZT-204/EBV-204 and EZT-205/EBV-205 ESD valve initiators (dashed to the IS-201 network).",
+      "blocking_reason": "Initiator bubbles and EBV-205 not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-08",
+      "kind": "signal",
+      "description": "Impulse/hybrid lines: PT-228, TT-253, PT-227/PI-227/PG-770, PDT-502/PDI-502 across the start-up strainer, PG-519, PDG-520 on 32-F-033, LT-444/LI-444/LG-445 on the level bridle.",
+      "blocking_reason": "Instrument endpoints not natively measured; connection type (impulse vs signal) not printed."
+    },
+    {
+      "id": "P51-UR-PRC-01",
+      "kind": "process",
+      "description": "Level bridle and drain: 1.5in/2in valves around LG-445/LT-444 (D=20in L=1000mm), free-draining 1in-CD-3204468-AA51 to boxed 59.",
+      "blocking_reason": "Branch from the 20in low point was traced visually only; bridle vessel identity is not tagged."
+    },
+    {
+      "id": "P51-UR-PRC-02",
+      "kind": "process",
+      "description": "3/4in-CD-3204480-BA52 long horizontal to 32-50-093 TO CLOSED DRAIN flag and its tee to the 16in line.",
+      "blocking_reason": "Origin tee not isolated; connector not measured."
+    },
+    {
+      "id": "P51-UR-PRC-03",
+      "kind": "process",
+      "description": "1in line (NOTE 13) beside the discharge spine, 2in CSC bypass of PSV-211, 2in-PL-3204489-BA22, 3/4in-CD-3204488-AA51 to boxed 59, 3/4in-PL-3204487-BA22 from tie-in diamond 32/44-04 to 32-F-033 bottom.",
+      "blocking_reason": "Branch/bypass legs and the tie-in point were not traced to measured endpoints."
+    },
+    {
+      "id": "P51-UR-PRC-04",
+      "kind": "process",
+      "description": "Shell-side 12in interconnect and tube-side 8in cross-over between the two shells of 32-E-014A/B; 1.5in-CR-3204458-AA58 and PSV-210 inlet; TG-122.",
+      "blocking_reason": "A/B shell identities are not drawn; cross-over arrow direction not recorded."
+    },
+    {
+      "id": "P51-UR-PRC-05",
+      "kind": "process",
+      "description": "MIN. thin lines at the PL/PW merge and the PL/PW check valves.",
+      "blocking_reason": "Thin lines ending at the merge centre; type and role not printed."
+    }
+  ],
+  "note": "Approximate path points are read from tiles; nothing here is native-measured. Measurement (pass 2) is limited to the endpoints, connectors and legs listed here."
+}

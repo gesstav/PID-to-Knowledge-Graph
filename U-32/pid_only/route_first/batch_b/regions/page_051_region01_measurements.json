@@ -1,0 +1,615 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 51,
+  "region": 1,
+  "native_image": "work/U-32/rebuild_p51/pages/page_01/page.png",
+  "native_region_px": [
+    150,
+    0,
+    2400,
+    3450
+  ],
+  "endpoints": [
+    {
+      "endpoint_id": "32-K-002",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2078,
+        777,
+        2345,
+        928
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-PV-232",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        538,
+        2310,
+        578,
+        2362
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-FV-292",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1975,
+        1941,
+        2015,
+        2001
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-EBV-204",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1657,
+        2327,
+        1695,
+        2356
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-STRAINER-START-UP",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1872,
+        2199,
+        1898,
+        2228
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-CTRL-PERF",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        570,
+        1988,
+        871,
+        2075
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-CTRL-ANTISURGE",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        987,
+        1988,
+        1271,
+        2075
+      ],
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)"
+    },
+    {
+      "endpoint_id": "P51-MF-PLPW",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1140,
+        1530,
+        1166,
+        1600
+      ],
+      "method": "INK_BBOX of the vertical merge strip including both reducers"
+    },
+    {
+      "endpoint_id": "P51-MF-SUCTION",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1872,
+        2300,
+        1892,
+        2352
+      ],
+      "method": "INK_BBOX of the corner/tee strip on the suction vertical"
+    }
+  ],
+  "connectors": [
+    {
+      "connector_id": "P51-C-042-OVHD",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        188,
+        2332,
+        392,
+        2362
+      ]
+    },
+    {
+      "connector_id": "P51-C-042-SPILL",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        188,
+        927,
+        392,
+        957
+      ]
+    },
+    {
+      "connector_id": "P51-C-043-PL",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        188,
+        1423,
+        392,
+        1452
+      ]
+    },
+    {
+      "connector_id": "P51-C-043-PW",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        188,
+        1667,
+        392,
+        1697
+      ]
+    }
+  ],
+  "leg_checks": [
+    {
+      "route_id": "P51-RT-01-PL-IN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            1437
+          ],
+          "to": [
+            1149,
+            1437
+          ],
+          "coverage": 0.9894,
+          "gaps": [
+            {
+              "span": [
+                1044,
+                1048
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1010,
+                1429,
+                1083,
+                1462
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1149,
+            1437
+          ],
+          "to": [
+            1149,
+            1550
+          ],
+          "coverage": 0.9912,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-02-PW-IN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            1682
+          ],
+          "to": [
+            1149,
+            1682
+          ],
+          "coverage": 0.9868,
+          "gaps": [
+            {
+              "span": [
+                1043,
+                1049
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1009,
+                1658,
+                1084,
+                1690
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1149,
+            1682
+          ],
+          "to": [
+            1149,
+            1580
+          ],
+          "coverage": 0.9903,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-03-PW-TO-DISCH",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1160,
+            1563
+          ],
+          "to": [
+            1476,
+            1563
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1476,
+            1563
+          ],
+          "to": [
+            1476,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1476,
+            2559
+          ],
+          "to": [
+            2509,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-04-OVHD-TO-SUCTION",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            2343
+          ],
+          "to": [
+            1875,
+            2343
+          ],
+          "coverage": 0.9784,
+          "gaps": [
+            {
+              "span": [
+                545,
+                554
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                531,
+                2307,
+                569,
+                2375
+              ]
+            },
+            {
+              "span": [
+                1472,
+                1477
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1480,
+                1485
+              ],
+              "explanation": "HOP_CROSSING"
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-05-SUCTION-TO-STRAINER",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            1878,
+            2300
+          ],
+          "to": [
+            1878,
+            2229
+          ],
+          "coverage": 0.9861,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-06-STRAINER-TO-K002",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            1878,
+            2199
+          ],
+          "to": [
+            1878,
+            1020
+          ],
+          "coverage": 0.9983,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1878,
+            1020
+          ],
+          "to": [
+            2097,
+            1020
+          ],
+          "coverage": 0.9909,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            2097,
+            1020
+          ],
+          "to": [
+            2097,
+            940
+          ],
+          "coverage": 0.9506,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-07-K002-TO-DISCH",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2320,
+            930
+          ],
+          "to": [
+            2320,
+            1061
+          ],
+          "coverage": 0.9697,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2320,
+            1061
+          ],
+          "to": [
+            2509,
+            1061
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-09-SPILL-OUT",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            942
+          ],
+          "to": [
+            1523,
+            942
+          ],
+          "coverage": 0.9938,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1523,
+            942
+          ],
+          "to": [
+            1523,
+            1989
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1523,
+            1989
+          ],
+          "to": [
+            1970,
+            1989
+          ],
+          "coverage": 0.9643,
+          "gaps": [
+            {
+              "span": [
+                1873,
+                1879
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1882,
+                1888
+              ],
+              "explanation": "HOP_CROSSING"
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-10-FV292-TO-DISCH",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2018,
+            1994
+          ],
+          "to": [
+            2509,
+            1994
+          ],
+          "coverage": 0.9512,
+          "gaps": [
+            {
+              "span": [
+                2424,
+                2434
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2390,
+                1972,
+                2469,
+                2019
+              ]
+            },
+            {
+              "span": [
+                2465,
+                2474
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2431,
+                1984,
+                2509,
+                2019
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-25-N2-TO-SUCTION",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2455,
+            2318
+          ],
+          "to": [
+            1888,
+            2318
+          ],
+          "coverage": 0.9648,
+          "gaps": [
+            {
+              "span": [
+                2343,
+                2353
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2329,
+                2282,
+                2368,
+                2355
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P51-RT-26-PERF-ASC",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            868,
+            2029
+          ],
+          "to": [
+            990,
+            2029
+          ],
+          "coverage": 0.7317,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

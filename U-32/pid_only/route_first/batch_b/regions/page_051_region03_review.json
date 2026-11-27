@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "page": 51,
+  "region": 3,
+  "region_label": "Discharge lower/south-east: 32-E-014A/B intercooler, cooling water, PSV-210, shell outlet to 32-V-009",
+  "drawing_number": "222-32-50-044-01",
+  "title_block_drawing_number": "01990-32-50-044 SHEET 1 OF 2 (AF DWG No 222-32-50-044-01, REV 8)",
+  "native_image": "work/U-32/rebuild_p51/pages/page_01/page.png",
+  "native_region_px": [
+    2400,
+    2480,
+    4130,
+    3450
+  ],
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Topology-first: all 12 nonblank tiles reviewed, candidates persisted (page_051_topology_candidates.json) before any measurement; then selective native measurement of candidate endpoints/connectors/anchors and axis scans of candidate legs.",
+  "discovered_endpoints": [
+    {
+      "endpoint_id": "32-E-014A/B",
+      "kind": "heat_exchanger",
+      "tag": "32-E-014A/B",
+      "bbox_px": [
+        2466,
+        2806,
+        2549,
+        3058
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded."
+    },
+    {
+      "endpoint_id": "P51-PSV-210",
+      "kind": "relief_valve",
+      "tag": "PSV-210",
+      "bbox_px": [
+        3095,
+        2586,
+        3145,
+        2633
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Spring relief symbol; spec box PSV-210 12 kg/cm2g IN 3/4in MNPT ORIFICE D OUT 1in FNPT (printed). Outlet right to 2in-D-3204414-AA51."
+    },
+    {
+      "endpoint_id": "P51-BND-11-CWS",
+      "kind": "utility_box",
+      "tag": "11 (COOLING WATER SUPPLY, legend)",
+      "bbox_px": [
+        2959,
+        3016,
+        2994,
+        3049
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 11 at the end of 8in-CS-3204422-AA58."
+    },
+    {
+      "endpoint_id": "P51-BND-12-CWR",
+      "kind": "utility_box",
+      "tag": "12 (COOLING WATER RETURN, legend)",
+      "bbox_px": [
+        3414,
+        2812,
+        3452,
+        2846
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 12 at the end of 8in-CR-3204413-AA58."
+    },
+    {
+      "endpoint_id": "P51-BND-26-OWS",
+      "kind": "utility_box",
+      "tag": "26 (OILY WATER SEWER, legend)",
+      "bbox_px": [
+        3421,
+        2692,
+        3455,
+        2727
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 26 below the Y funnel at the end of 2in-D-3204414-AA51."
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "connector_id": "P51-C-044-V009",
+      "direction": "out",
+      "bbox_px": [
+        3916,
+        3105,
+        4117,
+        3135
+      ],
+      "label": "TO 32-V-009",
+      "note": "Right-pointing flag at the south-east; 18in-PZ-3204409-AA52 (41C-NI) arrives from the west. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted."
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "P51-RT-03-PW-TO-DISCH",
+      "kind": "process",
+      "from": "P51-MF-PLPW",
+      "to": "P51-MF-DISCH",
+      "line": "4in-PW-3204306-AA52",
+      "regions": [
+        1,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1160,
+            1563
+          ],
+          "to": [
+            1476,
+            1563
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1476,
+            1563
+          ],
+          "to": [
+            1476,
+            2559
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1476,
+            2559
+          ],
+          "to": [
+            2509,
+            2559
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-08-DISCH-TO-E014",
+      "kind": "process",
+      "from": "P51-MF-DISCH",
+      "to": "32-E-014A/B",
+      "line": "16in/18in-PG-3204402-AA52",
+      "regions": [
+        2,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2507,
+            1062
+          ],
+          "to": [
+            2507,
+            2800
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-21-CWS-TO-E014",
+      "kind": "utility",
+      "from": "P51-BND-11-CWS",
+      "to": "32-E-014A/B",
+      "line": "8in-CS-3204422-AA58",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2962,
+            3030
+          ],
+          "to": [
+            2557,
+            3030
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-22-E014-TO-CWR",
+      "kind": "utility",
+      "from": "32-E-014A/B",
+      "to": "P51-BND-12-CWR",
+      "line": "8in-CR-3204413-AA58",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2557,
+            2831
+          ],
+          "to": [
+            3414,
+            2831
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-23-PSV210-TO-SEWER",
+      "kind": "utility",
+      "from": "P51-PSV-210",
+      "to": "P51-BND-26-OWS",
+      "line": "2in-D-3204414-AA51",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            3160,
+            2605
+          ],
+          "to": [
+            3436,
+            2605
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            3436,
+            2605
+          ],
+          "to": [
+            3436,
+            2650
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-24-E014-TO-V009",
+      "kind": "process",
+      "from": "32-E-014A/B",
+      "to": "P51-C-044-V009",
+      "line": "18in-PZ-3204409-AA52",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2507,
+            3056
+          ],
+          "to": [
+            2507,
+            3117
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            2507,
+            3117
+          ],
+          "to": [
+            3913,
+            3117
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P51-UR-PRC-04",
+      "kind": "process",
+      "visible_path_evidence": "Shell-side 12in interconnect and tube-side 8in cross-over between the two shells of 32-E-014A/B; 1.5in-CR-3204458-AA58 and PSV-210 inlet; TG-122.",
+      "blocking_reason": "A/B shell identities are not drawn; cross-over arrow direction not recorded."
+    }
+  ],
+  "restart_point": "Region persisted after validate, rename and readback."
+}

@@ -1,0 +1,1651 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 51,
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-044-01.pdf",
+    "pdf_page": 1,
+    "title_block_drawing_number": "01990-32-50-044 SHEET 1 OF 2 (AF DWG No 222-32-50-044-01, REV 8)",
+    "title_block_evidence": "AF DWG N 222-32-50-044-01 REV 8; REPLACEMENT 01990-32-50-044 SHEET 1 OF 2; CONTRACT AF-14-4232; UNIT 32 FLEXICOKING LIGHT ENDS SECTION LE COMPRESSOR FIRST STAGE P&ID read on tiles r3c4/r1c4.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3538,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]",
+    "path": "work/U-32/rebuild_p51/pages/page_01/page.png",
+    "sha256": "78d58863ff01d6f4c21748fb4ac1de03eb505c4f096c4d3591f09ec87b94a1bc",
+    "regenerated_with": "skills/pid-to-kg/scripts/probe_pdf.py + render_pages.py (vector_text probe class, vector render 5000x3538, 1400 px tiles, 200 px overlap, no OCR); page text is outlined, so the 10 text-layer runs are hints only"
+  },
+  "measurement_method": "Selective native-pixel measurement (ink<128): ink bbox inside a window per candidate endpoint, connector or anchor; axis ink-coverage scan per candidate route leg with gaps attributed to symbols or hops. Only objects in semantic candidates were measured; the rest of the sheet is in page_051_unmeasured_inventory.json with approximate positions.",
+  "endpoints": [
+    {
+      "id": "32-K-002",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2078,
+        777,
+        2345,
+        928
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed STAGE 1 casing of the light ends compressor with 20in CL300 suction (left) and 16in CL300 discharge (right) nozzles. Driver M box and nozzle flanges are outside the box."
+    },
+    {
+      "id": "32-E-014A/B",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2466,
+        2806,
+        2549,
+        3058
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Two exchanger shell symbols stacked and joined by 12in shell lines; one printed tag A/B, individual A/B identity is not drawn, so one endpoint covers both. Side nozzle flanges are excluded."
+    },
+    {
+      "id": "32-F-033",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3268,
+        1869,
+        3382,
+        2024
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Vessel-shaped LE compressor flushing naphtha strainer (design data row 32-F-033). Window excludes the top flange double line and side nozzle stubs."
+    },
+    {
+      "id": "P51-PSV-211",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2798,
+        1504,
+        2840,
+        1579
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Spring relief symbol; spec box PSV-211 4.5 kg/cm2g IN 6in CL150 ORIFICE R OUT 8in CL150 (printed). Inlet below on 10in-PG-3204445, outlet right to 18in-BD-3204411."
+    },
+    {
+      "id": "P51-PSV-242",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3306,
+        1331,
+        3372,
+        1409
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Spring relief symbol; spec box 32-PSV-242 20.5 kg/cm2g IN 1in CL300 ORIFICE D OUT 2in CL150 (printed). Inlet below on the vertical from 32-F-033 top, outlet right to 3in(HOLD)-BD-3204490."
+    },
+    {
+      "id": "P51-PSV-210",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3095,
+        2586,
+        3145,
+        2633
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Spring relief symbol; spec box PSV-210 12 kg/cm2g IN 3/4in MNPT ORIFICE D OUT 1in FNPT (printed). Outlet right to 2in-D-3204414-AA51."
+    },
+    {
+      "id": "P51-PV-232",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        538,
+        2310,
+        578,
+        2362
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Control valve body with diaphragm actuator on 20in-PG-3204201; FO printed below, 20inx14in reducers either side. Mechanical stop note 6, vendor-supplied note 12."
+    },
+    {
+      "id": "P51-FV-292",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        1975,
+        1941,
+        2015,
+        2001
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Control valve with diaphragm actuator on the 12in spill-back leg to the discharge spine; FO printed below; FV-292 bubble to the left."
+    },
+    {
+      "id": "P51-EBV-204",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        1657,
+        2327,
+        1695,
+        2356
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "EBV(D) valve with M actuator on the 20in suction line near x~1680 (EZT-204 initiator, notes 3,8,22)."
+    },
+    {
+      "id": "P51-STRAINER-START-UP",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        1872,
+        2199,
+        1898,
+        2228
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Conical start-up strainer symbol on the suction vertical, inside the dashed START-UP STRAINER box that carries PDT-502."
+    },
+    {
+      "id": "P51-CTRL-PERF",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        570,
+        1988,
+        871,
+        2075
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Rectangle labelled PERFORMANCE CONTROLLER."
+    },
+    {
+      "id": "P51-CTRL-ANTISURGE",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        987,
+        1988,
+        1271,
+        2075
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Rectangle labelled ANTI-SURGE CONTROLLER."
+    },
+    {
+      "id": "P51-MF-PLPW",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        1140,
+        1530,
+        1166,
+        1600
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the vertical merge strip including both reducers",
+      "note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14."
+    },
+    {
+      "id": "P51-MF-SUCTION",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        1872,
+        2300,
+        1892,
+        2352
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the corner/tee strip on the suction vertical",
+      "note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east."
+    },
+    {
+      "id": "P51-MF-DISCH",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2498,
+        1061,
+        2522,
+        2800
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the vertical spine strip (window 24 px wide)",
+      "note": "Shared discharge spine x~2509: 16in line from K-002, then branches/joins for 12in spill back (FV-292), 10in to PSV-211, 1in flush line, 10in spill back in, 4in PW in, PT/TT stubs, EBV-205, check valve; continues as 18in to 32-E-014A/B. Branches are separate routes; none is serial flow."
+    },
+    {
+      "id": "P51-MF-FLUSH",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3058,
+        1926,
+        3122,
+        1934
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the header strip between the two takeoff verticals",
+      "note": "Short header on the 1in/1.5in PL line west of 32-F-033 where the two grey (new line) 1in-PL-3204442/443-BA22 verticals take off."
+    },
+    {
+      "id": "P51-BND-34-PSV211",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3222,
+        1518,
+        3259,
+        1551
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 34 at the end of 18in-BD-3204411-AA52 (PSV-211 outlet)."
+    },
+    {
+      "id": "P51-BND-34-PSV242",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3928,
+        1347,
+        3963,
+        1381
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 34 at the end of 3in(HOLD)-BD-3204490-AA52 (PSV-242 outlet)."
+    },
+    {
+      "id": "P51-BND-11-CWS",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2959,
+        3016,
+        2994,
+        3049
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 11 at the end of 8in-CS-3204422-AA58."
+    },
+    {
+      "id": "P51-BND-12-CWR",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3414,
+        2812,
+        3452,
+        2846
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 12 at the end of 8in-CR-3204413-AA58."
+    },
+    {
+      "id": "P51-BND-26-OWS",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        3421,
+        2692,
+        3455,
+        2727
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 26 below the Y funnel at the end of 2in-D-3204414-AA51."
+    },
+    {
+      "id": "P51-BND-32-N2",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [
+        2458,
+        2299,
+        2489,
+        2333
+      ],
+      "tag_bbox_px": null,
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed 32 at the end of 2in-N-3204427-AA21 (nitrogen supply)."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P51-C-042-OVHD",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "in",
+      "other_drawing": "01990-32-50-042 (printed 32-50-042)",
+      "object_bbox": [
+        188,
+        2332,
+        392,
+        2362
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-042-SPILL",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "out",
+      "other_drawing": "01990-32-50-042 (printed 32-50-042)",
+      "object_bbox": [
+        188,
+        927,
+        392,
+        957
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-043-PL",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "in",
+      "other_drawing": "01990-32-50-043 (printed 32-50-043)",
+      "object_bbox": [
+        188,
+        1423,
+        392,
+        1452
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-043-PW",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "in",
+      "other_drawing": "01990-32-50-043 (printed 32-50-043)",
+      "object_bbox": [
+        188,
+        1667,
+        392,
+        1697
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-045-ASIN",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "in",
+      "other_drawing": "01990-32-50-045 sheet 1/2 (printed 32-50-045 1/2)",
+      "object_bbox": [
+        3916,
+        2180,
+        4118,
+        2209
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-055",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "in",
+      "other_drawing": "01990-32-50-055 (printed 32-50-055)",
+      "object_bbox": [
+        3916,
+        1918,
+        4118,
+        1948
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-045-NAPH2",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "out",
+      "other_drawing": "01990-32-50-045 sheet 1/2 (printed 32-50-045 1/2)",
+      "object_bbox": [
+        3916,
+        1648,
+        4117,
+        1678
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-046",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "out",
+      "other_drawing": "01990-32-50-046 (printed 32-50-046)",
+      "object_bbox": [
+        3916,
+        1721,
+        4117,
+        1751
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    },
+    {
+      "id": "P51-C-044-V009",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "out",
+      "other_drawing": "01990-32-50-044 sheet 2/2 (printed 32-50-044 2/2)",
+      "object_bbox": [
+        3916,
+        3105,
+        4117,
+        3135
+      ],
+      "method": "INK_BBOX of the flag pentagon inside a window that stops at the flag edge (leaving line excluded)"
+    }
+  ],
+  "route_geometry": [
+    {
+      "id": "P51-RT-01-PL-IN",
+      "route_id": "P51-RT-01-PL-IN",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        393,
+        1437,
+        1149,
+        1550
+      ],
+      "note": "3in-PL-3204302-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            1437
+          ],
+          "to": [
+            1149,
+            1437
+          ],
+          "coverage": 0.9894,
+          "gaps": [
+            {
+              "span": [
+                1044,
+                1048
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1010,
+                1429,
+                1083,
+                1462
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1149,
+            1437
+          ],
+          "to": [
+            1149,
+            1550
+          ],
+          "coverage": 0.9912,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-02-PW-IN",
+      "route_id": "P51-RT-02-PW-IN",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        393,
+        1580,
+        1149,
+        1682
+      ],
+      "note": "3in-PW-3204306-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            1682
+          ],
+          "to": [
+            1149,
+            1682
+          ],
+          "coverage": 0.9868,
+          "gaps": [
+            {
+              "span": [
+                1043,
+                1049
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1009,
+                1658,
+                1084,
+                1690
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1149,
+            1682
+          ],
+          "to": [
+            1149,
+            1580
+          ],
+          "coverage": 0.9903,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-03-PW-TO-DISCH",
+      "route_id": "P51-RT-03-PW-TO-DISCH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        1160,
+        1563,
+        2509,
+        2559
+      ],
+      "note": "4in-PW-3204306-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1160,
+            1563
+          ],
+          "to": [
+            1476,
+            1563
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1476,
+            1563
+          ],
+          "to": [
+            1476,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1476,
+            2559
+          ],
+          "to": [
+            2509,
+            2559
+          ],
+          "coverage": 0.999,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-04-OVHD-TO-SUCTION",
+      "route_id": "P51-RT-04-OVHD-TO-SUCTION",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        393,
+        2343,
+        1875,
+        2343
+      ],
+      "note": "20in-PG-3204201-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            2343
+          ],
+          "to": [
+            1875,
+            2343
+          ],
+          "coverage": 0.9784,
+          "gaps": [
+            {
+              "span": [
+                545,
+                554
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                531,
+                2307,
+                569,
+                2375
+              ]
+            },
+            {
+              "span": [
+                1472,
+                1477
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1480,
+                1485
+              ],
+              "explanation": "HOP_CROSSING"
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-05-SUCTION-TO-STRAINER",
+      "route_id": "P51-RT-05-SUCTION-TO-STRAINER",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        1878,
+        2229,
+        1878,
+        2300
+      ],
+      "note": "20in-PG-3204201-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            1878,
+            2300
+          ],
+          "to": [
+            1878,
+            2229
+          ],
+          "coverage": 0.9861,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-06-STRAINER-TO-K002",
+      "route_id": "P51-RT-06-STRAINER-TO-K002",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        1878,
+        940,
+        2097,
+        2199
+      ],
+      "note": "20in-PG-3204201-AA52 (20in CL300 nozzle)",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            1878,
+            2199
+          ],
+          "to": [
+            1878,
+            1020
+          ],
+          "coverage": 0.9983,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1878,
+            1020
+          ],
+          "to": [
+            2097,
+            1020
+          ],
+          "coverage": 0.9909,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            2097,
+            1020
+          ],
+          "to": [
+            2097,
+            940
+          ],
+          "coverage": 0.9506,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-07-K002-TO-DISCH",
+      "route_id": "P51-RT-07-K002-TO-DISCH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2320,
+        930,
+        2509,
+        1061
+      ],
+      "note": "16in-PG-3204402-AA52 (16in CL300 nozzle)",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2320,
+            930
+          ],
+          "to": [
+            2320,
+            1061
+          ],
+          "coverage": 0.9697,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2320,
+            1061
+          ],
+          "to": [
+            2509,
+            1061
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-08-DISCH-TO-E014",
+      "route_id": "P51-RT-08-DISCH-TO-E014",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2507,
+        1062,
+        2507,
+        2800
+      ],
+      "note": "16in/18in-PG-3204402-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2507,
+            1062
+          ],
+          "to": [
+            2507,
+            2800
+          ],
+          "coverage": 0.9873,
+          "gaps": [
+            {
+              "span": [
+                2094,
+                2103
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2483,
+                2060,
+                2532,
+                2138
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-09-SPILL-OUT",
+      "route_id": "P51-RT-09-SPILL-OUT",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        393,
+        942,
+        1970,
+        1989
+      ],
+      "note": "12in-PG-3204401-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            393,
+            942
+          ],
+          "to": [
+            1523,
+            942
+          ],
+          "coverage": 0.9938,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            1523,
+            942
+          ],
+          "to": [
+            1523,
+            1989
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1523,
+            1989
+          ],
+          "to": [
+            1970,
+            1989
+          ],
+          "coverage": 0.9643,
+          "gaps": [
+            {
+              "span": [
+                1873,
+                1879
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1882,
+                1888
+              ],
+              "explanation": "HOP_CROSSING"
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-10-FV292-TO-DISCH",
+      "route_id": "P51-RT-10-FV292-TO-DISCH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2018,
+        1994,
+        2509,
+        1994
+      ],
+      "note": "12in-PG-3204401-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2018,
+            1994
+          ],
+          "to": [
+            2509,
+            1994
+          ],
+          "coverage": 0.9512,
+          "gaps": [
+            {
+              "span": [
+                2424,
+                2434
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2390,
+                1972,
+                2469,
+                2019
+              ]
+            },
+            {
+              "span": [
+                2465,
+                2474
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2431,
+                1984,
+                2509,
+                2019
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-11-ASIN-TO-DISCH",
+      "route_id": "P51-RT-11-ASIN-TO-DISCH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2518,
+        2192,
+        3913,
+        2192
+      ],
+      "note": "10in-PG-3204501-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3913,
+            2192
+          ],
+          "to": [
+            2518,
+            2192
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-12-DISCH-TO-PSV211",
+      "route_id": "P51-RT-12-DISCH-TO-PSV211",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2518,
+        1579,
+        2806,
+        1785
+      ],
+      "note": "10in-PG-3204445-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2518,
+            1785
+          ],
+          "to": [
+            2806,
+            1785
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            2806,
+            1785
+          ],
+          "to": [
+            2806,
+            1579
+          ],
+          "coverage": 0.9903,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-13-PSV211-TO-FLARE",
+      "route_id": "P51-RT-13-PSV211-TO-FLARE",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2842,
+        1532,
+        3224,
+        1532
+      ],
+      "note": "18in-BD-3204411-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2842,
+            1532
+          ],
+          "to": [
+            3224,
+            1532
+          ],
+          "coverage": 0.9843,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-14-C055-TO-F033",
+      "route_id": "P51-RT-14-C055-TO-F033",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3382,
+        1930,
+        3913,
+        1930
+      ],
+      "note": "1.5in-PL-3205515-BA22",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3913,
+            1930
+          ],
+          "to": [
+            3382,
+            1930
+          ],
+          "coverage": 0.968,
+          "gaps": [
+            {
+              "span": [
+                3440,
+                3446
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                3406,
+                1924,
+                3481,
+                1955
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-15-F033-TO-FLUSH",
+      "route_id": "P51-RT-15-F033-TO-FLUSH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3122,
+        1930,
+        3268,
+        1930
+      ],
+      "note": "1in-PL-3205515-BA22",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3268,
+            1930
+          ],
+          "to": [
+            3122,
+            1930
+          ],
+          "coverage": 0.9864,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-16-FLUSH-TO-DISCH",
+      "route_id": "P51-RT-16-FLUSH-TO-DISCH",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2518,
+        1930,
+        3058,
+        1930
+      ],
+      "note": "1in-PL-3205515-BA22",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3058,
+            1930
+          ],
+          "to": [
+            2518,
+            1930
+          ],
+          "coverage": 0.8872,
+          "gaps": [
+            {
+              "span": [
+                2875,
+                2881
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2861,
+                1908,
+                2896,
+                1957
+              ]
+            },
+            {
+              "span": [
+                2885,
+                2903
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2871,
+                1894,
+                2918,
+                1962
+              ]
+            },
+            {
+              "span": [
+                2906,
+                2913
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2892,
+                1894,
+                2928,
+                1962
+              ]
+            },
+            {
+              "span": [
+                2919,
+                2937
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2905,
+                1900,
+                2952,
+                1962
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-17-FLUSH-TO-045-2ND",
+      "route_id": "P51-RT-17-FLUSH-TO-045-2ND",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3061,
+        1660,
+        3913,
+        1932
+      ],
+      "note": "1in-PL-3204442-BA22",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            3061,
+            1932
+          ],
+          "to": [
+            3061,
+            1660
+          ],
+          "coverage": 0.9927,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            3061,
+            1660
+          ],
+          "to": [
+            3913,
+            1660
+          ],
+          "coverage": 0.9977,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-18-FLUSH-TO-046",
+      "route_id": "P51-RT-18-FLUSH-TO-046",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3111,
+        1734,
+        3913,
+        1932
+      ],
+      "note": "1in-PL-3204443-BA22",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            3111,
+            1932
+          ],
+          "to": [
+            3111,
+            1734
+          ],
+          "coverage": 0.995,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            3111,
+            1734
+          ],
+          "to": [
+            3913,
+            1734
+          ],
+          "coverage": 0.9988,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-19-F033-TO-PSV242",
+      "route_id": "P51-RT-19-F033-TO-PSV242",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3325,
+        1409,
+        3325,
+        1866
+      ],
+      "note": "1in (CL300) relief branch",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            3325,
+            1866
+          ],
+          "to": [
+            3325,
+            1409
+          ],
+          "coverage": 0.9279,
+          "gaps": [
+            {
+              "span": [
+                1655,
+                1661
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1663,
+                1669
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1729,
+                1734
+              ],
+              "explanation": "HOP_CROSSING"
+            },
+            {
+              "span": [
+                1737,
+                1743
+              ],
+              "explanation": "HOP_CROSSING"
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-20-PSV242-TO-FLARE",
+      "route_id": "P51-RT-20-PSV242-TO-FLARE",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3372,
+        1361,
+        3930,
+        1361
+      ],
+      "note": "3in(HOLD)-BD-3204490-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3372,
+            1361
+          ],
+          "to": [
+            3930,
+            1361
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-21-CWS-TO-E014",
+      "route_id": "P51-RT-21-CWS-TO-E014",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2557,
+        3030,
+        2962,
+        3030
+      ],
+      "note": "8in-CS-3204422-AA58",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2962,
+            3030
+          ],
+          "to": [
+            2557,
+            3030
+          ],
+          "coverage": 0.9828,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-22-E014-TO-CWR",
+      "route_id": "P51-RT-22-E014-TO-CWR",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2557,
+        2831,
+        3414,
+        2831
+      ],
+      "note": "8in-CR-3204413-AA58",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2557,
+            2831
+          ],
+          "to": [
+            3414,
+            2831
+          ],
+          "coverage": 0.9953,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-23-PSV210-TO-SEWER",
+      "route_id": "P51-RT-23-PSV210-TO-SEWER",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        3160,
+        2605,
+        3436,
+        2650
+      ],
+      "note": "2in-D-3204414-AA51",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3160,
+            2605
+          ],
+          "to": [
+            3436,
+            2605
+          ],
+          "coverage": 0.9928,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            3436,
+            2605
+          ],
+          "to": [
+            3436,
+            2650
+          ],
+          "coverage": 0.9565,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-24-E014-TO-V009",
+      "route_id": "P51-RT-24-E014-TO-V009",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        2507,
+        3056,
+        3913,
+        3117
+      ],
+      "note": "18in-PZ-3204409-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2507,
+            3056
+          ],
+          "to": [
+            2507,
+            3117
+          ],
+          "coverage": 0.9355,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2507,
+            3117
+          ],
+          "to": [
+            3913,
+            3117
+          ],
+          "coverage": 0.9993,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-25-N2-TO-SUCTION",
+      "route_id": "P51-RT-25-N2-TO-SUCTION",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        1888,
+        2318,
+        2455,
+        2318
+      ],
+      "note": "2in-N-3204427-AA21 / 2in-N-3204426-AA52",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2455,
+            2318
+          ],
+          "to": [
+            1888,
+            2318
+          ],
+          "coverage": 0.9648,
+          "gaps": [
+            {
+              "span": [
+                2343,
+                2353
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2329,
+                2282,
+                2368,
+                2355
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "id": "P51-RT-26-PERF-ASC",
+      "route_id": "P51-RT-26-PERF-ASC",
+      "measurement_status": "NATIVE_MEASURED_SEGMENTS",
+      "segment_bbox_px": [
+        868,
+        2029,
+        990,
+        2029
+      ],
+      "note": "(dashed signal)",
+      "continuity": "CONFIRMED",
+      "crossings": [],
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            868,
+            2029
+          ],
+          "to": [
+            990,
+            2029
+          ],
+          "coverage": 0.7317,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ],
+  "off_sheet_partners": []
+}

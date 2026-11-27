@@ -1,0 +1,657 @@
+{
+  "schema_version": "1.0",
+  "page": 51,
+  "region": 1,
+  "region_label": "West/suction side: PL/PW feeds, 20in suction line, start-up strainer, N2 purge, K-002 stage 1, performance and anti-surge controllers",
+  "drawing_number": "222-32-50-044-01",
+  "title_block_drawing_number": "01990-32-50-044 SHEET 1 OF 2 (AF DWG No 222-32-50-044-01, REV 8)",
+  "native_image": "work/U-32/rebuild_p51/pages/page_01/page.png",
+  "native_region_px": [
+    150,
+    0,
+    2400,
+    3450
+  ],
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Topology-first: all 12 nonblank tiles reviewed, candidates persisted (page_051_topology_candidates.json) before any measurement; then selective native measurement of candidate endpoints/connectors/anchors and axis scans of candidate legs.",
+  "discovered_endpoints": [
+    {
+      "endpoint_id": "32-K-002",
+      "kind": "compressor",
+      "tag": "32-K-002",
+      "bbox_px": [
+        2078,
+        777,
+        2345,
+        928
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Boxed STAGE 1 casing of the light ends compressor with 20in CL300 suction (left) and 16in CL300 discharge (right) nozzles. Driver M box and nozzle flanges are outside the box."
+    },
+    {
+      "endpoint_id": "P51-PV-232",
+      "kind": "control_valve",
+      "tag": "PV-232",
+      "bbox_px": [
+        538,
+        2310,
+        578,
+        2362
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Control valve body with diaphragm actuator on 20in-PG-3204201; FO printed below, 20inx14in reducers either side. Mechanical stop note 6, vendor-supplied note 12."
+    },
+    {
+      "endpoint_id": "P51-FV-292",
+      "kind": "control_valve",
+      "tag": "FV-292",
+      "bbox_px": [
+        1975,
+        1941,
+        2015,
+        2001
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Control valve with diaphragm actuator on the 12in spill-back leg to the discharge spine; FO printed below; FV-292 bubble to the left."
+    },
+    {
+      "endpoint_id": "P51-EBV-204",
+      "kind": "valve",
+      "tag": "EBV-204 (EBV(D))",
+      "bbox_px": [
+        1657,
+        2327,
+        1695,
+        2356
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "EBV(D) valve with M actuator on the 20in suction line near x~1680 (EZT-204 initiator, notes 3,8,22)."
+    },
+    {
+      "endpoint_id": "P51-STRAINER-START-UP",
+      "kind": "strainer",
+      "tag": "START-UP STRAINER",
+      "bbox_px": [
+        1872,
+        2199,
+        1898,
+        2228
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Conical start-up strainer symbol on the suction vertical, inside the dashed START-UP STRAINER box that carries PDT-502."
+    },
+    {
+      "endpoint_id": "P51-CTRL-PERF",
+      "kind": "controller",
+      "tag": "PERFORMANCE CONTROLLER",
+      "bbox_px": [
+        570,
+        1988,
+        871,
+        2075
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Rectangle labelled PERFORMANCE CONTROLLER."
+    },
+    {
+      "endpoint_id": "P51-CTRL-ANTISURGE",
+      "kind": "controller",
+      "tag": "ANTI-SURGE CONTROLLER",
+      "bbox_px": [
+        987,
+        1988,
+        1271,
+        2075
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the symbol inside a window cut around the drawn object on the native raster (pipe strips outside the window are not included)",
+      "note": "Rectangle labelled ANTI-SURGE CONTROLLER."
+    },
+    {
+      "endpoint_id": "P51-MF-PLPW",
+      "kind": "junction_manifold",
+      "tag": "(PL/PW merge tee)",
+      "bbox_px": [
+        1140,
+        1530,
+        1166,
+        1600
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the vertical merge strip including both reducers",
+      "note": "Vertical merge of 3in-PL-3204302 (from the north leg) and 3in-PW-3204306 (from the south leg) with two facing reducers; the 4in-PW-3204306 line leaves east. The symbol is not tagged as the spray nozzle of note 14."
+    },
+    {
+      "endpoint_id": "P51-MF-SUCTION",
+      "kind": "junction_manifold",
+      "tag": "(suction corner / N2 purge tee)",
+      "bbox_px": [
+        1872,
+        2300,
+        1892,
+        2352
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the corner/tee strip on the suction vertical",
+      "note": "Corner where the 20in-PG-3204201 line turns up and the 2in-N-3204426-AA52 purge line meets the suction vertical from the east."
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "connector_id": "P51-C-042-OVHD",
+      "direction": "in",
+      "bbox_px": [
+        188,
+        2332,
+        392,
+        2362
+      ],
+      "label": "OVERHEAD GAS FROM DRUM 32-V-008",
+      "note": "Left-pointing flag; line 20in-PG-3204201-AA52 leaves its flat right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted."
+    },
+    {
+      "connector_id": "P51-C-042-SPILL",
+      "direction": "out",
+      "bbox_px": [
+        188,
+        927,
+        392,
+        957
+      ],
+      "label": "1ST STAGE ANTI-SURGE SPILL BACK TO 32-E-011A-B",
+      "note": "Left-pointing flag; 12in-PG-3204401-AA52 (110C-ST) runs east from its right end. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted."
+    },
+    {
+      "connector_id": "P51-C-043-PL",
+      "direction": "in",
+      "bbox_px": [
+        188,
+        1423,
+        392,
+        1452
+      ],
+      "label": "FRACTIONATOR DISTILLATE FROM 32-P-018A/B",
+      "note": "Left-pointing flag at 3in-PL-3204302-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted."
+    },
+    {
+      "connector_id": "P51-C-043-PW",
+      "direction": "in",
+      "bbox_px": [
+        188,
+        1667,
+        392,
+        1697
+      ],
+      "label": "SOUR WATER FROM 32-P-019A/B",
+      "note": "Left-pointing flag at 3in-PW-3204306-AA52. Off-sheet flag; partner sheet text is only the printed label, no canonical stem match asserted."
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "P51-RT-01-PL-IN",
+      "kind": "process",
+      "from": "P51-C-043-PL",
+      "to": "P51-MF-PLPW",
+      "line": "3in-PL-3204302-AA52",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            393,
+            1437
+          ],
+          "to": [
+            1149,
+            1437
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1149,
+            1437
+          ],
+          "to": [
+            1149,
+            1550
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-02-PW-IN",
+      "kind": "process",
+      "from": "P51-C-043-PW",
+      "to": "P51-MF-PLPW",
+      "line": "3in-PW-3204306-AA52",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            393,
+            1682
+          ],
+          "to": [
+            1149,
+            1682
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1149,
+            1682
+          ],
+          "to": [
+            1149,
+            1580
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-03-PW-TO-DISCH",
+      "kind": "process",
+      "from": "P51-MF-PLPW",
+      "to": "P51-MF-DISCH",
+      "line": "4in-PW-3204306-AA52",
+      "regions": [
+        1,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1160,
+            1563
+          ],
+          "to": [
+            1476,
+            1563
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1476,
+            1563
+          ],
+          "to": [
+            1476,
+            2559
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1476,
+            2559
+          ],
+          "to": [
+            2509,
+            2559
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-04-OVHD-TO-SUCTION",
+      "kind": "process",
+      "from": "P51-C-042-OVHD",
+      "to": "P51-MF-SUCTION",
+      "line": "20in-PG-3204201-AA52",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            393,
+            2343
+          ],
+          "to": [
+            1875,
+            2343
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-05-SUCTION-TO-STRAINER",
+      "kind": "process",
+      "from": "P51-MF-SUCTION",
+      "to": "P51-STRAINER-START-UP",
+      "line": "20in-PG-3204201-AA52",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1878,
+            2300
+          ],
+          "to": [
+            1878,
+            2229
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-06-STRAINER-TO-K002",
+      "kind": "process",
+      "from": "P51-STRAINER-START-UP",
+      "to": "32-K-002",
+      "line": "20in-PG-3204201-AA52 (20in CL300 nozzle)",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1878,
+            2199
+          ],
+          "to": [
+            1878,
+            1020
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1878,
+            1020
+          ],
+          "to": [
+            2097,
+            1020
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            2097,
+            1020
+          ],
+          "to": [
+            2097,
+            940
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-07-K002-TO-DISCH",
+      "kind": "process",
+      "from": "32-K-002",
+      "to": "P51-MF-DISCH",
+      "line": "16in-PG-3204402-AA52 (16in CL300 nozzle)",
+      "regions": [
+        1,
+        2
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2320,
+            930
+          ],
+          "to": [
+            2320,
+            1061
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            2320,
+            1061
+          ],
+          "to": [
+            2509,
+            1061
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-09-SPILL-OUT",
+      "kind": "process",
+      "from": "P51-C-042-SPILL",
+      "to": "P51-FV-292",
+      "line": "12in-PG-3204401-AA52",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            393,
+            942
+          ],
+          "to": [
+            1523,
+            942
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1523,
+            942
+          ],
+          "to": [
+            1523,
+            1989
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1523,
+            1989
+          ],
+          "to": [
+            1970,
+            1989
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-10-FV292-TO-DISCH",
+      "kind": "process",
+      "from": "P51-FV-292",
+      "to": "P51-MF-DISCH",
+      "line": "12in-PG-3204401-AA52",
+      "regions": [
+        1,
+        2
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2018,
+            1994
+          ],
+          "to": [
+            2509,
+            1994
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    },
+    {
+      "route_id": "P51-RT-25-N2-TO-SUCTION",
+      "kind": "utility",
+      "from": "P51-BND-32-N2",
+      "to": "P51-MF-SUCTION",
+      "line": "2in-N-3204427-AA21 / 2in-N-3204426-AA52",
+      "regions": [
+        2,
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2455,
+            2318
+          ],
+          "to": [
+            1888,
+            2318
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown"
+    },
+    {
+      "route_id": "P51-RT-26-PERF-ASC",
+      "kind": "signal",
+      "from": "P51-CTRL-PERF",
+      "to": "P51-CTRL-ANTISURGE",
+      "line": "(dashed signal)",
+      "regions": [
+        1
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            868,
+            2029
+          ],
+          "to": [
+            990,
+            2029
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown"
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P51-UR-SIG-01",
+      "kind": "signal",
+      "visible_path_evidence": "Compressor driver and trip network: HS-1500 (EMERGENCY S/P), IP interlock diamond, XA-201 (COMMON PROCESS TRIP FROM ESD), HS-1503 RESET, HS-1501 STOP, EMMS diamond, driver M box, YL-1501 RUNNING, YA-1500 FAULT, XS-201-1E/2E/3E dashed line east.",
+      "blocking_reason": "Directional arrowheads exist on several dashed legs but instrument endpoints and the interlock diamond were not natively measured (topology-first); the XS-201 dashed line leaves the area to the east and is not traced to a measured endpoint."
+    },
+    {
+      "id": "P51-UR-SIG-02",
+      "kind": "signal",
+      "visible_path_evidence": "Instrument-to-controller bus: PI-225/FZLH/FZLL/FZI-232/FI-241A/B/TI-254/PI-229/TI-253/PI-228/TAH-253/FAL-241B/A indicator row on a dashed/circle bus to PERFORMANCE and ANTI-SURGE CONTROLLERs.",
+      "blocking_reason": "Dotted-circle bus with many taps; endpoints not natively measured; bus junction semantics unresolved."
+    },
+    {
+      "id": "P51-UR-SIG-03",
+      "kind": "signal",
+      "visible_path_evidence": "Transmitters FT-241A/B, TT-254, PT-229 with arrowheads up into ANTI-SURGE CONTROLLER; TT-255/PT-230 to TI-255/PI-230.",
+      "blocking_reason": "Arrowheads seen but transmitter bubbles were not natively measured; signal type not printed."
+    },
+    {
+      "id": "P51-UR-SIG-04",
+      "kind": "signal",
+      "visible_path_evidence": "PV-232 solenoid/trip: FZSH/FZSL/FZT-232 to PERFORMANCE CONTROLLER, XA-1500T, S solenoid, instrument air 19 to the three-way valve (NOTE 23).",
+      "blocking_reason": "Instrument endpoints and solenoid valve not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-05",
+      "kind": "signal",
+      "visible_path_evidence": "FV-292 group: FZLH/FZLL/FZI/FZSH/FZSL/FZT-292, three-way valve, XA-1500T, FHC-1540 dashed from ANTI-SURGE CONTROLLER, instrument air 19.",
+      "blocking_reason": "Instrument endpoints not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-06",
+      "kind": "signal",
+      "visible_path_evidence": "IS-201 dashed connectors: 32-50-044 2/2 TO IS-201, 32-50-045 2/2 FROM IS-201 (x2 at east), 32-50-044 2/2 dashed flag, 32-50-042 FROM IS-201 (south-west) and their long dashed runs; SIGNAL FROM PT-225 (32-50-042).",
+      "blocking_reason": "Dashed legs are long and meander; connector flags not natively measured; destinations beyond the flags are off sheet."
+    },
+    {
+      "id": "P51-UR-SIG-07",
+      "kind": "signal",
+      "visible_path_evidence": "EZT-204/EBV-204 and EZT-205/EBV-205 ESD valve initiators (dashed to the IS-201 network).",
+      "blocking_reason": "Initiator bubbles and EBV-205 not natively measured."
+    },
+    {
+      "id": "P51-UR-SIG-08",
+      "kind": "signal",
+      "visible_path_evidence": "Impulse/hybrid lines: PT-228, TT-253, PT-227/PI-227/PG-770, PDT-502/PDI-502 across the start-up strainer, PG-519, PDG-520 on 32-F-033, LT-444/LI-444/LG-445 on the level bridle.",
+      "blocking_reason": "Instrument endpoints not natively measured; connection type (impulse vs signal) not printed."
+    },
+    {
+      "id": "P51-UR-PRC-01",
+      "kind": "process",
+      "visible_path_evidence": "Level bridle and drain: 1.5in/2in valves around LG-445/LT-444 (D=20in L=1000mm), free-draining 1in-CD-3204468-AA51 to boxed 59.",
+      "blocking_reason": "Branch from the 20in low point was traced visually only; bridle vessel identity is not tagged."
+    },
+    {
+      "id": "P51-UR-PRC-02",
+      "kind": "process",
+      "visible_path_evidence": "3/4in-CD-3204480-BA52 long horizontal to 32-50-093 TO CLOSED DRAIN flag and its tee to the 16in line.",
+      "blocking_reason": "Origin tee not isolated; connector not measured."
+    },
+    {
+      "id": "P51-UR-PRC-05",
+      "kind": "process",
+      "visible_path_evidence": "MIN. thin lines at the PL/PW merge and the PL/PW check valves.",
+      "blocking_reason": "Thin lines ending at the merge centre; type and role not printed."
+    }
+  ],
+  "restart_point": "Region persisted after validate, rename and readback."
+}
