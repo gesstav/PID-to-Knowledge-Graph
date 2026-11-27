@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "source_page": 50,
+  "drawing_number": "222-32-50-043",
+  "topology_approved": false,
+  "graph_approved": false,
+  "items": [
+    {
+      "id": "U50-01",
+      "category": "cross_sheet",
+      "description": "Connector 32-50-043 1/2 and Page 49 flag 32-50-043 2/2: strong two-sided candidate, not admitted (see P50-XS-001 discrepancies).",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-02",
+      "category": "package_membership",
+      "description": "32-PK-006 POLYSULFIDE SKID label (x 3481-3816, y 628-690) is about 1000 px above the dash-dot boundary top edge (y~1631); no drawn association. Package membership of the tank, pumps and instruments is not established.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-03",
+      "category": "process_direction",
+      "description": "Pump nozzle roles (suction or discharge) are not labelled and no flow arrow is drawn on the pump, check valves or the east and west lines. All pump, header and tank relationships stay CONNECTED_TO.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-04",
+      "category": "identity",
+      "description": "Four HS bubbles print only HS with STOP or START beside them; the printed tag has no number. Identity beyond position is not established.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-05",
+      "category": "identity",
+      "description": "TG-510 sits inside the tank outline; shell attachment is not drawn.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-06",
+      "category": "identity",
+      "description": "Two capsule components on the west lines (x~3914) have no tag or legend entry.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-07",
+      "category": "open_end",
+      "description": "Drip network has two free open ends at (1658,5170) and (5452,5177); no source drawn.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-08",
+      "category": "dead_end",
+      "description": "East header ends in a reducer, valve and cap at y~4834-4972.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-09",
+      "category": "open_end",
+      "description": "Tank vent gooseneck and 24in (MA) manway have no connected endpoint.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-10",
+      "category": "signal_semantics",
+      "description": "XS-006 label and COMMON ALARM text on the XA-006 to XL-006 dashed line are printed text only; signal destination and direction are not drawn. TR and (V) markers are printed at the boundary; their meaning is not stated on this sheet.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-11",
+      "category": "annotation_arrows",
+      "description": "SLOPE arrows (near (3768,5290), (3860,5290) and near the return line) and FREE DRAINING arrows beside the PSV inlets are annotations and are not accepted as process flow direction.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-12",
+      "category": "symbol_state",
+      "description": "Check valve and reducer orientation and spectacle blind open/closed state are not used as direction or isolation evidence.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-13",
+      "category": "design_data",
+      "description": "Pump rated capacity prints as 93l/h (reads 931/h at tile scale); not used for topology.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-14",
+      "category": "extraction_candidates",
+      "description": "Extraction candidate 32-P-056 is the design-data table row, not a symbol: rejected as an endpoint. Extraction 32-TK-011#2 is the top label of the same tank.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-15",
+      "category": "review_provenance",
+      "description": "24 of 54 tiles (r1c1-r1c9, r2c1-r2c9, r3c1-r3c6) were reviewed by a separate-context reviewer after the primary image budget ended; their content was then checked against native ink scans and targeted crops.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-16",
+      "category": "raster_provenance",
+      "description": "Earlier persisted artifacts name work/U-32/rebuild/pages/page_50/page.png, which was not migrated. This page was re-rendered deterministically (same size 9923x7016); sha256 is recorded in the sidecar.",
+      "status": "OPEN"
+    },
+    {
+      "id": "U50-17",
+      "category": "linework_accounting",
+      "description": "0 long segments remain unclassified after accounting for routes, anchors, outlines, boxes, underlines and the boundary.",
+      "status": "OPEN"
+    }
+  ]
+}

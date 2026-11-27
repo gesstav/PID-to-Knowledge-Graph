@@ -1,0 +1,766 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 50,
+  "region": 4,
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    5000,
+    2950,
+    7550,
+    6250
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "measurement_basis": "NATIVE_MEASURED: instrument bubbles by Hough circle fit; outlines by edge scans; symbols by ink bbox with pipe strips masked; anchors by axis and junction scans; every leg by an axis ink-coverage scan with gaps attributed to symbols or hops.",
+  "endpoints": [
+    {
+      "endpoint_id": "P50-TERM-SEWER26-OVF",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        6982,
+        3138,
+        7047,
+        3205
+      ],
+      "method": "INK_BBOX of the Y symbol and boxed 26 below the arrowhead",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-TERM-SEWER26-DRAIN",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        6603,
+        5483,
+        6670,
+        5629
+      ],
+      "method": "INK_BBOX of the Y symbol and boxed 26 below the arrowhead",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-EAST",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        5372,
+        3530,
+        5392,
+        4975
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-DRAIN-UP",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        6627,
+        2800,
+        6647,
+        5140
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-DRAIN-LOW",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        6617,
+        5395,
+        6657,
+        5435
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    }
+  ],
+  "connectors": [],
+  "leg_checks": [
+    {
+      "route_id": "P50-RT-04-EAST-A",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            4346,
+            3650
+          ],
+          "to": [
+            5382,
+            3650
+          ],
+          "coverage": 0.9711,
+          "gaps": [
+            {
+              "span": [
+                4366,
+                4370
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4352,
+                3633,
+                4385,
+                3667
+              ]
+            },
+            {
+              "span": [
+                5286,
+                5297
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5272,
+                3636,
+                5312,
+                3669
+              ]
+            },
+            {
+              "span": [
+                5329,
+                5341
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5315,
+                3636,
+                5356,
+                3670
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-05-EAST-B",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            4346,
+            4751
+          ],
+          "to": [
+            5382,
+            4751
+          ],
+          "coverage": 0.9672,
+          "gaps": [
+            {
+              "span": [
+                4366,
+                4370
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4352,
+                4733,
+                4385,
+                4767
+              ]
+            },
+            {
+              "span": [
+                5287,
+                5300
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5273,
+                4735,
+                5315,
+                4768
+              ]
+            },
+            {
+              "span": [
+                5327,
+                5341
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5313,
+                4735,
+                5356,
+                4769
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-06-HDR-TANK-SIDE",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            5382,
+            3530
+          ],
+          "to": [
+            5382,
+            2278
+          ],
+          "coverage": 0.8252,
+          "gaps": [
+            {
+              "span": [
+                2921,
+                2934
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                2907,
+                5399,
+                2949
+              ]
+            },
+            {
+              "span": [
+                2961,
+                2974
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                2947,
+                5400,
+                2989
+              ]
+            },
+            {
+              "span": [
+                3111,
+                3121
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3097,
+                5407,
+                3136
+              ]
+            },
+            {
+              "span": [
+                3126,
+                3148
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3112,
+                5407,
+                3163
+              ]
+            },
+            {
+              "span": [
+                3153,
+                3174
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3139,
+                5407,
+                3189
+              ]
+            },
+            {
+              "span": [
+                3179,
+                3200
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3165,
+                5407,
+                3215
+              ]
+            },
+            {
+              "span": [
+                3205,
+                3226
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3191,
+                5407,
+                3241
+              ]
+            },
+            {
+              "span": [
+                3231,
+                3252
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3217,
+                5407,
+                3267
+              ]
+            },
+            {
+              "span": [
+                3257,
+                3269
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5359,
+                3243,
+                5407,
+                3284
+              ]
+            },
+            {
+              "span": [
+                3312,
+                3316
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                3298,
+                5400,
+                3331
+              ]
+            },
+            {
+              "span": [
+                3401,
+                3413
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                3387,
+                5400,
+                3428
+              ]
+            },
+            {
+              "span": [
+                3439,
+                3453
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                3425,
+                5400,
+                3468
+              ]
+            },
+            {
+              "span": [
+                3512,
+                3530
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5367,
+                3498,
+                5400,
+                3545
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            5382,
+            2278
+          ],
+          "to": [
+            5700,
+            2278
+          ],
+          "coverage": 0.8997,
+          "gaps": [
+            {
+              "span": [
+                5540,
+                5564
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5526,
+                2262,
+                5579,
+                2295
+              ]
+            },
+            {
+              "span": [
+                5673,
+                5679
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5659,
+                2263,
+                5694,
+                2295
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-07-HDR-TANK-BOTTOM",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            5382,
+            3906
+          ],
+          "to": [
+            5867,
+            3906
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            5867,
+            3906
+          ],
+          "to": [
+            5867,
+            2850
+          ],
+          "coverage": 0.9499,
+          "gaps": [
+            {
+              "span": [
+                2911,
+                2934
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5851,
+                2897,
+                5885,
+                2949
+              ]
+            },
+            {
+              "span": [
+                3063,
+                3076
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5851,
+                3049,
+                5885,
+                3091
+              ]
+            },
+            {
+              "span": [
+                3101,
+                3115
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5852,
+                3087,
+                5885,
+                3130
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-14-TANK-OVERFLOW",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            6307,
+            2213
+          ],
+          "to": [
+            7015,
+            2213
+          ],
+          "coverage": 0.9563,
+          "gaps": [
+            {
+              "span": [
+                6329,
+                6334
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6315,
+                2197,
+                6349,
+                2230
+              ]
+            },
+            {
+              "span": [
+                6395,
+                6419
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6381,
+                2197,
+                6434,
+                2230
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            7015,
+            2213
+          ],
+          "to": [
+            7015,
+            3120
+          ],
+          "coverage": 0.9736,
+          "gaps": [
+            {
+              "span": [
+                3068,
+                3091
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6984,
+                3054,
+                7046,
+                3106
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-18-TANK-BOTTOMR",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            6003,
+            2850
+          ],
+          "to": [
+            6003,
+            3302
+          ],
+          "coverage": 0.8874,
+          "gaps": [
+            {
+              "span": [
+                2911,
+                2935
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5988,
+                2897,
+                6040,
+                2950
+              ]
+            },
+            {
+              "span": [
+                3064,
+                3076
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5989,
+                3050,
+                6020,
+                3091
+              ]
+            },
+            {
+              "span": [
+                3104,
+                3116
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5989,
+                3090,
+                6020,
+                3131
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            6003,
+            3302
+          ],
+          "to": [
+            6637,
+            3302
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-19-DRAIN-UP-LOW",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            6637,
+            5100
+          ],
+          "to": [
+            6637,
+            5413
+          ],
+          "coverage": 0.8885,
+          "gaps": [
+            {
+              "span": [
+                5147,
+                5158
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6621,
+                5133,
+                6652,
+                5173
+              ]
+            },
+            {
+              "span": [
+                5187,
+                5199
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6621,
+                5173,
+                6674,
+                5214
+              ]
+            },
+            {
+              "span": [
+                5204,
+                5208
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6621,
+                5190,
+                6674,
+                5223
+              ]
+            },
+            {
+              "span": [
+                5213,
+                5217
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                6621,
+                5199,
+                6674,
+                5232
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-20-DRIP-DRAIN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            3815,
+            5410
+          ],
+          "to": [
+            6637,
+            5410
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-21-DRAIN-SEWER",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            6637,
+            5413
+          ],
+          "to": [
+            6637,
+            5485
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

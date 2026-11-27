@@ -1,0 +1,1372 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "region": 3,
+  "region_label": "Pumps 32-P-056A/B, motors, PSH/PAH/PLH clusters, HS/YZA/YZ control buses, drip network",
+  "drawing_number": "222-32-50-043",
+  "title_block_drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    3750,
+    3100,
+    5000,
+    5450
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "All 54 nonblank 1400 px tiles reviewed (30 by the primary reviewer, 24 by a separate-context reviewer); targeted native crops for drain, pit, tank-bottom, level-gauge and boundary ambiguities; native ink scans for every endpoint box and every route leg.",
+  "process_metadata": {
+    "page_process_area_text_printed": "UNIT 32-FLEXICOKING UNIT / FRACTIONATOR SECTION / FRACTIONATOR DISTILLATE & SOUR WATER PUMP / PIPING & INSTRUMENT DIAGRAM (title block). Printed text only; not a section assignment.",
+    "equipment_headings_printed": [
+      "32-PK-006 POLYSULFIDE SKID (label above the boundary, x 3481-3816, y 628-690)",
+      "32-TK-011 POLYSULFIDE TANK",
+      "32-P-056A / 32-P-056B (tags), design data row 32-P-056 POLYSULFIDE PUMP"
+    ],
+    "design_data_printed": {
+      "32-TK-011": "POLYSULFIDE TANK, size 2x2.25, design pressure ATM, design temp 100, insulation HC/50",
+      "32-P-056": "POLYSULFIDE PUMP, rated capacity printed 93l/h (reads 931/h at tile scale), differential head 20m, shut-off pressure 5, specific gravity 1.13-1.16"
+    },
+    "service_text_printed": [
+      "POLYSULPHIDE TO 32-P-014A/B (connector 32-50-043 1/2)",
+      "legend 26 OILY WATER SEWER",
+      "NOTE 1 DRUM/TRUCK UNLOADING CONNECTION",
+      "NOTE 2 GRAVITY OVER FLOW NO POCKETS"
+    ],
+    "service_codes_printed": [
+      "CH-32043xx-AA52 with suffix (37C-HC) on every process line; sizes 3/4in, 1/2in, 1in, 1.5in"
+    ],
+    "medium_service_classification": "UNKNOWN beyond printed polysulfide names. The printed suffix HC is recorded as text only.",
+    "package_system_membership": "NOT_ESTABLISHED. The dash-dot boundary with TR (left) and (V) (right) arrowheads and the 32-PK-006 POLYSULFIDE SKID label are both printed, but no drawn association ties the label to the boundary.",
+    "equipment_train_circuit": "Physical only: 32-P-056A and 32-P-056B share the west tee P50-MF-WEST and the east header P50-MF-EAST; both headers reach 32-TK-011. No train name is printed.",
+    "instrument_control_signal_classes": [
+      "PG-558A/B, PG-559A/B gauges with diaphragm seals",
+      "PSH/PAH/PLH-570A and 570B dashed cluster",
+      "HS STOP / HS START / YZA FAIL / YZ RUN with motor on a shared dashed bus per pump",
+      "XA-006 to XL-006 dashed COMMON ALARM signal labelled XS-006",
+      "LG-203, TG-510 gauges"
+    ],
+    "apc_evidence": "NONE_ON_SHEET",
+    "interlock_c_and_e_evidence": "NONE_PRINTED. No C&E or interlock label found; PSH/PAH/PLH are instrument bubbles only.",
+    "utility_offsite_battery_limit_evidence": [
+      "Dash-dot rectangle with TR / (V) arrowheads at x~1574, y~2883 and a 1in CL150 RF leader at the feed crossing"
+    ],
+    "off_page_cross_pid_evidence": [
+      "32-50-043 1/2 flag, POLYSULPHIDE TO 32-P-014A/B, line 1in-CH-3204303-AA52 (sheet 1 of 2 side recorded on Page 49 as 32-50-043 2/2 FROM 32-PK-006)"
+    ],
+    "references_printed": "General note B: refer to P&ID 01990-00-50-001 TO 005 for legend, control details and general notes. General note A: instrument tags prefixed with 32.",
+    "direction_evidence": "Explicit solid arrowheads only on 3204354 (to sewer 26) and on the collector above the second sewer 26 symbol. SLOPE arrows (thin, with SLOPE text) and FREE DRAINING arrows are annotations, not process flow evidence."
+  },
+  "discovered_endpoints": [
+    {
+      "endpoint_id": "32-P-056A",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-056A",
+      "bbox_px": [
+        4116,
+        3582,
+        4346,
+        3718
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "EDGE_SCAN on native raster (rectangular outline, runs >= 40 px)",
+      "binding": "UNIQUE",
+      "note": "Stepped pump casing outline between flange pairs; PSH-570A impulse stub meets the raised casing step. Nozzle roles (suction or discharge) are not labelled."
+    },
+    {
+      "endpoint_id": "32-P-056B",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-056B",
+      "bbox_px": [
+        4116,
+        4683,
+        4346,
+        4818
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "EDGE_SCAN on native raster (rectangular outline, runs >= 40 px)",
+      "binding": "UNIQUE",
+      "note": "Stepped pump casing outline between flange pairs; PSH-570B impulse stub meets the raised casing step. Nozzle roles are not labelled."
+    },
+    {
+      "endpoint_id": "P50-MP-056A",
+      "kind": "motor",
+      "tag": "32-MP-056A",
+      "bbox_px": [
+        4198,
+        3761,
+        4264,
+        3828
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "EDGE_SCAN on native raster (rectangular outline, runs >= 40 px)",
+      "binding": "UNIQUE",
+      "note": "Square M symbol under the pump, joined to the casing by a short solid vertical (x about 4231)."
+    },
+    {
+      "endpoint_id": "P50-MP-056B",
+      "kind": "motor",
+      "tag": "32-MP-056B",
+      "bbox_px": [
+        4198,
+        4862,
+        4264,
+        4929
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "EDGE_SCAN on native raster (rectangular outline, runs >= 40 px)",
+      "binding": "UNIQUE",
+      "note": "Square M symbol under the pump, joined to the casing by a short solid vertical (x about 4231)."
+    },
+    {
+      "endpoint_id": "P50-PG-558B",
+      "kind": "instrument_bubble",
+      "tag": "PG-558B",
+      "bbox_px": [
+        4439,
+        3419,
+        4543,
+        3523
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Pressure gauge with diaphragm seal on the east line from 32-P-056A."
+    },
+    {
+      "endpoint_id": "P50-PG-559B",
+      "kind": "instrument_bubble",
+      "tag": "PG-559B",
+      "bbox_px": [
+        4436,
+        4518,
+        4544,
+        4626
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Pressure gauge with diaphragm seal on the east line from 32-P-056B."
+    },
+    {
+      "endpoint_id": "P50-PAH-570A",
+      "kind": "instrument_bubble",
+      "tag": "PAH-570A",
+      "bbox_px": [
+        4233,
+        3163,
+        4341,
+        3271
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Bubble in a square; dashed signal below."
+    },
+    {
+      "endpoint_id": "P50-PLH-570A",
+      "kind": "instrument_bubble",
+      "tag": "PLH-570A",
+      "bbox_px": [
+        4068,
+        3288,
+        4176,
+        3396
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble with four ticks; dashed signal to the PAH/PSH dashed line."
+    },
+    {
+      "endpoint_id": "P50-PSH-570A",
+      "kind": "instrument_bubble",
+      "tag": "PSH-570A",
+      "bbox_px": [
+        4228,
+        3395,
+        4340,
+        3507
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Switch bubble above the raised pump casing step; solid stub to the casing, dashed line upward."
+    },
+    {
+      "endpoint_id": "P50-PAH-570B",
+      "kind": "instrument_bubble",
+      "tag": "PAH-570B",
+      "bbox_px": [
+        4229,
+        4261,
+        4343,
+        4375
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Bubble in a square; dashed signal below."
+    },
+    {
+      "endpoint_id": "P50-PLH-570B",
+      "kind": "instrument_bubble",
+      "tag": "PLH-570B",
+      "bbox_px": [
+        4066,
+        4391,
+        4172,
+        4497
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble with four ticks; dashed signal to the PAH/PSH dashed line."
+    },
+    {
+      "endpoint_id": "P50-PSH-570B",
+      "kind": "instrument_bubble",
+      "tag": "PSH-570B",
+      "bbox_px": [
+        4228,
+        4496,
+        4340,
+        4608
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Switch bubble above the raised pump casing step; solid stub to the casing, dashed line upward."
+    },
+    {
+      "endpoint_id": "P50-HS-056A-STOP",
+      "kind": "instrument_bubble",
+      "tag": "HS (STOP, 32-P-056A group)",
+      "bbox_px": [
+        3827,
+        3870,
+        3931,
+        3974
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Hand switch bubble printed HS with STOP beside it; printed tag has no number."
+    },
+    {
+      "endpoint_id": "P50-HS-056A-START",
+      "kind": "instrument_bubble",
+      "tag": "HS (START, 32-P-056A group)",
+      "bbox_px": [
+        4076,
+        3872,
+        4180,
+        3976
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Hand switch bubble printed HS with START beside it; printed tag has no number."
+    },
+    {
+      "endpoint_id": "P50-YZA-056A",
+      "kind": "instrument_bubble",
+      "tag": "YZA-056A",
+      "bbox_px": [
+        4347,
+        3871,
+        4453,
+        3977
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble printed YZA over 056A with FAIL beside it."
+    },
+    {
+      "endpoint_id": "P50-YZ-056A",
+      "kind": "instrument_bubble",
+      "tag": "YZ-056A",
+      "bbox_px": [
+        4590,
+        3870,
+        4698,
+        3978
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble printed YZ over 056A with RUN beside it."
+    },
+    {
+      "endpoint_id": "P50-HS-056B-STOP",
+      "kind": "instrument_bubble",
+      "tag": "HS (STOP, 32-P-056B group)",
+      "bbox_px": [
+        3828,
+        4973,
+        3934,
+        5079
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Hand switch bubble printed HS with STOP beside it; printed tag has no number."
+    },
+    {
+      "endpoint_id": "P50-HS-056B-START",
+      "kind": "instrument_bubble",
+      "tag": "HS (START, 32-P-056B group)",
+      "bbox_px": [
+        4076,
+        4969,
+        4184,
+        5077
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Hand switch bubble printed HS with START beside it; printed tag has no number."
+    },
+    {
+      "endpoint_id": "P50-YZA-056B",
+      "kind": "instrument_bubble",
+      "tag": "YZA-056B",
+      "bbox_px": [
+        4344,
+        4971,
+        4452,
+        5079
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble printed YZA over 056B with FAIL beside it."
+    },
+    {
+      "endpoint_id": "P50-YZ-056B",
+      "kind": "instrument_bubble",
+      "tag": "YZ-056B",
+      "bbox_px": [
+        4595,
+        4972,
+        4703,
+        5080
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Lamp bubble printed YZ over 056B with RUN beside it."
+    },
+    {
+      "endpoint_id": "P50-CAPSULE-A",
+      "kind": "unidentified_capsule_component",
+      "tag": "(no tag printed)",
+      "bbox_px": [
+        3894,
+        3414,
+        3937,
+        3636
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX above the west line with the pipe row masked",
+      "binding": "UNIQUE",
+      "note": "Vertical capsule with a dashed dome line on a stem to the west line of 32-P-056A (x about 3914). Identity not stated."
+    },
+    {
+      "endpoint_id": "P50-CAPSULE-B",
+      "kind": "unidentified_capsule_component",
+      "tag": "(no tag printed)",
+      "bbox_px": [
+        3893,
+        4516,
+        3938,
+        4736
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX above the west line with the pipe row masked",
+      "binding": "UNIQUE",
+      "note": "Vertical capsule with a dashed dome line on a stem to the west line of 32-P-056B (x about 3914). Identity not stated."
+    },
+    {
+      "endpoint_id": "P50-SB-056A",
+      "kind": "signal_bus_manifold",
+      "tag": "32-P-056A dashed control bus (no tag)",
+      "bbox_px": [
+        3875,
+        4090,
+        4655,
+        4108
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Shared dashed bus at y~4099; drops to HS STOP, HS START, motor, YZA FAIL and YZ RUN."
+    },
+    {
+      "endpoint_id": "P50-SB-056B",
+      "kind": "signal_bus_manifold",
+      "tag": "32-P-056B dashed control bus (no tag)",
+      "bbox_px": [
+        3875,
+        5192,
+        4655,
+        5208
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Shared dashed bus at y~5200; drops to HS STOP, HS START, motor, YZA FAIL and YZ RUN."
+    },
+    {
+      "endpoint_id": "P50-SJ-570A",
+      "kind": "signal_bus_manifold",
+      "tag": "PSH/PAH/PLH-570A dashed junction (no tag)",
+      "bbox_px": [
+        4276,
+        3333,
+        4296,
+        3353
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Dashed junction on the PAH-570A to PSH-570A vertical where the PLH-570A dashed line joins."
+    },
+    {
+      "endpoint_id": "P50-SJ-570B",
+      "kind": "signal_bus_manifold",
+      "tag": "PSH/PAH/PLH-570B dashed junction (no tag)",
+      "bbox_px": [
+        4276,
+        4434,
+        4296,
+        4454
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Dashed junction on the PAH-570B to PSH-570B vertical where the PLH-570B dashed line joins."
+    }
+  ],
+  "off_page_connectors": [],
+  "routes": [
+    {
+      "route_id": "P50-RT-02-WEST-A",
+      "kind": "process",
+      "from": "P50-MF-WEST",
+      "to": "32-P-056A",
+      "line": "1/2in-CH-3204348-AA52",
+      "regions": [
+        2,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1786,
+            3646
+          ],
+          "to": [
+            4115,
+            3646
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-03-WEST-B",
+      "kind": "process",
+      "from": "P50-MF-WEST",
+      "to": "32-P-056B",
+      "line": "1/2in-CH-3204350-AA52 and 1/2in-CH-3204349-AA52",
+      "regions": [
+        2,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1786,
+            3646
+          ],
+          "to": [
+            1786,
+            4748
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            1786,
+            4748
+          ],
+          "to": [
+            4115,
+            4748
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-04-EAST-A",
+      "kind": "process",
+      "from": "32-P-056A",
+      "to": "P50-MF-EAST",
+      "line": "1/2in-CH-3204346-AA52",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4346,
+            3650
+          ],
+          "to": [
+            5382,
+            3650
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-05-EAST-B",
+      "kind": "process",
+      "from": "32-P-056B",
+      "to": "P50-MF-EAST",
+      "line": "1/2in-CH-3204347-AA52",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4346,
+            4751
+          ],
+          "to": [
+            5382,
+            4751
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-11-PSVA-IN",
+      "kind": "process",
+      "from": "P50-PSV-510A",
+      "to": "32-P-056A",
+      "line": "1/2in-CH-3204357-AA52 then 3204348",
+      "regions": [
+        2,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2701,
+            2800
+          ],
+          "to": [
+            2701,
+            3646
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            2701,
+            3646
+          ],
+          "to": [
+            4115,
+            3646
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-12-PSVB-IN",
+      "kind": "process",
+      "from": "P50-PSV-510B",
+      "to": "32-P-056B",
+      "line": "1/2in-CH-3204359-AA52 then 3204349",
+      "regions": [
+        2,
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            2701,
+            3984
+          ],
+          "to": [
+            2701,
+            4748
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            2701,
+            4748
+          ],
+          "to": [
+            4115,
+            4748
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-20-DRIP-DRAIN",
+      "kind": "process",
+      "from": "P50-MF-DRIP",
+      "to": "P50-MF-DRAIN-LOW",
+      "line": "(no line number printed)",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            3815,
+            5410
+          ],
+          "to": [
+            6637,
+            5410
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-22-PUMPA-MOTOR",
+      "kind": "process",
+      "from": "32-P-056A",
+      "to": "P50-MP-056A",
+      "line": "(drive connection, no line number)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4231,
+            3718
+          ],
+          "to": [
+            4231,
+            3761
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-23-PUMPB-MOTOR",
+      "kind": "process",
+      "from": "32-P-056B",
+      "to": "P50-MP-056B",
+      "line": "(drive connection, no line number)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4231,
+            4818
+          ],
+          "to": [
+            4231,
+            4862
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-24-PSHA-PUMPA",
+      "kind": "process",
+      "from": "P50-PSH-570A",
+      "to": "32-P-056A",
+      "line": "(instrument connection, no line number)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            3507
+          ],
+          "to": [
+            4284,
+            3582
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-25-PSHB-PUMPB",
+      "kind": "process",
+      "from": "P50-PSH-570B",
+      "to": "32-P-056B",
+      "line": "(instrument connection, no line number)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            4608
+          ],
+          "to": [
+            4284,
+            4683
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-30-A-HSSTOP",
+      "kind": "signal",
+      "from": "P50-HS-056A-STOP",
+      "to": "P50-SB-056A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            3882,
+            3974
+          ],
+          "to": [
+            3882,
+            4099
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-31-A-HSSTART",
+      "kind": "signal",
+      "from": "P50-HS-056A-START",
+      "to": "P50-SB-056A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4126,
+            3976
+          ],
+          "to": [
+            4126,
+            4099
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-32-A-MOTOR",
+      "kind": "signal",
+      "from": "P50-MP-056A",
+      "to": "P50-SB-056A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4229,
+            3828
+          ],
+          "to": [
+            4229,
+            4099
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-33-A-YZA",
+      "kind": "signal",
+      "from": "P50-YZA-056A",
+      "to": "P50-SB-056A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4399,
+            3977
+          ],
+          "to": [
+            4399,
+            4099
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-34-A-YZ",
+      "kind": "signal",
+      "from": "P50-YZ-056A",
+      "to": "P50-SB-056A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4645,
+            3978
+          ],
+          "to": [
+            4645,
+            4099
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-35-B-HSSTOP",
+      "kind": "signal",
+      "from": "P50-HS-056B-STOP",
+      "to": "P50-SB-056B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            3878,
+            5079
+          ],
+          "to": [
+            3878,
+            5200
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-36-B-HSSTART",
+      "kind": "signal",
+      "from": "P50-HS-056B-START",
+      "to": "P50-SB-056B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4126,
+            5077
+          ],
+          "to": [
+            4126,
+            5200
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-37-B-MOTOR",
+      "kind": "signal",
+      "from": "P50-MP-056B",
+      "to": "P50-SB-056B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4229,
+            4929
+          ],
+          "to": [
+            4229,
+            5200
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-38-B-YZA",
+      "kind": "signal",
+      "from": "P50-YZA-056B",
+      "to": "P50-SB-056B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4398,
+            5079
+          ],
+          "to": [
+            4398,
+            5200
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-39-B-YZ",
+      "kind": "signal",
+      "from": "P50-YZ-056B",
+      "to": "P50-SB-056B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4645,
+            5080
+          ],
+          "to": [
+            4645,
+            5200
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-40-A-PSH",
+      "kind": "signal",
+      "from": "P50-PSH-570A",
+      "to": "P50-SJ-570A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            3395
+          ],
+          "to": [
+            4284,
+            3343
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-41-A-PAH",
+      "kind": "signal",
+      "from": "P50-PAH-570A",
+      "to": "P50-SJ-570A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            3271
+          ],
+          "to": [
+            4284,
+            3343
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-42-A-PLH",
+      "kind": "signal",
+      "from": "P50-PLH-570A",
+      "to": "P50-SJ-570A",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4176,
+            3340
+          ],
+          "to": [
+            4286,
+            3340
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-43-B-PSH",
+      "kind": "signal",
+      "from": "P50-PSH-570B",
+      "to": "P50-SJ-570B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            4496
+          ],
+          "to": [
+            4284,
+            4444
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-44-B-PAH",
+      "kind": "signal",
+      "from": "P50-PAH-570B",
+      "to": "P50-SJ-570B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4284,
+            4375
+          ],
+          "to": [
+            4284,
+            4444
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    },
+    {
+      "route_id": "P50-RT-45-B-PLH",
+      "kind": "signal",
+      "from": "P50-PLH-570B",
+      "to": "P50-SJ-570B",
+      "line": "(dashed signal)",
+      "regions": [
+        3
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4172,
+            4441
+          ],
+          "to": [
+            4286,
+            4441
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    }
+  ],
+  "handoff_records": [
+    {
+      "route": "P50-RT-02-WEST-A",
+      "line": "1/2in-CH-3204348-AA52",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-03-WEST-B",
+      "line": "1/2in-CH-3204350-AA52 and 1/2in-CH-3204349-AA52",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        4748
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-04-EAST-A",
+      "line": "1/2in-CH-3204346-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        3650
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-05-EAST-B",
+      "line": "1/2in-CH-3204347-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        4751
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-11-PSVA-IN",
+      "line": "1/2in-CH-3204357-AA52 then 3204348",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-12-PSVB-IN",
+      "line": "1/2in-CH-3204359-AA52 then 3204349",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        4748
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-20-DRIP-DRAIN",
+      "line": "(no line number printed)",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        5410
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P50-UR-02-DRIP-OPEN-END-EAST",
+      "kind": "process",
+      "visible_path_evidence": "Drip network stub at x~5452 from y~5177 to the corner at y~5302, then west along y~5300 to the tee at x~3815. The top end at (5452,5177) is a free open end.",
+      "source_regions": [
+        3,
+        4
+      ],
+      "blocking_reason": "Free open end; no source or sink drawn. Not extended."
+    },
+    {
+      "id": "P50-UR-06-PG-558B-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-558B on a stem with a diaphragm seal tee on the east line of 32-P-056A at x~4491.",
+      "source_regions": [
+        3
+      ],
+      "blocking_reason": "Instrument tap on a line; no semantic claim."
+    },
+    {
+      "id": "P50-UR-07-PG-559B-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-559B on a stem with a diaphragm seal tee on the east line of 32-P-056B at x~4490.",
+      "source_regions": [
+        3
+      ],
+      "blocking_reason": "Instrument tap on a line; no semantic claim."
+    },
+    {
+      "id": "P50-UR-08-CAPSULE-A",
+      "kind": "process",
+      "visible_path_evidence": "Vertical capsule with a dashed dome line and a stem to the west line of 32-P-056A at x~3914.",
+      "source_regions": [
+        2,
+        3
+      ],
+      "blocking_reason": "Component identity and function not stated on the drawing; not guessed."
+    },
+    {
+      "id": "P50-UR-09-CAPSULE-B",
+      "kind": "process",
+      "visible_path_evidence": "Vertical capsule with a dashed dome line and a stem to the west line of 32-P-056B at x~3914.",
+      "source_regions": [
+        2,
+        3
+      ],
+      "blocking_reason": "Component identity and function not stated on the drawing; not guessed."
+    }
+  ],
+  "annotations_not_routes": [
+    "Thin SLOPE arrows near (3768,5290) and (3860,5290) point at the drip tee x~3815; they are slope annotations."
+  ],
+  "restart_point": "Region persisted after validate, rename and readback. Continue with the next region, then page reconciliation."
+}

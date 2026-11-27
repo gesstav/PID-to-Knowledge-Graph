@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "region": 1,
+  "region_label": "Off-skid feed: 32-50-043 1/2 connector, 1-in 3204303 line to the package boundary, XA-006 alarm",
+  "drawing_number": "222-32-50-043",
+  "title_block_drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    900,
+    1400,
+    1620,
+    3800
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "All 54 nonblank 1400 px tiles reviewed (30 by the primary reviewer, 24 by a separate-context reviewer); targeted native crops for drain, pit, tank-bottom, level-gauge and boundary ambiguities; native ink scans for every endpoint box and every route leg.",
+  "process_metadata": {
+    "page_process_area_text_printed": "UNIT 32-FLEXICOKING UNIT / FRACTIONATOR SECTION / FRACTIONATOR DISTILLATE & SOUR WATER PUMP / PIPING & INSTRUMENT DIAGRAM (title block). Printed text only; not a section assignment.",
+    "equipment_headings_printed": [
+      "32-PK-006 POLYSULFIDE SKID (label above the boundary, x 3481-3816, y 628-690)",
+      "32-TK-011 POLYSULFIDE TANK",
+      "32-P-056A / 32-P-056B (tags), design data row 32-P-056 POLYSULFIDE PUMP"
+    ],
+    "design_data_printed": {
+      "32-TK-011": "POLYSULFIDE TANK, size 2x2.25, design pressure ATM, design temp 100, insulation HC/50",
+      "32-P-056": "POLYSULFIDE PUMP, rated capacity printed 93l/h (reads 931/h at tile scale), differential head 20m, shut-off pressure 5, specific gravity 1.13-1.16"
+    },
+    "service_text_printed": [
+      "POLYSULPHIDE TO 32-P-014A/B (connector 32-50-043 1/2)",
+      "legend 26 OILY WATER SEWER",
+      "NOTE 1 DRUM/TRUCK UNLOADING CONNECTION",
+      "NOTE 2 GRAVITY OVER FLOW NO POCKETS"
+    ],
+    "service_codes_printed": [
+      "CH-32043xx-AA52 with suffix (37C-HC) on every process line; sizes 3/4in, 1/2in, 1in, 1.5in"
+    ],
+    "medium_service_classification": "UNKNOWN beyond printed polysulfide names. The printed suffix HC is recorded as text only.",
+    "package_system_membership": "NOT_ESTABLISHED. The dash-dot boundary with TR (left) and (V) (right) arrowheads and the 32-PK-006 POLYSULFIDE SKID label are both printed, but no drawn association ties the label to the boundary.",
+    "equipment_train_circuit": "Physical only: 32-P-056A and 32-P-056B share the west tee P50-MF-WEST and the east header P50-MF-EAST; both headers reach 32-TK-011. No train name is printed.",
+    "instrument_control_signal_classes": [
+      "PG-558A/B, PG-559A/B gauges with diaphragm seals",
+      "PSH/PAH/PLH-570A and 570B dashed cluster",
+      "HS STOP / HS START / YZA FAIL / YZ RUN with motor on a shared dashed bus per pump",
+      "XA-006 to XL-006 dashed COMMON ALARM signal labelled XS-006",
+      "LG-203, TG-510 gauges"
+    ],
+    "apc_evidence": "NONE_ON_SHEET",
+    "interlock_c_and_e_evidence": "NONE_PRINTED. No C&E or interlock label found; PSH/PAH/PLH are instrument bubbles only.",
+    "utility_offsite_battery_limit_evidence": [
+      "Dash-dot rectangle with TR / (V) arrowheads at x~1574, y~2883 and a 1in CL150 RF leader at the feed crossing"
+    ],
+    "off_page_cross_pid_evidence": [
+      "32-50-043 1/2 flag, POLYSULPHIDE TO 32-P-014A/B, line 1in-CH-3204303-AA52 (sheet 1 of 2 side recorded on Page 49 as 32-50-043 2/2 FROM 32-PK-006)"
+    ],
+    "references_printed": "General note B: refer to P&ID 01990-00-50-001 TO 005 for legend, control details and general notes. General note A: instrument tags prefixed with 32.",
+    "direction_evidence": "Explicit solid arrowheads only on 3204354 (to sewer 26) and on the collector above the second sewer 26 symbol. SLOPE arrows (thin, with SLOPE text) and FREE DRAINING arrows are annotations, not process flow evidence."
+  },
+  "discovered_endpoints": [
+    {
+      "endpoint_id": "P50-XA-006",
+      "kind": "instrument_bubble",
+      "tag": "XA-006",
+      "bbox_px": [
+        1226,
+        2429,
+        1330,
+        2533
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE",
+      "note": "Annunciator bubble (circle in square) outside the package boundary; COMMON ALARM printed beside it."
+    }
+  ],
+  "off_page_connectors": [],
+  "routes": [
+    {
+      "route_id": "P50-RT-01-FEED",
+      "kind": "process",
+      "from": "P50-C-043-1OF2",
+      "to": "P50-MF-WEST",
+      "line": "1in-CH-3204303-AA52",
+      "regions": [
+        1,
+        2
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            963,
+            1509
+          ],
+          "to": [
+            997,
+            1509
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            997,
+            1509
+          ],
+          "to": [
+            997,
+            3646
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            997,
+            3646
+          ],
+          "to": [
+            1786,
+            3646
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-46-XA-XL",
+      "kind": "signal",
+      "from": "P50-XA-006",
+      "to": "P50-XL-006",
+      "line": "(dashed signal)",
+      "regions": [
+        1,
+        2
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            1330,
+            2480
+          ],
+          "to": [
+            1733,
+            2480
+          ],
+          "kind": "dashed"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "Dashed line without arrowheads; no direction evidence."
+    }
+  ],
+  "handoff_records": [
+    {
+      "route": "P50-RT-01-FEED",
+      "line": "1in-CH-3204303-AA52",
+      "from_region": 1,
+      "to_region": 2,
+      "boundary_px": [
+        1620,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-46-XA-XL",
+      "line": "(dashed signal)",
+      "from_region": 1,
+      "to_region": 2,
+      "boundary_px": [
+        1620,
+        2480
+      ],
+      "ink_at_boundary": false,
+      "leg_kind": "dashed",
+      "status": "MATCHED_DASHED_PATTERN"
+    }
+  ],
+  "unresolved_routes": [],
+  "annotations_not_routes": [
+    "Region 1 left of the dash-dot boundary at x~1574. Frame, rulers and the rotated confidentiality text are not topology."
+  ],
+  "restart_point": "Region persisted after validate, rename and readback. Continue with the next region, then page reconciliation."
+}

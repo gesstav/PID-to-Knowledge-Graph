@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "050_complete",
+  "supersedes": "checkpoint_050_in_progress.json",
+  "resume_from": "checkpoint_049_complete.json",
+  "completed_pages": {
+    "47": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL",
+    "48": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL",
+    "49": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL",
+    "50": "ROUTE_FIRST_REVIEW_COMPLETE_PARTIAL_ADMISSION_NOT_FINAL: 5 regions + canonical review + native sidecar + reconciliation + queue + unresolved evidence + unchanged frozen gate persisted, validated and read back"
+  },
+  "current_page": {
+    "page": 50,
+    "drawing_number": "222-32-50-043",
+    "title_block": "01990-32-50-043 SHEET 2 OF 2 REV 1",
+    "source": "work/U-32/incoming/pids-process/222-32-50-043.pdf#page=2",
+    "native_raster": "work/U-32/rebuild_p50/pages/page_02/page.png (regenerated, 9923x7016, not committed; sha256 in qa sidecar)",
+    "state": "PARTIAL_ADMISSION",
+    "page_disposition": "NOT_FINAL",
+    "tiles": {
+      "total": 54,
+      "nonblank": 54,
+      "reviewed": 54,
+      "reviewed_by_primary": 30,
+      "reviewed_by_separate_context": 24
+    },
+    "regions": 5,
+    "routes_traced": 56,
+    "routes_confirmed_complete": 42,
+    "routes_unresolved": 14,
+    "signal_routes": 17,
+    "endpoints_native_measured": "45 of 45",
+    "connectors_measured": "1 of 1",
+    "connectors_paired": 0,
+    "connector_candidates_two_sided": 1,
+    "semantic_candidates": {
+      "CONNECTED_TO": 40,
+      "FLOWS_TO": 2,
+      "derived_SHARES_MANIFOLD_WITH": 39
+    },
+    "gate": {
+      "admitted": 42,
+      "unresolved": 0,
+      "rejected": 0,
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": true,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      }
+    },
+    "process_level_relationships_admitted_from_complete_routes": 18,
+    "persisted_artifacts": [
+      "regions/page_050_region_plan.json",
+      "regions/page_050_region01..05_review.json and _measurements.json",
+      "reviews/page_050.json",
+      "qa/page_050_endpoint_measurements.json",
+      "regions/page_050_reconciliation.json",
+      "regions/page_050_cross_sheet_resolution_queue.json",
+      "regions/page_050_unresolved_evidence.json",
+      "gate_batch_b_050_route_first.json",
+      "qa/page_050_build_artifacts.py and qa/page_050_geometry.py (reproducible builder)"
+    ],
+    "carry_forward": {
+      "P50-XS-001": "DEFERRED strong candidate with Page 49 P49-R03-E01 (same line 3204303-AA52, sheets 1/2 and 2/2 confirmed, reciprocal FROM/TO); open discrepancies: 43C vs 37C suffix, Page 49 side not native measured",
+      "flag_59_conflict_from_page_47": "OPEN",
+      "package_membership_32-PK-006": "NOT_ESTABLISHED"
+    }
+  },
+  "migration_notes": [
+    "work/U-32/source_map.csv was reconstructed from review_manifest_*.json queue entries (page, category, drawing_stem, source_pdf, pdf_page) because work/ is gitignored and was not migrated.",
+    "Only Page 50 was re-rendered; the historical raster cache was not regenerated."
+  ],
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 51 = 222-32-50-044-01.pdf PDF page 1. Probe and render only that page, then triage. Resume from checkpoint_050_complete.json."
+}

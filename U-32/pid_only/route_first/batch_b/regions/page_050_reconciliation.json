@@ -1,0 +1,615 @@
+{
+  "schema": "page-reconciliation-v1",
+  "page": 50,
+  "drawing_number": "222-32-50-043",
+  "title_block_drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_size_px": [
+    9923,
+    7016
+  ],
+  "regions_reconciled": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "artifact_scope": "PAGE_RECONCILIATION_EVIDENCE_NOT_REGION_REWRITE",
+  "topology_approved": false,
+  "graph_approved": false,
+  "method": "Each route leg was traced on the native raster; every region-border crossing was recorded as a handoff and checked for ink at the crossing (dashed legs by dash pattern). Long linework was accounted for against routes, anchors, outlines, spec boxes, underlines and the package boundary.",
+  "handoff_records": [
+    {
+      "route": "P50-RT-01-FEED",
+      "line": "1in-CH-3204303-AA52",
+      "from_region": 1,
+      "to_region": 2,
+      "boundary_px": [
+        1620,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-02-WEST-A",
+      "line": "1/2in-CH-3204348-AA52",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-03-WEST-B",
+      "line": "1/2in-CH-3204350-AA52 and 1/2in-CH-3204349-AA52",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        4748
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-04-EAST-A",
+      "line": "1/2in-CH-3204346-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        3650
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-05-EAST-B",
+      "line": "1/2in-CH-3204347-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        4751
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-06-HDR-TANK-SIDE",
+      "line": "1/2in-CH-3204351-AA52 (header segment below the reducer 1in x 1/2in)",
+      "from_region": 4,
+      "to_region": 5,
+      "boundary_px": [
+        5382,
+        2949
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-07-HDR-TANK-BOTTOM",
+      "line": "1in-CH-3204344-AA52",
+      "from_region": 4,
+      "to_region": 5,
+      "boundary_px": [
+        5867,
+        2949
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-08-TANK-RETURN",
+      "line": "1/2in-CH-3204360-AA52 (return run, label on the PSV-510B outlet)",
+      "from_region": 5,
+      "to_region": 2,
+      "boundary_px": [
+        3749,
+        2095
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-11-PSVA-IN",
+      "line": "1/2in-CH-3204357-AA52 then 3204348",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        3646
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-12-PSVB-IN",
+      "line": "1/2in-CH-3204359-AA52 then 3204349",
+      "from_region": 2,
+      "to_region": 3,
+      "boundary_px": [
+        3750,
+        4748
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-14-TANK-OVERFLOW",
+      "line": "1.5in-CH-3204354-AA52",
+      "from_region": 5,
+      "to_region": 4,
+      "boundary_px": [
+        7015,
+        2950
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-18-TANK-BOTTOMR",
+      "line": "1.5in-CH-3204355-AA52",
+      "from_region": 5,
+      "to_region": 4,
+      "boundary_px": [
+        6003,
+        2950
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-20-DRIP-DRAIN",
+      "line": "(no line number printed)",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        5410
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-46-XA-XL",
+      "line": "(dashed signal)",
+      "from_region": 1,
+      "to_region": 2,
+      "boundary_px": [
+        1620,
+        2480
+      ],
+      "ink_at_boundary": false,
+      "leg_kind": "dashed",
+      "status": "MATCHED_DASHED_PATTERN"
+    }
+  ],
+  "handoff_status_counts": {
+    "MATCHED_INK_BOTH_SIDES": 13,
+    "MATCHED_DASHED_PATTERN": 1
+  },
+  "linework_accounting": {
+    "segments_total": 153,
+    "classified": {
+      "label underline or short annotation rule": 6,
+      "tank outline/cover/head": 11,
+      "traced by P50-RT-08-TANK-RETURN": 8,
+      "traced by P50-RT-13-TANK-UNLOAD": 5,
+      "traced by P50-RT-14-TANK-OVERFLOW": 6,
+      "traced by P50-RT-06-HDR-TANK-SIDE": 2,
+      "PSV-510A spec box": 11,
+      "traced by P50-RT-09-PSVA-OUT": 3,
+      "traced by P50-RT-18-TANK-BOTTOMR": 4,
+      "traced by P50-RT-01-FEED": 4,
+      "traced by P50-RT-02-WEST-A": 4,
+      "traced by P50-RT-04-EAST-A": 5,
+      "traced by P50-RT-11-PSVA-IN": 6,
+      "PSV-510B spec box": 12,
+      "pump A outline": 1,
+      "traced by P50-RT-07-HDR-TANK-BOTTOM": 3,
+      "traced by P50-RT-10-PSVB-OUT": 2,
+      "traced by P50-RT-03-WEST-B": 6,
+      "traced by P50-RT-05-EAST-B": 3,
+      "traced by P50-RT-12-PSVB-IN": 3,
+      "pump B outline": 2,
+      "anchor extent P50-MF-DRIP": 11,
+      "traced by P50-RT-20-DRIP-DRAIN": 6,
+      "hatched pit": 15,
+      "package boundary dash-dot": 1,
+      "anchor extent P50-MF-RETURN": 4,
+      "rotameter body": 2,
+      "anchor extent P50-MF-EAST": 4,
+      "collector x=6637 (routes RT-15..RT-21, anchors MF-DRAIN-UP/LOW)": 3
+    },
+    "unclassified_long_segments": []
+  },
+  "junction_manifold_resolution": [
+    {
+      "anchor": "P50-MF-WEST",
+      "members": [
+        "P50-C-043-1OF2",
+        "32-P-056A",
+        "32-P-056B"
+      ],
+      "resolution": "Shared tee; no serial flow."
+    },
+    {
+      "anchor": "P50-MF-EAST",
+      "members": [
+        "32-P-056A",
+        "32-P-056B",
+        "32-TK-011 (side nozzle)",
+        "32-TK-011 (bottom nozzle)"
+      ],
+      "resolution": "Shared header with plugged end; no serial flow."
+    },
+    {
+      "anchor": "P50-MF-RETURN",
+      "members": [
+        "P50-PSV-510A",
+        "P50-PSV-510B",
+        "32-TK-011"
+      ],
+      "resolution": "Shared spine; crossing with the pump A west line is a drawn hop (not a junction)."
+    },
+    {
+      "anchor": "P50-MF-DRAIN-UP/LOW",
+      "members": [
+        "32-TK-011 (bottom-right nozzle)",
+        "P50-LG-203",
+        "P50-MF-DRIP",
+        "sewer 26"
+      ],
+      "resolution": "Upper collector isolated from the lower junction by a valve and spectacle blind; arrow only below the lower junction."
+    },
+    {
+      "anchor": "P50-SB-056A/B, P50-SJ-570A/B",
+      "members": "instruments, motors",
+      "resolution": "Dashed shared buses; no pairwise direction."
+    }
+  ],
+  "process_level_relationships": [
+    {
+      "id": "P50-PL-01",
+      "from": "32-P-056A",
+      "to": "32-P-056B",
+      "relationship": "SHARES_MANIFOLD_WITH",
+      "via": [
+        "P50-MF-WEST"
+      ],
+      "constituent_routes": [
+        "P50-RT-02-WEST-A",
+        "P50-RT-03-WEST-B"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Both west lines tee at the same junction; no pump-to-pump flow."
+    },
+    {
+      "id": "P50-PL-02",
+      "from": "32-P-056A",
+      "to": "32-P-056B",
+      "relationship": "SHARES_MANIFOLD_WITH",
+      "via": [
+        "P50-MF-EAST"
+      ],
+      "constituent_routes": [
+        "P50-RT-04-EAST-A",
+        "P50-RT-05-EAST-B"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Both east lines join the same header; no pump-to-pump flow."
+    },
+    {
+      "id": "P50-PL-03",
+      "from": "32-P-056A",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-EAST"
+      ],
+      "constituent_routes": [
+        "P50-RT-04-EAST-A",
+        "P50-RT-06-HDR-TANK-SIDE"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "East line, shared header and the 3204351 side-nozzle line. Direction not drawn."
+    },
+    {
+      "id": "P50-PL-04",
+      "from": "32-P-056A",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-EAST"
+      ],
+      "constituent_routes": [
+        "P50-RT-04-EAST-A",
+        "P50-RT-07-HDR-TANK-BOTTOM"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "East line, shared header and the 3204344 bottom-nozzle line. Direction not drawn."
+    },
+    {
+      "id": "P50-PL-05",
+      "from": "32-P-056B",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-EAST"
+      ],
+      "constituent_routes": [
+        "P50-RT-05-EAST-B",
+        "P50-RT-06-HDR-TANK-SIDE"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "East line, shared header and the 3204351 side-nozzle line. Direction not drawn."
+    },
+    {
+      "id": "P50-PL-06",
+      "from": "32-P-056B",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-EAST"
+      ],
+      "constituent_routes": [
+        "P50-RT-05-EAST-B",
+        "P50-RT-07-HDR-TANK-BOTTOM"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "East line, shared header and the 3204344 bottom-nozzle line. Direction not drawn."
+    },
+    {
+      "id": "P50-PL-07",
+      "from": "P50-C-043-1OF2",
+      "to": "32-P-056A",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-WEST"
+      ],
+      "constituent_routes": [
+        "P50-RT-01-FEED",
+        "P50-RT-02-WEST-A"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Feed connector to pump A west line through the shared tee. Direction text (TO 32-P-014A/B) is connector text, not a drawn arrow."
+    },
+    {
+      "id": "P50-PL-08",
+      "from": "P50-C-043-1OF2",
+      "to": "32-P-056B",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-WEST"
+      ],
+      "constituent_routes": [
+        "P50-RT-01-FEED",
+        "P50-RT-03-WEST-B"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Feed connector to pump B west line through the shared tee."
+    },
+    {
+      "id": "P50-PL-09",
+      "from": "P50-PSV-510A",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-RETURN"
+      ],
+      "constituent_routes": [
+        "P50-RT-09-PSVA-OUT",
+        "P50-RT-08-TANK-RETURN"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "PSV-510A outlet to the tank upper-left nozzle through the shared return spine."
+    },
+    {
+      "id": "P50-PL-10",
+      "from": "P50-PSV-510B",
+      "to": "32-TK-011",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-RETURN"
+      ],
+      "constituent_routes": [
+        "P50-RT-10-PSVB-OUT",
+        "P50-RT-08-TANK-RETURN"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "PSV-510B outlet to the tank upper-left nozzle through the shared return spine (hop crossing confirmed)."
+    },
+    {
+      "id": "P50-PL-11",
+      "from": "P50-PSV-510A",
+      "to": "P50-PSV-510B",
+      "relationship": "SHARES_MANIFOLD_WITH",
+      "via": [
+        "P50-MF-RETURN"
+      ],
+      "constituent_routes": [
+        "P50-RT-09-PSVA-OUT",
+        "P50-RT-10-PSVB-OUT"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Both outlets join the same return spine."
+    },
+    {
+      "id": "P50-PL-12",
+      "from": "P50-PSV-510A",
+      "to": "32-P-056A",
+      "relationship": "CONNECTED_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-11-PSVA-IN"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Inlet tee on the west line of pump A."
+    },
+    {
+      "id": "P50-PL-13",
+      "from": "P50-PSV-510B",
+      "to": "32-P-056B",
+      "relationship": "CONNECTED_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-12-PSVB-IN"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Inlet tee on the west line of pump B."
+    },
+    {
+      "id": "P50-PL-14",
+      "from": "32-TK-011",
+      "to": "P50-TERM-SEWER26-OVF",
+      "relationship": "FLOWS_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-14-TANK-OVERFLOW"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "SHOWN_BY_ARROWHEAD",
+      "note": "Explicit solid arrowhead on the dedicated 3204354 overflow line."
+    },
+    {
+      "id": "P50-PL-15",
+      "from": "32-TK-011",
+      "to": "P50-TERM-SEWER26-DRAIN",
+      "relationship": "CONNECTED_TO",
+      "via": [
+        "P50-MF-DRAIN-UP",
+        "P50-MF-DRAIN-LOW"
+      ],
+      "constituent_routes": [
+        "P50-RT-18-TANK-BOTTOMR",
+        "P50-RT-19-DRAIN-UP-LOW",
+        "P50-RT-21-DRAIN-SEWER"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Bottom-right nozzle drain to sewer 26 through valves and a spectacle blind. The arrow is only below the shared junction, so branch direction stays unknown."
+    },
+    {
+      "id": "P50-PL-16",
+      "from": "32-TK-011",
+      "to": "P50-LG-203",
+      "relationship": "CONNECTED_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-15-TANK-LG-UP",
+        "P50-RT-16-TANK-LG-LOW"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Level gauge between two tank nozzles."
+    },
+    {
+      "id": "P50-PL-17",
+      "from": "32-P-056A",
+      "to": "P50-MP-056A",
+      "relationship": "CONNECTED_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-22-PUMPA-MOTOR"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Drawn drive connection."
+    },
+    {
+      "id": "P50-PL-18",
+      "from": "32-P-056B",
+      "to": "P50-MP-056B",
+      "relationship": "CONNECTED_TO",
+      "via": [],
+      "constituent_routes": [
+        "P50-RT-23-PUMPB-MOTOR"
+      ],
+      "status": "ADMITTED_FROM_COMPLETE_ROUTES",
+      "direction": "DIRECTION_NOT_SHOWN",
+      "note": "Drawn drive connection."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "candidate": "FLOWS_TO along the return line, y~5300/5410 drip lines or PSV outlets from SLOPE arrows",
+      "reason": "SLOPE arrows annotate pipe slope, not drawn process direction."
+    },
+    {
+      "candidate": "FLOWS_TO on PSV inlets from FREE DRAINING arrows",
+      "reason": "Annotation arrows only."
+    },
+    {
+      "candidate": "serial flow pump A to pump B, or tank to pumps in series, through the shared tee or header",
+      "reason": "Shared junctions are manifolds; relationships are CONNECTED_TO/SHARES_MANIFOLD_WITH only."
+    },
+    {
+      "candidate": "CONTROLS/MEASURES from HS, YZA, YZ, PSH, PAH, PLH, XA, XL signals",
+      "reason": "Dashed lines carry no arrowheads; direction and signal type are not drawn."
+    },
+    {
+      "candidate": "FLOWS_TO from the 3204355/3204356 branches to sewer 26",
+      "reason": "The arrow is below the shared junction and does not orient the branches above it."
+    },
+    {
+      "candidate": "Extraction candidate 32-P-056 as a pump endpoint",
+      "reason": "It is a design-data table row."
+    },
+    {
+      "candidate": "Cross-sheet pair P50-C-043-1OF2 with P49-R03-E01 as an admitted edge",
+      "reason": "Open discrepancies and non-native Page 49 side (see P50-XS-001)."
+    }
+  ],
+  "page_gate_state": "PARTIAL_ADMISSION",
+  "gate_metrics": {
+    "lines": 39,
+    "signals": 17,
+    "connectors": 1,
+    "endpoints": 45,
+    "endpoints_complete_provenance": 45,
+    "unresolved_routes": 14,
+    "candidate_edges": 42,
+    "admitted_edges": 42,
+    "rejected_edges": 0,
+    "unresolved_edges": 0
+  },
+  "gate_decisions": {
+    "topology_review_complete": false,
+    "spatial_provenance_complete": true,
+    "identifier_provenance_complete": true,
+    "connector_reconciliation_complete": false,
+    "semantic_validation_complete": true
+  }
+}

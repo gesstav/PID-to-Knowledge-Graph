@@ -1,0 +1,686 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 50,
+  "region": 2,
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    1620,
+    1900,
+    3750,
+    5450
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "measurement_basis": "NATIVE_MEASURED: instrument bubbles by Hough circle fit; outlines by edge scans; symbols by ink bbox with pipe strips masked; anchors by axis and junction scans; every leg by an axis ink-coverage scan with gaps attributed to symbols or hops.",
+  "endpoints": [
+    {
+      "endpoint_id": "P50-PSV-510A",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2688,
+        2708,
+        2742,
+        2800
+      ],
+      "method": "INK_BBOX of the PSV symbol after masking the inlet/outlet pipe strips and the box leader",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-PSV-510B",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2688,
+        3884,
+        2742,
+        3976
+      ],
+      "method": "INK_BBOX of the PSV symbol after masking the inlet/outlet pipe strips and the box leader",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-XL-006",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1733,
+        2427,
+        1841,
+        2535
+      ],
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-PG-558A",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2081,
+        3416,
+        2185,
+        3520
+      ],
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-PG-559A",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        2001,
+        4515,
+        2109,
+        4623
+      ],
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-BND-PACKAGE",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1574,
+        1631,
+        7538,
+        6210
+      ],
+      "method": "DASH-DOT SCAN: top y~1631, bottom y~6210, left x~1574, right x~7538 (ink density 0.80-0.84 per edge)",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-WEST",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1766,
+        3626,
+        1806,
+        3666
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-RETURN",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        3636,
+        2090,
+        3660,
+        3950
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    },
+    {
+      "endpoint_id": "P50-MF-DRIP",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1650,
+        5165,
+        5460,
+        5420
+      ],
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE"
+    }
+  ],
+  "connectors": [],
+  "leg_checks": [
+    {
+      "route_id": "P50-RT-01-FEED",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            963,
+            1509
+          ],
+          "to": [
+            997,
+            1509
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            997,
+            1509
+          ],
+          "to": [
+            997,
+            3646
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            997,
+            3646
+          ],
+          "to": [
+            1786,
+            3646
+          ],
+          "coverage": 0.9684,
+          "gaps": [
+            {
+              "span": [
+                1693,
+                1717
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1679,
+                3610,
+                1732,
+                3663
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-02-WEST-A",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1786,
+            3646
+          ],
+          "to": [
+            4115,
+            3646
+          ],
+          "coverage": 0.9734,
+          "gaps": [
+            {
+              "span": [
+                1867,
+                1881
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1853,
+                3630,
+                1896,
+                3663
+              ]
+            },
+            {
+              "span": [
+                1906,
+                1921
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1892,
+                3630,
+                1936,
+                3663
+              ]
+            },
+            {
+              "span": [
+                2000,
+                2009
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1986,
+                3630,
+                2024,
+                3664
+              ]
+            },
+            {
+              "span": [
+                2040,
+                2054
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2026,
+                3630,
+                2069,
+                3663
+              ]
+            },
+            {
+              "span": [
+                4090,
+                4095
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4076,
+                3633,
+                4110,
+                3666
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-03-WEST-B",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            1786,
+            3646
+          ],
+          "to": [
+            1786,
+            4748
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            1786,
+            4748
+          ],
+          "to": [
+            4115,
+            4748
+          ],
+          "coverage": 0.9755,
+          "gaps": [
+            {
+              "span": [
+                1829,
+                1842
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1815,
+                4730,
+                1857,
+                4764
+              ]
+            },
+            {
+              "span": [
+                1871,
+                1882
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1857,
+                4730,
+                1897,
+                4764
+              ]
+            },
+            {
+              "span": [
+                1963,
+                1969
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1949,
+                4730,
+                1984,
+                4764
+              ]
+            },
+            {
+              "span": [
+                1998,
+                2015
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1984,
+                4718,
+                2030,
+                4764
+              ]
+            },
+            {
+              "span": [
+                4090,
+                4095
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4076,
+                4733,
+                4110,
+                4766
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-08-TANK-RETURN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            5700,
+            2095
+          ],
+          "to": [
+            3647,
+            2095
+          ],
+          "coverage": 0.9854,
+          "gaps": [
+            {
+              "span": [
+                5541,
+                5564
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5527,
+                2081,
+                5579,
+                2113
+              ]
+            },
+            {
+              "span": [
+                5673,
+                5678
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                5659,
+                2081,
+                5693,
+                2113
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-09-PSVA-OUT",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2742,
+            2768
+          ],
+          "to": [
+            3647,
+            2768
+          ],
+          "coverage": 0.9702,
+          "gaps": [
+            {
+              "span": [
+                2831,
+                2844
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2817,
+                2752,
+                2859,
+                2805
+              ]
+            },
+            {
+              "span": [
+                2872,
+                2884
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2858,
+                2752,
+                2899,
+                2805
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-10-PSVB-OUT",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            2742,
+            3946
+          ],
+          "to": [
+            3647,
+            3946
+          ],
+          "coverage": 0.9757,
+          "gaps": [
+            {
+              "span": [
+                2850,
+                2854
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2836,
+                3929,
+                2869,
+                3983
+              ]
+            },
+            {
+              "span": [
+                2892,
+                2904
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2878,
+                3928,
+                2919,
+                3983
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-11-PSVA-IN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2701,
+            2800
+          ],
+          "to": [
+            2701,
+            3646
+          ],
+          "coverage": 0.9669,
+          "gaps": [
+            {
+              "span": [
+                2946,
+                2959
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2665,
+                2932,
+                2717,
+                2974
+              ]
+            },
+            {
+              "span": [
+                2986,
+                2999
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2665,
+                2972,
+                2717,
+                3014
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2701,
+            3646
+          ],
+          "to": [
+            4115,
+            3646
+          ],
+          "coverage": 0.9958,
+          "gaps": [
+            {
+              "span": [
+                4090,
+                4095
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4076,
+                3633,
+                4110,
+                3666
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-12-PSVB-IN",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "v",
+          "from": [
+            2701,
+            3984
+          ],
+          "to": [
+            2701,
+            4748
+          ],
+          "coverage": 0.9634,
+          "gaps": [
+            {
+              "span": [
+                4099,
+                4112
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2665,
+                4085,
+                2717,
+                4127
+              ]
+            },
+            {
+              "span": [
+                4138,
+                4151
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                2665,
+                4124,
+                2717,
+                4166
+              ]
+            }
+          ],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            2701,
+            4748
+          ],
+          "to": [
+            4115,
+            4748
+          ],
+          "coverage": 0.9958,
+          "gaps": [
+            {
+              "span": [
+                4090,
+                4095
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                4076,
+                4733,
+                4110,
+                4766
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-46-XA-XL",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1330,
+            2480
+          ],
+          "to": [
+            1733,
+            2480
+          ],
+          "coverage": 0.755,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

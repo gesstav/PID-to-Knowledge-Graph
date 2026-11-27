@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "region": 4,
+  "region_label": "East header, tank bottom nozzle lines, drain collector to sewer 26, hatched pit",
+  "drawing_number": "222-32-50-043",
+  "title_block_drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    5000,
+    2950,
+    7550,
+    6250
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "All 54 nonblank 1400 px tiles reviewed (30 by the primary reviewer, 24 by a separate-context reviewer); targeted native crops for drain, pit, tank-bottom, level-gauge and boundary ambiguities; native ink scans for every endpoint box and every route leg.",
+  "process_metadata": {
+    "page_process_area_text_printed": "UNIT 32-FLEXICOKING UNIT / FRACTIONATOR SECTION / FRACTIONATOR DISTILLATE & SOUR WATER PUMP / PIPING & INSTRUMENT DIAGRAM (title block). Printed text only; not a section assignment.",
+    "equipment_headings_printed": [
+      "32-PK-006 POLYSULFIDE SKID (label above the boundary, x 3481-3816, y 628-690)",
+      "32-TK-011 POLYSULFIDE TANK",
+      "32-P-056A / 32-P-056B (tags), design data row 32-P-056 POLYSULFIDE PUMP"
+    ],
+    "design_data_printed": {
+      "32-TK-011": "POLYSULFIDE TANK, size 2x2.25, design pressure ATM, design temp 100, insulation HC/50",
+      "32-P-056": "POLYSULFIDE PUMP, rated capacity printed 93l/h (reads 931/h at tile scale), differential head 20m, shut-off pressure 5, specific gravity 1.13-1.16"
+    },
+    "service_text_printed": [
+      "POLYSULPHIDE TO 32-P-014A/B (connector 32-50-043 1/2)",
+      "legend 26 OILY WATER SEWER",
+      "NOTE 1 DRUM/TRUCK UNLOADING CONNECTION",
+      "NOTE 2 GRAVITY OVER FLOW NO POCKETS"
+    ],
+    "service_codes_printed": [
+      "CH-32043xx-AA52 with suffix (37C-HC) on every process line; sizes 3/4in, 1/2in, 1in, 1.5in"
+    ],
+    "medium_service_classification": "UNKNOWN beyond printed polysulfide names. The printed suffix HC is recorded as text only.",
+    "package_system_membership": "NOT_ESTABLISHED. The dash-dot boundary with TR (left) and (V) (right) arrowheads and the 32-PK-006 POLYSULFIDE SKID label are both printed, but no drawn association ties the label to the boundary.",
+    "equipment_train_circuit": "Physical only: 32-P-056A and 32-P-056B share the west tee P50-MF-WEST and the east header P50-MF-EAST; both headers reach 32-TK-011. No train name is printed.",
+    "instrument_control_signal_classes": [
+      "PG-558A/B, PG-559A/B gauges with diaphragm seals",
+      "PSH/PAH/PLH-570A and 570B dashed cluster",
+      "HS STOP / HS START / YZA FAIL / YZ RUN with motor on a shared dashed bus per pump",
+      "XA-006 to XL-006 dashed COMMON ALARM signal labelled XS-006",
+      "LG-203, TG-510 gauges"
+    ],
+    "apc_evidence": "NONE_ON_SHEET",
+    "interlock_c_and_e_evidence": "NONE_PRINTED. No C&E or interlock label found; PSH/PAH/PLH are instrument bubbles only.",
+    "utility_offsite_battery_limit_evidence": [
+      "Dash-dot rectangle with TR / (V) arrowheads at x~1574, y~2883 and a 1in CL150 RF leader at the feed crossing"
+    ],
+    "off_page_cross_pid_evidence": [
+      "32-50-043 1/2 flag, POLYSULPHIDE TO 32-P-014A/B, line 1in-CH-3204303-AA52 (sheet 1 of 2 side recorded on Page 49 as 32-50-043 2/2 FROM 32-PK-006)"
+    ],
+    "references_printed": "General note B: refer to P&ID 01990-00-50-001 TO 005 for legend, control details and general notes. General note A: instrument tags prefixed with 32.",
+    "direction_evidence": "Explicit solid arrowheads only on 3204354 (to sewer 26) and on the collector above the second sewer 26 symbol. SLOPE arrows (thin, with SLOPE text) and FREE DRAINING arrows are annotations, not process flow evidence."
+  },
+  "discovered_endpoints": [
+    {
+      "endpoint_id": "P50-TERM-SEWER26-OVF",
+      "kind": "sewer_terminal",
+      "tag": "26 (OILY WATER SEWER, legend)",
+      "bbox_px": [
+        6982,
+        3138,
+        7047,
+        3205
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the Y symbol and boxed 26 below the arrowhead",
+      "binding": "UNIQUE",
+      "note": "Y funnel and boxed 26 at the end of the 1.5-in 3204354 line (arrowhead above, NOTE 2 gravity overflow, no pockets)."
+    },
+    {
+      "endpoint_id": "P50-TERM-SEWER26-DRAIN",
+      "kind": "sewer_terminal",
+      "tag": "26 (OILY WATER SEWER, legend)",
+      "bbox_px": [
+        6603,
+        5483,
+        6670,
+        5629
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "INK_BBOX of the Y symbol and boxed 26 below the arrowhead",
+      "binding": "UNIQUE",
+      "note": "Y funnel and boxed 26 at the end of the x=6637 collector (arrowhead above)."
+    },
+    {
+      "endpoint_id": "P50-MF-EAST",
+      "kind": "manifold_junction",
+      "tag": "east pump header (x=5382, no tag)",
+      "bbox_px": [
+        5372,
+        3530,
+        5392,
+        4975
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Vertical header below the 1in x 1/2in reducer. Receives 3204346 (tee y~3650), 3204344 from the tank bottom nozzle (tee y~3906) and 3204347 (tee y~4750). Ends in 1in x 1/2in reducer, valve and cap (plugged dead end)."
+    },
+    {
+      "endpoint_id": "P50-MF-DRAIN-UP",
+      "kind": "manifold_junction",
+      "tag": "tank/level-gauge drain collector, upper (x=6637, no tag)",
+      "bbox_px": [
+        6627,
+        2800,
+        6647,
+        5140
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "3/4in 3204356 vertical below the LG-203 lower valve; 1.5in 3204355 from the tank bottom-right nozzle joins at y~3302. Ends at the valve and spectacle blind near y 5140-5217."
+    },
+    {
+      "endpoint_id": "P50-MF-DRAIN-LOW",
+      "kind": "manifold_junction",
+      "tag": "collector junction above sewer 26 (no tag)",
+      "bbox_px": [
+        6617,
+        5395,
+        6657,
+        5435
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "method": "NATIVE axis and junction scan; anchor box is the measured extent of the shared line",
+      "binding": "UNIQUE",
+      "note": "Junction where the y~5413 drip line joins the x=6637 vertical; arrowhead below points at the sewer 26 symbol."
+    }
+  ],
+  "off_page_connectors": [],
+  "routes": [
+    {
+      "route_id": "P50-RT-04-EAST-A",
+      "kind": "process",
+      "from": "32-P-056A",
+      "to": "P50-MF-EAST",
+      "line": "1/2in-CH-3204346-AA52",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4346,
+            3650
+          ],
+          "to": [
+            5382,
+            3650
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-05-EAST-B",
+      "kind": "process",
+      "from": "32-P-056B",
+      "to": "P50-MF-EAST",
+      "line": "1/2in-CH-3204347-AA52",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            4346,
+            4751
+          ],
+          "to": [
+            5382,
+            4751
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-06-HDR-TANK-SIDE",
+      "kind": "process",
+      "from": "P50-MF-EAST",
+      "to": "32-TK-011",
+      "line": "1/2in-CH-3204351-AA52 (header segment below the reducer 1in x 1/2in)",
+      "regions": [
+        4,
+        5
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            5382,
+            3530
+          ],
+          "to": [
+            5382,
+            2278
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            5382,
+            2278
+          ],
+          "to": [
+            5700,
+            2278
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-07-HDR-TANK-BOTTOM",
+      "kind": "process",
+      "from": "P50-MF-EAST",
+      "to": "32-TK-011",
+      "line": "1in-CH-3204344-AA52",
+      "regions": [
+        4,
+        5
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            5382,
+            3906
+          ],
+          "to": [
+            5867,
+            3906
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            5867,
+            3906
+          ],
+          "to": [
+            5867,
+            2850
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-14-TANK-OVERFLOW",
+      "kind": "process",
+      "from": "32-TK-011",
+      "to": "P50-TERM-SEWER26-OVF",
+      "line": "1.5in-CH-3204354-AA52",
+      "regions": [
+        5,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            6307,
+            2213
+          ],
+          "to": [
+            7015,
+            2213
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            7015,
+            2213
+          ],
+          "to": [
+            7015,
+            3120
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown",
+      "flow_evidence": "Solid arrowhead on the 1.5in 3204354 line at about (7015, 3035-3065) pointing down toward the Y symbol and boxed 26. The line has no other branch between the tank nozzle and the arrowhead."
+    },
+    {
+      "route_id": "P50-RT-18-TANK-BOTTOMR",
+      "kind": "process",
+      "from": "32-TK-011",
+      "to": "P50-MF-DRAIN-UP",
+      "line": "1.5in-CH-3204355-AA52",
+      "regions": [
+        5,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            6003,
+            2850
+          ],
+          "to": [
+            6003,
+            3302
+          ],
+          "kind": "solid"
+        },
+        {
+          "from": [
+            6003,
+            3302
+          ],
+          "to": [
+            6637,
+            3302
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-19-DRAIN-UP-LOW",
+      "kind": "process",
+      "from": "P50-MF-DRAIN-UP",
+      "to": "P50-MF-DRAIN-LOW",
+      "line": "1.5in-CH-3204355-AA52 / 3/4in-CH-3204356-AA52 (collector)",
+      "regions": [
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            6637,
+            5100
+          ],
+          "to": [
+            6637,
+            5413
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-20-DRIP-DRAIN",
+      "kind": "process",
+      "from": "P50-MF-DRIP",
+      "to": "P50-MF-DRAIN-LOW",
+      "line": "(no line number printed)",
+      "regions": [
+        3,
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            3815,
+            5410
+          ],
+          "to": [
+            6637,
+            5410
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "CONNECTED_TO",
+      "direction": "unknown",
+      "flow_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence."
+    },
+    {
+      "route_id": "P50-RT-21-DRAIN-SEWER",
+      "kind": "process",
+      "from": "P50-MF-DRAIN-LOW",
+      "to": "P50-TERM-SEWER26-DRAIN",
+      "line": "(collector, no number printed below the junction)",
+      "regions": [
+        4
+      ],
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "from": [
+            6637,
+            5413
+          ],
+          "to": [
+            6637,
+            5485
+          ],
+          "kind": "solid"
+        }
+      ],
+      "semantic_candidate": "FLOWS_TO",
+      "direction": "shown",
+      "flow_evidence": "Solid arrowhead on the collector at about (6637, 5460-5485) pointing down toward the Y symbol and boxed 26. The arrow sits below the junction, so it does not give direction for the branches above it."
+    }
+  ],
+  "handoff_records": [
+    {
+      "route": "P50-RT-04-EAST-A",
+      "line": "1/2in-CH-3204346-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        3650
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-05-EAST-B",
+      "line": "1/2in-CH-3204347-AA52",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        4751
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-06-HDR-TANK-SIDE",
+      "line": "1/2in-CH-3204351-AA52 (header segment below the reducer 1in x 1/2in)",
+      "from_region": 4,
+      "to_region": 5,
+      "boundary_px": [
+        5382,
+        2949
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-07-HDR-TANK-BOTTOM",
+      "line": "1in-CH-3204344-AA52",
+      "from_region": 4,
+      "to_region": 5,
+      "boundary_px": [
+        5867,
+        2949
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-14-TANK-OVERFLOW",
+      "line": "1.5in-CH-3204354-AA52",
+      "from_region": 5,
+      "to_region": 4,
+      "boundary_px": [
+        7015,
+        2950
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-18-TANK-BOTTOMR",
+      "line": "1.5in-CH-3204355-AA52",
+      "from_region": 5,
+      "to_region": 4,
+      "boundary_px": [
+        6003,
+        2950
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    },
+    {
+      "route": "P50-RT-20-DRIP-DRAIN",
+      "line": "(no line number printed)",
+      "from_region": 3,
+      "to_region": 4,
+      "boundary_px": [
+        5000,
+        5410
+      ],
+      "ink_at_boundary": true,
+      "leg_kind": "solid",
+      "status": "MATCHED_INK_BOTH_SIDES"
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P50-UR-02-DRIP-OPEN-END-EAST",
+      "kind": "process",
+      "visible_path_evidence": "Drip network stub at x~5452 from y~5177 to the corner at y~5302, then west along y~5300 to the tee at x~3815. The top end at (5452,5177) is a free open end.",
+      "source_regions": [
+        3,
+        4
+      ],
+      "blocking_reason": "Free open end; no source or sink drawn. Not extended."
+    },
+    {
+      "id": "P50-UR-03-EAST-HEADER-PLUGGED-END",
+      "kind": "process",
+      "visible_path_evidence": "East header x=5382 below the tee y~4750: 1in x 1/2in reducer (y~4830-4860), valve (y~4900-4960) and a small cap or plug (y~4960-4972).",
+      "source_regions": [
+        4
+      ],
+      "blocking_reason": "Dead end with cap. No far endpoint exists."
+    }
+  ],
+  "annotations_not_routes": [
+    "Hatched U-shaped pit x 5597-7413, y 5595-5895 carries no text; the sewer 26 Y symbol is not enclosed by it."
+  ],
+  "restart_point": "Region persisted after validate, rename and readback. Continue with the next region, then page reconciliation."
+}

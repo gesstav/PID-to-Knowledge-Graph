@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "drawing_number": "222-32-50-043",
+  "title_block_drawing_number": "01990-32-50-043",
+  "native_size_px": [
+    9923,
+    7016
+  ],
+  "supersedes_estimates_in": "regions/page_050_triage.json (triage file left unchanged)",
+  "regions": [
+    {
+      "region": 1,
+      "label": "Off-skid feed: 32-50-043 1/2 connector, 1-in 3204303 line to the package boundary, XA-006 alarm",
+      "native_region_px": [
+        900,
+        1400,
+        1620,
+        3800
+      ],
+      "bounds_status": "FINAL_DISJOINT_NATIVE"
+    },
+    {
+      "region": 2,
+      "label": "West side: feed tee, west lines to 32-P-056A/B, PSV-510A/B, PG-558A/559A, return line, XL-006",
+      "native_region_px": [
+        1620,
+        1900,
+        3750,
+        5450
+      ],
+      "bounds_status": "FINAL_DISJOINT_NATIVE"
+    },
+    {
+      "region": 3,
+      "label": "Pumps 32-P-056A/B, motors, PSH/PAH/PLH clusters, HS/YZA/YZ control buses, drip network",
+      "native_region_px": [
+        3750,
+        3100,
+        5000,
+        5450
+      ],
+      "bounds_status": "FINAL_DISJOINT_NATIVE"
+    },
+    {
+      "region": 4,
+      "label": "East header, tank bottom nozzle lines, drain collector to sewer 26, hatched pit",
+      "native_region_px": [
+        5000,
+        2950,
+        7550,
+        6250
+      ],
+      "bounds_status": "FINAL_DISJOINT_NATIVE"
+    },
+    {
+      "region": 5,
+      "label": "Tank 32-TK-011, nozzles, level gauge LG-203, TG-510, unloading connection, overflow, return top line",
+      "native_region_px": [
+        3750,
+        1750,
+        7550,
+        2950
+      ],
+      "bounds_status": "FINAL_DISJOINT_NATIVE"
+    }
+  ],
+  "bounds_note": "Triage Region 1 estimate [900,1400,3300,5000] was replaced: the dash-dot boundary is at x~1574 (top y~1631, bottom y~6210, right x~7538), so the off-skid feed is its own region and the other regions are disjoint."
+}

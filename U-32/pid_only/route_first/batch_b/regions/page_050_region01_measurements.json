@@ -1,0 +1,113 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 50,
+  "region": 1,
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "native_region_px": [
+    900,
+    1400,
+    1620,
+    3800
+  ],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER: regions are disjoint axis-aligned boxes; every route leg crossing a border was checked for ink on both sides (handoff_records)",
+  "measurement_basis": "NATIVE_MEASURED: instrument bubbles by Hough circle fit; outlines by edge scans; symbols by ink bbox with pipe strips masked; anchors by axis and junction scans; every leg by an axis ink-coverage scan with gaps attributed to symbols or hops.",
+  "endpoints": [
+    {
+      "endpoint_id": "P50-XA-006",
+      "measurement_status": "NATIVE_MEASURED",
+      "bbox_px": [
+        1226,
+        2429,
+        1330,
+        2533
+      ],
+      "method": "HOUGH_CIRCLE_FIT on the native raster (radius 40-70 px); bbox is the instrument bubble only, tag text is separate",
+      "binding": "UNIQUE"
+    }
+  ],
+  "connectors": [],
+  "leg_checks": [
+    {
+      "route_id": "P50-RT-01-FEED",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            963,
+            1509
+          ],
+          "to": [
+            997,
+            1509
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "v",
+          "from": [
+            997,
+            1509
+          ],
+          "to": [
+            997,
+            3646
+          ],
+          "coverage": 1.0,
+          "gaps": [],
+          "confirmed": true
+        },
+        {
+          "axis": "h",
+          "from": [
+            997,
+            3646
+          ],
+          "to": [
+            1786,
+            3646
+          ],
+          "coverage": 0.9684,
+          "gaps": [
+            {
+              "span": [
+                1693,
+                1717
+              ],
+              "explanation": "SYMBOL_COMPONENT",
+              "symbol_bbox": [
+                1679,
+                3610,
+                1732,
+                3663
+              ]
+            }
+          ],
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "route_id": "P50-RT-46-XA-XL",
+      "continuity": "CONFIRMED",
+      "legs": [
+        {
+          "axis": "h",
+          "from": [
+            1330,
+            2480
+          ],
+          "to": [
+            1733,
+            2480
+          ],
+          "coverage": 0.755,
+          "gaps": [],
+          "confirmed": true
+        }
+      ]
+    }
+  ]
+}

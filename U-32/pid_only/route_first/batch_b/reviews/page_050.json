@@ -1,0 +1,2368 @@
+{
+  "page": 50,
+  "drawing_number": "222-32-50-043",
+  "native_image": "work/U-32/rebuild_p50/pages/page_02/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-043",
+    "sheet": "2 OF 2",
+    "rev": "1",
+    "evidence": "Read on native tiles r6c8/r6c9. Canonical source stem 222-32-50-043 is kept separate; equivalence is not asserted."
+  },
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-043.pdf",
+    "pdf_page": 2,
+    "title_block_drawing_number": "01990-32-50-043",
+    "title_block_evidence": "TR DWG N 01990-32-50-043, SHEET 2 OF 2, REV 1, CAD FILE NAME 01990-32-50-043.dwg read on native tiles r6c8 and r6c9.",
+    "equivalence_asserted": false
+  },
+  "targeted_regions": [
+    {
+      "id": "P50_R1",
+      "purpose": "Off-skid feed: 32-50-043 1/2 connector, 1-in 3204303 line to the package boundary, XA-006 alarm",
+      "bbox": [
+        0.0907,
+        0.19954,
+        0.16326,
+        0.54162
+      ]
+    },
+    {
+      "id": "P50_R2",
+      "purpose": "West side: feed tee, west lines to 32-P-056A/B, PSV-510A/B, PG-558A/559A, return line, XL-006",
+      "bbox": [
+        0.16326,
+        0.27081,
+        0.37791,
+        0.7768
+      ]
+    },
+    {
+      "id": "P50_R3",
+      "purpose": "Pumps 32-P-056A/B, motors, PSH/PAH/PLH clusters, HS/YZA/YZ control buses, drip network",
+      "bbox": [
+        0.37791,
+        0.44185,
+        0.50388,
+        0.7768
+      ]
+    },
+    {
+      "id": "P50_R4",
+      "purpose": "East header, tank bottom nozzle lines, drain collector to sewer 26, hatched pit",
+      "bbox": [
+        0.50388,
+        0.42047,
+        0.76086,
+        0.89082
+      ]
+    },
+    {
+      "id": "P50_R5",
+      "purpose": "Tank 32-TK-011, nozzles, level gauge LG-203, TG-510, unloading connection, overflow, return top line",
+      "bbox": [
+        0.37791,
+        0.24943,
+        0.76086,
+        0.42047
+      ]
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "32-TK-011",
+      "category": "equipment",
+      "kind": "tank",
+      "tag": "32-TK-011",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "bbox": [
+        0.57432,
+        0.27936,
+        0.6359,
+        0.41819
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tank body with cover and bottom head. Printed twice (top label and inside the shell); one object. Extraction id 32-TK-011#2 is the top label of this same tank.",
+      "tag_bbox": [
+        0.532,
+        0.25356,
+        0.56324,
+        0.2604
+      ]
+    },
+    {
+      "id": "32-P-056A",
+      "category": "equipment",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-056A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.41479,
+        0.51055,
+        0.43797,
+        0.52993
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Stepped pump casing outline between flange pairs; PSH-570A impulse stub meets the raised casing step. Nozzle roles (suction or discharge) are not labelled.",
+      "tag_bbox": [
+        0.43999,
+        0.53064,
+        0.47415,
+        0.53749
+      ]
+    },
+    {
+      "id": "32-P-056B",
+      "category": "equipment",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-056B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.41479,
+        0.66747,
+        0.43797,
+        0.68672
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Stepped pump casing outline between flange pairs; PSH-570B impulse stub meets the raised casing step. Nozzle roles are not labelled.",
+      "tag_bbox": [
+        0.43989,
+        0.68757,
+        0.47476,
+        0.69441
+      ]
+    },
+    {
+      "id": "P50-MP-056A",
+      "category": "equipment",
+      "kind": "motor",
+      "tag": "32-MP-056A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42306,
+        0.53606,
+        0.42971,
+        0.54561
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Square M symbol under the pump, joined to the casing by a short solid vertical (x about 4231).",
+      "tag_bbox": [
+        0.39857,
+        0.53763,
+        0.42094,
+        0.54219
+      ]
+    },
+    {
+      "id": "P50-MP-056B",
+      "category": "equipment",
+      "kind": "motor",
+      "tag": "32-MP-056B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42306,
+        0.69299,
+        0.42971,
+        0.70254
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Square M symbol under the pump, joined to the casing by a short solid vertical (x about 4231).",
+      "tag_bbox": [
+        0.39857,
+        0.69441,
+        0.42104,
+        0.69897
+      ]
+    },
+    {
+      "id": "P50-PSV-510A",
+      "category": "component",
+      "kind": "relief_valve",
+      "tag": "PSV-510A",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.27089,
+        0.38597,
+        0.27633,
+        0.39909
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Spring relief symbol; spec box PSV-510A 5 Kg/cm2g IN 1/2in CL150 ORIFICIE OUT 1/2in CL150 (printed). Inlet below on 3204357, outlet to the right on 3204358.",
+      "tag_bbox": [
+        0.24337,
+        0.35918,
+        0.26565,
+        0.39838
+      ]
+    },
+    {
+      "id": "P50-PSV-510B",
+      "category": "component",
+      "kind": "relief_valve",
+      "tag": "PSV-510B",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.27089,
+        0.55359,
+        0.27633,
+        0.5667
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Spring relief symbol; spec box PSV-510B 5 Kg/cm2g IN 1/2in CL150 ORIFICIE OUT 1/2in CL150 (printed). Inlet below on 3204359, outlet to the right on 3204360.",
+      "tag_bbox": [
+        0.24337,
+        0.52879,
+        0.26565,
+        0.56799
+      ]
+    },
+    {
+      "id": "P50-XA-006",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "XA-006",
+      "source_regions": [
+        "P50_R1"
+      ],
+      "bbox": [
+        0.12355,
+        0.34621,
+        0.13403,
+        0.36103
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Annunciator bubble (circle in square) outside the package boundary; COMMON ALARM printed beside it."
+    },
+    {
+      "id": "P50-XL-006",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "XL-006",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.17464,
+        0.34592,
+        0.18553,
+        0.36132
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble with four ticks inside the boundary; COMMON ALARM printed beside it."
+    },
+    {
+      "id": "P50-LG-203",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "LG-203",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "bbox": [
+        0.66311,
+        0.34906,
+        0.67379,
+        0.36417
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Level gauge bubble on the x=6637 vertical between the tank 2-in level nozzles."
+    },
+    {
+      "id": "P50-TG-510",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "TG-510",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "bbox": [
+        0.59035,
+        0.36146,
+        0.60123,
+        0.37685
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge bubble drawn inside the tank outline with a 2-in connection stub; shell attachment not drawn."
+    },
+    {
+      "id": "P50-PG-558A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PG-558A",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.20971,
+        0.48689,
+        0.2202,
+        0.50171
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pressure gauge with diaphragm seal on the west line to 32-P-056A."
+    },
+    {
+      "id": "P50-PG-558B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PG-558B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.44734,
+        0.48731,
+        0.45783,
+        0.50214
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pressure gauge with diaphragm seal on the east line from 32-P-056A."
+    },
+    {
+      "id": "P50-PG-559A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PG-559A",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.20165,
+        0.64353,
+        0.21254,
+        0.65892
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pressure gauge with diaphragm seal on the west line to 32-P-056B."
+    },
+    {
+      "id": "P50-PG-559B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PG-559B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.44704,
+        0.64396,
+        0.45793,
+        0.65935
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pressure gauge with diaphragm seal on the east line from 32-P-056B."
+    },
+    {
+      "id": "P50-PAH-570A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PAH-570A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42658,
+        0.45083,
+        0.43747,
+        0.46622
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble in a square; dashed signal below."
+    },
+    {
+      "id": "P50-PLH-570A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PLH-570A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.40996,
+        0.46864,
+        0.42084,
+        0.48404
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble with four ticks; dashed signal to the PAH/PSH dashed line."
+    },
+    {
+      "id": "P50-PSH-570A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PSH-570A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42608,
+        0.48389,
+        0.43737,
+        0.49986
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Switch bubble above the raised pump casing step; solid stub to the casing, dashed line upward."
+    },
+    {
+      "id": "P50-PAH-570B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PAH-570B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42618,
+        0.60733,
+        0.43767,
+        0.62357
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble in a square; dashed signal below."
+    },
+    {
+      "id": "P50-PLH-570B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PLH-570B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.40976,
+        0.62586,
+        0.42044,
+        0.64096
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble with four ticks; dashed signal to the PAH/PSH dashed line."
+    },
+    {
+      "id": "P50-PSH-570B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "PSH-570B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.42608,
+        0.64082,
+        0.43737,
+        0.65678
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Switch bubble above the raised pump casing step; solid stub to the casing, dashed line upward."
+    },
+    {
+      "id": "P50-HS-056A-STOP",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "HS (STOP, 32-P-056A group)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.38567,
+        0.5516,
+        0.39615,
+        0.56642
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Hand switch bubble printed HS with STOP beside it; printed tag has no number."
+    },
+    {
+      "id": "P50-HS-056A-START",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "HS (START, 32-P-056A group)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.41076,
+        0.55188,
+        0.42124,
+        0.5667
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Hand switch bubble printed HS with START beside it; printed tag has no number."
+    },
+    {
+      "id": "P50-YZA-056A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "YZA-056A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.43807,
+        0.55174,
+        0.44876,
+        0.56685
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble printed YZA over 056A with FAIL beside it."
+    },
+    {
+      "id": "P50-YZ-056A",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "YZ-056A",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.46256,
+        0.5516,
+        0.47345,
+        0.56699
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble printed YZ over 056A with RUN beside it."
+    },
+    {
+      "id": "P50-HS-056B-STOP",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "HS (STOP, 32-P-056B group)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.38577,
+        0.70881,
+        0.39645,
+        0.72392
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Hand switch bubble printed HS with STOP beside it; printed tag has no number."
+    },
+    {
+      "id": "P50-HS-056B-START",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "HS (START, 32-P-056B group)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.41076,
+        0.70824,
+        0.42165,
+        0.72363
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Hand switch bubble printed HS with START beside it; printed tag has no number."
+    },
+    {
+      "id": "P50-YZA-056B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "YZA-056B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.43777,
+        0.70852,
+        0.44865,
+        0.72392
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble printed YZA over 056B with FAIL beside it."
+    },
+    {
+      "id": "P50-YZ-056B",
+      "category": "instrument",
+      "kind": "instrument_bubble",
+      "tag": "YZ-056B",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.46307,
+        0.70867,
+        0.47395,
+        0.72406
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lamp bubble printed YZ over 056B with RUN beside it."
+    },
+    {
+      "id": "P50-CAPSULE-A",
+      "category": "component",
+      "kind": "unidentified_capsule_component",
+      "tag": "(no tag printed)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.39242,
+        0.4866,
+        0.39676,
+        0.51824
+      ],
+      "confidence": 0.6,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Vertical capsule with a dashed dome line on a stem to the west line of 32-P-056A (x about 3914). Identity not stated."
+    },
+    {
+      "id": "P50-CAPSULE-B",
+      "category": "component",
+      "kind": "unidentified_capsule_component",
+      "tag": "(no tag printed)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.39232,
+        0.64367,
+        0.39686,
+        0.67503
+      ],
+      "confidence": 0.6,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Vertical capsule with a dashed dome line on a stem to the west line of 32-P-056B (x about 3914). Identity not stated."
+    },
+    {
+      "id": "P50-BND-PACKAGE",
+      "category": "boundary",
+      "kind": "package_boundary",
+      "tag": "(dash-dot boundary; TR left / (V) right markers)",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.15862,
+        0.23247,
+        0.75965,
+        0.88512
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dash-dot rectangle. TR and (V) arrowheads meet at its left edge near y 2883. Association with the printed 32-PK-006 POLYSULFIDE SKID label (about 1000 px above the top edge) is not drawn."
+    },
+    {
+      "id": "P50-TERM-SEWER26-OVF",
+      "category": "boundary",
+      "kind": "sewer_terminal",
+      "tag": "26 (OILY WATER SEWER, legend)",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "bbox": [
+        0.70362,
+        0.44726,
+        0.71017,
+        0.45681
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Y funnel and boxed 26 at the end of the 1.5-in 3204354 line (arrowhead above, NOTE 2 gravity overflow, no pockets)."
+    },
+    {
+      "id": "P50-TERM-SEWER26-DRAIN",
+      "category": "boundary",
+      "kind": "sewer_terminal",
+      "tag": "26 (OILY WATER SEWER, legend)",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "bbox": [
+        0.66542,
+        0.7815,
+        0.67218,
+        0.80231
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Y funnel and boxed 26 at the end of the x=6637 collector (arrowhead above)."
+    },
+    {
+      "id": "P50-TERM-UNLOAD-NOTE1",
+      "category": "boundary",
+      "kind": "unloading_connection",
+      "tag": "NOTE 1 DRUM/TRUCK UNLOADING CONNECTION",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "bbox": [
+        0.74413,
+        0.29675,
+        0.74594,
+        0.30188
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Open-end connection symbol on the 1-in 3204353 line, tagged (NOTE 1) in the drawing."
+    },
+    {
+      "id": "P50-MF-WEST",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "west feed tee (no tag)",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.17797,
+        0.51682,
+        0.182,
+        0.52252
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tee where the 1-in 3204303 feed meets the west lines to 32-P-056A (3204348) and 32-P-056B (3204349/x=1786 vertical). Shared junction; no serial flow implied."
+    },
+    {
+      "id": "P50-MF-EAST",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "east pump header (x=5382, no tag)",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "bbox": [
+        0.54137,
+        0.50314,
+        0.54338,
+        0.70909
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical header below the 1in x 1/2in reducer. Receives 3204346 (tee y~3650), 3204344 from the tank bottom nozzle (tee y~3906) and 3204347 (tee y~4750). Ends in 1in x 1/2in reducer, valve and cap (plugged dead end)."
+    },
+    {
+      "id": "P50-MF-RETURN",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "PSV return spine (x=3647, no tag)",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.36642,
+        0.29789,
+        0.36884,
+        0.563
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical spine from the tank upper-left nozzle line (y~2095) down; PSV-510A outlet joins at y~2768, PSV-510B outlet at y~3946. Crosses the west line of 32-P-056A by a drawn hop at y~3648."
+    },
+    {
+      "id": "P50-MF-DRAIN-UP",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "tank/level-gauge drain collector, upper (x=6637, no tag)",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "bbox": [
+        0.66784,
+        0.39909,
+        0.66986,
+        0.73261
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "3/4in 3204356 vertical below the LG-203 lower valve; 1.5in 3204355 from the tank bottom-right nozzle joins at y~3302. Ends at the valve and spectacle blind near y 5140-5217."
+    },
+    {
+      "id": "P50-MF-DRAIN-LOW",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "collector junction above sewer 26 (no tag)",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "bbox": [
+        0.66683,
+        0.76896,
+        0.67087,
+        0.77466
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Junction where the y~5413 drip line joins the x=6637 vertical; arrowhead below points at the sewer 26 symbol."
+    },
+    {
+      "id": "P50-MF-DRIP",
+      "category": "component",
+      "kind": "manifold_junction",
+      "tag": "drip/base drain network (y~5300/5410, no tag)",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "bbox": [
+        0.16628,
+        0.73617,
+        0.55024,
+        0.77252
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Unlabelled line from open end (1658,5170) along y~5300 through a tee at x~3815 (drop to y~5410) to open end (5452,5177); y~5410 line runs east to the x=6637 collector. Two thin SLOPE arrows converge on the tee."
+    },
+    {
+      "id": "P50-SB-056A",
+      "category": "component",
+      "kind": "signal_bus_manifold",
+      "tag": "32-P-056A dashed control bus (no tag)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.39051,
+        0.58295,
+        0.46911,
+        0.58552
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Shared dashed bus at y~4099; drops to HS STOP, HS START, motor, YZA FAIL and YZ RUN."
+    },
+    {
+      "id": "P50-SB-056B",
+      "category": "component",
+      "kind": "signal_bus_manifold",
+      "tag": "32-P-056B dashed control bus (no tag)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.39051,
+        0.74002,
+        0.46911,
+        0.7423
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Shared dashed bus at y~5200; drops to HS STOP, HS START, motor, YZA FAIL and YZ RUN."
+    },
+    {
+      "id": "P50-SJ-570A",
+      "category": "component",
+      "kind": "signal_bus_manifold",
+      "tag": "PSH/PAH/PLH-570A dashed junction (no tag)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.43092,
+        0.47506,
+        0.43293,
+        0.47791
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed junction on the PAH-570A to PSH-570A vertical where the PLH-570A dashed line joins."
+    },
+    {
+      "id": "P50-SJ-570B",
+      "category": "component",
+      "kind": "signal_bus_manifold",
+      "tag": "PSH/PAH/PLH-570B dashed junction (no tag)",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "bbox": [
+        0.43092,
+        0.63198,
+        0.43293,
+        0.63483
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed junction on the PAH-570B to PSH-570B vertical where the PLH-570B dashed line joins."
+    }
+  ],
+  "routes": [
+    {
+      "id": "P50-RT-01-FEED",
+      "kind": "process",
+      "source_endpoint": "P50-C-043-1OF2",
+      "target_endpoint": "P50-MF-WEST",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Leaves the flat end of the 32-50-043 1/2 flag at (963,1509) and runs to x~997.",
+        "Runs down x~997 to y~3646, turns east.",
+        "Crosses the dash-dot package boundary at x~1574 (1in CL150 RF leader with arrowhead at the crossing).",
+        "1in x 1/2in reducer near x~1705, then the tee at (1786,3646)."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(1786,3646) west tee",
+          "decision": "Shared junction P50-MF-WEST; branches to 32-P-056A (east) and 32-P-056B (south) are separate routes",
+          "evidence_note": "Three drawn legs meet at the tee; none is treated as serial flow."
+        }
+      ],
+      "source_regions": [
+        "P50_R1",
+        "P50_R2"
+      ],
+      "line_identifier": "1in-CH-3204303-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": true,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 3 leg(s). Components on the run: 1in CL150 RF boundary flange note; reducer 1in x 1/2in (near x 1705).",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-C-043-1OF2",
+        "to": "P50-MF-WEST",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-02-WEST-A",
+      "kind": "process",
+      "source_endpoint": "P50-MF-WEST",
+      "target_endpoint": "32-P-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Runs east from the tee at (1786,3646) with valve (x~1830-1885), swing check (x~1960-2020) and the PG-558A tee at x~2133.",
+        "PSV-510A inlet 3204357 tees up at x~2701.",
+        "Crosses the return spine x~3647 (hop) and passes the capsule stem at x~3914.",
+        "Ends at the flange pair at x~4090-4115 and the pump casing left edge x=4116."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(2133,3646)",
+          "decision": "PG-558A instrument tap not followed as a route",
+          "evidence_note": "Gauge with diaphragm seal on a stem; unresolved route U-PG-558A records it."
+        },
+        {
+          "location": "(2701,3646)",
+          "decision": "PSV-510A inlet branch recorded as P50-RT-11",
+          "evidence_note": "Vertical tee."
+        },
+        {
+          "location": "(3914,3646)",
+          "decision": "Capsule component stem not followed",
+          "evidence_note": "Capsule identity not stated."
+        }
+      ],
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "line_identifier": "1/2in-CH-3204348-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: valve, swing check, PG-558A diaphragm seal tee, PSV-510A inlet tee, capsule P50-CAPSULE-A stem, flange pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-WEST",
+        "to": "32-P-056A",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-03-WEST-B",
+      "kind": "process",
+      "source_endpoint": "P50-MF-WEST",
+      "target_endpoint": "32-P-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Runs south from the tee at (1786,3646) along x~1786 (3204350) to the corner (1786,4748).",
+        "East along y~4748 (3204349): valve (x~1830-1885), swing check (x~1960-2020), PG-559A tee at x~2053, PSV-510B inlet tee at x~2701, capsule stem x~3914.",
+        "Ends at the flange pair x~4090-4115 and the pump casing left edge x=4116."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(2053,4748)",
+          "decision": "PG-559A instrument tap not followed as a route",
+          "evidence_note": "See U-PG-559A."
+        },
+        {
+          "location": "(2701,4748)",
+          "decision": "PSV-510B inlet branch recorded as P50-RT-12",
+          "evidence_note": "Vertical tee."
+        }
+      ],
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "line_identifier": "1/2in-CH-3204350-AA52 and 1/2in-CH-3204349-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: valve, swing check, PG-559A diaphragm seal tee, PSV-510B inlet tee, capsule P50-CAPSULE-B stem, flange pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-WEST",
+        "to": "32-P-056B",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-04-EAST-A",
+      "kind": "process",
+      "source_endpoint": "32-P-056A",
+      "target_endpoint": "P50-MF-EAST",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Leaves the pump casing right edge x=4346 through a flange pair (x~4346-4372).",
+        "PG-558B tee at x~4491, check valve, then valve (x~5283-5345).",
+        "Joins the x=5382 header with a tee at (5382,3650)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3",
+        "P50_R4"
+      ],
+      "line_identifier": "1/2in-CH-3204346-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: flange pair, PG-558B diaphragm seal tee, swing check, valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-P-056A",
+        "to": "P50-MF-EAST",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-05-EAST-B",
+      "kind": "process",
+      "source_endpoint": "32-P-056B",
+      "target_endpoint": "P50-MF-EAST",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Leaves the pump casing right edge x=4346 through a flange pair.",
+        "PG-559B tee at x~4490, check valve, then valve (x~5283-5345).",
+        "Joins the x=5382 header with a tee at (5382,4751)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3",
+        "P50_R4"
+      ],
+      "line_identifier": "1/2in-CH-3204347-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: flange pair, PG-559B diaphragm seal tee, swing check, valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-P-056B",
+        "to": "P50-MF-EAST",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-06-HDR-TANK-SIDE",
+      "kind": "process",
+      "source_endpoint": "P50-MF-EAST",
+      "target_endpoint": "32-TK-011",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "From the header top (reducer 1in x 1/2in at y~3512-3524) north along x=5382: valve, flange, rotameter-type element with scale ticks (y~3111-3269), flange, valve.",
+        "Turns east at (5382,2278), reducer and flange pair, ends at the tank 2in nozzle on the shell left wall x~5700."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R4",
+        "P50_R5"
+      ],
+      "line_identifier": "1/2in-CH-3204351-AA52 (header segment below the reducer 1in x 1/2in)",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: valves, flange pairs, rotameter-type flow element (scale ticks), reducers.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-EAST",
+        "to": "32-TK-011",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-07-HDR-TANK-BOTTOM",
+      "kind": "process",
+      "source_endpoint": "P50-MF-EAST",
+      "target_endpoint": "32-TK-011",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tee on the x=5382 header at (5382,3906) runs east to the corner (5867,3906).",
+        "North along x~5867: valve (y~3060-3120), reducer (y~2910-2940), flange pair (y~2838-2850), 2in tank bottom nozzle."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R4",
+        "P50_R5"
+      ],
+      "line_identifier": "1in-CH-3204344-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: valve, reducer, flange pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-EAST",
+        "to": "32-TK-011",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-08-TANK-RETURN",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-MF-RETURN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank upper-left 2in nozzle (flange pair, reducer) at y~2095 on the shell left wall.",
+        "Runs west to the corner at (3647,2095), turns south along the return spine."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R5",
+        "P50_R2"
+      ],
+      "line_identifier": "1/2in-CH-3204360-AA52 (return run, label on the PSV-510B outlet)",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: flange pair, reducer.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-MF-RETURN",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-09-PSVA-OUT",
+      "kind": "process",
+      "source_endpoint": "P50-PSV-510A",
+      "target_endpoint": "P50-MF-RETURN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PSV-510A outlet at y~2768 runs east; drain tee with valve and cap at x~2766; CSO valve at x~2810-2880.",
+        "Joins the return spine at (3647,2768) (T-junction)."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(2766,2768)",
+          "decision": "Drain valve with cap not followed",
+          "evidence_note": "Dead end with cap."
+        }
+      ],
+      "source_regions": [
+        "P50_R2"
+      ],
+      "line_identifier": "1/2in-CH-3204358-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: drain tee valve and cap, CSO valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSV-510A",
+        "to": "P50-MF-RETURN",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-10-PSVB-OUT",
+      "kind": "process",
+      "source_endpoint": "P50-PSV-510B",
+      "target_endpoint": "P50-MF-RETURN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PSV-510B outlet at y~3946 runs east; drain tee with valve and cap; CSO valve at x~2850-2905.",
+        "Joins the return spine at (3647,3946); the spine continues north across the west line by a drawn hop."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R2"
+      ],
+      "line_identifier": "1/2in-CH-3204360-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: drain tee valve and cap, CSO valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSV-510B",
+        "to": "P50-MF-RETURN",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-11-PSVA-IN",
+      "kind": "process",
+      "source_endpoint": "P50-PSV-510A",
+      "target_endpoint": "32-P-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PSV-510A inlet apex at y~2786 runs south with a side branch valve and cap, CSO valve (y~2946-3000) and FREE DRAINING arrow beside it.",
+        "Tees into the west line at (2701,3646) and follows it east to the pump casing."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(2701,3646)",
+          "decision": "West line toward MF-WEST not followed (route P50-RT-02)",
+          "evidence_note": "Tee."
+        }
+      ],
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "line_identifier": "1/2in-CH-3204357-AA52 then 3204348",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: CSO valve, side branch valve with cap, FREE DRAINING annotation arrow.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSV-510A",
+        "to": "32-P-056A",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-12-PSVB-IN",
+      "kind": "process",
+      "source_endpoint": "P50-PSV-510B",
+      "target_endpoint": "32-P-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PSV-510B inlet runs south with side branch valve and cap, CSO valve (y~4099-4151) and FREE DRAINING arrow beside it.",
+        "Tees into the west line at (2701,4748) and follows it east to the pump casing."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(2701,4748)",
+          "decision": "West line toward MF-WEST not followed (route P50-RT-03)",
+          "evidence_note": "Tee."
+        }
+      ],
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "line_identifier": "1/2in-CH-3204359-AA52 then 3204349",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: CSO valve, side branch valve with cap, FREE DRAINING annotation arrow.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSV-510B",
+        "to": "32-P-056B",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-13-TANK-UNLOAD",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-TERM-UNLOAD-NOTE1",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank right-side 2in nozzle at y~2098 (flange pair, reducer).",
+        "Valve (x~6585-6645), drain tee with valve and cap at x~7113, swing check (x~7200-7260).",
+        "Ends at the open-end connection symbol, labelled (NOTE 1)."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(7113,2098)",
+          "decision": "Drain valve with cap not followed",
+          "evidence_note": "Dead end with cap."
+        }
+      ],
+      "source_regions": [
+        "P50_R5"
+      ],
+      "line_identifier": "1in-CH-3204353-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: valve, drain tee valve and cap, swing check.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-TERM-UNLOAD-NOTE1",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-14-TANK-OVERFLOW",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-TERM-SEWER26-OVF",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank right-side 2in nozzle at y~2213 (flange pair, reducer), east to x~7015.",
+        "South along x~7015 (NOTE 2 GRAVITY OVER FLOW NO POCKETS) to a solid arrowhead at y~3035-3065 pointing down at the Y symbol and boxed 26."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R5",
+        "P50_R4"
+      ],
+      "line_identifier": "1.5in-CH-3204354-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "shown",
+      "direction_evidence": "Solid arrowhead on the 1.5in 3204354 line at about (7015, 3035-3065) pointing down toward the Y symbol and boxed 26. The line has no other branch between the tank nozzle and the arrowhead.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: flange pair, reducer.",
+      "semantic_edge_candidate": {
+        "type": "FLOWS_TO",
+        "from": "32-TK-011",
+        "to": "P50-TERM-SEWER26-OVF",
+        "confidence": 0.85
+      },
+      "orientation": {
+        "state": "SHOWN",
+        "source_endpoint": "32-TK-011",
+        "target_endpoint": "P50-TERM-SEWER26-OVF",
+        "drawing_evidence": "Solid arrowhead on the 1.5in 3204354 line at about (7015, 3035-3065) pointing down toward the Y symbol and boxed 26. The line has no other branch between the tank nozzle and the arrowhead."
+      }
+    },
+    {
+      "id": "P50-RT-15-TANK-LG-UP",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-LG-203",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank right-side 2in nozzle at y~2365 (flange pair), valve (x~6442-6502), tee on the x=6637 vertical at y~2365.",
+        "South to the LG-203 bubble top (y~2449); north of the tee a 3/4in valve ends in a cap (y~2285-2325)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R5"
+      ],
+      "line_identifier": "2in nozzle line then 3/4in-CH-3204356-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: flange pair, valve, 3/4in valve with cap above the tee.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-LG-203",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-16-TANK-LG-LOW",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-LG-203",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank right-side 2in nozzle at y~2640 (flange pair), valve (x~6442-6502), tee on the x=6637 vertical at y~2640.",
+        "North to the LG-203 bubble bottom (y~2555)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R5"
+      ],
+      "line_identifier": "2in nozzle line then 3/4in-CH-3204356-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: flange pair, valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-LG-203",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-17-TANK-DRAIN-UP",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-MF-DRAIN-UP",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "From the lower level nozzle tee (6637,2640) south through the 3/4in valve (y~2730-2790) to the collector start at y~2800."
+      ],
+      "branch_decisions": [
+        {
+          "location": "(6637,2640)",
+          "decision": "Shared tee with the LG-203 lower connection",
+          "evidence_note": "Same tee as P50-RT-16."
+        }
+      ],
+      "source_regions": [
+        "P50_R5"
+      ],
+      "line_identifier": "2in nozzle line then 3/4in-CH-3204356-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: valve, 3/4in valve (y~2730-2790).",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-MF-DRAIN-UP",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-18-TANK-BOTTOMR",
+      "kind": "process",
+      "source_endpoint": "32-TK-011",
+      "target_endpoint": "P50-MF-DRAIN-UP",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Tank bottom-right 2in nozzle at x~6003: flange pair (y~2838-2850), 2in x 1.5in reducer (y~2910-2940), valve (y~3060-3120).",
+        "Down to (6003,3302), east to a T-junction on the x=6637 vertical at (6637,3302)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R5",
+        "P50_R4"
+      ],
+      "line_identifier": "1.5in-CH-3204355-AA52",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 2 leg(s). Components on the run: flange pair, reducer 2in x 1.5in, valve.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-TK-011",
+        "to": "P50-MF-DRAIN-UP",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-19-DRAIN-UP-LOW",
+      "kind": "process",
+      "source_endpoint": "P50-MF-DRAIN-UP",
+      "target_endpoint": "P50-MF-DRAIN-LOW",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Collector continues south: valve (y~5140-5205), two flange bars with a spectacle blind (y~5207-5218), then plain line to the junction at y~5413."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R4"
+      ],
+      "line_identifier": "1.5in-CH-3204355-AA52 / 3/4in-CH-3204356-AA52 (collector)",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: valve, flange bars, spectacle blind (open/closed state not drawn).",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-DRAIN-UP",
+        "to": "P50-MF-DRAIN-LOW",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-20-DRIP-DRAIN",
+      "kind": "process",
+      "source_endpoint": "P50-MF-DRIP",
+      "target_endpoint": "P50-MF-DRAIN-LOW",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Drip network leaves the tee at x~3815 (drop y~5300 to y~5410) and runs east along y~5410 to the T-junction at (6637,5413)."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3",
+        "P50_R4"
+      ],
+      "line_identifier": "(no line number printed)",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none on the run.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MF-DRIP",
+        "to": "P50-MF-DRAIN-LOW",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-21-DRAIN-SEWER",
+      "kind": "process",
+      "source_endpoint": "P50-MF-DRAIN-LOW",
+      "target_endpoint": "P50-TERM-SEWER26-DRAIN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Below the junction a solid arrowhead (y~5460-5485) points down at the Y symbol and boxed 26."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R4"
+      ],
+      "line_identifier": "(collector, no number printed below the junction)",
+      "service": "polysulfide (printed equipment names and connector text); line suffix (37C-HC) printed",
+      "direction": "shown",
+      "direction_evidence": "Solid arrowhead on the collector at about (6637, 5460-5485) pointing down toward the Y symbol and boxed 26. The arrow sits below the junction, so it does not give direction for the branches above it.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "FLOWS_TO",
+        "from": "P50-MF-DRAIN-LOW",
+        "to": "P50-TERM-SEWER26-DRAIN",
+        "confidence": 0.85
+      },
+      "orientation": {
+        "state": "SHOWN",
+        "source_endpoint": "P50-MF-DRAIN-LOW",
+        "target_endpoint": "P50-TERM-SEWER26-DRAIN",
+        "drawing_evidence": "Solid arrowhead on the collector at about (6637, 5460-5485) pointing down toward the Y symbol and boxed 26. The arrow sits below the junction, so it does not give direction for the branches above it."
+      }
+    },
+    {
+      "id": "P50-RT-22-PUMPA-MOTOR",
+      "kind": "process",
+      "source_endpoint": "32-P-056A",
+      "target_endpoint": "P50-MP-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short solid vertical from the casing bottom to the M box."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(drive connection, no line number)",
+      "service": "mechanical drive symbol",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-P-056A",
+        "to": "P50-MP-056A",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-23-PUMPB-MOTOR",
+      "kind": "process",
+      "source_endpoint": "32-P-056B",
+      "target_endpoint": "P50-MP-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short solid vertical from the casing bottom to the M box."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(drive connection, no line number)",
+      "service": "mechanical drive symbol",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "32-P-056B",
+        "to": "P50-MP-056B",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-24-PSHA-PUMPA",
+      "kind": "process",
+      "source_endpoint": "P50-PSH-570A",
+      "target_endpoint": "32-P-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Solid stub from the PSH-570A bubble bottom to the raised casing step."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(instrument connection, no line number)",
+      "service": "instrument connection",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSH-570A",
+        "to": "32-P-056A",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-25-PSHB-PUMPB",
+      "kind": "process",
+      "source_endpoint": "P50-PSH-570B",
+      "target_endpoint": "32-P-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Solid stub from the PSH-570B bubble bottom to the raised casing step."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(instrument connection, no line number)",
+      "service": "instrument connection",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this route; stored endpoint order is not direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSH-570B",
+        "to": "32-P-056B",
+        "confidence": 0.85
+      }
+    },
+    {
+      "id": "P50-RT-30-A-HSSTOP",
+      "kind": "signal",
+      "source_endpoint": "P50-HS-056A-STOP",
+      "target_endpoint": "P50-SB-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from HS STOP to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-HS-056A-STOP",
+        "to": "P50-SB-056A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-31-A-HSSTART",
+      "kind": "signal",
+      "source_endpoint": "P50-HS-056A-START",
+      "target_endpoint": "P50-SB-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from HS START to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-HS-056A-START",
+        "to": "P50-SB-056A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-32-A-MOTOR",
+      "kind": "signal",
+      "source_endpoint": "P50-MP-056A",
+      "target_endpoint": "P50-SB-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed vertical from the M box to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MP-056A",
+        "to": "P50-SB-056A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-33-A-YZA",
+      "kind": "signal",
+      "source_endpoint": "P50-YZA-056A",
+      "target_endpoint": "P50-SB-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from YZA FAIL to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-YZA-056A",
+        "to": "P50-SB-056A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-34-A-YZ",
+      "kind": "signal",
+      "source_endpoint": "P50-YZ-056A",
+      "target_endpoint": "P50-SB-056A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from YZ RUN to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-YZ-056A",
+        "to": "P50-SB-056A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-35-B-HSSTOP",
+      "kind": "signal",
+      "source_endpoint": "P50-HS-056B-STOP",
+      "target_endpoint": "P50-SB-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from HS STOP to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-HS-056B-STOP",
+        "to": "P50-SB-056B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-36-B-HSSTART",
+      "kind": "signal",
+      "source_endpoint": "P50-HS-056B-START",
+      "target_endpoint": "P50-SB-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from HS START to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-HS-056B-START",
+        "to": "P50-SB-056B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-37-B-MOTOR",
+      "kind": "signal",
+      "source_endpoint": "P50-MP-056B",
+      "target_endpoint": "P50-SB-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed vertical from the M box to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-MP-056B",
+        "to": "P50-SB-056B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-38-B-YZA",
+      "kind": "signal",
+      "source_endpoint": "P50-YZA-056B",
+      "target_endpoint": "P50-SB-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from YZA FAIL to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-YZA-056B",
+        "to": "P50-SB-056B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-39-B-YZ",
+      "kind": "signal",
+      "source_endpoint": "P50-YZ-056B",
+      "target_endpoint": "P50-SB-056B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed drop from YZ RUN to the bus."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-YZ-056B",
+        "to": "P50-SB-056B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-40-A-PSH",
+      "kind": "signal",
+      "source_endpoint": "P50-PSH-570A",
+      "target_endpoint": "P50-SJ-570A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PSH-570A up to the PLH tee."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSH-570A",
+        "to": "P50-SJ-570A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-41-A-PAH",
+      "kind": "signal",
+      "source_endpoint": "P50-PAH-570A",
+      "target_endpoint": "P50-SJ-570A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PAH-570A down to the PLH tee."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PAH-570A",
+        "to": "P50-SJ-570A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-42-A-PLH",
+      "kind": "signal",
+      "source_endpoint": "P50-PLH-570A",
+      "target_endpoint": "P50-SJ-570A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PLH-570A to the vertical."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PLH-570A",
+        "to": "P50-SJ-570A",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-43-B-PSH",
+      "kind": "signal",
+      "source_endpoint": "P50-PSH-570B",
+      "target_endpoint": "P50-SJ-570B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PSH-570B up to the PLH tee."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PSH-570B",
+        "to": "P50-SJ-570B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-44-B-PAH",
+      "kind": "signal",
+      "source_endpoint": "P50-PAH-570B",
+      "target_endpoint": "P50-SJ-570B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PAH-570B down to the PLH tee."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PAH-570B",
+        "to": "P50-SJ-570B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-45-B-PLH",
+      "kind": "signal",
+      "source_endpoint": "P50-PLH-570B",
+      "target_endpoint": "P50-SJ-570B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line from PLH-570B to the vertical."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R3"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-PLH-570B",
+        "to": "P50-SJ-570B",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P50-RT-46-XA-XL",
+      "kind": "signal",
+      "source_endpoint": "P50-XA-006",
+      "target_endpoint": "P50-XL-006",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Dashed line labelled XS-006 (underlined) from the XA-006 box across the package boundary at x~1574 to the XL-006 lamp."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P50_R1",
+        "P50_R2"
+      ],
+      "line_identifier": "(dashed signal)",
+      "service": "dashed signal line (instrument/electrical; signal type not printed)",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line without arrowheads; no direction evidence.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuity CONFIRMED by native axis ink scan over 1 leg(s). Components on the run: none.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P50-XA-006",
+        "to": "P50-XL-006",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "id": "P50-C-043-1OF2",
+      "direction": "out",
+      "other_drawing": "01990-32-50-043 sheet 1 of 2 (printed 32-50-043 1/2)",
+      "other_item": "POLYSULPHIDE TO 32-P-014A/B",
+      "line_identifier": "1in-CH-3204303-AA52",
+      "source_regions": [
+        "P50_R1"
+      ],
+      "bbox": [
+        0.05724,
+        0.2108,
+        0.09735,
+        0.2195
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Left-pointing flag; line leaves its flat right end at y~1509. Text: 32-50-043 1/2 / POLYSULPHIDE / TO 32-P-014A/B."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P50-UR-01-DRIP-OPEN-END-WEST",
+      "kind": "process",
+      "visible_path_evidence": "Drip network stub at x~1658 from y~5170 to the corner at y~5298, then east along y~5300 to the tee at x~3815. The top end at (1658,5170) is a free open end: no symbol, arrow, label or text within about 150 px.",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "blocking_reason": "Free open end; no source or sink drawn. Not extended."
+    },
+    {
+      "id": "P50-UR-02-DRIP-OPEN-END-EAST",
+      "kind": "process",
+      "visible_path_evidence": "Drip network stub at x~5452 from y~5177 to the corner at y~5302, then west along y~5300 to the tee at x~3815. The top end at (5452,5177) is a free open end.",
+      "source_regions": [
+        "P50_R3",
+        "P50_R4"
+      ],
+      "blocking_reason": "Free open end; no source or sink drawn. Not extended."
+    },
+    {
+      "id": "P50-UR-03-EAST-HEADER-PLUGGED-END",
+      "kind": "process",
+      "visible_path_evidence": "East header x=5382 below the tee y~4750: 1in x 1/2in reducer (y~4830-4860), valve (y~4900-4960) and a small cap or plug (y~4960-4972).",
+      "source_regions": [
+        "P50_R4"
+      ],
+      "blocking_reason": "Dead end with cap. No far endpoint exists."
+    },
+    {
+      "id": "P50-UR-04-PG-558A-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-558A on a stem with a diaphragm seal tee on the west line of 32-P-056A at x~2133.",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "blocking_reason": "Instrument tap on a line; the line itself is not an inventoried endpoint. No semantic claim."
+    },
+    {
+      "id": "P50-UR-05-PG-559A-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-559A on a stem with a diaphragm seal tee on the west line of 32-P-056B at x~2053.",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "blocking_reason": "Instrument tap on a line; no semantic claim."
+    },
+    {
+      "id": "P50-UR-06-PG-558B-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-558B on a stem with a diaphragm seal tee on the east line of 32-P-056A at x~4491.",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "blocking_reason": "Instrument tap on a line; no semantic claim."
+    },
+    {
+      "id": "P50-UR-07-PG-559B-TAP",
+      "kind": "process",
+      "visible_path_evidence": "PG-559B on a stem with a diaphragm seal tee on the east line of 32-P-056B at x~4490.",
+      "source_regions": [
+        "P50_R3"
+      ],
+      "blocking_reason": "Instrument tap on a line; no semantic claim."
+    },
+    {
+      "id": "P50-UR-08-CAPSULE-A",
+      "kind": "process",
+      "visible_path_evidence": "Vertical capsule with a dashed dome line and a stem to the west line of 32-P-056A at x~3914.",
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "blocking_reason": "Component identity and function not stated on the drawing; not guessed."
+    },
+    {
+      "id": "P50-UR-09-CAPSULE-B",
+      "kind": "process",
+      "visible_path_evidence": "Vertical capsule with a dashed dome line and a stem to the west line of 32-P-056B at x~3914.",
+      "source_regions": [
+        "P50_R2",
+        "P50_R3"
+      ],
+      "blocking_reason": "Component identity and function not stated on the drawing; not guessed."
+    },
+    {
+      "id": "P50-UR-10-TG-510",
+      "kind": "process",
+      "visible_path_evidence": "TG-510 bubble inside the tank outline with a short line, flange and 2in open-end symbol at x~5859-6143, y~2536-2649.",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "blocking_reason": "Attachment of the gauge assembly to the shell or cover is not drawn."
+    },
+    {
+      "id": "P50-UR-11-TANK-VENT-MANWAY",
+      "kind": "process",
+      "visible_path_evidence": "Gooseneck vent (x~5844-5901, y~1848-1958) and 24in (MA) manway hat (x~6134-6238, y~1862-1958) on the tank cover.",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "blocking_reason": "Vent outlet to atmosphere is an open end; no connected endpoint drawn."
+    },
+    {
+      "id": "P50-UR-12-LG-TOP-CAP",
+      "kind": "process",
+      "visible_path_evidence": "3/4in valve with a small cap above the LG-203 upper tee (x~6637, y~2255-2325).",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "blocking_reason": "Dead end with cap."
+    },
+    {
+      "id": "P50-UR-13-PSV-DRAIN-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "Drain tees with valve and cap on both PSV outlets (x~2766) and side branches with valve and cap on both PSV inlets (x~2570-2660).",
+      "source_regions": [
+        "P50_R2"
+      ],
+      "blocking_reason": "Dead ends with caps."
+    },
+    {
+      "id": "P50-UR-14-UNLOAD-DRAIN-BRANCH",
+      "kind": "process",
+      "visible_path_evidence": "Drain tee with valve and cap at x~7113 on the 1in 3204353 line.",
+      "source_regions": [
+        "P50_R5"
+      ],
+      "blocking_reason": "Dead end with cap."
+    }
+  ]
+}

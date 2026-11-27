@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "source_page": 50,
+  "drawing_number": "222-32-50-043",
+  "queue_status": "DEFERRED_ALL_NO_CROSS_PAGE_EDGES_ADMITTED",
+  "policy": "Cross-page relationships are created only when identity is supported from both sides, both sides are native measured and no discrepancy is open.",
+  "items": [
+    {
+      "queue_id": "P50-XS-001",
+      "source_endpoint_id": "P50-C-043-1OF2",
+      "tag": "32-50-043 1/2",
+      "connector_type": "off_sheet_connector",
+      "bbox_px": [
+        568,
+        1479,
+        966,
+        1540
+      ],
+      "flag_text": "POLYSULPHIDE TO 32-P-014A/B",
+      "line": "1in-CH-3204303-AA52 (37C-HC)",
+      "candidate_partner": "P49-XS-004 (Page 49, Region 3, endpoint P49-R03-E01): 32-50-043 2/2, POLYSULFIDE FROM 32-PK-006, line 3204303-AA52 (43C-HC)",
+      "supporting_two_sided_evidence": [
+        "Page 49 title block read in this session: TR DWG 01990-32-50-043, SHEET 1 OF 2 (sheet pair confirmed 1/2 and 2/2).",
+        "Same line number 3204303-AA52 and size 1in on both flags.",
+        "Reciprocal wording and direction: sheet 1/2 says FROM 32-PK-006 (inbound), sheet 2/2 says TO 32-P-014A/B (outbound).",
+        "Supplementary native ink scan of the Page 49 flag by a separate reviewer: pentagon about [7683,1505,8074,1568], pointing left, no solid arrowhead on the line (recorded here only; Page 49 artifacts are not modified)."
+      ],
+      "open_discrepancies": [
+        "Operating-temperature suffix differs: (43C-HC) on Page 49 versus (37C-HC) on Page 50.",
+        "Page 49 persisted artifacts hold only a VISUAL_GRID_ESTIMATE for the flag; the persisted Page 49 side is not native measured.",
+        "32-P-014A/B was not found in the viewed overview and tiles of sheet 1 (the sheet-1 equipment headings include 32-P-018A/B, 32-P-019A/B, 32-P-056A/B, 32-PK-006, 32-TK-011).",
+        "Both sheets share canonical stem 222-32-50-043, so the frozen gate's stem-based pairing cannot pair them."
+      ],
+      "status": "DEFERRED_STRONG_CANDIDATE_NOT_ADMITTED"
+    }
+  ]
+}
