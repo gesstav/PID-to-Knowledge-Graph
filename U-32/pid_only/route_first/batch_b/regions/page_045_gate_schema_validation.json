@@ -1,0 +1,173 @@
+{
+  "schema_version": "route_first_gate_schema_validation/1",
+  "validated_file": "gate_batch_b_045_route_first.json",
+  "reference_schema": "gate_batch_b_044_route_first.json",
+  "validation_method": "Manual key-set, flag, and metric-to-list checks. route_first_gate.py was NOT run because it needs a batch_a canonical page-review layout that page 45 does not have.",
+  "checks_total": 31,
+  "checks_passed": 31,
+  "checks_failed": 0,
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "top_level_keys_superset_of_page44",
+      "passed": true,
+      "detail": "missing=[] extra=['gate_basis']"
+    },
+    {
+      "check": "flag_graph_approved_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "flag_production_records_modified_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "flag_graph_json_generated_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "flag_duckdb_generated_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "flag_explorer_html_generated_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "flag_batch_b_started_false",
+      "passed": true,
+      "detail": "value=False"
+    },
+    {
+      "check": "pages_is_45",
+      "passed": true,
+      "detail": "value=[45]"
+    },
+    {
+      "check": "page_result_keys_superset_of_page44",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "page_result_graph_approved_false",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page_result_eligible_false",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "edges_empty",
+      "passed": true,
+      "detail": "len=0"
+    },
+    {
+      "check": "derived_edges_empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "admitted_nodes_empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "decisions_all_false",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "metric_mutually_referenced_total_equals_category_sum",
+      "passed": true,
+      "detail": "total=15"
+    },
+    {
+      "check": "metric_boundary_reconciled_pairs_matches_list",
+      "passed": true,
+      "detail": "metric=2 list=2"
+    },
+    {
+      "check": "metric_mutually_referenced_pairs_pending_boundary_check_matches_list",
+      "passed": true,
+      "detail": "metric=7 list=7"
+    },
+    {
+      "check": "metric_id_only_pairs_matches_list",
+      "passed": true,
+      "detail": "metric=2 list=2"
+    },
+    {
+      "check": "metric_conflicting_pairs_matches_list",
+      "passed": true,
+      "detail": "metric=4 list=4"
+    },
+    {
+      "check": "metric_weak_pairs_matches_list",
+      "passed": true,
+      "detail": "metric=1 list=1"
+    },
+    {
+      "check": "metric_band_level_reference_only_matches_list",
+      "passed": true,
+      "detail": "metric=1 list=1"
+    },
+    {
+      "check": "metric_top_edge_y1400_handoffs_checked_matches_list",
+      "passed": true,
+      "detail": "metric=10 list=10"
+    },
+    {
+      "check": "metric_unmatched_open_handoffs_matches_list",
+      "passed": true,
+      "detail": "metric=5 list=5"
+    },
+    {
+      "check": "metric_open_handoffs_to_region01_region02_matches_list",
+      "passed": true,
+      "detail": "metric=10 list=10"
+    },
+    {
+      "check": "metric_edges_zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "metric_top_edge_resolved_zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "top_edge_statuses_match_addendum",
+      "passed": true,
+      "detail": "diff=[]"
+    },
+    {
+      "check": "boundary_pairs_match_addendum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cross_sheet_queue_count_matches_metric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "topology_approved_false_in_addendum",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "known_schema_deviations": [
+    "page_results[0] adds page_disposition, regions, mutually_referenced_handoff_pairs, boundary_reconciled_pairs, id_only_pairs, conflicting_pairs, weak_pairs, band_level_reference_only, top_edge_y1400_reconciliation, open_handoffs_to_region01_region02, unmatched_open_handoffs, unresolved_routes_summary, direction_evidence. These replace the page-44 derived_edges/admitted_nodes/blockers layout, which is kept only as empty lists or the blockers object.",
+    "Top-level gate_basis is an extra key not present in the page-44 gate."
+  ],
+  "topology_approved": false,
+  "graph_approved": false
+}

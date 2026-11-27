@@ -1,0 +1,557 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 17,
+  "drawing_number": "222-32-50-013",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_017.json",
+  "candidate_extraction_sha256": "bc5250f8fdb1947a4942705449052ca9aafb7f3263772ed9683ae97a6b8893dd",
+  "native_image_sha256": "9571ffe1413a7085b231b73715d40bebca883cacef49bc27ac969de7fd1ed23b",
+  "summary": {
+    "page": 17,
+    "drawing_number": "222-32-50-013",
+    "targeted_source_regions_created": 15,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 11,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 3,
+    "unresolved_routes": 7,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 3,
+      "topology_total": 3
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P17_HEADING",
+      "purpose": "32-VR-026_gasifier_feed_line_heading",
+      "bbox": [
+        0.5802,
+        0.0633,
+        0.6324,
+        0.0927
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/01_P17_HEADING.jpg",
+      "sha256": "79aa723716fde778213276a7c5728e29e50fee40e9ef2961254186561ec9ea9f"
+    },
+    {
+      "id": "P17_FEED_COKE_FROM_R002",
+      "purpose": "feed_coke_from_32-R-002_flag",
+      "bbox": [
+        0.0376,
+        0.0715,
+        0.071,
+        0.082
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/02_P17_FEED_COKE_FROM_R002.jpg",
+      "sha256": "553eb6a76f0a7819b4a269edea2bf8d06706d2bfac4b52bd2084f255bdc8354a"
+    },
+    {
+      "id": "P17_PDIFF_HEATER",
+      "purpose": "pressure_differential_line_from_heater_32-R-002_flag",
+      "bbox": [
+        0.0376,
+        0.2236,
+        0.1268,
+        0.2357
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/03_P17_PDIFF_HEATER.jpg",
+      "sha256": "df1fd9b7eb5c6dc0f753382aac313c9389d4a8dac0153e2c134e72557e66c0d7"
+    },
+    {
+      "id": "P17_FROM_HS008",
+      "purpose": "from_32-HS-008_flag",
+      "bbox": [
+        0.0376,
+        0.3875,
+        0.0702,
+        0.392
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/04_P17_FROM_HS008.jpg",
+      "sha256": "d78298fffdf3913f419e29b251cfea8982477ff2c80b13f607907401e68c19dd"
+    },
+    {
+      "id": "P17_VET_1323",
+      "purpose": "VET-01323_tag",
+      "bbox": [
+        0.3266,
+        0.1809,
+        0.3474,
+        0.1851
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/05_P17_VET_1323.jpg",
+      "sha256": "a8038e983edf8e160e18ffcc46f77059fb15af30c79c76eaeaa3a22807a930d1"
+    },
+    {
+      "id": "P17_VET_1322",
+      "purpose": "VET-01322_tag",
+      "bbox": [
+        0.4078,
+        0.2097,
+        0.4286,
+        0.214
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/06_P17_VET_1322.jpg",
+      "sha256": "49272ec15658386c1086353b0e3ea11d8fc9d557a0105910180378599290c2c8"
+    },
+    {
+      "id": "P17_VET_1321",
+      "purpose": "VET-01321_tag",
+      "bbox": [
+        0.3256,
+        0.2538,
+        0.3458,
+        0.2583
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/07_P17_VET_1321.jpg",
+      "sha256": "6e9fbe961ec70bde1b39eae041a5ca79c801389606143add33b898d789a5db7b"
+    },
+    {
+      "id": "P17_VET_1320",
+      "purpose": "VET-01320_tag",
+      "bbox": [
+        0.4104,
+        0.2719,
+        0.4308,
+        0.2764
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/08_P17_VET_1320.jpg",
+      "sha256": "12d81983eba7dead2bbd944bb0f357824eb28ca645d7c5f505902477bac55c55"
+    },
+    {
+      "id": "P17_VET_1319",
+      "purpose": "VET-01319_tag",
+      "bbox": [
+        0.325,
+        0.3276,
+        0.345,
+        0.3321
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/09_P17_VET_1319.jpg",
+      "sha256": "efcf9ab65d1623421f2033a6c965d922973766712cdc32390b2f28a24186e21e"
+    },
+    {
+      "id": "P17_VET_1318",
+      "purpose": "VET-01318_tag",
+      "bbox": [
+        0.3256,
+        0.4016,
+        0.3456,
+        0.4062
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/10_P17_VET_1318.jpg",
+      "sha256": "749ea6b6656ec5e9bd9e40c626656ddcd97863c5fc7259663d8f13b4d8ae89b0"
+    },
+    {
+      "id": "P17_NIM",
+      "purpose": "NIM_nozzle_label",
+      "bbox": [
+        0.3836,
+        0.2077,
+        0.3894,
+        0.2123
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/11_P17_NIM.jpg",
+      "sha256": "509b6ed3334f17496fed0d3cc44b6ecae8b0873c94892c3a7d3905b05467f287"
+    },
+    {
+      "id": "P17_NIL",
+      "purpose": "NIL_nozzle_label",
+      "bbox": [
+        0.3836,
+        0.2798,
+        0.3894,
+        0.2843
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/12_P17_NIL.jpg",
+      "sha256": "ecd621e2f75baa1d8c2df1bf7561d0bcbcb22c50a7b0553437fce1f8a33fafdb"
+    },
+    {
+      "id": "P17_NIK",
+      "purpose": "NIK_nozzle_label",
+      "bbox": [
+        0.3836,
+        0.3536,
+        0.3894,
+        0.3581
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/13_P17_NIK.jpg",
+      "sha256": "6ee086f5ec18bc30b10e00bed77f7ea746e2167023a96119bbb2ea898f15cfe6"
+    },
+    {
+      "id": "P17_CNIA",
+      "purpose": "CNIA_nozzle_label",
+      "bbox": [
+        0.5398,
+        0.3689,
+        0.5482,
+        0.3731
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/14_P17_CNIA.jpg",
+      "sha256": "56b526b1ac009298ba2e70158fbdd797a28eba20969e1dda3363a27006b347ee"
+    },
+    {
+      "id": "P17_PDT068",
+      "purpose": "PDI_PDT_068_tag_group",
+      "bbox": [
+        0.489,
+        0.3793,
+        0.5212,
+        0.3901
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_17/15_P17_PDT068.jpg",
+      "sha256": "0ed7befcc5287609d793fa8011a131931a64bafa2955e92e86540c3ef8a4945b"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P17-C-FEED-COKE-FROM-R002",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FEED COKE FROM 32-R-002",
+      "line_identifier": "32-50-009 (visual)",
+      "source_regions": [
+        "P17_FEED_COKE_FROM_R002"
+      ],
+      "bbox": [
+        0.0376,
+        0.0715,
+        0.071,
+        0.082
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FEED COKE FROM 32-R-002 flag, OCR boxes [188,253,355,290] native px. The 32-50-009 number is visually read and not OCR-confirmed. The flag's source-map stem is unresolved."
+    },
+    {
+      "id": "P17-C-PDIFF-FROM-HEATER-R002",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "PRESSURE DIFFERENTIAL LINE FROM HEATER 32-R-002",
+      "line_identifier": "32-50-009 (OCR)",
+      "source_regions": [
+        "P17_PDIFF_HEATER"
+      ],
+      "bbox": [
+        0.0376,
+        0.2236,
+        0.1268,
+        0.2357
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PRESSURE DIFFERENTIAL LINE FROM HEATER 32-R-002 flag, OCR boxes [188,791,634,834] native px. The dashed signal path is not traced."
+    },
+    {
+      "id": "P17-C-FROM-HS008",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FROM 32-HS-008",
+      "line_identifier": "32-50-009 (visual)",
+      "source_regions": [
+        "P17_FROM_HS008"
+      ],
+      "bbox": [
+        0.0376,
+        0.3875,
+        0.0702,
+        0.392
+      ],
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FROM 32-HS-008 flag, OCR box [188,1371,351,1387] native px. The 32-50-009 number is visually read and sits above the OCR box. The flag's source-map stem is unresolved."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P17-E-VET1323",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01323",
+      "source_regions": [
+        "P17_VET_1323"
+      ],
+      "bbox": [
+        0.3266,
+        0.1809,
+        0.3474,
+        0.1851
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01323 OCR box [1633,640,1737,655] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-VET1322",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01322",
+      "source_regions": [
+        "P17_VET_1322"
+      ],
+      "bbox": [
+        0.4078,
+        0.2097,
+        0.4286,
+        0.214
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01322 OCR box [2039,742,2143,757] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-VET1321",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01321",
+      "source_regions": [
+        "P17_VET_1321"
+      ],
+      "bbox": [
+        0.3256,
+        0.2538,
+        0.3458,
+        0.2583
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01321 OCR box [1628,898,1729,914] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-VET1320",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01320",
+      "source_regions": [
+        "P17_VET_1320"
+      ],
+      "bbox": [
+        0.4104,
+        0.2719,
+        0.4308,
+        0.2764
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01320 OCR box [2052,962,2154,978] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-VET1319",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01319",
+      "source_regions": [
+        "P17_VET_1319"
+      ],
+      "bbox": [
+        0.325,
+        0.3276,
+        0.345,
+        0.3321
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01319 OCR box [1625,1159,1725,1175] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-VET1318",
+      "category": "component",
+      "kind": "tagged_component",
+      "tag": "VET-01318",
+      "source_regions": [
+        "P17_VET_1318"
+      ],
+      "bbox": [
+        0.3256,
+        0.4016,
+        0.3456,
+        0.4062
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "VET-01318 OCR box [1628,1421,1728,1437] native px. Its connected branch is not traced."
+    },
+    {
+      "id": "P17-E-NIM",
+      "category": "component",
+      "kind": "nozzle_label",
+      "tag": "NIM",
+      "source_regions": [
+        "P17_NIM"
+      ],
+      "bbox": [
+        0.3836,
+        0.2077,
+        0.3894,
+        0.2123
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "NIM nozzle label OCR box [1918,735,1947,751] native px. Its nozzle connection is not traced."
+    },
+    {
+      "id": "P17-E-NIL",
+      "category": "component",
+      "kind": "nozzle_label",
+      "tag": "NIL",
+      "source_regions": [
+        "P17_NIL"
+      ],
+      "bbox": [
+        0.3836,
+        0.2798,
+        0.3894,
+        0.2843
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "NIL nozzle label OCR box [1918,990,1947,1006] native px. Its nozzle connection is not traced."
+    },
+    {
+      "id": "P17-E-NIK",
+      "category": "component",
+      "kind": "nozzle_label",
+      "tag": "NIK",
+      "source_regions": [
+        "P17_NIK"
+      ],
+      "bbox": [
+        0.3836,
+        0.3536,
+        0.3894,
+        0.3581
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "NIK nozzle label OCR box [1918,1251,1947,1267] native px. Its nozzle connection is not traced."
+    },
+    {
+      "id": "P17-E-CNIA",
+      "category": "component",
+      "kind": "nozzle_label",
+      "tag": "CNIA",
+      "source_regions": [
+        "P17_CNIA"
+      ],
+      "bbox": [
+        0.5398,
+        0.3689,
+        0.5482,
+        0.3731
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "CNIA nozzle label OCR box [2699,1305,2741,1320] native px. Its nozzle connection is not traced."
+    },
+    {
+      "id": "P17-E-PDT068",
+      "category": "instrument",
+      "kind": "pressure_instrument_tag_group",
+      "tag": "PDI/PDT-068",
+      "source_regions": [
+        "P17_PDT068"
+      ],
+      "bbox": [
+        0.489,
+        0.3793,
+        0.5212,
+        0.3901
+      ],
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI / PDT / 068 tag group OCR boxes [2445,1342,2606,1380] native px. The instrument identity is OCR-read and its signal link is not traced."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P17-U001-LEFT-2IN-HEADER-1IN-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "The vertical 2-inch MS-3201302-BA22 header on the left feeds eight 1-inch BA22 branches (1-MS-3201302 through 3201309) with 305mm MIN vertical seal legs.",
+      "source_regions": [
+        "P17_FEED_COKE_FROM_R002",
+        "P17_VET_1318"
+      ],
+      "blocking_reason": "needs-coordinate-review: whether the eight branches form a shared manifold or serial flow, and their direction, cannot be decided from the OCR-measured endpoints."
+    },
+    {
+      "id": "P17-U002-24IN-FEED-HEADER-593C",
+      "kind": "process",
+      "visible_path_evidence": "The 24-inch PC-3200904 header (593\u00b0C-ND) runs across the top of the sheet from the FEED COKE FROM 32-R-002 flag to the NIM / CNIH bend.",
+      "source_regions": [
+        "P17_FEED_COKE_FROM_R002",
+        "P17_NIM"
+      ],
+      "blocking_reason": "needs-coordinate-review: the header's continuity through the top bend and its branch points are not located at reliable native coordinates, so flow direction remains unknown."
+    },
+    {
+      "id": "P17-U003-24IN-ID-LINING-BEND-CNIA",
+      "kind": "process",
+      "visible_path_evidence": "The 24-inch OD / 305mm ID lining bend runs from the CNIA nozzle down past PDI/PDT-068 toward the N2B / N1B nozzle area.",
+      "source_regions": [
+        "P17_CNIA",
+        "P17_PDT068"
+      ],
+      "blocking_reason": "needs-coordinate-review: the bend's continuity and its nozzle terminations are not traced to defensible endpoints, so no route is stored."
+    },
+    {
+      "id": "P17-U004-NOZZLE-VET-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "Branches from the NIM, NIL and NIK nozzle labels run toward the VET-01320 to VET-01323 tags with 305mm seal legs.",
+      "source_regions": [
+        "P17_NIM",
+        "P17_NIL",
+        "P17_NIK",
+        "P17_VET_1320",
+        "P17_VET_1321",
+        "P17_VET_1322",
+        "P17_VET_1323",
+        "P17_VET_1319"
+      ],
+      "blocking_reason": "needs-coordinate-review: the nozzle-to-tag connections and shared-manifold versus serial status are not located, so no route is stored."
+    },
+    {
+      "id": "P17-U005-PDT068-SIGNAL-LINKS",
+      "kind": "signal",
+      "visible_path_evidence": "The PDI/PDT-068 tag group sits on the 24-inch line near the CNIA bend, with its signal lines leaving the group.",
+      "source_regions": [
+        "P17_PDT068"
+      ],
+      "blocking_reason": "needs-coordinate-review: the destinations of the PDI/PDT-068 signal lines are not located, so no link is stored."
+    },
+    {
+      "id": "P17-U006-HEATER-DIFF-PRESSURE-SIGNAL",
+      "kind": "signal",
+      "visible_path_evidence": "The dashed PRESSURE DIFFERENTIAL line from HEATER 32-R-002 runs horizontally across the sheet toward the PDT group.",
+      "source_regions": [
+        "P17_PDIFF_HEATER",
+        "P17_PDT068"
+      ],
+      "blocking_reason": "needs-coordinate-review: the dashed signal path's continuity to the PDT group is not traced at reliable coordinates, so no signal link is stored."
+    },
+    {
+      "id": "P17-U007-FEED-COKE-TO-R003-RIGHT",
+      "kind": "process",
+      "visible_path_evidence": "A FEED COKE TO 32-R-003 flag (32-50-014) sits at the right margin, reached from the 24-inch lining header.",
+      "source_regions": [
+        "P17_CNIA"
+      ],
+      "blocking_reason": "needs-coordinate-review: the flag has no OCR-measured bbox, so the connector bbox is not stored; the header-to-flag route is unresolved and direction is unknown."
+    }
+  ]
+}

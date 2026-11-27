@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 9,
+  "drawing_number": "222-32-50-007",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_009.json",
+  "candidate_extraction_sha256": "9a5e738964ef1071637a815036b06c3bf35ea146813ea9971b219b0a968e8089",
+  "native_image_sha256": "5fde69ade15c05a7a39bb60856b8da1839e7fe8301898e046f5840b273562e26",
+  "summary": {
+    "page": 9,
+    "drawing_number": "222-32-50-007",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 13,
+    "lines_populated": 0,
+    "signals_populated": 2,
+    "off_page_connectors_populated": 9,
+    "unresolved_routes": 8,
+    "semantic_edge_candidates": 2,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 2,
+      "off_page_connectors": 9,
+      "topology_total": 11
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P9_TL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_09/01_P9_TL.jpg",
+      "sha256": "22d6b1f06238d2189a489908d36342634b310a3a8a45144a4195d87660023428"
+    },
+    {
+      "id": "P9_TR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_09/02_P9_TR.jpg",
+      "sha256": "25e473078ffb006fa1921c2f473d5a3982742b73e5002ce4abdeb3ab42401247"
+    },
+    {
+      "id": "P9_BL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_09/03_P9_BL.jpg",
+      "sha256": "cbeb6dbbabc1c47a6dc27a048954f2e40b32b35d992f904779ced67476036d38"
+    },
+    {
+      "id": "P9_BR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_09/04_P9_BR.jpg",
+      "sha256": "5f70d153602bbcc7b6d91da67b19c52af4a21916db03e323e2d1a8267dc9618a"
+    }
+  ],
+  "lines": [],
+  "signals": [
+    {
+      "id": "P9-R001-PDT015-PDI015-IMPULSE",
+      "kind": "signal",
+      "source_endpoint": "PDT-015",
+      "target_endpoint": "PDI-015",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PDT 015 transmitter on the 36-inch 32-VR-043 run",
+        "short vertical link directly above the transmitter",
+        "PDI 015 indicator"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P9_TL"
+      ],
+      "line_identifier": "PDT 015 to PDI 015",
+      "service": "signal",
+      "direction": "unknown",
+      "direction_evidence": "Transmitter-to-indicator link carries no arrowhead; the signal sense is retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Direct short vertical link between the two circled instruments.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-015",
+        "to": "PDI-015",
+        "confidence": 0.8
+      },
+      "page": 9,
+      "drawing_number": "222-32-50-007"
+    },
+    {
+      "id": "P9-R002-PDT016-PDI016-SIGNAL",
+      "kind": "signal",
+      "source_endpoint": "PDT-016",
+      "target_endpoint": "PDI-016",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "PDT 016 transmitter",
+        "horizontal dashed signal line",
+        "PDI 016 indicator"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P9_TL"
+      ],
+      "line_identifier": "PDT 016 to PDI 016 dashed signal",
+      "service": "signal",
+      "direction": "unknown",
+      "direction_evidence": "Dashed signal link has no arrowhead; sense retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed horizontal link joins the two boxed/circled instruments.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-016",
+        "to": "PDI-016",
+        "confidence": 0.8
+      },
+      "page": 9,
+      "drawing_number": "222-32-50-007"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "P9-C001-32-50-006-HOT-COKE-TO-REACTOR",
+      "direction": "unknown",
+      "other_drawing": "32-50-006",
+      "other_item": "HOT COKE TO REACTOR 32-R-001",
+      "line_identifier": "36-PC-3200901 (593C-NI)",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.0555,
+        0.1685,
+        0.0945,
+        0.1775
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 HOT COKE TO REACTOR 32-R-001 at the left of the 36-inch hot-coke line."
+    },
+    {
+      "id": "P9-C002-32-50-006-PDI-CONNECTION-TO-REACTOR",
+      "direction": "unknown",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONNECTION TO REACTOR 32-R-001",
+      "line_identifier": "32-50-006 PDI connection",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.0555,
+        0.1085,
+        0.0945,
+        0.1215
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Top-left flag 32-50-006 PDI CONNECTION TO REACTOR 32-R-001 feeding the long upper horizontal line."
+    },
+    {
+      "id": "P9-C003-32-50-006-COLD-COKE-FROM-REACTOR",
+      "direction": "unknown",
+      "other_drawing": "32-50-006",
+      "other_item": "COLD COKE FROM REACTOR 32-R-001",
+      "line_identifier": "32\"-PC-3200601 (515C-NI)",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.0555,
+        0.3805,
+        0.0945,
+        0.389
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 COLD COKE FROM REACTOR 32-R-001 at the head of the 32-inch cold-coke line."
+    },
+    {
+      "id": "P9-C004-32-50-006-SIGNAL-FROM-TC-028-031",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "SIGNAL FROM TC-028 OR TC-031",
+      "line_identifier": "signal",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.0555,
+        0.3455,
+        0.0945,
+        0.354
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 SIGNAL FROM TC-028 OR TC-031 with a dashed signal line running right."
+    },
+    {
+      "id": "P9-C005-32-50-006-SIGNAL-FROM-HS-003",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "SIGNAL FROM HS-003",
+      "line_identifier": "signal",
+      "source_regions": [
+        "P9_TL",
+        "P9_BL"
+      ],
+      "bbox": [
+        0.0555,
+        0.4469,
+        0.0945,
+        0.4548
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 SIGNAL FROM HS-003 with a dashed signal line and a RD 012B/PG 179 group beneath it."
+    },
+    {
+      "id": "P9-C006-32-50-006-PDI-CONNECTION-TO-STRIPPER",
+      "direction": "unknown",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONNECTION TO REACTOR STRIPPER SECTION",
+      "line_identifier": "32-50-006 PDI connection",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.0569,
+        0.9353,
+        0.0972,
+        0.9451
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bottom-left flag 32-50-006 PDI CONNECTION TO REACTOR STRIPPER SECTION with the thin line rising to the PDT 017 group."
+    },
+    {
+      "id": "P9-C007-14-BOTTOM-LEFT",
+      "direction": "unknown",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "4-inch MS line",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.0708,
+        0.9245,
+        0.0764,
+        0.9333
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the bottom of the left vertical run; nomenclature 14 is MEDIUM PRESSURE STEAM."
+    },
+    {
+      "id": "P9-C008-14-BOTTOM-CENTRE",
+      "direction": "unknown",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "4-inch MS line",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.4097,
+        0.9455,
+        0.4153,
+        0.9545
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the foot of the vertical valve group in the lower-centre area."
+    },
+    {
+      "id": "P9-C009-14-BOTTOM-RIGHT",
+      "direction": "unknown",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "4-inch MS line",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.4686,
+        0.9455,
+        0.4742,
+        0.9545
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the foot of the right-hand valve group; nomenclature 14 is MEDIUM PRESSURE STEAM."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "PDI-015",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 015",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.1978,
+        0.2044,
+        0.2133,
+        0.2202
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDI 015 indicator sits directly above PDT 015 on the 36-inch 32-VR-043 header."
+    },
+    {
+      "id": "PDT-015",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 015",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.1978,
+        0.2358,
+        0.2133,
+        0.2516
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 015 transmitter on the horizontal 32-VR-043 run; the indicator above it is linked by a short vertical line."
+    },
+    {
+      "id": "PDI-016",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 016",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.1978,
+        0.2732,
+        0.2133,
+        0.289
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDI 016 indicator on the left of a dashed signal line to PDT 016."
+    },
+    {
+      "id": "PDT-016",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 016",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "bbox": [
+        0.2269,
+        0.2732,
+        0.2425,
+        0.289
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 016 transmitter below the 36-inch 32-VR-043 run; dashed signal link to PDI 016 is visible."
+    },
+    {
+      "id": "PDT-017",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 017",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.1839,
+        0.8794,
+        0.1994,
+        0.8952
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 017 transmitter on the lower vertical line; PDI 017 is printed to its right."
+    },
+    {
+      "id": "PDI-017",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 017",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.2053,
+        0.8794,
+        0.2208,
+        0.8952
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed PDI 017 indicator beside PDT 017 in the lower-centre area."
+    },
+    {
+      "id": "PDT-018",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 018",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.1944,
+        0.6316,
+        0.21,
+        0.6474
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 018 transmitter in the central vessel-level group, left of the boxed PDI 018."
+    },
+    {
+      "id": "PDI-018",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 018",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.2166,
+        0.6316,
+        0.2322,
+        0.6474
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed PDI 018 indicator beside PDT 018."
+    },
+    {
+      "id": "LV-019",
+      "category": "instrument",
+      "kind": "level_valve_indicator",
+      "tag": "LV 019",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "bbox": [
+        0.1678,
+        0.6434,
+        0.1833,
+        0.6592
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled LV 019 level controller in the vessel level group; ZI 019 is beside it."
+    },
+    {
+      "id": "PDT-019",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 019",
+      "source_regions": [
+        "P9_TR"
+      ],
+      "bbox": [
+        0.6569,
+        0.2353,
+        0.6725,
+        0.2511
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 019 transmitter on the 32-VR-024 transfer-line run; PDI 019 is boxed beneath it."
+    },
+    {
+      "id": "PDI-019",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 019",
+      "source_regions": [
+        "P9_TR"
+      ],
+      "bbox": [
+        0.6569,
+        0.2643,
+        0.6725,
+        0.2801
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed PDI 019 indicator beneath PDT 019."
+    },
+    {
+      "id": "PDT-020",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT 020",
+      "source_regions": [
+        "P9_TR"
+      ],
+      "bbox": [
+        0.6164,
+        0.2693,
+        0.632,
+        0.2851
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDT 020 transmitter on the 8-inch line to the blast-steam vertical group."
+    },
+    {
+      "id": "PDI-020",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI 020",
+      "source_regions": [
+        "P9_TR"
+      ],
+      "bbox": [
+        0.5928,
+        0.2693,
+        0.6084,
+        0.2851
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled PDI 020 indicator on the left of a dashed line to PDT 020."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P9-U001-HOT-COKE-36IN-TO-HEADER",
+      "kind": "process",
+      "visible_path_evidence": "36-PC-3200901 leaves flag 32-50-006 HOT COKE TO REACTOR and rises to the upper 32-VR-043 header",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "blocking_reason": "The header continues into the 36-inch ID lining bend; the termination at the transfer-line bend is not continuous at quadrant scale."
+    },
+    {
+      "id": "P9-U002-COLD-COKE-32IN-DESCENT",
+      "kind": "process",
+      "visible_path_evidence": "32-PC-3200601 from flag 32-50-006 COLD COKE FROM REACTOR runs right then down the 32-inch ID lining",
+      "source_regions": [
+        "P9_TL",
+        "P9_BL"
+      ],
+      "blocking_reason": "The 32-inch line crosses the 14 and HS-003 valve groups; the continuation past the lower crop is not resolvable here."
+    },
+    {
+      "id": "P9-U003-TC-028-031-SIGNAL-PATH",
+      "kind": "signal",
+      "visible_path_evidence": "Dashed signal line from flag SIGNAL FROM TC-028 OR TC-031 runs toward the 36-inch transfer-line valve group",
+      "source_regions": [
+        "P9_TL"
+      ],
+      "blocking_reason": "The destination is not uniquely separable among the nearby valves and transmitters; no endpoint is recorded."
+    },
+    {
+      "id": "P9-U004-HS-003-SIGNAL-PATH",
+      "kind": "signal",
+      "visible_path_evidence": "Dashed signal line from flag SIGNAL FROM HS-003 runs right toward RD 012B and PG 179",
+      "source_regions": [
+        "P9_TL",
+        "P9_BL"
+      ],
+      "blocking_reason": "Only the start of the signal path is visible; the endpoint is not separable at this scale."
+    },
+    {
+      "id": "P9-U005-PDT-017-STRIPPER-PDI",
+      "kind": "process",
+      "visible_path_evidence": "Thin line from flag PDI CONNECTION TO REACTOR STRIPPER SECTION rises to PDT 017",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "blocking_reason": "The tap-to-transmitter path crosses the 14 MS line and the vertical valve group; the connection is not confirmed."
+    },
+    {
+      "id": "P9-U006-PDT-018-LEVEL-GROUP",
+      "kind": "signal",
+      "visible_path_evidence": "PDT 018, PDI 018, LV 019 and ZI 019 are grouped around a shared vessel-level tap",
+      "source_regions": [
+        "P9_BL"
+      ],
+      "blocking_reason": "Impulse and signal legs around the vessel boundary are dense and cannot be separated into individual endpoints here."
+    },
+    {
+      "id": "P9-U007-PDT-019-PDT-020-IMPULSE",
+      "kind": "signal",
+      "visible_path_evidence": "PDT 019/PDI 019 and PDI 020/PDT 020 sit on the 32-VR-024 and 8-inch lines with dashed links",
+      "source_regions": [
+        "P9_TR"
+      ],
+      "blocking_reason": "The impulse-leg termination on the transfer-line bend is not continuous at quadrant scale; no endpoint is recorded for the PDT 020 tapping."
+    },
+    {
+      "id": "P9-U008-14-BOTTOM-CENTRE-VALVES",
+      "kind": "process",
+      "visible_path_evidence": "Flag 14 at P9-C008 and flag 14 at P9-C009 lead into the lower valve groups beside PG 708/707 and the hot-stripping-steam header",
+      "source_regions": [
+        "P9_BL",
+        "P9_BR"
+      ],
+      "blocking_reason": "Branches to the 2-inch and 4-inch MS lines are dense and not continuous across the quadrant boundary."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "page": 39,
+  "drawing_number": "222-32-50-033",
+  "native_image": "work/U-32/rebuild/pages/page_39/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-033 (visual reading of the title block at overview scale; not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-033",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-033. The title-block reading 01990-32-50-033 is recorded as a conflicting identifier only and is not treated as equivalent. General note B references 01990-32-50-001 and 01990-32-50-102; these are references only and are not mapped to any 222-* sheet."
+  },
+  "targeted_regions": [
+    {"id": "P39_VR005", "purpose": "equipment_32-VR-005_coke_handling_venturi_scrubber", "bbox": [0.2400, 0.4400, 0.4600, 0.8200]},
+    {"id": "P39_TK007", "purpose": "equipment_32-TK-007_venturi_separator_tank", "bbox": [0.3800, 0.4900, 0.4500, 0.7200]},
+    {"id": "P39_P034", "purpose": "equipment_32-P-034_circulation_pump", "bbox": [0.2900, 0.8700, 0.3600, 0.9300]},
+    {"id": "P39_K003", "purpose": "equipment_32-K-003A_B_induced_draft_fans", "bbox": [0.6000, 0.4300, 0.6900, 0.4900]},
+    {"id": "P39_PK010", "purpose": "equipment_32-PK-010_scrubber_package", "bbox": [0.5800, 0.2600, 0.7100, 0.4500]},
+    {"id": "P39_SL002", "purpose": "equipment_32-SL-002_silencer", "bbox": [0.5900, 0.3000, 0.6200, 0.3700]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P39-E-VR-005", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-005", "source_regions": ["P39_VR005"], "bbox": [0.3524, 0.4977, 0.3810, 0.5464], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Venturi scrubber 32-VR-005 (cone, throat and elbow assembly), native-measured. Its elbow outlet connects to the 32-TK-007 side nozzle. Other nozzles are not traced."},
+    {"id": "P39-E-TK-007", "category": "equipment", "kind": "equipment_tag", "tag": "32-TK-007", "source_regions": ["P39_TK007"], "bbox": [0.3954, 0.4864, 0.4338, 0.7172], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Venturi separator tank 32-TK-007 vessel outline, native-measured from the shell walls and heads. Nozzles other than the venturi side connection are not traced."},
+    {"id": "P39-E-P-034", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-034", "source_regions": ["P39_P034"], "bbox": [0.2900, 0.8700, 0.3600, 0.9300], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Coke handling circulation pump 32-P-034 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured. Suction and discharge are not traced."},
+    {"id": "P39-E-K-003A", "category": "equipment", "kind": "equipment_tag", "tag": "32-K-003A", "source_regions": ["P39_K003"], "bbox": [0.6000, 0.4300, 0.6600, 0.4900], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Induced draft fan 32-K-003A (tag visible in the 32-K-003A/B heading). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P39-E-K-003B", "category": "equipment", "kind": "equipment_tag", "tag": "32-K-003B", "source_regions": ["P39_K003"], "bbox": [0.6500, 0.4300, 0.6900, 0.4900], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Induced draft fan 32-K-003B (tag visible in the 32-K-003A/B heading). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P39-E-PK-010", "category": "equipment", "kind": "equipment_tag", "tag": "32-PK-010", "source_regions": ["P39_PK010"], "bbox": [0.5800, 0.2600, 0.7100, 0.4500], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Coke handling venturi scrubber package 32-PK-010 (package boundary visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P39-E-SL-002", "category": "equipment", "kind": "equipment_tag", "tag": "32-SL-002", "source_regions": ["P39_SL002"], "bbox": [0.5900, 0.3000, 0.6200, 0.3700], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Silencer 32-SL-002 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P39-E-VR-005-PSV-411A", "category": "component", "kind": "relief_valve", "tag": "PSV-411A", "source_regions": ["P39_VR005"], "bbox": [0.3900, 0.3200, 0.4200, 0.3600], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-411A on the 32-VR-005 scrubber top, read from the overview. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P39-E-VR-005-PSV-411B", "category": "component", "kind": "relief_valve", "tag": "PSV-411B", "source_regions": ["P39_VR005"], "bbox": [0.4200, 0.3200, 0.4500, 0.3600], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-411B on the 32-VR-005 scrubber top, read from the overview. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."}
+  ],
+  "routes": [
+    {
+      "id": "P39-R001-VR005-TO-TK007",
+      "kind": "process",
+      "source_endpoint": "P39-E-VR-005",
+      "target_endpoint": "P39-E-TK-007",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The venturi cone of 32-VR-005 narrows to a throat, then an elbow turns down and right.",
+        "The elbow's horizontal outlet runs through the PDV 507 valve to the side nozzle of 32-TK-007 at the tank wall."
+      ],
+      "branch_decisions": [
+        {
+          "location": "PDV 507 on the venturi outlet",
+          "decision": "PDV 507 is an in-line valve on the outlet run. It is noted as evidence and is not a separate endpoint, so the route is not split at it.",
+          "evidence_note": "Native crop around PDV 507 on the horizontal below the PDC 507 tap."
+        }
+      ],
+      "source_regions": [
+        "P39_VR005",
+        "P39_TK007"
+      ],
+      "line_identifier": "venturi outlet line (line tag not read at native scale)",
+      "service": "not stated on this sheet",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead is shown on this connection; direction is not shown.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous drawn connection from the 32-VR-005 venturi outlet elbow to the 32-TK-007 side nozzle. Recorded as non-directional CONNECTED_TO; no direction is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P39-E-VR-005",
+        "to": "P39-E-TK-007",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {"id": "P39-C-50-032-A", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-032", "line_identifier": "AIR FROM 32-V-007", "source_regions": [], "bbox": [0.0290, 0.2380, 0.0700, 0.2480], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-032 (AIR FROM 32-V-007) entering the sheet. Read at overview scale and needs-coordinate-review=true. The partner is not paired."},
+    {"id": "P39-C-50-032-B", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-032", "line_identifier": "AIR/COKE FROM 32-TK-001/32-BN-001", "source_regions": [], "bbox": [0.0290, 0.2990, 0.0700, 0.3100], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-032 (AIR/COKE FROM 32-TK-001/32-BN-001) entering the sheet. Read at overview scale and needs-coordinate-review=true. The partner is not paired."},
+    {"id": "P39-C-50-032-C", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-032", "line_identifier": "FROM 32-F-002A", "source_regions": [], "bbox": [0.0290, 0.3390, 0.0700, 0.3500], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-032 (FROM 32-F-002A) entering the sheet. Read at overview scale and needs-coordinate-review=true. The partner is not paired. The 32-F-002A/B source is on page 38, but this is not a pairing claim."},
+    {"id": "P39-C-50-058-RIGHT", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-058", "line_identifier": "WATER FROM 32-P-012-A/B", "source_regions": [], "bbox": [0.7270, 0.6370, 0.8230, 0.6560], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Right-edge callout 32-50-058 (WATER FROM 32-P-012-A/B) entering the sheet on 2\"-PS-3205816-AA51. Read at overview scale and needs-coordinate-review=true. The partner is not paired."}
+  ],
+  "unresolved_routes": [
+    {"id": "P39-U001-VR-005-HEADERS", "kind": "process", "visible_path_evidence": "Left-side 16\" and 12\" headers (AIR and AIR/COKE sources) reach the venturi scrubber 32-VR-005 at the top connection.", "source_regions": ["P39_VR005"], "blocking_reason": "unresolved: the header-to-scrubber connection is shown but its nozzles are not measured, and whether the headers are shared manifold or serial flow is not established."},
+    {"id": "P39-U002-TK-007-CIRCULATION", "kind": "process", "visible_path_evidence": "Process lines from 32-P-034 circulation pump and the 32-TK-007 lower outlets are present at overview scale.", "source_regions": ["P39_TK007", "P39_P034"], "blocking_reason": "unresolved: the 32-P-034 pump line to TK-007 is not traced at native resolution. Direction is unknown and no FLOWS_TO is established. Serial path versus shared manifold is not confirmed."},
+
+    {"id": "P39-U003-K-003-FAN-WASH", "kind": "process", "visible_path_evidence": "A fan wash water connection (FAN WASH WATER CONNECTION) feeds the induced draft fan line near 32-K-003A/B.", "source_regions": ["P39_K003"], "blocking_reason": "unresolved: the connection to the fan line is not measured, and whether it is a branch or serial path is not established."},
+    {"id": "P39-U004-PK-010-SEPARATOR", "kind": "process", "visible_path_evidence": "The 32-SL-002 silencer inlet has an explicit upward arrow on its feed line. The feed comes from below, past two SC valves and a tee with an arrow, and the 32-PK-010 package is not traced to it.", "source_regions": ["P39_PK010", "P39_SL002"], "blocking_reason": "unresolved: the upstream source of the SL-002 feed is not identified as an endpoint, so no route is completed. The SL-002 and PK-010 objects are not native-measured."},
+
+    {"id": "P39-U005-INSTRUMENT-SIGNALS", "kind": "signal", "visible_path_evidence": "Instrument tags (PC, PT, FT, FC, FV, LG, LT, LV, PDT, TI) appear on 32-VR-005, 32-TK-007, 32-P-034 and the header lines at overview scale.", "source_regions": ["P39_VR005", "P39_TK007"], "blocking_reason": "unresolved: the tags were read at overview scale and are below the endpoint threshold for measured bboxes. Signal direction is not shown, so no CONTROLS or MEASURES relation is admitted."},
+    {"id": "P39-U006-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-033 at overview scale. The canonical source identity is 222-32-50-033.", "source_regions": [], "blocking_reason": "identifier: recorded as a conflicting identifier only. 01990-32-50-033 and 222-32-50-033 are not treated as equivalent."}
+  ]
+}

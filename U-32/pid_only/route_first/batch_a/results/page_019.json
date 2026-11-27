@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 19,
+  "drawing_number": "222-32-50-015",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_019.json",
+  "candidate_extraction_sha256": "5c896ce9b216ecef3786e1ff795138acac4381cbe93382d999f1cf6e7575f316",
+  "native_image_sha256": "b9076b812dc18c321f2683c4d70bd71b1b3cf3117bed8026b42cbc455790d138",
+  "summary": {
+    "page": 19,
+    "drawing_number": "222-32-50-015",
+    "targeted_source_regions_created": 7,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 4,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 3,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 3,
+      "topology_total": 3
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P19_PL_3200302_6IN",
+      "purpose": "6in_PL-3200302-BG51_line_label",
+      "bbox": [
+        0.5524,
+        0.358,
+        0.5938,
+        0.3625
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/01_P19_PL_3200302_6IN.jpg",
+      "sha256": "1d4bd31a5ab61c3d75ae69dfbff94a4e13fd940279f58b6a81b92e9b33ce2dd9"
+    },
+    {
+      "id": "P19_PL_3200302_4IN",
+      "purpose": "4in_PL-3200302-BG51_line_label",
+      "bbox": [
+        0.5072,
+        0.3973,
+        0.5484,
+        0.4021
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/02_P19_PL_3200302_4IN.jpg",
+      "sha256": "eb799fc35d3d58ae00e98c5fba3d6c008013c5722f560a1b6a6e133e50d10674"
+    },
+    {
+      "id": "P19_PL_3200302_8IN",
+      "purpose": "8in_PL-3200302-BG51_line_label",
+      "bbox": [
+        0.322,
+        0.8175,
+        0.3634,
+        0.822
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/03_P19_PL_3200302_8IN.jpg",
+      "sha256": "e7ea9a6ff3eb339e0de2620988e15b178f66cd854f179f4baa92a2a210e9d712"
+    },
+    {
+      "id": "P19_MS_3200645",
+      "purpose": "4in_MS-3200645_line_label",
+      "bbox": [
+        0.2626,
+        0.7869,
+        0.3052,
+        0.7915
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/04_P19_MS_3200645.jpg",
+      "sha256": "15af264d102146d6aaf7769f2eb8dbd50e112d376ee441c5b5cd7c4944ae0998"
+    },
+    {
+      "id": "P19_SEE_DETAIL_A",
+      "purpose": "SEE_DETAIL_flag_left",
+      "bbox": [
+        0.0868,
+        0.1672,
+        0.1102,
+        0.1718
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/05_P19_SEE_DETAIL_A.jpg",
+      "sha256": "0443abbbd705215a41e89ecff5f8aed28bcfcca4bb7c6440e29d945182b3e8be"
+    },
+    {
+      "id": "P19_SEE_DETAIL_B",
+      "purpose": "SEE_DETAIL_flag_centre",
+      "bbox": [
+        0.3442,
+        0.1672,
+        0.3676,
+        0.1718
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/06_P19_SEE_DETAIL_B.jpg",
+      "sha256": "ec0cc3682e96788d4c51d0c7a126116eb0ec54772044f5fcfe5a19f15ad97cfb"
+    },
+    {
+      "id": "P19_SEE_DETAIL_C",
+      "purpose": "SEE_DETAIL_flag_right",
+      "bbox": [
+        0.4818,
+        0.1766,
+        0.505,
+        0.1811
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_19/07_P19_SEE_DETAIL_C.jpg",
+      "sha256": "b945995dbb4737369c695d0efe491ffa16f0e31be3caaca55be7c0ccfc76c75d"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P19-C-SEE-DETAIL-A",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "SEE DETAIL flag (left)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P19_SEE_DETAIL_A"
+      ],
+      "bbox": [
+        0.0868,
+        0.1672,
+        0.1102,
+        0.1718
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "SEE_DETAIL OCR box [434,591,551,607] native px. The referenced detail sheet and line number are not identified in the drawing evidence."
+    },
+    {
+      "id": "P19-C-SEE-DETAIL-B",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "SEE DETAIL flag (centre)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P19_SEE_DETAIL_B"
+      ],
+      "bbox": [
+        0.3442,
+        0.1672,
+        0.3676,
+        0.1718
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "SEE_DETAIL OCR box [1721,591,1838,607] native px. The referenced detail sheet and line number are not identified in the drawing evidence."
+    },
+    {
+      "id": "P19-C-SEE-DETAIL-C",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "SEE DETAIL flag (right)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P19_SEE_DETAIL_C"
+      ],
+      "bbox": [
+        0.4818,
+        0.1766,
+        0.505,
+        0.1811
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "SEE_DETAIL OCR box [2409,624,2525,640] native px. The referenced detail sheet and line number are not identified in the drawing evidence."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P19-E-LN-PL-3200302-6IN",
+      "category": "component",
+      "kind": "line_number",
+      "tag": "6in-PL-3200302-BG51",
+      "source_regions": [
+        "P19_PL_3200302_6IN"
+      ],
+      "bbox": [
+        0.5524,
+        0.358,
+        0.5938,
+        0.3625
+      ],
+      "confidence": 0.4,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "6in-PL-3200302-BG51 OCR box [2762,1265,2969,1281] native px, low OCR confidence (41) and a garbled separator. The line is not traced."
+    },
+    {
+      "id": "P19-E-LN-PL-3200302-4IN",
+      "category": "component",
+      "kind": "line_number",
+      "tag": "4in-PL-3200302-BG51",
+      "source_regions": [
+        "P19_PL_3200302_4IN"
+      ],
+      "bbox": [
+        0.5072,
+        0.3973,
+        0.5484,
+        0.4021
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4in-PL-3200302-BG51 OCR box [2536,1404,2742,1421] native px. The line is not traced."
+    },
+    {
+      "id": "P19-E-LN-PL-3200302-8IN",
+      "category": "component",
+      "kind": "line_number",
+      "tag": "8in-PL-3200302-BG51",
+      "source_regions": [
+        "P19_PL_3200302_8IN"
+      ],
+      "bbox": [
+        0.322,
+        0.8175,
+        0.3634,
+        0.822
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "8in-PL-3200302-BG51 OCR box [1610,2889,1817,2905] native px. The line is not traced."
+    },
+    {
+      "id": "P19-E-LN-MS-3200645",
+      "category": "component",
+      "kind": "line_number",
+      "tag": "4in-MS-3200645-BD22",
+      "source_regions": [
+        "P19_MS_3200645"
+      ],
+      "bbox": [
+        0.2626,
+        0.7869,
+        0.3052,
+        0.7915
+      ],
+      "confidence": 0.4,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4in-MS-3200645 OCR box [1313,2781,1526,2797] native px; the BD suffix is garbled in OCR and is not confirmed. The line is not traced."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P19-U001-STEAM-RING-FEED-PIPING",
+      "kind": "utility",
+      "visible_path_evidence": "STEAM, NITROGEN and TEMPERED labelled piping and the 6in/4in/8in PL-3200302-BG51 line labels run across the sheet to ring and nozzle details.",
+      "source_regions": [
+        "P19_PL_3200302_6IN",
+        "P19_PL_3200302_4IN",
+        "P19_PL_3200302_8IN"
+      ],
+      "blocking_reason": "needs-coordinate-review: the continuity of each 3200302 line through its nozzles, valves and branches is not traced at native resolution; whether the ring branches are a shared manifold or serial flow is not decided."
+    },
+    {
+      "id": "P19-U002-SEE-DETAIL-REFERENCES",
+      "kind": "process",
+      "visible_path_evidence": "Three SEE_DETAIL flags point to detail sheets; the detail-sheet numbers are not OCR-confirmed on this page.",
+      "source_regions": [
+        "P19_SEE_DETAIL_A",
+        "P19_SEE_DETAIL_B",
+        "P19_SEE_DETAIL_C"
+      ],
+      "blocking_reason": "needs-coordinate-review: the target detail sheet and line for each flag are unresolved; no off-page continuity is inferred."
+    },
+    {
+      "id": "P19-U003-MS-3200645-BRANCH",
+      "kind": "utility",
+      "visible_path_evidence": "A 4in MS line label (3200645) is visible in the lower left of the sheet.",
+      "source_regions": [
+        "P19_MS_3200645"
+      ],
+      "blocking_reason": "needs-coordinate-review: the BD suffix is garbled in OCR, the route is not traced, and its service and direction are not confirmed."
+    },
+    {
+      "id": "P19-U004-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument or control signal tags were OCR-confirmed on this detail sheet.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."
+    }
+  ]
+}

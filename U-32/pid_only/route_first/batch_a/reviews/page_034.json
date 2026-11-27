@@ -1,0 +1,33 @@
+{
+  "page": 34,
+  "drawing_number": "222-32-50-028",
+  "native_image": "work/U-32/rebuild/pages/page_34/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-5x (OCR partial, conf 91); visually 01990-32-50-028",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-028",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-028. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-028."
+  },
+  "targeted_regions": [
+    {"id": "P34_E_008B_UPPER", "purpose": "equipment_tag_32-E-008B_upper_right", "bbox": [0.6666, 0.1066, 0.6998, 0.1133]},
+    {"id": "P34_E_008B_CENTRE", "purpose": "equipment_tag_32-E-008B_centre", "bbox": [0.5354, 0.3971, 0.5688, 0.4036]},
+    {"id": "P34_TK_002_3", "purpose": "equipment_tag_32-TK-002/3_right_lower", "bbox": [0.7884, 0.7605, 0.8130, 0.7651]},
+    {"id": "P34_P_009AB", "purpose": "equipment_tag_32-P-009A/B_lower_left", "bbox": [0.0667, 0.8036, 0.0913, 0.8082]},
+    {"id": "P34_TB_DWG", "purpose": "title_block_drawing_number_prefix_conf91", "bbox": [0.9178, 0.9538, 0.9378, 0.9582]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P34-E-E-008B-UPPER", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-008B", "source_regions": ["P34_E_008B_UPPER"], "bbox": [0.6666, 0.1066, 0.6998, 0.1133], "confidence": 0.73, "review_status": "SOURCE_REVIEWED", "evidence_note": "Exchanger label '32-E-008B' (OCR conf 73) at the upper right. Its routes are not traced."},
+    {"id": "P34-E-E-008B-CENTRE", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-008B", "source_regions": ["P34_E_008B_CENTRE"], "bbox": [0.5354, 0.3971, 0.5688, 0.4036], "confidence": 0.84, "review_status": "SOURCE_REVIEWED", "evidence_note": "Exchanger label '32-E-008B' (OCR conf 84) at the centre. This is a second reading of the same tag. Whether it is the same unit as the upper-right instance is not established."},
+    {"id": "P34-E-TK-002-3", "category": "equipment", "kind": "equipment_tag", "tag": "32-TK-002/3", "source_regions": ["P34_TK_002_3"], "bbox": [0.7884, 0.7605, 0.8130, 0.7651], "confidence": 0.86, "review_status": "SOURCE_REVIEWED", "evidence_note": "Tank label '32-TK-002/3' (OCR conf 86) at the lower right. Its routes are not traced."},
+    {"id": "P34-E-P-009AB", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-009A/B", "source_regions": ["P34_P_009AB"], "bbox": [0.0667, 0.8036, 0.0913, 0.8082], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pump label '32-P-009A/B' (OCR conf 75) at the lower left. The tag location was not visually confirmed, so the reading is treated as OCR evidence only. Its routes are not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [],
+  "unresolved_routes": [
+    {"id": "P34-U001-E008B-PROCESS-PAIR", "kind": "process", "visible_path_evidence": "Exchanger 32-E-008B is labelled at two positions (upper right conf 73; centre conf 84). Process lines are visibly drawn near both.", "source_regions": ["P34_E_008B_UPPER", "P34_E_008B_CENTRE"], "blocking_reason": "needs-coordinate-review: it is not established whether the two readings are the same unit. Continuity, manifold versus serial flow and direction are not established."},
+    {"id": "P34-U002-TK-002-3-PROCESS", "kind": "process", "visible_path_evidence": "Tank 32-TK-002/3 (lower right) has visible process lines.", "source_regions": ["P34_TK_002_3"], "blocking_reason": "needs-coordinate-review: the routes to and from the tank are not traced. Direction is unknown."},
+    {"id": "P34-U003-P-009AB-ROUTES", "kind": "process", "visible_path_evidence": "Pump 32-P-009A/B (lower left, conf 75) has visible suction and discharge lines.", "source_regions": ["P34_P_009AB"], "blocking_reason": "needs-coordinate-review: the tag location was not visually confirmed. The A/B routes and their direction are not established."},
+    {"id": "P34-U004-P-004AB-PUMP", "kind": "process", "visible_path_evidence": "Pump label 32-P-004A/B reads at conf 60, below the endpoint threshold, so no bbox was measured.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the label is below the endpoint threshold and its connections are not traced."},
+    {"id": "P34-U005-SIGNALS", "kind": "signal", "visible_path_evidence": "Instrument and control signal lines are visible across the sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal endpoints are not measured at the endpoint threshold. Signal tracing is not performed on this page."},
+    {"id": "P34-U006-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block reads 01990-32-5x (OCR partial, conf 91). It visually reads 01990-32-50-028, and the canonical source identity is 222-32-50-028.", "source_regions": ["P34_TB_DWG"], "blocking_reason": "Identifier conflict recorded only. 01990-32-50-028 and 222-32-50-028 are not treated as equivalent."}
+  ]
+}

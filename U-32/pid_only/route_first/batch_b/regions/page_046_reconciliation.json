@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "source_page": 46,
+  "drawing_number": "222-32-50-040",
+  "artifact_scope": "page-level reconciliation of persisted regional reviews R1-R5 and their measurement sidecars, checked against native raster work/U-32/rebuild/pages/page_46/page.png",
+  "region_bounds_px": {
+    "R1": [0, 0, 2450, 1350],
+    "R2": [2450, 0, 4200, 1350],
+    "R3": [0, 1350, 2613, 2790],
+    "R4": [2613, 1350, 4200, 2790],
+    "R5": [0, 2790, 4200, 3532]
+  },
+  "region_totals": {
+    "R1": {"endpoints": 9, "routes": 4, "handoffs": 3, "unresolved_routes": 6, "off_page_connectors": 0},
+    "R2": {"endpoints": 6, "routes": 6, "handoffs": 4, "unresolved_routes": 5, "off_page_connectors": 1},
+    "R3": {"endpoints": 18, "routes": 10, "handoffs": 5, "unresolved_routes": 9, "off_page_connectors": 4},
+    "R4": {"endpoints": 18, "routes": 13, "handoffs": 9, "unresolved_routes": 11, "off_page_connectors": 4},
+    "R5": {"endpoints": 12, "routes": 8, "handoffs": 6, "unresolved_routes": 10, "off_page_connectors": 6},
+    "totals": {"endpoints": 63, "routes": 41, "handoffs": 27, "unresolved_routes": 41, "off_page_connector_records": 15}
+  },
+  "immutability_note": "Region reviews and sidecars R1-R5 were not edited. Where a reconciliation result differs from a region's recorded status, the difference is recorded here only.",
+  "boundary_handoffs": [
+    {
+      "id": "BND-P46-X2450-ROW1219-6PL3204001",
+      "boundary": "x=2450 (R1|R2)",
+      "row_y_px": 1219,
+      "regions_referenced": ["R1 H-R1-R2-6PL3204001", "R2 H-R2-R1-6PL3204001"],
+      "native_evidence": "Dark run continuous across x=2440-2459 on row band 1212-1226.",
+      "result": "RECONCILED_CONTINUOUS",
+      "label_status": "6-PL-3204001-BA51 on both sides as recorded",
+      "note": "R2 already marks this CONFIRMED. R1 record remains OPEN_HANDOFF (immutable)."
+    },
+    {
+      "id": "BND-P46-X2450-6PL3204907",
+      "boundary": "x=2450 (R1|R2)",
+      "regions_referenced": ["R1 H-R1-R2-6PL3204907"],
+      "native_evidence": "Not separately measured in this pass.",
+      "result": "OPEN_NO_PARTNER_RECORD",
+      "note": "R1 marks continuity into R1 unconfirmed. R2 has no matching handoff record. Kept open."
+    },
+    {
+      "id": "BND-P46-Y1350-X2014-6PL3204016",
+      "boundary": "y=1350 (R1|R3)",
+      "col_x_px": 2014,
+      "regions_referenced": ["R1 H-R1-R3-6PL3204016 (header row 1341)", "R3 H-R3-R1-6PL3204016-DROP (9 px tolerance)"],
+      "native_evidence": "Dark column continuous from y=1341 to 1369 across the seam.",
+      "result": "PROBABLE_ONLY",
+      "note": "Continuation is probable only, per the conservative policy. It is not confirmed until a native label or route check across the seam supports it."
+    },
+    {
+      "id": "BND-P46-Y1350-X878",
+      "boundary": "y=1350 (R1|R3)",
+      "col_x_px": 878,
+      "regions_referenced": ["R3 H-R3-R1-VERT-878"],
+      "native_evidence": "Dark column continuous from y=1330 to 1369 across the seam.",
+      "result": "OPEN_CROSSING_OR_JUNCTION",
+      "note": "A crossing is present. Whether it is a junction or a true continuation is unresolved. No R1 record exists for this column."
+    },
+    {
+      "id": "BND-P46-Y1350-X3818-6PL3204001",
+      "boundary": "y=1350 (R2|R4)",
+      "col_x_px": 3818,
+      "regions_referenced": ["R2 H-R2-R4-6PL3204001-DROP", "R4 H-R4-R2-6PL3204001-DROP"],
+      "native_evidence": "Dark column continuous from y=1330 to 1369 at x=3818.",
+      "result": "RECONCILED_CONTINUOUS",
+      "note": "R2 record remains OPEN_HANDOFF (immutable). R4 record states a continuous solid match."
+    },
+    {
+      "id": "BND-P46-Y1350-X2719",
+      "boundary": "y=1350 (R2|R4)",
+      "col_x_px": 2719,
+      "regions_referenced": ["R2 H-R2-R4-2719-VERT (OPEN_HANDOFF_IF_CONTINUES)"],
+      "native_evidence": "No dark pixels in x=2714-2725, y=1330-1371.",
+      "result": "NO_CROSSING_NATIVE",
+      "note": "The conditional handoff is closed as not crossing the seam."
+    },
+    {
+      "id": "BND-P46-X2613-ROW2455-6PL3204002",
+      "boundary": "x=2613 (R3|R4)",
+      "row_y_px": 2455,
+      "regions_referenced": ["R3 H-R3-R4-6PL3202002-MAIN", "R4 H-R4-R3-6PL3204002-MAIN"],
+      "native_evidence": "Dark run continuous across x=2600-2629 on row 2455.",
+      "result": "RECONCILED_CONTINUOUS",
+      "label_status": "6-PL-3204002. The R3 record's 3202002 is a typo, corrected here. R3 is not edited.",
+      "note": "Exact row match."
+    },
+    {
+      "id": "BND-P46-X2613-ROW1784-LABEL",
+      "boundary": "x=2613 (R3|R4)",
+      "row_y_px": 1784,
+      "regions_referenced": ["R3 H-R3-R4-6PL3204024", "R4 H-R4-R3-4PL3204003-ROW1784"],
+      "native_evidence": "Dark run continuous across x=2600-2629 on row 1784.",
+      "result": "CONTINUOUS_LABEL_CONFLICT_OPEN",
+      "label_status": "R3 records 6-PL-3204024. R4 zoom reads 4-PL-3204003-BA51. Both are recorded. Neither overrides the other.",
+      "note": "Continuity is reconciled. The line label stays unresolved until an independent label check is done."
+    },
+    {
+      "id": "BND-P46-X2613-ROW1519",
+      "boundary": "x=2613 (R3|R4)",
+      "row_y_px": 1519,
+      "regions_referenced": ["R4 H-R4-R3-10BD3204006-ROW1519"],
+      "native_evidence": "Dark at x=2600-2608 and x=2624-2629, with a 15 px gap at x=2609-2623.",
+      "result": "OPEN_NOT_CROSSING_SOLID",
+      "note": "The gap may be a valve or instrument glyph. Preserved as unresolved."
+    },
+    {
+      "id": "BND-P46-X2613-ROW2062-DOTTED",
+      "boundary": "x=2613 (R3|R4)",
+      "row_y_px": 2062,
+      "regions_referenced": ["R4 H-R4-R3-DOTTED-ROW2062"],
+      "native_evidence": "Only 5 dark pixels in the boundary window.",
+      "result": "OPEN_VISUAL_ONLY_DOTTED",
+      "note": "Dotted signal. Not confirmed as a route."
+    },
+    {
+      "id": "BND-P46-X2613-ROW2130-DOTTED",
+      "boundary": "x=2613 (R3|R4)",
+      "row_y_px": 2130,
+      "regions_referenced": ["R4 H-R4-R3-DOTTED-ROW2130", "R3 UR-P46-R3-04"],
+      "native_evidence": "Solid segment x=2615-2629 with isolated dots at x=2602 and x=2610.",
+      "result": "OPEN_VISUAL_ONLY",
+      "note": "Identity (LC-211 flag or TC-241 override) is unresolved. Extends UR-P46-R3-04."
+    },
+    {
+      "id": "BND-P46-Y2790-X3819-6PL3204001",
+      "boundary": "y=2790 (R4|R5)",
+      "col_x_px": 3819,
+      "regions_referenced": ["R4 H-R4-R5-6PL3204001-DROP (recorded at x=3818)", "R5 H-R5-R4-6PL7001003-X3819"],
+      "native_evidence": "Dark column continuous from y=2730 to 2849 at x=3819. The x=3818 record is 1 px off.",
+      "result": "CONTINUOUS_NATIVE",
+      "label_status": "Label conflict: R4 reads 6-PL-3204001, R5 box reads 6-PL-7001003-BA51. Both recorded, not merged.",
+      "note": "Continuity is reconciled. An instrument glyph gap at y=2834-2842 is noted."
+    },
+    {
+      "id": "BND-P46-Y2790-X2670",
+      "boundary": "y=2790 (R4|R5)",
+      "col_x_px": 2670,
+      "regions_referenced": ["R5 H-R5-R4-4PL7002020-X2670", "R4 H-R4-R5-VERTS-2670-3075"],
+      "native_evidence": "Dark at y=2740-2756 and 2788-2833. Gap of 31 px at y=2757-2787.",
+      "result": "OPEN_GAP_31PX",
+      "label_status": "Label conflict: R4 reads 4-PL-3204005, R5 box reads 4-PL-7002020-BA21. Both recorded, not merged.",
+      "note": "The gap is at the seam. The line is not confirmed continuous across it."
+    },
+    {
+      "id": "BND-P46-Y2790-X3075",
+      "boundary": "y=2790 (R4|R5)",
+      "col_x_px": 3075,
+      "regions_referenced": ["R5 H-R5-R4-6PL7002012-X3075", "R4 H-R4-R5-VERTS-2670-3075"],
+      "native_evidence": "Dark at y=2740-2756 and 2788-2833. Gap of 31 px at y=2757-2787.",
+      "result": "OPEN_GAP_31PX",
+      "label_status": "Label conflict: R4 reads 6-PL-3204002, R5 box reads 6-PL-7002012-BA21. Both recorded, not merged.",
+      "note": "Same seam-gap pattern as x=2670."
+    },
+    {
+      "id": "BND-P46-Y2790-X2909-STUB",
+      "boundary": "y=2790 (R4|R5)",
+      "col_x_px": 2909,
+      "regions_referenced": ["R5 H-R5-R4-STUB-2909"],
+      "native_evidence": "Dark from y=2740 to 2800, and dark at 2786 and 2794.",
+      "result": "OPEN_STUB",
+      "note": "The stub runs up into R4. Its upper connection is unclassified."
+    },
+    {
+      "id": "BND-P46-Y2790-X3269-X3443-DOTTED",
+      "boundary": "y=2790 (R4|R5)",
+      "col_x_px": [3269, 3443],
+      "regions_referenced": ["R5 H-R5-R4-DOTTED-X3269-X3443"],
+      "native_evidence": "Broken runs at x=3269 (2749-2775, 2793-2822) and x=3443 (2740-2765, 2783-2811, 2829-2839).",
+      "result": "OPEN_CONTINUATION_DOTTED",
+      "note": "Dotted chains. Not confirmed above the seam."
+    },
+    {
+      "id": "BND-P46-Y2790-R3-R5",
+      "boundary": "y=2790 (R3|R5, x<2613)",
+      "regions_referenced": ["R3 H-R3-R5-NONE"],
+      "native_evidence": "Only x=11 and x=116 are dark at both rows 2786 and 2794. These are frame or edge pixels.",
+      "result": "NO_ROUTE_CROSSING",
+      "note": "Consistent with the R3 record."
+    }
+  ],
+  "off_sheet_connector_reconciliation": {
+    "method": "Exact tag and line-tag comparison against the Page 45 cross-sheet queue (regions/page_045_cross_sheet_resolution_queue.json, XS-001..XS-029), with no merge by numeral alone.",
+    "matches_with_identity_conflict": [
+      {"p46_id": "P46R3-FLAG-32-50-037-LC211", "p45_ids": ["XS-024", "XS-025"], "result": "KEPT_SEPARATE", "note": "Page 45 XS-025 reads SIGNAL FROM LC-209. Page 46 reads SIGNAL FROM LC-211. No independent evidence links them."}
+    ],
+    "numeral_only_matches_not_merged": [
+      {"p46_id": "P46R4-BOX-34", "p45_id": "XS-002", "result": "KEPT_SEPARATE", "note": "Same numeral 34 on different sheet objects."}
+    ],
+    "same_destination_different_line_not_merged": [
+      {"p46_id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "p45_ids": ["XS-018"], "result": "KEPT_SEPARATE", "note": "Both read TO INTERMEDIATE TANKAGE on drawing 01990-70-50-002 2/2, but the line tags differ (P46 4-PL-7002020-BA21, P45 4-PL-7002047-BA21)."}
+    ],
+    "no_queue_match": [
+      "P46R5-BOX-LKGD-TO-TANKAGE (6-PL-7002012-BA21)",
+      "P46R5-BOX-SIGNAL-FROM-60-TI-106",
+      "P46R5-BOX-LKGD-FROM-TK-11 (HOLD 1)",
+      "P46R5-BOX-LKGD-TO-HYDROCRACKING (6-PL-7001003-BA51; XS-020 is 4-PL-7001002, a different line)",
+      "P46R4-FLAG-32-50-049-SPONGE",
+      "P46R4-FLAG-32-50-049-LC254 (with R5 text continuation)",
+      "P46R4-FLAG-32-50-053",
+      "P46R2-FLAG-32-50-049-LKGD",
+      "P46R3-BOX-11, P46R3-BOX-12, P46R3-BOX-26 (no bbox; numerals 11/12/26 do not appear in the P45 queue)"
+    ],
+    "source_conflicts_open": [
+      "Triage text lists LKGD FROM 32-E-040 under 32-50-040. Region 2 records the tag as 32-50-049. Region 2 is not edited. Kept as 32-50-049 with this conflict noted.",
+      "Triage lists battery-limit LINE 4-PL-7002002-BA51 to be verified. No region recorded a connector for it, so it is not queued.",
+      "32-50-049 has three separate occurrences on this page (R2 LKGD, R4 SPONGE, R4/R5 LC-254). They are not merged."
+    ]
+  },
+  "reconciled_counts": {
+    "boundary_records": 17,
+    "reconciled_continuous": 4,
+    "continuous_label_conflict_open": 1,
+    "probable_only": 1,
+    "open": 9,
+    "no_crossing_or_no_route": 2,
+    "label_conflicts_open": 4
+  },
+  "graph_approved": false,
+  "topology_approved": false
+}

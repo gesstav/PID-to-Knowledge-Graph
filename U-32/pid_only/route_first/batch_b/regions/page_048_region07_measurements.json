@@ -1,0 +1,31 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 7,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [104, 2176, 1500, 2891],
+  "bounds_status": "CONFIRMED_LEFT_EDGE_OTHER_EDGES_ESTIMATE",
+  "measurement_basis": "Left bound x=104 confirmed by continuous frame ink. Top/right/bottom edge contacts measured by scripted single-column ink scans of page.png at the region edges. Endpoint bboxes are visual estimates from the 1:1 crop plus origin offset (104,2176). Estimate only; not pixel-measured per endpoint.",
+  "endpoints": [
+    {"endpoint_id": "P48-R07-E01", "measurement_status": "ESTIMATE", "bbox_px": [1050, 2566, 1085, 2587], "binding": "15"},
+    {"endpoint_id": "P48-R07-E02", "measurement_status": "ESTIMATE", "bbox_px": [1099, 2556, 1319, 2576], "binding": "3-LS-3204228-AA22"},
+    {"endpoint_id": "P48-R07-E03", "measurement_status": "ESTIMATE", "bbox_px": [1264, 2611, 1394, 2636], "binding": "AA22/AA52 cross-reference"},
+    {"endpoint_id": "P48-R07-E04", "measurement_status": "ESTIMATE", "bbox_px": [1329, 2568, 1361, 2584], "binding": ""},
+    {"endpoint_id": "P48-R07-E05", "measurement_status": "ESTIMATE", "bbox_px": [1384, 2569, 1416, 2586], "binding": ""},
+    {"endpoint_id": "P48-R07-E06", "measurement_status": "ESTIMATE", "bbox_px": [1434, 2596, 1451, 2628], "binding": ""},
+    {"endpoint_id": "P48-R07-E07", "measurement_status": "ESTIMATE", "bbox_px": [1466, 2538, 1480, 2562], "binding": ""},
+    {"endpoint_id": "P48-R07-E08", "measurement_status": "ESTIMATE", "bbox_px": [1459, 2236, 1482, 2266], "binding": "CS"},
+    {"endpoint_id": "P48-R07-E09", "measurement_status": "ESTIMATE", "bbox_px": [1487, 2236, 1500, 2266], "binding": ""},
+    {"endpoint_id": "P48-R07-E10", "measurement_status": "ESTIMATE", "bbox_px": [724, 2776, 839, 2798], "binding": "DETAIL B"},
+    {"endpoint_id": "P48-R07-E11", "measurement_status": "ESTIMATE", "bbox_px": [1001, 2856, 1036, 2874], "binding": ""},
+    {"endpoint_id": "P48-R07-E12", "measurement_status": "ESTIMATE", "bbox_px": [1014, 2848, 1039, 2860], "binding": ""},
+    {"endpoint_id": "P48-R07-E13", "measurement_status": "ESTIMATE", "bbox_px": [1404, 2776, 1468, 2838], "binding": "LI-216"},
+    {"endpoint_id": "P48-R07-E14", "measurement_status": "ESTIMATE", "bbox_px": [1374, 2866, 1444, 2891], "binding": ""}
+  ],
+  "edge_checks": {
+    "left_x104_ink_runs_y": [[0, 714]],
+    "right_x1500_ink_y_region_relative": [3, 9, 20, 71, 72, 84, 112, 400, 421, 430, 431, 443, 444, 453, 460, 471, 472],
+    "top_y2176_ink_x_region_relative": [[0, 1], 194, [1366, 1367], 1378],
+    "bottom_y2891_ink_x_region_relative": [[0, 1], 194, [538, 539], [825, 826], [866, 868], [911, 912], 1139, [1155, 1156], [1169, 1171], 1278, [1281, 1282], [1288, 1295]]
+  }
+}

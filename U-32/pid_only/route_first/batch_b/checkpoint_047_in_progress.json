@@ -1,0 +1,58 @@
+{
+ "schema_version": "1.0",
+ "checkpoint": "page_047_in_progress",
+ "assigned_range": "pages 36-69 (review_manifest_036_069.json)",
+ "supersedes": "checkpoint_046_in_progress.json (kept unchanged as the Page 46 completion record)",
+ "completed_pages": {
+  "36-40": "route completion checkpoint",
+  "41-43": "route-first gates only",
+  "44": "PARTIAL_ADMISSION",
+  "45": "PARTIAL_ADMISSION, NOT_FINAL, reconciliation package persisted",
+  "46": "PARTIAL_ADMISSION, NOT_FINAL, regions 1-5 persisted and validated, reconciliation, cross-sheet queue, and gate persisted and read back"
+ },
+ "current_page": {
+  "page": 47,
+  "state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED (superseded by checkpoint_047_complete.json)",
+  "drawing_number": "01990-32-50-041",
+  "persisted_artifacts": [
+   "regions/page_047_triage.json (TRIAGE_PROVISIONAL, superseded by measured plan)",
+   "regions/page_047_region_plan_measured.json (REGION_PLAN_MEASURED, 15 regions)",
+   "regions/page_047_region01_review.json + _measurements.json (no process endpoints; title band)",
+   "regions/page_047_region02_review.json + _measurements.json (13 endpoints, 9 routes, 3 handoffs)",
+   "regions/page_047_region03_review.json + _measurements.json (11 endpoints, 8 routes, 7 handoffs; bboxes VISUAL_GRID_ESTIMATE)",
+   "regions/page_047_region04_review.json + _measurements.json (14 endpoints, 7 routes, 4 handoffs; 5 unresolved items; bboxes VISUAL_GRID_ESTIMATE)",
+   "regions/page_047_region05_review.json + _measurements.json (35 endpoints, 15 routes, 3 handoffs, 16 unresolved items; edge checks scripted on native raster; bboxes VISUAL_GRID_ESTIMATE; region kept as one region)",
+   "regions/page_047_region06_review.json + _measurements.json (33 endpoints, 5 routes, 4 handoffs, 6 unresolved items; bounds [3829,350,5253,1642] confirmed by scripted edge-ink scan; bboxes VISUAL_GRID_ESTIMATE; top triangle J05 unresolved; bottom crossings at tag leader and PSV-563B box sides recorded as NOT_A_PIPE)",
+   "regions/page_047_region07_review.json + _measurements.json (35 endpoints, 9 routes, 11 handoffs, 7 unresolved items; bounds [3829,1642,5253,3311] confirmed by scripted edge-ink scan; bboxes VISUAL_GRID_ESTIMATE; top triangle J06 and contacts J07/J08 unresolved; top handoffs at x 4227 and x 5214 match Region 6 bottom handoffs)",
+   "regions/page_047_region08_review.json + _measurements.json (33 endpoints, 9 routes, 11 handoffs, 7 unresolved items; bounds [3829,3311,5253,4578] confirmed by scripted edge-ink scan; bboxes VISUAL_GRID_ESTIMATE; top handoffs at x 4229, 4356 and 4445 match Region 7 bottom handoffs; crossings J09 and contacts J10-J12 unresolved; line identities not read)",
+   "regions/page_047_region09_review.json + _measurements.json (63 endpoints, 8 routes, 4 handoffs, 10 unresolved items; bounds [3829,4578,5253,6043] confirmed by scripted edge-ink scan; dense but continuous, kept as one region; bboxes VISUAL_GRID_ESTIMATE; left-edge handoffs at y 5693 and 6030 point to frozen region 4 (unverified); tangent ink at y 6043 recorded as not a handoff, to recheck against region 10 top; flag 59 appears at end of 2-CD-3204118-AA51 tag, identity not chosen)",
+  "regions/page_047_region10_review.json + _measurements.json (36 endpoints, 6 routes, 2 handoffs, 10 unresolved items; bounds [3829,6043,5253,6915] confirmed by scripted edge-ink scan and row profile; bboxes VISUAL_GRID_ESTIMATE; H_TOP_4459 vertical double at x 4459/4475 crossing y 6043 omitted from region 9 bottom edge (logged for reconciliation, region 9 unmodified); candidate H_TOP_4060 turbine body circle split across y 6043; second box 59 at about 4429-4494, 6748-6815 not merged with region 9 E19)",
+  "regions/page_047_region11_review.json + _measurements.json (49 endpoints, 9 routes, 5 handoffs, 11 unresolved items; bounds [5253,350,8074,1642] confirmed by scripted edge-ink scan and 1:1 crop; bboxes VISUAL_GRID_ESTIMATE; H_BOT_5420, H_BOT_6583, H_BOT_6780 to region 12 top; H_LEFT_1320, H_LEFT_1105 to region 6 right edge; box 54 off-sheet connector E30 deferred)",
+  "regions/page_047_region12_review.json + _measurements.json (79 endpoints, 11 routes, 9 handoffs, 5 unresolved; bounds [5253,1642,8074,3311] confirmed by edge scan and 1:1 crop; bboxes VISUAL_GRID_ESTIMATE; H_TOP_5420, H_TOP_6583, H_TOP_6780 to region 11; H_LEFT_1967, H_LEFT_2143, H_LEFT_2442, H_LEFT_3072 to region 7 unverified; H_BOT_6627, H_BOT_6866 to region 13; box 59 candidates and 32-50-053 off-sheet connector deferred)",
+  "regions/page_047_region13_review.json + _measurements.json (28 endpoints, 4 routes, 7 handoffs, 7 unresolved; bounds [5253,3311,8074,4578] confirmed by edge scan and 1:1 crop; bboxes VISUAL_GRID_ESTIMATE; H_TOP_6627 and H_TOP_6868 to region 12 bottom; H_BOT_6868 to region 14 unverified; H_LEFT_3460, H_LEFT_3867, H_LEFT_3954, H_LEFT_4030 to region 8 unverified; frame rectangles and revision clouds annotation only; PDI/PDT 223 impulse link unresolved, Flag 59 not chosen)"
+  ],
+  "next_step": "Page 47 is complete. Reconciliation, cross-sheet queue, unresolved evidence, gate and checkpoint_047_complete.json are persisted and read back. Next: clean up /tmp/p47 scratch, then Page 48 triage.",
+  "regions_reviewed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "page_47_status": "IN_PROGRESS. Regions 1-15 persisted and validated; page reconciliation, cross-sheet queue, gate and completion pending. No page reconciliation, cross-sheet queue, or gate yet. topology_approved false, graph_approved false."
+ },
+ "graph_approved": false,
+ "topology_approved": false,
+ "regions_modified": false,
+ "restart_point": "SUPERSEDED. Resume from checkpoint_047_complete.json (Page 47 complete, NOT_FINAL, no edges admitted). Next: Page 48 triage. Earlier detail follows. Page 47 regions 1-15 persisted and validated (region 15: regions/page_047_region15_review.json + _measurements.json, 68 endpoints, 10 routes, 10 handoffs, 7 unresolved; bounds [5253,6043,8074,6915] VISUAL_GRID_ESTIMATE; H_TOP_5461, H_TOP_5572, H_TOP_5908, H_TOP_5972, H_TOP_6875, H_TOP_6987, H_TOP_7283 to region 14; H_LEFT_6187, H_LEFT_6243, H_LEFT_6293 annotation splits to region 10). Next: Page 47 full-page reconciliation across regions 1-15 (separate artifact; frozen regions not modified), then cross-sheet queue, gate, completed checkpoint. Earlier region 14: regions/page_047_region14_review.json + _measurements.json, 91 endpoints, 13 routes, 8 handoffs, 7 unresolved; bounds [5253,4578,8074,6043]; H_TOP_6511 conflicts with region 13 not_handoff record. Earlier region 13: regions/page_047_region13_review.json + _measurements.json, 28 endpoints, 4 routes, 7 handoffs, 7 unresolved; bounds [5253,3311,8074,4578]; region 12: regions/page_047_region12_review.json + _measurements.json, 79 endpoints, 11 routes, 9 handoffs, 5 unresolved; bounds [5253,1642,8074,3311]. Carry-forward: Flag 59 identity conflict (Region 5 1-CD-3204142 vs Region 4 P47-R04-E02 2-CD-3204117, unresolved); H_TOP_2165 mismatch (Region 4 frozen, no bottom handoff); Region-5 J01-J04 unresolved; 4-inch orientation mark unresolved; H_TOP_4459 region 9 bottom omission; box 54 off-sheet deferred. Earlier region 14: regions/page_047_region14_review.json + _measurements.json, 91 endpoints, 13 routes, 8 handoffs, 7 unresolved; bounds [5253,4578,8074,6043]; H_TOP_6511 conflicts with region 13 not_handoff record. Earlier region 13: regions/page_047_region14_review.json + _measurements.json, 91 endpoints, 13 routes, 8 handoffs, 7 unresolved; bounds [5253,4578,8074,6043] VISUAL_GRID_ESTIMATE; H_TOP_5463, H_TOP_6511, H_TOP_6870, H_TOP_7916 to region 13; H_BOT_5461, H_BOT_5972, H_BOT_6875, H_BOT_6987 to region 15 unverified; H_TOP_6511 conflicts with region 13 not_handoff record, logged for reconciliation). Next: region 15 (plan row [5253,6043,8074,6915]), then page reconciliation. Earlier: region 13: regions/page_047_region13_review.json + _measurements.json, 28 endpoints, 4 routes, 7 handoffs, 7 unresolved; bounds [5253,3311,8074,4578]; region 12: regions/page_047_region12_review.json + _measurements.json, 79 endpoints, 11 routes, 9 handoffs, 5 unresolved; bounds [5253,1642,8074,3311]). Next: region 14 (plan row [5253,4578,8074,6043]) after native bbox confirmation, then region 15 (plan row [5253,6043,8074,6915]), then page reconciliation. Carry-forward: Flag 59 identity conflict (Region 5 1-CD-3204142 vs Region 4 P47-R04-E02 2-CD-3204117, unresolved); H_TOP_2165 mismatch (Region 4 frozen, no bottom handoff); Region-5 J01-J04 unresolved; 4-inch orientation mark unresolved; H_TOP_4459 region 9 bottom omission; box 54 off-sheet deferred; H_BOT_5420, H_BOT_6583, H_BOT_6780 to region 12 top; H_LEFT_1320, H_LEFT_1105 to region 6 right edge. Region 10 (regions/page_047_region10_review.json + _measurements.json, 36 endpoints, 6 routes, 2 handoffs, 10 unresolved; bounds [3829,6043,5253,6915]) carries H_TOP_4459 (vertical double at x 4459/4475 crossing y 6043, omitted from region 9 bottom edge, logged for reconciliation, region 9 not modified) and candidate H_TOP_4060 (turbine body circle split across y 6043). Box 59 in region 10 (about 4429-4494, 6748-6815) is a second box-59 identity, not merged with region 9 E19. Reconciliation must include the region-4 flag 59 attribution conflict (P47-R04-E02 vs P47-R05-E06 / U10), the region-5 handoff H_TOP_2165 with no region-4 bottom counterpart, the region-6/7/8/9 top-edge handoff chains, and the region-9 left-edge handoffs at y 5693 and 6030 to frozen region 4."
+}

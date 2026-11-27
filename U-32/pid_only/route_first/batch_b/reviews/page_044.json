@@ -1,0 +1,3244 @@
+{
+  "page": 44,
+  "drawing_number": "222-32-50-038",
+  "native_image": "work/U-32/rebuild/pages/page_44/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "222-32-50-038",
+    "evidence": "Drawing number carried unchanged from the Region 1-5 review artifacts."
+  },
+  "targeted_regions": [
+    {
+      "id": "P44_R1_HP_SG",
+      "purpose": "HP steam generator 32-E-013 with steam-out/blowdown, PSE-203A/B relief set, 4-inch loop, two-phase instrument taps",
+      "bbox": [
+        0.12,
+        0.11984,
+        0.46,
+        0.47993
+      ]
+    },
+    {
+      "id": "P44_R2_LP_SG",
+      "purpose": "LP steam generator 32-E-012 with MB, LS 8-inch and 6-inch relief lines, MIN. and STEAM OUT lines, PG 258/259 taps, and vessel-left level instruments",
+      "bbox": [
+        0.46,
+        0.11984,
+        0.94,
+        0.47993
+      ],
+      "native_crop_px": [
+        2300,
+        424,
+        4700,
+        1698
+      ]
+    },
+    {
+      "id": "P44_R3_PUMPS",
+      "purpose": "32-P-015A/B centrifugal pumps with suction and discharge flanges, vent valves, PG 642A/643A taps, motors, and the bottom process and vent lines",
+      "bbox": [
+        0.38,
+        0.65856,
+        0.77,
+        0.9186
+      ],
+      "native_crop_px": [
+        1900,
+        2330,
+        3850,
+        3250
+      ]
+    },
+    {
+      "id": "P44_R4_LEFT_C007_V004",
+      "purpose": "Left band with the 32-C-007 inbound connector label, the 6-inch PL-3203703-BF51 line, and the HP blowdown connector for 32-V-004.",
+      "bbox": [
+        0.0,
+        0.29989,
+        0.12,
+        0.65998
+      ],
+      "native_crop_px": [
+        0,
+        1061,
+        600,
+        2335
+      ]
+    },
+    {
+      "id": "P44_R4_MIDBAND_BF51",
+      "purpose": "Uncovered band between Region 1 and Region 3 holding the BF51 6-inch descent, the HP blowdown run, and the 3/4-inch bowtie and valve area.",
+      "bbox": [
+        0.12,
+        0.47993,
+        0.38,
+        0.65998
+      ],
+      "native_crop_px": [
+        600,
+        1698,
+        1900,
+        2335
+      ]
+    },
+    {
+      "id": "P44_R4_LEFT_LOWER_LP_BLOWDOWN",
+      "purpose": "Lower-left band with the LP blowdown connector and its 2-inch BD-3203807 run, plus the west end of the Region 3 suction band.",
+      "bbox": [
+        0.0,
+        0.65998,
+        0.38,
+        0.94997
+      ],
+      "native_crop_px": [
+        0,
+        2335,
+        1900,
+        3361
+      ]
+    },
+    {
+      "id": "P44_R5_UPPER_FLAG_TAPS",
+      "purpose": "Right header band with the BA51 vertical, 2-inch tap valves, and flags 32-50-003/004/080.",
+      "bbox": [
+        0.66,
+        0.2402,
+        0.83,
+        0.554
+      ],
+      "native_crop_px": [
+        3300,
+        850,
+        4150,
+        1960
+      ]
+    },
+    {
+      "id": "P44_R5_LOWER_BF51_TI_PG_3806",
+      "purpose": "Lower right band with the BF51 spine, REUSED PG, TI/TT bubbles, 4-inch 3806 line, and flag 32-50-039.",
+      "bbox": [
+        0.66,
+        0.5512,
+        0.83,
+        0.749
+      ],
+      "native_crop_px": [
+        3300,
+        1950,
+        4150,
+        2650
+      ]
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "32-E-013#2",
+      "category": "equipment",
+      "kind": "steam_generator",
+      "tag": "32-E-013",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.1856,
+        0.25353,
+        0.3328,
+        0.29339
+      ],
+      "tag_bbox": [
+        0.2416,
+        0.26908,
+        0.2724,
+        0.27756
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Object is the vessel body outline. The extraction bbox for this ID covers only the '32-E-013 (NOTE 9)' label, so the extraction bbox is treated as tag text and not as the object."
+    },
+    {
+      "id": "P44R1-PSE-203A",
+      "category": "component",
+      "kind": "pressure_relief_valve_set",
+      "tag": "PSE-203A",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.355,
+        0.35953,
+        0.361,
+        0.368
+      ],
+      "tag_bbox": [
+        0.33,
+        0.33183,
+        0.353,
+        0.35585
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Relief valve X-symbol on the 6-inch BD branch. The PSE-203A label box is a tag box and is not the object."
+    },
+    {
+      "id": "P44R1-PSE-203B",
+      "category": "component",
+      "kind": "pressure_relief_valve_set",
+      "tag": "PSE-203B",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4144,
+        0.35953,
+        0.4204,
+        0.368
+      ],
+      "tag_bbox": [
+        0.3844,
+        0.32617,
+        0.4074,
+        0.3502
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Relief valve X-symbol on the second 6-inch BD branch. The PSE-203B label box is a tag box and is not the object."
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-A",
+      "category": "component",
+      "kind": "line_tee",
+      "tag": "6-PL-3203803-BF51",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.355,
+        0.40164,
+        0.361,
+        0.41012
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSO/FP valve that feeds PSE-203A."
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-B",
+      "category": "component",
+      "kind": "line_tee",
+      "tag": "6-PL-3203803-BF51",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4146,
+        0.40164,
+        0.4206,
+        0.41012
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSC/FP valve that feeds PSE-203B."
+    },
+    {
+      "id": "P44R1-TAP-TT221",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "4-PL top header",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.355,
+        0.15291,
+        0.359,
+        0.15856
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Stub from the top 4-inch header up to TT 221."
+    },
+    {
+      "id": "P44R1-TT-221",
+      "category": "instrument",
+      "kind": "temperature_transmitter",
+      "tag": "TT 221",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.351,
+        0.12832,
+        0.3626,
+        0.14471
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble with tag inside; the tag and the object are the same box."
+    },
+    {
+      "id": "P44R1-TAP-PT212",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "TWO-PHASE line",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.1906,
+        0.19672,
+        0.1926,
+        0.19955
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Short stub from the TWO-PHASE line to PT 212."
+    },
+    {
+      "id": "P44R1-PT-212",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PT 212",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.186,
+        0.17298,
+        0.1972,
+        0.18881
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble with tag inside; the tag and the object are the same box."
+    },
+    {
+      "id": "P44R1-PI-212",
+      "category": "instrument",
+      "kind": "pressure_indicator_local",
+      "tag": "PI 212",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.186,
+        0.14528,
+        0.1972,
+        0.16111
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Square-in-circle indicator linked above PT 212."
+    },
+    {
+      "id": "P44R1-TAP-TT220",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "TWO-PHASE line",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.214,
+        0.19672,
+        0.216,
+        0.19955
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Short stub from the TWO-PHASE line to TT 220."
+    },
+    {
+      "id": "P44R1-TT-220",
+      "category": "instrument",
+      "kind": "temperature_transmitter",
+      "tag": "TT 220",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.2092,
+        0.17298,
+        0.2204,
+        0.18881
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble with tag inside; the tag and the object are the same box."
+    },
+    {
+      "id": "P44R1-TI-220",
+      "category": "instrument",
+      "kind": "temperature_indicator_local",
+      "tag": "TI 220",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.2092,
+        0.14528,
+        0.2204,
+        0.16111
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Square-in-circle indicator linked above TT 220."
+    },
+    {
+      "id": "P44R1-TW-655",
+      "category": "instrument",
+      "kind": "thermowell",
+      "tag": "TW 655",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.2306,
+        0.17298,
+        0.2418,
+        0.18881
+      ],
+      "confidence": 0.8,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Bubble present; its process attachment is not confirmed (see unresolved route UR-09)."
+    },
+    {
+      "id": "P44R1-TAP-PG256",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "dashed loop",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.3246,
+        0.21792,
+        0.3266,
+        0.22075
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Stub from the dashed loop line to PG 256."
+    },
+    {
+      "id": "P44R1-PG-256",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 256",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.3072,
+        0.21142,
+        0.3184,
+        0.22725
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge bubble with tag inside."
+    },
+    {
+      "id": "P44R1-TAP-PG257",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "dashed loop",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.3246,
+        0.35811,
+        0.3266,
+        0.36094
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Stub from the dashed loop line to PG 257."
+    },
+    {
+      "id": "P44R1-PG-257",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 257",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.3072,
+        0.35161,
+        0.3184,
+        0.36744
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge bubble with tag inside."
+    },
+    {
+      "id": "P44R1-VE-03801",
+      "category": "component",
+      "kind": "valve_group",
+      "tag": "VE-03801",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.315,
+        0.16507,
+        0.338,
+        0.18909
+      ],
+      "tag_bbox": [
+        0.285,
+        0.16902,
+        0.305,
+        0.1775
+      ],
+      "confidence": 0.75,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Valve group at the top-left of the loop. Its attached 2-inch line is not drawn to a far end (see UR-05)."
+    },
+    {
+      "id": "P44R1-TOP-JCT-3827",
+      "category": "component",
+      "kind": "line_junction",
+      "tag": "4-PL-3203827-BF51",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4294,
+        0.15291,
+        0.4334,
+        0.15856
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Where the 3827 vertical meets the top 4-inch header."
+    },
+    {
+      "id": "P44R1-BOT-JCT-3827",
+      "category": "component",
+      "kind": "line_junction",
+      "tag": "4-PL-3203801-BF51",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4294,
+        0.44912,
+        0.4334,
+        0.45478
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Where the 3827 vertical meets the bottom 4-inch 3801 line."
+    },
+    {
+      "id": "P44R1-TW-611",
+      "category": "instrument",
+      "kind": "thermowell",
+      "tag": "TW 611",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.1916,
+        0.44319,
+        0.2028,
+        0.45902
+      ],
+      "confidence": 0.8,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Bubble present; no tap line to the 2-inch/3-inch line below it is confirmed (see UR-10)."
+    },
+    {
+      "id": "P44R1-PG-682",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 682",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.2144,
+        0.44319,
+        0.2256,
+        0.45902
+      ],
+      "confidence": 0.8,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Bubble present; no tap line is confirmed (see UR-10)."
+    },
+    {
+      "id": "32-E-012#2",
+      "category": "equipment",
+      "kind": "steam_generator",
+      "tag": "32-E-012",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6234,
+        0.29932,
+        0.7162,
+        0.33578
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": [
+        0.654,
+        0.31317,
+        0.674,
+        0.32109
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Object is the horizontal vessel body, native-measured by ink-minus-runs. The extraction bbox for this ID covers only the '32-E-012 (NOTE 9)' tag text and is not used as the object."
+    },
+    {
+      "id": "P44R2-PSE-202A",
+      "category": "component",
+      "kind": "pressure_relief_valve_set",
+      "tag": "PSV-202A",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6536,
+        0.10967,
+        0.6588,
+        0.11588
+      ],
+      "bbox_provenance": "review_approximate",
+      "tag_bbox": [
+        0.61,
+        0.12154,
+        0.6332,
+        0.16111
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Relief valve inlet on the 6-inch LS-3203824-BA22 riser. Native measurement did not separate the symbol from pipe ink, so the box is a manual placement (about 10 px). The PSV-202A tag box is separate."
+    },
+    {
+      "id": "P44R2-PSE-202B",
+      "category": "component",
+      "kind": "pressure_relief_valve_set",
+      "tag": "PSV-202B",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6676,
+        0.14189,
+        0.6732,
+        0.14867
+      ],
+      "bbox_provenance": "review_approximate",
+      "tag_bbox": [
+        0.6628,
+        0.08479,
+        0.686,
+        0.12521
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Relief valve inlet on the east 6-inch LS-3203842-BA22 riser. Symbol did not separate from pipe ink, so the box is approximate. The PSV-202B tag box is separate and partly above the region top."
+    },
+    {
+      "id": "P44R2-JCT-J6",
+      "category": "component",
+      "kind": "line_tee",
+      "tag": "6-LS-3203824-BA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6544,
+        0.28038,
+        0.6584,
+        0.28604
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Junction on the top 6-inch nozzle that branches to PSV-202A (west riser) and to the east 6-inch branch for PSV-202B."
+    },
+    {
+      "id": "P44R2-VLV-CSO-FP-3824",
+      "category": "component",
+      "kind": "valve_cso_fp",
+      "tag": "CSO FP",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.655,
+        0.26682,
+        0.6582,
+        0.28265
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Locked-open valve on the 6-inch PSV-202A riser. Free-draining arrow points down."
+    },
+    {
+      "id": "P44R2-VLV-CSC-FP-3842",
+      "category": "component",
+      "kind": "valve_csc_fp",
+      "tag": "CSC FP",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6688,
+        0.27106,
+        0.672,
+        0.28349
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Valve on the east 6-inch PSV-202B riser, native-measured as a contour around the valve symbol."
+    },
+    {
+      "id": "P44R2-NOZ-TOP8IN",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "8-LS-3203822-BA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6412,
+        0.28265,
+        0.6452,
+        0.29819
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Top 8-inch nozzle. Arrow points up away from the vessel. Box is approximate."
+    },
+    {
+      "id": "P44R2-NOZ-TOP6IN",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "6-LS-3203824-BA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6544,
+        0.28265,
+        0.6584,
+        0.29819
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Top 6-inch nozzle feeding junction J6. Box is approximate."
+    },
+    {
+      "id": "P44R2-NOZ-MB4IN",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "2-MB-3203825-BA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6892,
+        0.28689,
+        0.6932,
+        0.29254
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4-inch nozzle entered from the MB 2-inch line. Arrow points east into the vessel. Box is approximate."
+    },
+    {
+      "id": "P44R2-NOZ-RT4IN-TOP",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "MIN. line",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7074,
+        0.30808,
+        0.7114,
+        0.31374
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Right-end top 4-inch nozzle. The MIN. line arrives from the west and points down into the vessel. Box is approximate."
+    },
+    {
+      "id": "P44R2-NOZ-RT4IN-BOT",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "4-PL-3203845-BA51 side",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7074,
+        0.33635,
+        0.7114,
+        0.342
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Right-end bottom 4-inch nozzle that continues down through the CSO valve to the junction at about y 1469. Box is approximate."
+    },
+    {
+      "id": "P44R2-TAP-PG258",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "PG 258 tap",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7074,
+        0.30158,
+        0.7114,
+        0.30724
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap stub from the right-end top nozzle to the PG 258 gauge. Box is approximate."
+    },
+    {
+      "id": "P44R2-PG-258",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 258",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7152,
+        0.29536,
+        0.7272,
+        0.31232
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge bubble, native-measured by Hough circle and contour. Tap stub is review_approximate."
+    },
+    {
+      "id": "P44R2-TAP-PG259",
+      "category": "component",
+      "kind": "process_tap",
+      "tag": "PG 259 tap",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7074,
+        0.34907,
+        0.7114,
+        0.35472
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap stub from the right-end bottom nozzle to the PG 259 gauge. Box is approximate."
+    },
+    {
+      "id": "P44R2-PG-259",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 259",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7154,
+        0.34313,
+        0.7274,
+        0.36009
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge bubble, native-measured by Hough circle and contour."
+    },
+    {
+      "id": "P44R2-BLEED-34-PSE202A",
+      "category": "component",
+      "kind": "bleed_valve",
+      "tag": "3/4-inch bleed",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6448,
+        0.13821,
+        0.6564,
+        0.14302
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.6,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "3/4-inch bleed valve on the PSV-202A inlet line, native-measured. Termination is not traced (UR-R2-08)."
+    },
+    {
+      "id": "P44R2-BR2IN-DEAD",
+      "category": "component",
+      "kind": "capped_stub_nozzle",
+      "tag": "2-inch bottom-right stub",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6898,
+        0.33578,
+        0.693,
+        0.33889
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Capped bottom-right 2-inch stub on the vessel. No route."
+    },
+    {
+      "id": "P44R2-CV-1IN-STEAMOUT",
+      "category": "component",
+      "kind": "check_valve",
+      "tag": "1-inch STEAM OUT check valve",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7308,
+        0.31261,
+        0.734,
+        0.32222
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Check valve on the 1-inch STEAM OUT vertical. Its header-side source is UR-R2-03."
+    },
+    {
+      "id": "P44R2-VLV-1IN-STEAMOUT",
+      "category": "component",
+      "kind": "valve",
+      "tag": "1-inch STEAM OUT valve",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.7306,
+        0.32504,
+        0.734,
+        0.33748
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Valve below the 1-inch STEAM OUT check valve, on the way to the STEAM OUT atmosphere terminal. Split from the sidecar CV record."
+    },
+    {
+      "id": "P44R2-LT-212",
+      "category": "instrument",
+      "kind": "level_transmitter",
+      "tag": "LT 212",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.6044,
+        0.30893,
+        0.6164,
+        0.32589
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Level transmitter bubble on the vessel left end, native-measured. Its dashed signal topology is unresolved (UR-R2-06)."
+    },
+    {
+      "id": "P44R2-LG-212",
+      "category": "instrument",
+      "kind": "level_gauge",
+      "tag": "LG 212",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.5834,
+        0.3095,
+        0.5942,
+        0.32476
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Level gauge bubble on the vessel left end, native-measured. Relation to LC 212 is unresolved (UR-R2-06)."
+    },
+    {
+      "id": "32-P-015A#R3",
+      "category": "equipment",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-015A",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.4318,
+        0.8372,
+        0.4438,
+        0.85415
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": [
+        0.449,
+        0.83804,
+        0.483,
+        0.84935
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump casing circle, native Hough fit (r about 30 px). The base triangle and the motor are excluded. 4-inch CL300 suction enters from the west and 2-inch CL300 discharge leaves north. Tag label '32-P-015A (NOTES 5,13)' is stored separately."
+    },
+    {
+      "id": "32-P-015B#R3",
+      "category": "equipment",
+      "kind": "centrifugal_pump",
+      "tag": "32-P-015B",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.6224,
+        0.83607,
+        0.6356,
+        0.85472
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": [
+        0.6436,
+        0.83804,
+        0.6776,
+        0.84935
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump casing circle, native Hough fit (r about 33 px). 4-inch CL300 suction from the west and 2-inch CL300 discharge north. Tag label '32-P-015B (NOTES 5,13)' is stored separately."
+    },
+    {
+      "id": "PG-642A#R3",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 642A",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.405,
+        0.80837,
+        0.4166,
+        0.82476
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge circle, native contour fit 58 x 58 px. The tag text sits inside the circle, so no separate tag box is stored. Tapped from the horizontal process line at y about 2998 through a small valve."
+    },
+    {
+      "id": "PG-643A#R3",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG 643A",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.593,
+        0.81656,
+        0.6046,
+        0.83296
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Gauge circle, native contour fit 58 x 58 px. Tapped from the horizontal process line at y about 2998 through a small valve, the same arrangement as PG 642A."
+    },
+    {
+      "id": "P44R3-M-015A",
+      "category": "component",
+      "kind": "motor",
+      "tag": "M",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.4344,
+        0.86603,
+        0.4412,
+        0.87564
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Motor box below pump 32-P-015A, native contour 34 x 34 px. The drive line from the motor to the pump is not separately traced."
+    },
+    {
+      "id": "P44R3-M-015B",
+      "category": "component",
+      "kind": "motor",
+      "tag": "M",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.6256,
+        0.86603,
+        0.6324,
+        0.87564
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Motor box below pump 32-P-015B, native contour 34 x 34 px."
+    },
+    {
+      "id": "P44R3-V-015A",
+      "category": "component",
+      "kind": "vent_valve",
+      "tag": "(V)",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.4224,
+        0.86122,
+        0.4264,
+        0.86687
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vent valve '(V)' on the pump 32-P-015A casing. Only a 15 x 16 px contour fragment was found, so the box is a manual seed and not admissible for semantic use."
+    },
+    {
+      "id": "P44R3-V-015B",
+      "category": "component",
+      "kind": "vent_valve",
+      "tag": "(V)",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.6136,
+        0.86122,
+        0.6176,
+        0.86687
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vent valve '(V)' on the pump 32-P-015B casing. Manual seed box, not a native object measurement."
+    },
+    {
+      "id": "P44R3-NOZ-015A-SUC4",
+      "category": "component",
+      "kind": "pump_nozzle",
+      "tag": "4\"CL300",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.426,
+        0.84228,
+        0.43,
+        0.84794
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4-inch CL300 suction flange at the west side of pump 32-P-015A. Manual seed, not native-measured."
+    },
+    {
+      "id": "P44R3-NOZ-015A-DIS2",
+      "category": "component",
+      "kind": "pump_nozzle",
+      "tag": "2\"CL300",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.442,
+        0.81826,
+        0.446,
+        0.82391
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "2-inch CL300 discharge flange at the top of pump 32-P-015A. Manual seed, not native-measured."
+    },
+    {
+      "id": "P44R3-NOZ-015B-SUC4",
+      "category": "component",
+      "kind": "pump_nozzle",
+      "tag": "4\"CL300",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.619,
+        0.84228,
+        0.623,
+        0.84794
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4-inch CL300 suction flange at the west side of pump 32-P-015B. Manual seed, not native-measured."
+    },
+    {
+      "id": "P44R3-NOZ-015B-DIS2",
+      "category": "component",
+      "kind": "pump_nozzle",
+      "tag": "2\"CL300",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "bbox": [
+        0.633,
+        0.82956,
+        0.637,
+        0.83522
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "2-inch CL300 discharge flange at the top of pump 32-P-015B. Manual seed, not native-measured."
+    },
+    {
+      "id": "P44R4-OPC-C007",
+      "kind": "off_page_connector",
+      "bbox": [
+        0.038,
+        0.3273,
+        0.0798,
+        0.33889
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Inbound connector label 32-50-037 / FROM 32-C-007 at the left margin. The native ink fit is clipped at x 399 by the measurement window, so the right edge may be slightly short.",
+      "category": "boundary",
+      "tag": "connector label FROM 32-C-007",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004",
+        "P44_R4_MIDBAND_BF51",
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN"
+      ],
+      "normalization_note": "Region 4 record lacked category/tag/source_regions; filled at page-44 assembly."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "kind": "off_page_connector",
+      "bbox": [
+        0.038,
+        0.6043,
+        0.0798,
+        0.61447
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Connector 32-50-020 HKGO HP steam generator blowdown to 32-V-004 at the left margin. The native ink fit is clipped at x 399 by the measurement window.",
+      "category": "boundary",
+      "tag": "connector 32-50-020 HKGO HP blowdown TO 32-V-004",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004",
+        "P44_R4_MIDBAND_BF51",
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN"
+      ],
+      "normalization_note": "Region 4 record lacked category/tag/source_regions; filled at page-44 assembly."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "kind": "off_page_connector",
+      "bbox": [
+        0.038,
+        0.84115,
+        0.0798,
+        0.84765
+      ],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Connector 32-50-020 HKGO LP steam generator blowdown to 32-V-004 at the left margin. The native ink fit is clipped at x 399 by the measurement window.",
+      "category": "boundary",
+      "tag": "connector 32-50-020 HKGO LP blowdown TO 32-V-004",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004",
+        "P44_R4_MIDBAND_BF51",
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN"
+      ],
+      "normalization_note": "Region 4 record lacked category/tag/source_regions; filled at page-44 assembly."
+    },
+    {
+      "id": "P44R5-EP-BA51-VERT",
+      "category": "component",
+      "kind": "pipe_segment",
+      "tag": "4-PL-3203845-BA51 vertical",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.771,
+        0.3335,
+        0.7736,
+        0.4161
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff)."
+    },
+    {
+      "id": "P44R5-EP-BA51-BASE",
+      "category": "component",
+      "kind": "junction",
+      "tag": "4-PL-3203845-BA51 base",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.77,
+        0.4112,
+        0.776,
+        0.4197
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bottom of the BA51 vertical where the header turns west toward the x 3547 run."
+    },
+    {
+      "id": "P44R5-EP-3547-UP",
+      "category": "component",
+      "kind": "junction",
+      "tag": "4-inch run at x 3547, y 1470",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.7092,
+        0.4112,
+        0.712,
+        0.4197
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Junction on the 4-inch vertical at x 3547. The run continues north into Region 2 and is not connected here."
+    },
+    {
+      "id": "P44R5-EP-3547-LO",
+      "category": "component",
+      "kind": "turn",
+      "tag": "4-PL-3203806-BA51 turn at x 3547",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.7086,
+        0.7179,
+        0.712,
+        0.7256
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Lower turn where the 4-inch run turns east as 4-PL-3203806-BA51 toward connector 32-50-039."
+    },
+    {
+      "id": "P44R5-EP-BF51-SPINE",
+      "category": "component",
+      "kind": "junction",
+      "tag": "BF51 spine elbow at y 2350",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.756,
+        0.66,
+        0.7602,
+        0.6673
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Elbow where the BF51 spine meets the west horizontal at y 2350. The spine is a dashed double line and its vertical extent was not ink-measured."
+    },
+    {
+      "id": "P44R5-EP-VLV-2350",
+      "category": "component",
+      "kind": "valve",
+      "tag": "Valve on BF51 horizontal y 2350",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.731,
+        0.662,
+        0.739,
+        0.6673
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bowtie valve on the west horizontal. The check valve between the spine and the PG tap is visual only."
+    },
+    {
+      "id": "P44R5-EP-PG-REUSED",
+      "category": "instrument",
+      "kind": "gauge",
+      "tag": "PG REUSED",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.7392,
+        0.6393,
+        0.7492,
+        0.6535
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circle PG bubble tapped below the BF51 horizontal at x about 3720."
+    },
+    {
+      "id": "P44R5-EP-TI-224",
+      "category": "instrument",
+      "kind": "indicator",
+      "tag": "TI 224",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.7184,
+        0.6704,
+        0.7302,
+        0.688
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bubble with function letters TI over 224. Connected to TT-224 by a dashed instrument link."
+    },
+    {
+      "id": "P44R5-EP-TT-224",
+      "category": "instrument",
+      "kind": "transmitter",
+      "tag": "TT 224",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.7184,
+        0.697,
+        0.73,
+        0.7157
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circle bubble with TT over 224. Its tap to the 4-inch 3806 line at x about 3621 is not separately measured."
+    },
+    {
+      "id": "P44R5-EP-V-01",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203883-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.7724,
+        0.3307,
+        0.7786,
+        0.3395
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap valve sits on the vertical at its top."
+    },
+    {
+      "id": "P44R5-EP-V-02",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203884-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.3782,
+        0.7716,
+        0.3884
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-03",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203885-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.4175,
+        0.7716,
+        0.424
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-04",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203886-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.4488,
+        0.7716,
+        0.4536
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-05",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203887-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.4737,
+        0.7716,
+        0.4788
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-06",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203888-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.4949,
+        0.7716,
+        0.4997
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-07",
+      "category": "component",
+      "kind": "valve",
+      "tag": "2-PL-3203889-BF51 tap valve",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.763,
+        0.5158,
+        0.7716,
+        0.5209
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    }
+  ],
+  "routes": [
+    {
+      "id": "P44R1-RT-01-BD-3203810",
+      "kind": "process",
+      "source_endpoint": "P44R1-PSE-203A",
+      "target_endpoint": "P44R1-OPC-34-L",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Vertical 6-inch line rises from the PSE-203A relief junction (native about x 1790, y 1272-1302).",
+        "A CSO-tagged valve sits on the vertical, then the line continues up with the 'PEAK=263 C-PP' note.",
+        "The line ends at the boxed '34' connector at the top (native about x 1788, y 820-852)."
+      ],
+      "branch_decisions": [
+        {
+          "location": "PSE-203A junction",
+          "decision": "1-inch and 3/4-inch stubs are not followed",
+          "evidence_note": "Short stubs with valves end without a far-end connection in this region."
+        }
+      ],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "6-BD-3203810-AA52",
+      "service": "steam-out/blowdown (PEAK=263 C-PP)",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this branch. 'SLOPE' notes describe line slope only.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Complete within this region from the PSE-203A junction to the boxed 34 connector. The far side is not identified on this sheet and is not inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-PSE-203A",
+        "to": "P44R1-OPC-34-L",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P44R1-RT-02-BD-3203811",
+      "kind": "process",
+      "source_endpoint": "P44R1-PSE-203B",
+      "target_endpoint": "P44R1-OPC-34-R",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Vertical 6-inch line rises from the PSE-203B relief junction (native about x 2090, y 1272-1302).",
+        "A CSC-tagged valve sits on the vertical, then the line continues up with the 'PEAK=263 C-PP' note.",
+        "The line ends at the boxed '34' connector at the top (native about x 2088, y 820-852)."
+      ],
+      "branch_decisions": [
+        {
+          "location": "PSE-203B junction",
+          "decision": "1-inch and 3/4-inch stubs are not followed",
+          "evidence_note": "Short stubs with valves end without a far-end connection in this region."
+        }
+      ],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "6-BD-3203811-AA52",
+      "service": "steam-out/blowdown (PEAK=263 C-PP)",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this branch.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Complete within this region from the PSE-203B junction to the boxed 34 connector. The far side is not identified on this sheet and is not inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-PSE-203B",
+        "to": "P44R1-OPC-34-R",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P44R1-RT-03-PSE-A-SUPPLY",
+      "kind": "process",
+      "source_endpoint": "P44R1-JCT-6in-3803-A",
+      "target_endpoint": "P44R1-PSE-203A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Vertical branch rises from the 6-inch 3803 header junction (native about x 1790, y 1421-1451).",
+        "A CSO/FP-tagged valve sits on the branch, then it meets the PSE-203A junction."
+      ],
+      "branch_decisions": [
+        {
+          "location": "6-PL-3203803 header junction",
+          "decision": "Only the CSO/FP branch is followed",
+          "evidence_note": "The header continues left and right and is covered by UR-03."
+        }
+      ],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "6-PL-3203803-BF51 (branch)",
+      "service": "relief supply (PSE-203A)",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this branch.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Complete within this region from the 3803 header junction to the PSE-203A junction. Supply direction is not stated.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-JCT-6in-3803-A",
+        "to": "P44R1-PSE-203A",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-04-PSE-B-SUPPLY",
+      "kind": "process",
+      "source_endpoint": "P44R1-JCT-6in-3803-B",
+      "target_endpoint": "P44R1-PSE-203B",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Vertical branch rises from the 6-inch 3803 header junction (native about x 2090, y 1421-1451).",
+        "A CSC/FP-tagged valve sits on the branch, then it meets the PSE-203B junction."
+      ],
+      "branch_decisions": [
+        {
+          "location": "6-PL-3203803 header junction",
+          "decision": "Only the CSC/FP branch is followed",
+          "evidence_note": "The header continuation is covered by UR-03."
+        }
+      ],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "6-PL-3203803-BF51 (branch)",
+      "service": "relief supply (PSE-203B)",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this branch.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Complete within this region from the 3803 header junction to the PSE-203B junction. Supply direction is not stated.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-JCT-6in-3803-B",
+        "to": "P44R1-PSE-203B",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-05-4in-3827",
+      "kind": "process",
+      "source_endpoint": "P44R1-TOP-JCT-3827",
+      "target_endpoint": "P44R1-BOT-JCT-3827",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Vertical 4-inch line drops from the top header at native about x 2157, y 541-561.",
+        "A check valve labelled 'NC MIN' sits on the vertical near the top.",
+        "The vertical runs to the bottom 3801 line at native about y 1589-1609."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "4-PL-3203827-BF51",
+      "service": "process (351 C-ST)",
+      "direction": "unknown",
+      "direction_evidence": "Check-valve symbol does not establish the drawn flow direction for this segment.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Complete within this region between the top header and the bottom 3801 junction.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-TOP-JCT-3827",
+        "to": "P44R1-BOT-JCT-3827",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-06-PT212-TAP",
+      "kind": "process",
+      "source_endpoint": "P44R1-TAP-PT212",
+      "target_endpoint": "P44R1-PT-212",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short stub from the TWO-PHASE line down to the PT 212 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "TWO-PHASE",
+      "service": "process tap for pressure measurement",
+      "direction": "unknown",
+      "direction_evidence": "No direction applies to the tap.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap is explicit in this region. The TWO-PHASE line's continuation is UR-11.",
+      "semantic_edge_candidate": {
+        "type": "MEASURES",
+        "from": "P44R1-PT-212",
+        "to": "P44R1-TAP-PT212",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-07-TT220-TAP",
+      "kind": "process",
+      "source_endpoint": "P44R1-TAP-TT220",
+      "target_endpoint": "P44R1-TT-220",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short stub from the TWO-PHASE line down to the TT 220 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "TWO-PHASE",
+      "service": "process tap for temperature measurement",
+      "direction": "unknown",
+      "direction_evidence": "No direction applies to the tap.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap is explicit in this region.",
+      "semantic_edge_candidate": {
+        "type": "MEASURES",
+        "from": "P44R1-TT-220",
+        "to": "P44R1-TAP-TT220",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-08-TT221-TAP",
+      "kind": "process",
+      "source_endpoint": "P44R1-TAP-TT221",
+      "target_endpoint": "P44R1-TT-221",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short stub from the top 4-inch header up to the TT 221 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "4-PL top header",
+      "service": "process tap for temperature measurement",
+      "direction": "unknown",
+      "direction_evidence": "No direction applies to the tap.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap is explicit in this region. The signal leaving TT 221 is UR-08.",
+      "semantic_edge_candidate": {
+        "type": "MEASURES",
+        "from": "P44R1-TT-221",
+        "to": "P44R1-TAP-TT221",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P44R1-RT-09-PG256-TAP",
+      "kind": "process",
+      "source_endpoint": "P44R1-TAP-PG256",
+      "target_endpoint": "P44R1-PG-256",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short stub from the dashed loop line to the PG 256 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "dashed loop (line identifier not shown on the stub)",
+      "service": "process tap for pressure gauge",
+      "direction": "unknown",
+      "direction_evidence": "No direction applies to the tap.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap is explicit in this region.",
+      "semantic_edge_candidate": {
+        "type": "MEASURES",
+        "from": "P44R1-PG-256",
+        "to": "P44R1-TAP-PG256",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-RT-10-PG257-TAP",
+      "kind": "process",
+      "source_endpoint": "P44R1-TAP-PG257",
+      "target_endpoint": "P44R1-PG-257",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short stub from the dashed loop line to the PG 257 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "dashed loop (line identifier not shown on the stub)",
+      "service": "process tap for pressure gauge",
+      "direction": "unknown",
+      "direction_evidence": "No direction applies to the tap.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Tap is explicit in this region.",
+      "semantic_edge_candidate": {
+        "type": "MEASURES",
+        "from": "P44R1-PG-257",
+        "to": "P44R1-TAP-PG257",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-SG-01-PT212-PI212",
+      "kind": "signal",
+      "source_endpoint": "P44R1-PT-212",
+      "target_endpoint": "P44R1-PI-212",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short vertical link runs from the bottom of the PI 212 square to the top of the PT 212 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "not labelled on this sheet",
+      "service": "instrument link (transmitter to local indicator)",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the link.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Non-directional instrument link. Recorded as CONNECTED_TO. No signal function is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-PT-212",
+        "to": "P44R1-PI-212",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R1-SG-02-TT220-TI220",
+      "kind": "signal",
+      "source_endpoint": "P44R1-TT-220",
+      "target_endpoint": "P44R1-TI-220",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "Short vertical link runs from the bottom of the TI 220 square to the top of the TT 220 bubble."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "line_identifier": "not labelled on this sheet",
+      "service": "instrument link (transmitter to local indicator)",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the link.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Non-directional instrument link. Recorded as CONNECTED_TO. No signal function is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R1-TT-220",
+        "to": "P44R1-TI-220",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R2-RT-MB-2IN-3825",
+      "kind": "process",
+      "source_endpoint": "P44R2-OPC-46-MB",
+      "target_endpoint": "P44R2-NOZ-MB4IN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "2-MB-3203825-BA22 leaves boxed connector 46 at the west corner through bleeds and a check valve.",
+        "Horizontal at about y 1025 runs east through FE 600, the FC/LV 212 loop, and the SEE DETAIL A circle.",
+        "The line enters the 4-inch vessel nozzle with an arrow pointing east, into the vessel."
+      ],
+      "branch_decisions": [
+        {
+          "location": "MB line crossing the 8-inch and 6-inch LS risers near x 3216 and x 3282",
+          "decision": "CROSSING_NOT_JUNCTION",
+          "evidence_note": "No junction is shown at the crossings. Treated as a crossing, not a connection."
+        }
+      ],
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "line_identifier": "2-MB-3203825-BA22",
+      "service": "MB",
+      "direction": "unknown",
+      "direction_evidence": "Arrow points east into the vessel 4-inch nozzle. Not converted to a SHOWN orientation record in this pass.",
+      "off_page_flag": true,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Connector 46 end is native-measured. The MB 4-inch nozzle end is review_approximate, so the semantic candidate is withheld until that nozzle is native-measured.",
+      "boundary_status": "EXPLICIT_CONNECTOR_TERMINATED",
+      "semantic_edge_candidate": null
+    },
+    {
+      "id": "P44R2-RT-LS8IN-3822-3823",
+      "kind": "process",
+      "source_endpoint": "P44R2-NOZ-TOP8IN",
+      "target_endpoint": "P44R2-OPC-5-LS8IN",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "8-LS-3203822-BA22 rises from the top 8-inch nozzle with an upward arrow.",
+        "It turns west at about y 737 into 8-LS-3203823-AA22, labelled 158 C HC.",
+        "The line runs west through the FC 211 loop, the CL300 bypass, and the FE 212 tap, with the flow arrow pointing into boundary connector 5."
+      ],
+      "branch_decisions": [
+        {
+          "location": "8-LS-3203822-BA22 crossing of the MB line near x 3216",
+          "decision": "CROSSING_NOT_JUNCTION",
+          "evidence_note": "No junction is shown where the 8-inch riser crosses the MB line."
+        },
+        {
+          "location": "FC 211 loop, CL300 bypass, PV 211, and FE 212 tap along 8-LS-3203823-AA22",
+          "decision": "NOT_INVENTORIED_IN_THIS_PASS",
+          "evidence_note": "These instrument and bypass items are not inventoried as endpoints. The route is recorded as a process line only."
+        }
+      ],
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "line_identifier": "8-LS-3203822-BA22 / 8-LS-3203823-AA22",
+      "service": "LS",
+      "direction": "unknown",
+      "direction_evidence": "Flow arrow on 8-LS-3203823-AA22 points west into boundary connector 5. Not converted to a SHOWN orientation record in this pass.",
+      "off_page_flag": true,
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boundary connector 5 is the defensible endpoint, but its bbox is review_approximate and its ID is in conflict with the raster label '15' (UR-R2-05). The semantic candidate is withheld.",
+      "boundary_status": "EXPLICIT_CONNECTOR_TERMINATED",
+      "semantic_edge_candidate": null
+    },
+    {
+      "id": "P44R2-RT-LS6IN-3824-PSV202A",
+      "kind": "process",
+      "source_endpoint": "P44R2-NOZ-TOP6IN",
+      "target_endpoint": "P44R2-PSE-202A",
+      "intermediate_components": [
+        "P44R2-JCT-J6",
+        "P44R2-VLV-CSO-FP-3824"
+      ],
+      "ordered_path_evidence": [
+        "The top 6-inch nozzle feeds junction J6.",
+        "From J6, 6-LS-3203824-BA22 rises through the CSO FP valve, with its free-draining arrow pointing down.",
+        "It reaches the PSV-202A inlet, which has a 3/4-inch bleed on the riser."
+      ],
+      "branch_decisions": [
+        {
+          "location": "3/4-inch bleed on the PSV-202A inlet riser",
+          "decision": "BRANCH_UNRESOLVED",
+          "evidence_note": "P44R2-BLEED-34-PSE202A is recorded as an endpoint. Its termination is UR-R2-08."
+        },
+        {
+          "location": "PSV-202A discharge (OUT 6 inch CL150)",
+          "decision": "OUT_OF_REGION",
+          "evidence_note": "The discharge leads to 10-V-3203826-AA21 above the region. Not traced here (UR-R2-01)."
+        }
+      ],
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "line_identifier": "6-LS-3203824-BA22",
+      "service": "LS",
+      "direction": "unknown",
+      "direction_evidence": "Riser arrow points up. CSO FP free-draining arrow points down. Not converted to a SHOWN orientation record in this pass.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Route runs to the PSV-202A inlet. Valve and nozzle boxes are review_approximate or native_object as recorded above, so the semantic candidate is withheld.",
+      "boundary_status": "COMPLETE_TO_EQUIPMENT",
+      "semantic_edge_candidate": null
+    },
+    {
+      "id": "P44R2-RT-LS6IN-3842-PSV202B",
+      "kind": "process",
+      "source_endpoint": "P44R2-JCT-J6",
+      "target_endpoint": "P44R2-PSE-202B",
+      "intermediate_components": [
+        "P44R2-VLV-CSC-FP-3842"
+      ],
+      "ordered_path_evidence": [
+        "J6 branches east to about x 3352 on 6-LS-3203842-BA22.",
+        "The line rises through the CSC FP valve to the PSV-202B inlet."
+      ],
+      "branch_decisions": [
+        {
+          "location": "PSV-202B discharge (OUT 6 inch CL150)",
+          "decision": "OUT_OF_REGION",
+          "evidence_note": "The discharge is above the region top. Not traced here (UR-R2-01)."
+        }
+      ],
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "line_identifier": "6-LS-3203842-BA22",
+      "service": "LS",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrow traced on this branch in this pass.",
+      "off_page_flag": false,
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Route runs from J6 through the native-measured CSC FP valve to the PSV-202B inlet. The J6 and PSV-202B boxes are review_approximate, so the semantic candidate is withheld.",
+      "boundary_status": "COMPLETE_TO_EQUIPMENT",
+      "semantic_edge_candidate": null
+    },
+    {
+      "id": "P44R5-RT-01-TAP-3883",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-01",
+      "intermediate_components": [
+        "P44R5-EP-V-01"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-01.",
+        "Continues east to off-page connector P44R5-OPC-01 at x about 3900.",
+        "Line tag 2-PL-3203883-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203883-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-01",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-02-TAP-3884",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-02",
+      "intermediate_components": [
+        "P44R5-EP-V-02"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-02.",
+        "Continues east to off-page connector P44R5-OPC-02 at x about 3900.",
+        "Line tag 2-PL-3203884-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203884-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-02",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-03-TAP-3885",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-03",
+      "intermediate_components": [
+        "P44R5-EP-V-03"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-03.",
+        "Continues east to off-page connector P44R5-OPC-03 at x about 3900.",
+        "Line tag 2-PL-3203885-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203885-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-03",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-04-TAP-3886",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-04",
+      "intermediate_components": [
+        "P44R5-EP-V-04"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-04.",
+        "Continues east to off-page connector P44R5-OPC-04 at x about 3900.",
+        "Line tag 2-PL-3203886-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203886-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-04",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-05-TAP-3887",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-05",
+      "intermediate_components": [
+        "P44R5-EP-V-05"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-05.",
+        "Continues east to off-page connector P44R5-OPC-05 at x about 3900.",
+        "Line tag 2-PL-3203887-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203887-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-05",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-06-TAP-3888",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-06",
+      "intermediate_components": [
+        "P44R5-EP-V-06"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-06.",
+        "Continues east to off-page connector P44R5-OPC-06 at x about 3900.",
+        "Line tag 2-PL-3203888-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203888-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-06",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-07-TAP-3889",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-VERT",
+      "target_endpoint": "P44R5-OPC-07",
+      "intermediate_components": [
+        "P44R5-EP-V-07"
+      ],
+      "ordered_path_evidence": [
+        "Branches east from the 4-PL-3203845-BA51 vertical at x about 3861 through tap valve P44R5-EP-V-07.",
+        "Continues east to off-page connector P44R5-OPC-07 at x about 3900.",
+        "Line tag 2-PL-3203889-BF51 (351C-ST) sits above the flag and is not part of the connector geometry."
+      ],
+      "branch_decisions": [
+        {
+          "location": "4-PL-3203845-BA51 vertical",
+          "decision": "Tap taken; the vertical continues past this tap",
+          "evidence_note": "Valve-gated tap. The vertical is not serialized through the branch."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "2-PL-3203889-BF51",
+      "service": "not stated (line tag suffix -ST as printed)",
+      "direction": "unknown",
+      "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-VERT",
+        "to": "P44R5-OPC-07",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P44R5-RT-08-BA51-BASE-TO-3547",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BA51-BASE",
+      "target_endpoint": "P44R5-EP-3547-UP",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The 4-PL-3203845-BA51 vertical turns west at its base near y 1470.",
+        "A horizontal run continues west to the 4-inch vertical at x 3547."
+      ],
+      "branch_decisions": [
+        {
+          "location": "x 3547 junction",
+          "decision": "Run north of the junction is not followed",
+          "evidence_note": "The north run belongs to Region 2 (UR-R5-02)."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "line_identifier": "4-PL-3203845-BA51 (base turn; tag on x 3547 run not read)",
+      "service": "not stated",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the horizontal.",
+      "off_page_flag": false,
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Both endpoints are native-measured. The horizontal is traced visually and its ink extent is not separately measured.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BA51-BASE",
+        "to": "P44R5-EP-3547-UP",
+        "confidence": 0.7
+      }
+    },
+    {
+      "id": "P44R5-RT-09-3806-TO-32-50-039",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-3547-LO",
+      "target_endpoint": "P44R5-OPC-09",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The 4-inch run turns east at about y 2553 from the x 3547 vertical.",
+        "The line continues east past the TI/TT area to off-page connector 32-50-039."
+      ],
+      "branch_decisions": [
+        {
+          "location": "x about 3621 below TT-224",
+          "decision": "TT-224 measurement tap not followed as a process branch",
+          "evidence_note": "Instrument tap is unresolved (UR-R5-05)."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "line_identifier": "4-PL-3203806-BA51 (186C-ST)",
+      "service": "not stated (tag suffix -ST as printed); connector text reads HKGO TO 32-E-037",
+      "direction": "unknown",
+      "direction_evidence": "Connector text reads TO 32-E-037. No arrowhead on the 4-inch line itself.",
+      "off_page_flag": true,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Both endpoints and the connector are native-measured. Line direction is taken only from the connector text.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-3547-LO",
+        "to": "P44R5-OPC-09",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P44R5-RT-10-BF51-SPINE-TO-PG",
+      "kind": "process",
+      "source_endpoint": "P44R5-EP-BF51-SPINE",
+      "target_endpoint": "P44R5-EP-PG-REUSED",
+      "intermediate_components": [
+        "P44R5-EP-VLV-2350"
+      ],
+      "ordered_path_evidence": [
+        "The BF51 spine elbow at y 2350 turns west along a horizontal.",
+        "The horizontal passes a check valve and bowtie valve P44R5-EP-VLV-2350.",
+        "A tap at x about 3720 rises to the REUSED PG bubble."
+      ],
+      "branch_decisions": [
+        {
+          "location": "west horizontal at x about 3720",
+          "decision": "PG tap taken; west continuation not followed",
+          "evidence_note": "West continuation toward Region 3 is UR-R5-01."
+        }
+      ],
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "line_identifier": "BF51 spine horizontal y 2350 (tag not read)",
+      "service": "not stated",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the horizontal or tap.",
+      "off_page_flag": false,
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Endpoints and the valve are native-measured. The check valve and horizontal extent are visual only.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-BF51-SPINE",
+        "to": "P44R5-EP-PG-REUSED",
+        "confidence": 0.7
+      }
+    },
+    {
+      "id": "P44R5-RT-SG-01-TI224-TT224",
+      "kind": "signal",
+      "source_endpoint": "P44R5-EP-TI-224",
+      "target_endpoint": "P44R5-EP-TT-224",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "TI 224 bubble sits directly above TT 224 bubble.",
+        "A dashed instrument link joins the two bubbles."
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "line_identifier": "instrument link TI-224 to TT-224 (dashed)",
+      "service": "instrument tags TI 224 / TT 224; no service text beyond tags",
+      "direction": "unknown",
+      "direction_evidence": "Dashed link carries no arrowhead.",
+      "off_page_flag": false,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Both bubbles are native-measured. Only the tag-level CONNECTED_TO link is recorded; no signal function is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P44R5-EP-TI-224",
+        "to": "P44R5-EP-TT-224",
+        "confidence": 0.75
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "id": "P44R1-OPC-34-L",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "34",
+      "line_identifier": "6-BD-3203810-AA52",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.3544,
+        0.23177,
+        0.3608,
+        0.24081
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed '34' connector at the top of the 6-inch BD-3203810 branch. The partner sheet is not stated on this drawing, so it is not inferred."
+    },
+    {
+      "id": "P44R1-OPC-34-R",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "34",
+      "line_identifier": "6-BD-3203811-AA52",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4144,
+        0.23177,
+        0.4208,
+        0.24081
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed '34' connector at the top of the 6-inch BD-3203811 branch. The partner sheet is not stated on this drawing, so it is not inferred."
+    },
+    {
+      "id": "P44R1-OPC-54",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "54",
+      "line_identifier": "2-HDO-3203821-AA21",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.4144,
+        0.19644,
+        0.4208,
+        0.20548
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed '54' connector at the right end of the 2-inch HDO line."
+    },
+    {
+      "id": "P44R1-OPC-59",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "59",
+      "line_identifier": "2-CD-3203814-AA51",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "bbox": [
+        0.2616,
+        0.40701,
+        0.268,
+        0.41605
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed '59' connector at the left end of the 2-inch CD line."
+    },
+    {
+      "id": "P44R2-OPC-46-MB",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "46",
+      "line_identifier": "2-MB-3203825-BA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.4602,
+        0.36037,
+        0.467,
+        0.36998
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed connector 46 at the west end of the MB 2-inch line, reached through bleeds and a check valve. Partner sheet is not stated, so it is not inferred."
+    },
+    {
+      "id": "P44R2-OPC-5-LS8IN",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "5",
+      "line_identifier": "8-LS-3203823-AA22",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.4558,
+        0.20294,
+        0.4626,
+        0.21255
+      ],
+      "bbox_provenance": "review_approximate",
+      "confidence": 0.6,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Boxed connector at the west end of the 8-inch LS line, where the flow arrow points in. The raster label inside the box reads '15', not '5'. The box is a manual placement around that label and is not admissible as object provenance. Confirm the ID against the partner sheet."
+    },
+    {
+      "id": "P44R2-OPC-54-HDO3852",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "54",
+      "line_identifier": "2-HDO-3203852-AA21",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "bbox": [
+        0.808,
+        0.27077,
+        0.8148,
+        0.28038
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed connector 54 on 2-HDO-3203852-AA21, native-measured by contour. This is a different instance from Region 1 OPC-54 on 2-HDO-3203821 at x about 2072 native. Do not conflate."
+    },
+    {
+      "id": "P44R4-OPC-C007",
+      "direction": "in",
+      "other_drawing": "32-C-007 (the label text names the source; the partner sheet is not stated)",
+      "other_item": "32-C-007",
+      "line_identifier": "6-PL-3203703-BF51",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004"
+      ],
+      "bbox": [
+        0.038,
+        0.3273,
+        0.0798,
+        0.33889
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads FROM 32-C-007, which is explicit textual direction. The 6-inch line runs east to about x 1540 and turns south. The far end at the BF51 header is not located in Region 4."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "32-V-004",
+      "line_identifier": "2-BD-3203808-AA22",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004"
+      ],
+      "bbox": [
+        0.038,
+        0.6043,
+        0.0798,
+        0.61447
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads TO 32-V-004. Its direction relative to this sheet is not shown, so it is kept as unknown. 32-V-004 is not drawn in Region 4."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "32-V-004",
+      "line_identifier": "2-BD-3203807-AA22",
+      "source_regions": [
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN"
+      ],
+      "bbox": [
+        0.038,
+        0.84115,
+        0.0798,
+        0.84765
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads TO 32-V-004. The line runs east to about x 2330 and turns north. Its end is not located in Region 4 and direction is not shown."
+    },
+    {
+      "id": "P44R5-OPC-01",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203883-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.3313,
+        0.8218,
+        0.3403
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-02",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203884-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.3787,
+        0.822,
+        0.3886
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-03",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203885-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.4175,
+        0.8222,
+        0.4259
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-04",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-004",
+      "line_identifier": "2-PL-3203886-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.4471,
+        0.8222,
+        0.4556
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-05",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203887-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.4723,
+        0.8222,
+        0.4805
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-06",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203888-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.4932,
+        0.8222,
+        0.5031
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-07",
+      "direction": "unknown",
+      "other_drawing": "not stated on flag",
+      "other_item": "32-50-003",
+      "line_identifier": "2-PL-3203889-BF51",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.78,
+        0.5147,
+        0.8222,
+        0.5246
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-08",
+      "direction": "in",
+      "other_drawing": "32-PK-013 (partner sheet not stated)",
+      "other_item": "32-PK-013",
+      "line_identifier": "1-CH-3208009-AK11",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "bbox": [
+        0.783,
+        0.5401,
+        0.8236,
+        0.5486
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Text reads PHOSPHATE FROM 32-PK-013, which is explicit inbound direction. The 1-inch line enters from the west and crosses the 4-inch x 3547 run without a measured junction."
+    },
+    {
+      "id": "P44R5-OPC-09",
+      "direction": "out",
+      "other_drawing": "32-E-037",
+      "other_item": "32-E-037",
+      "line_identifier": "4-PL-3203806-BA51",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "bbox": [
+        0.7816,
+        0.7193,
+        0.8234,
+        0.7292
+      ],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Text reads HKGO TO 32-E-037, which is explicit outbound direction. The 4-inch line tag and the TO text are measured separately from the flag geometry."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "UR-01-4in-3804-continuation",
+      "kind": "process",
+      "visible_path_evidence": "4-PL-3203804-BF51 drops from the top header corner (native about x 2220, y 541-561) and runs down past the bottom edge of this region.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Far end is below the region edge (pump block area). Reconcile with Region 3."
+    },
+    {
+      "id": "UR-02-4in-3801-continuation",
+      "kind": "process",
+      "visible_path_evidence": "4-PL-3203801-BF51 runs horizontally at native about y 1599 from the bottom junction (x 2157) to the right edge of this region.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Continues to the right-hand header. Reconcile with Region 5. Its west end at the dashed loop is also not confirmed."
+    },
+    {
+      "id": "UR-03-6in-3803-west-end",
+      "kind": "process",
+      "visible_path_evidence": "6-PL-3203803-BF51 header runs from the PSE-A/PSE-B junctions west to a 6x4 reducer at native about x 1636-1655, y 1434, which abuts the dashed loop line.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "No explicit junction symbol at the loop tie, so the connection is not inferred."
+    },
+    {
+      "id": "UR-04-2in-3814-59",
+      "kind": "process",
+      "visible_path_evidence": "2-CD-3203814-AA51 leaves the boxed '59' connector and runs east with valves to about native x 1600, y 1454.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "The valve string ends at the 6x4 reducer area without an explicit tee to the 3803 header. Far end not inferred."
+    },
+    {
+      "id": "UR-05-2in-3836-label",
+      "kind": "process",
+      "visible_path_evidence": "2-PL-3203836-BF51 (160 C-ST) is labelled at native about x 1540-2040, y 665-690 next to VE-03801, with no drawn line to a far end.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Only a line identifier is shown. No path is drawn, so no route is established."
+    },
+    {
+      "id": "UR-06-2in-HDO-3821-west",
+      "kind": "process",
+      "visible_path_evidence": "2-HDO-3203821-AA21 runs from the boxed '54' connector west through three valves to about native x 1632, y 711, where it meets the dashed loop.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "The tie to the dashed loop has no explicit junction symbol. The connection is not inferred."
+    },
+    {
+      "id": "UR-07-1in-steam-out-branch",
+      "kind": "process",
+      "visible_path_evidence": "A 1-inch branch with valves drops from the loop near native x 1685, y 714-920 to a 'STEAM OUT' text label next to the vessel right side.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "'STEAM OUT' is text only and gives no connector or nozzle. The vessel nozzle tie is not confirmed."
+    },
+    {
+      "id": "UR-08-TT221-signal-continuation",
+      "kind": "signal",
+      "visible_path_evidence": "A signal stub leaves the top of the TT 221 bubble (native about y 454) upward past the region's top edge.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Signal destination is outside this region and is not recorded here."
+    },
+    {
+      "id": "UR-09-TW655-attachment",
+      "kind": "process",
+      "visible_path_evidence": "TW 655 bubble sits above the TWO-PHASE line area with no confirmed stub to the line.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "No explicit tap line is visible at native resolution in this region."
+    },
+    {
+      "id": "UR-10-TW611-PG682-attachment",
+      "kind": "process",
+      "visible_path_evidence": "TW 611 and PG 682 bubbles sit above the 2-inch/3-inch line at native about y 1568-1624, with no confirmed stub.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "The tap line to the pipe below is not confirmed in this region."
+    },
+    {
+      "id": "UR-11-TWO-PHASE-line-continuation",
+      "kind": "process",
+      "visible_path_evidence": "The TWO-PHASE line runs from a left vertical at native about x 1015 down toward the 3818-DA22 line, and rises at native about x 1885 to the vessel-top symmetrical piping. The line identifier and its end points are not shown.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Line identifier and the far ends are not confirmed. Its relation to the 6-inch vessel risers is not inferred."
+    },
+    {
+      "id": "UR-12-vessel-bottom-piping",
+      "kind": "process",
+      "visible_path_evidence": "Vessel-bottom piping with 2-inch valves, a 6x4 ECC, 3/4-inch drains and a 2-inch line that runs down past the region bottom (2-BD-3203809-DA22) and a left 3818-DA22 line.",
+      "source_regions": [
+        "P44_R1_HP_SG"
+      ],
+      "blocking_reason": "Lines leave the region at the bottom and left edges. The far ends are not established here."
+    },
+    {
+      "id": "UR-R2-01-PSV-discharge",
+      "kind": "process",
+      "visible_path_evidence": "PSV-202A and PSV-202B OUT 6 inch CL150 discharges head toward 10-V-3203826-AA21 above the region top.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "Discharge lines leave the region above y 424. Reconcile with the top-band region."
+    },
+    {
+      "id": "UR-R2-02-MIN-source",
+      "kind": "process",
+      "visible_path_evidence": "MIN. line feeds the right-end top nozzle from the west. Its source is an NC valve on a vertical near x about 3800.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "NC valve tag is not read on the raster, so NC-VLV-MIN is demoted from the endpoint inventory. Route RT-MIN4IN (MIN. line into the right-end top nozzle) has no source endpoint and is kept here only."
+    },
+    {
+      "id": "UR-R2-03-STEAMOUT-branch",
+      "kind": "process",
+      "visible_path_evidence": "1-inch STEAM OUT vertical with a check valve and valve terminates at the STEAM OUT atmosphere label.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "Header-side source of the 1-inch branch is not traced. The atmosphere endpoint is explicit."
+    },
+    {
+      "id": "UR-R2-04-4IN-junction-3845",
+      "kind": "process",
+      "visible_path_evidence": "Right-end bottom 4-inch line meets 4-PL-3203845-BA51 at about y 1469 with a westward arrow.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "Route RT-4IN-BR-3845 has no target endpoint and is kept here only. The continuation below y about 1469 is outside the region. Reconcile with Region 4 or 5."
+    },
+    {
+      "id": "UR-R2-05-connector-5-bounds",
+      "kind": "process",
+      "visible_path_evidence": "8-LS-3203823-AA22 terminates at boxed connector 5 at the region west edge.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "Connector 5 bbox is review_approximate. The raster label inside the box reads '15', not the inventoried ID '5'. Confirm the ID and native bounds against the partner sheet."
+    },
+    {
+      "id": "UR-R2-06-level-instruments",
+      "kind": "signal",
+      "visible_path_evidence": "LG 212, LT 212, and LC 212 are on the vessel left end. A dashed line from LT 212 runs up along x about 2950.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "LT 212 and LG 212 are native-measured. LC 212 is not seen on the raster and is demoted from the inventory. The LT dashed-signal terminus and the LG relation have no clear endpoint. Left unresolved."
+    },
+    {
+      "id": "UR-R2-07-4PL-3801-handoff",
+      "kind": "process",
+      "visible_path_evidence": "Region 1 UR-02 records 4-PL-3203801-BF51 at native y about 1599, crossing into this region from x 2300.",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "The line was not traced in Region 2 in this pass. Reconcile the handoff with Region 1 UR-02 and Region 5."
+    },
+    {
+      "id": "UR-R2-08-bleed-3-4in",
+      "kind": "process",
+      "visible_path_evidence": "3/4-inch bleed on the PSV-202A riser at about native (3250, 498).",
+      "source_regions": [
+        "P44_R2_LP_SG"
+      ],
+      "blocking_reason": "Bleed termination is not traced."
+    },
+    {
+      "id": "UR-R3-01-15A-SUCTION",
+      "kind": "process",
+      "visible_path_evidence": "Solid horizontal line at y about 2998 enters the 4-inch CL300 suction of pump 32-P-015A from the west, with the PG 642A tap on it.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The line continues west past the crop edge at x 1900. Its line identifier and far endpoint are not visible in this region. Reconcile with the Region 1 side."
+    },
+    {
+      "id": "UR-R3-02-15A-DISCHARGE",
+      "kind": "process",
+      "visible_path_evidence": "2-inch CL300 discharge leaves pump 32-P-015A north from the flange near (2220, 2905) and runs up past the top of this region.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The discharge leaves the region above y 2330, where the VE-03803 header is. Reconcile with the top-band region. No line identifier was read here."
+    },
+    {
+      "id": "UR-R3-03-15B-SUCTION",
+      "kind": "process",
+      "visible_path_evidence": "Solid horizontal line at y about 2998 enters the 4-inch CL300 suction of pump 32-P-015B, with the PG 643A tap on it.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The line runs west to about x 2900, where it meets the 32-P-015A pump area. The junction at that point is not resolved, so it is not joined to the 015A suction."
+    },
+    {
+      "id": "UR-R3-04-15B-DISCHARGE",
+      "kind": "process",
+      "visible_path_evidence": "2-inch CL300 discharge leaves pump 32-P-015B north from the flange near (3175, 2945) and runs up past the top of this region.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The discharge leaves the region above y 2330. The header it joins is outside this crop. No line identifier was read here."
+    },
+    {
+      "id": "UR-R3-05-15A-VENT",
+      "kind": "process",
+      "visible_path_evidence": "Vent valve (V) on the pump 32-P-015A casing drains down to the lower dashed line at y about 3095, which runs west toward the 2-inch 3203830-BF51 line.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The lower dashed line leaves the crop at x 1900 toward the 2-inch BF51 line. The far end is not in this region. The vent valve box is review_approximate."
+    },
+    {
+      "id": "UR-R3-06-15B-VENT",
+      "kind": "process",
+      "visible_path_evidence": "Vent valve (V) on the pump 32-P-015B casing drains down to the lower dashed line at y about 3095, which runs west to about x 2970.",
+      "source_regions": [
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The dashed line meets a vertical dashed run near x 2970 and a loop back to the 015B suction. That junction is not resolved, and the vent valve box is review_approximate."
+    },
+    {
+      "id": "UR-R4-01-C007-BF51",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-C007 (FROM 32-C-007), the 6-inch PL-3203703-BF51 line runs east to about x 1540, turns south, and meets a horizontal solid/dashed double line near native y 1985 to 1995.",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004",
+        "P44_R4_MIDBAND_BF51"
+      ],
+      "blocking_reason": "The header continues beyond Region 4 toward the BF51 header area. Its far end and any branch are not located in this region. Reconcile on the page-44 pass."
+    },
+    {
+      "id": "UR-R4-02-HPBD-TO-V004",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-HPBD, the 2-BD-3203808-AA22 line runs east to a NOTE 8 valve/FS symbol near x 1280, then north to a 3/4-inch bowtie, valve 32-Z-004, and the double line near y 1990.",
+      "source_regions": [
+        "P44_R4_LEFT_C007_V004",
+        "P44_R4_MIDBAND_BF51"
+      ],
+      "blocking_reason": "The NOTE 8 valve/FS, the 3/4-inch bowtie, and valve 32-Z-004 were not native-measured as endpoints. The destination 32-V-004 is not drawn here. No complete route is defensible."
+    },
+    {
+      "id": "UR-R4-03-LPBD-TO-V004",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-LPBD, the 2-BD-3203807-AA22 line runs east to about x 2330 and turns north.",
+      "source_regions": [
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN"
+      ],
+      "blocking_reason": "The north-turn destination is not located in Region 4. It may run into the Region 3 band near y 2976 to 2999, but no explicit continuity is shown. Not connected."
+    },
+    {
+      "id": "UR-R4-04-R3-VENT-TO-BF51",
+      "kind": "process",
+      "visible_path_evidence": "The 3/4-inch vent valves VE-03806 and VE-03807 with a 6-inch vertical run near x 2950 to 3000 and y 2000 to 2360 are visible at the Region 3 handoff.",
+      "source_regions": [
+        "P44_R4_MIDBAND_BF51",
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "The vent valves were not native-measured as endpoints in this pass. The continuation toward the BF51 header is not drawn as explicit continuity. Matches Region 3 UR-R3 vent handoffs. Not connected."
+    },
+    {
+      "id": "UR-R4-05-R3-SUCTION-WEST",
+      "kind": "process",
+      "visible_path_evidence": "The Region 3 suction route for 32-P-015A/B leaves west, near the y 2998 band, which lies inside P44_R4_LEFT_LOWER_LP_BLOWDOWN.",
+      "source_regions": [
+        "P44_R4_LEFT_LOWER_LP_BLOWDOWN",
+        "P44_R3_PUMPS"
+      ],
+      "blocking_reason": "Region 4 did not confirm a line identifier or continuity for this route at y 2998. It was not connected to the LP blowdown connector. Reconcile with Region 1 and Region 3 on the page-44 pass."
+    },
+    {
+      "id": "UR-R5-01",
+      "kind": "process",
+      "visible_path_evidence": "The BF51 spine horizontal at y about 2350 continues west past VLV-2350 toward x about 3300.",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "blocking_reason": "Continues into the Region 3 VE-03804/05 area. Cross-region continuity is reconciled on the page-44 pass. Not connected by coordinates or service names."
+    },
+    {
+      "id": "UR-R5-02",
+      "kind": "process",
+      "visible_path_evidence": "The top of the 4-PL-3203845-BA51 vertical at the NC valve and the horizontal above it run toward the x 3547 run near y 1040.",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "blocking_reason": "Region 2 owns this top section and the UR-R2-04 4IN-junction-3845 handoff. Not connected here."
+    },
+    {
+      "id": "UR-R5-03",
+      "kind": "process",
+      "visible_path_evidence": "The 4-inch x 3547 run is continuous from y 1485 to 2540. Its ink run breaks at the 1-CH-3208009-AK11 crossing near y 1925.",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS",
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "blocking_reason": "The crossing has no measured junction and the lower segment is not ink-contiguous. Left for the page-level junction check."
+    },
+    {
+      "id": "UR-R5-04",
+      "kind": "process",
+      "visible_path_evidence": "The 1-CH-3208009-AK11 line feeds connector 32-50-080 from the west near y 1925.",
+      "source_regions": [
+        "P44_R5_UPPER_FLAG_TAPS"
+      ],
+      "blocking_reason": "Continues west beyond x 3050, outside Region 5. Not connected here."
+    },
+    {
+      "id": "UR-R5-05",
+      "kind": "signal",
+      "visible_path_evidence": "TT-224 has a short tap at x about 3621 between y 2533 and 2553 to the 4-PL-3203806-BA51 line.",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "blocking_reason": "The 4-inch tag box overlaps the tap, so the line endpoint was not separately measured."
+    },
+    {
+      "id": "UR-R5-06",
+      "kind": "process",
+      "visible_path_evidence": "The 32 / 038-07 diamond at about x 3350-3405, y 2373-2423 is a drawing-reference marker.",
+      "source_regions": [
+        "P44_R5_LOWER_BF51_TI_PG_3806"
+      ],
+      "blocking_reason": "Not a connector or endpoint. It lies inside the Region 3 bbox and is left to reconciliation."
+    }
+  ]
+}

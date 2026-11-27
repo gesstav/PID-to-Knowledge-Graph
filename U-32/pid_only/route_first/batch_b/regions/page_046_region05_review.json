@@ -1,0 +1,183 @@
+{
+  "page": 46,
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "region": 5,
+  "native_region_px": [0, 2790, 4200, 3532],
+  "region_crop_px": [0, 2790, 4200, 3532],
+  "region_selection_basis": "Bottom band of the sheet below the y=2790 cut from Regions 3 and 4, spanning the full width to the x=4200 sheet edge. Contains the PG 666/667/668 and TG 623/624/625 bubbles, the EBV(B) valves on three vertical lines (x=2670, x=3075, x=3819), the 3/4-inch valve branches and instrument connections at y~2800-2860, five off-sheet destination boxes at y 3280-3364, dotted signal chains at x~3269 and x~3443, and the descriptive text of the 32-50-049 LC-254 flag. The x=4174 vertical is the margin ruler, not a process line.",
+  "graph_approved": false,
+  "topology_approved": false,
+  "page_level_status": "NOT_FINAL",
+  "reconciliation_notes": [
+    "Bubble confirmation. Six PG/TG bubbles were found by HoughCircles (centres at (2593,2950), (2593,3031), (2998,2951), (2998,3031), (3742,2950), (3742,3031), r=30). Each was confirmed by overlay on the native raster; none is accepted from Hough alone.",
+    "Destination boxes. Five boxes at y 3280-3364 were measured from horizontal runs and confirmed by zoom. Box text is read as: TO INTERMEDIATE TANKAGE (4-PL-7002020-BA21), LKGD TO TANKAGE (6-PL-7002012-BA21), SIGNAL FROM 60-TI-106 ON TK-06 (DWG 200-60-50-KE-10), LKGD FROM TANKAGE TK-11 (HOLD 1), LKGD TO HYDROCRACKING UNIT (6-PL-7001003-BA51).",
+    "32-50-049 LC-254 flag text. The Region 4 bbox [3966,2747,4161,2776] covers only the tag box. The descriptive text LEVEL SIGNAL / FROM LC-254 sits below that box at about y 2783-2818 and falls in this region. It is recorded here as a continuation endpoint of P46R4-FLAG-32-50-049-LC254 and is not merged with the other two 32-50-049 occurrences. Region 4 is not edited.",
+    "Seam at y=2790, x=3819. The solid vertical runs continuously from Region 4 (2620-2789) through the seam to 2833, with an instrument glyph gap at 2834-2842, then 2843-3142. Continuity is measured. The label conflict is recorded: Region 4 reads 6-PL-3204001 on this column, while the box at its foot reads 6-PL-7001003-BA51. Identity is not merged.",
+    "Seam at y=2790, x=2670 and x=3075. Each vertical has a measured solid segment ending at 2756 in Region 4 and a second solid segment starting at 2788 here. The 31 px gap 2757-2787 is unclassified. The horizontal 3/4-inch run at y=2800 joins x=2670 at its corner. No solid joining run was measured for x=3075.",
+    "Label conflicts with Region 4 for the two left-side verticals. Region 4 records x=2670 as 4-PL-3204005 and x=3075 as 6-PL-3204002 (label not read at that segment). The destination boxes here read 4-PL-7002020-BA21 and 6-PL-7002012-BA21. These are not reconciled. They are logged as UR-P46-R5-06 and UR-P46-R5-07.",
+    "Dotted signal chains at x~3269 (to box SIGNAL FROM 60-TI-106) and x~3443 (to box LKGD FROM TANKAGE TK-11, HOLD 1) were detected visually as chains of small circles and are not measured as solid lines. Region 4 lists a third dotted vertical at x=3496 that is not seen in this region at box level. It is logged as an open cross-check, not a match."
+  ],
+  "targeted_regions": [3, 4],
+  "discovered_endpoints": [
+    {"id": "P46R5-PG-666", "type": "instrument_bubble", "tag": "PG 666", "bbox_px": [2563, 2920, 2623, 2980], "binding": "UNIQUE"},
+    {"id": "P46R5-TG-623", "type": "instrument_bubble", "tag": "TG 623", "bbox_px": [2563, 3001, 2623, 3061], "binding": "UNIQUE"},
+    {"id": "P46R5-PG-667", "type": "instrument_bubble", "tag": "PG 667", "bbox_px": [2968, 2921, 3028, 2981], "binding": "UNIQUE"},
+    {"id": "P46R5-TG-624", "type": "instrument_bubble", "tag": "TG 624", "bbox_px": [2968, 3001, 3028, 3061], "binding": "UNIQUE"},
+    {"id": "P46R5-PG-668", "type": "instrument_bubble", "tag": "PG 668", "bbox_px": [3712, 2920, 3772, 2980], "binding": "UNIQUE"},
+    {"id": "P46R5-TG-625", "type": "instrument_bubble", "tag": "TG 625", "bbox_px": [3712, 3001, 3772, 3061], "binding": "UNIQUE"},
+    {"id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "type": "off_sheet_destination_box", "tag": "4-PL-7002020-BA21", "bbox_px": [2565, 3280, 2775, 3364], "binding": "UNIQUE"},
+    {"id": "P46R5-BOX-LKGD-TO-TANKAGE", "type": "off_sheet_destination_box", "tag": "6-PL-7002012-BA21", "bbox_px": [2934, 3280, 3143, 3364], "binding": "UNIQUE"},
+    {"id": "P46R5-BOX-SIGNAL-FROM-60-TI-106", "type": "off_sheet_destination_box", "tag": "DWG 200-60-50-KE-10", "bbox_px": [3164, 3280, 3374, 3364], "binding": "UNIQUE"},
+    {"id": "P46R5-BOX-LKGD-FROM-TK-11", "type": "off_sheet_destination_box", "tag": "HOLD 1", "bbox_px": [3394, 3280, 3604, 3364], "binding": "UNIQUE"},
+    {"id": "P46R5-BOX-LKGD-TO-HYDROCRACKING", "type": "off_sheet_destination_box", "tag": "6-PL-7001003-BA51", "bbox_px": [3714, 3280, 3923, 3364], "binding": "UNIQUE"},
+    {"id": "P46R5-FLAG-32-50-049-LC254-TEXT", "type": "flag_text_continuation", "tag": "32-50-049", "text": "LEVEL SIGNAL FROM LC-254", "bbox_px": [4015, 2783, 4162, 2818], "binding": "CONTINUATION_OF_P46R4-FLAG-32-50-049-LC254", "crosses_region_boundary_y": 2790, "boundary_note": "Text top 2783-2789 lies in the Region 4 band; the full text is recorded here to keep the label whole."}
+  ],
+  "off_page_connectors": [
+    {"id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "tag": "TO INTERMEDIATE TANKAGE (START-UP/SHUTDOWN)", "text": "DWG 01990-70-50-002 2/2; LINE 4-PL-7002020-BA21", "bbox_px": [2565, 3280, 2775, 3364], "connector_type": "off_sheet_outbound_box", "destination_drawing": "01990-70-50-002 sheet 2/2", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-TO-TANKAGE", "tag": "LKGD TO TANKAGE", "text": "DWG 01990-70-50-002 2/2; LINE 6-PL-7002012-BA21", "bbox_px": [2934, 3280, 3143, 3364], "connector_type": "off_sheet_outbound_box", "destination_drawing": "01990-70-50-002 sheet 2/2", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-SIGNAL-FROM-60-TI-106", "tag": "SIGNAL FROM 60-TI-106 ON TK-06", "text": "DWG 200-60-50-KE-10", "bbox_px": [3164, 3280, 3374, 3364], "connector_type": "off_sheet_inbound_signal", "destination_drawing": "200-60-50-KE-10", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-FROM-TK-11", "tag": "LKGD FROM TANKAGE TK-11", "text": "(HOLD 1)", "bbox_px": [3394, 3280, 3604, 3364], "connector_type": "off_sheet_inbound_box", "destination_drawing": "not identified (HOLD 1)", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-TO-HYDROCRACKING", "tag": "LKGD TO HYDROCRACKING UNIT", "text": "DWG 01990-70-50-001; LINE 6-PL-7001003-BA51", "bbox_px": [3714, 3280, 3923, 3364], "connector_type": "off_sheet_outbound_box", "destination_drawing": "01990-70-50-001", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-FLAG-32-50-049-LC254-TEXT", "tag": "32-50-049", "text": "LEVEL SIGNAL FROM LC-254", "bbox_px": [4015, 2783, 4162, 2818], "connector_type": "continuation_flag_text", "destination_drawing": "LC-254 (controller reference, drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as the Region 2 LKGD flag and the Region 4 SPONGE flag. Kept as separate occurrences."}
+  ],
+  "signals_traced": [
+    {"id": "SIG-P46R5-PG666-TG623-X2670", "description": "PG 666 and TG 623 bubbles each attach by a short horizontal stub to the x=2670 vertical (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+    {"id": "SIG-P46R5-PG667-TG624-X3075", "description": "PG 667 and TG 624 bubbles each attach by a short horizontal stub to the x=3075 vertical (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+    {"id": "SIG-P46R5-PG668-TG625-X3819", "description": "PG 668 and TG 625 bubbles each attach by a short horizontal stub to the x=3819 vertical (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+    {"id": "SIG-P46R5-DOTTED-X3269", "description": "Dotted chain at x~3269 runs from the region top to the top of box SIGNAL FROM 60-TI-106 ON TK-06 (visual). Its upper continuation into Region 4 is not confirmed.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+    {"id": "SIG-P46R5-DOTTED-X3443", "description": "Dotted chain at x~3443 runs from the region top to the top of box LKGD FROM TANKAGE TK-11 (HOLD 1) (visual). Its upper continuation into Region 4 is not confirmed.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+    {"id": "SIG-P46R5-DASHED-LKGD-TANKAGE", "description": "A dashed line runs parallel to the solid arrow at x~3090 from the EBV(B) valve down toward the LKGD TO TANKAGE box (visual). It is not measured and its identity is not resolved.", "status": "VISUAL_ONLY", "source": "visual"}
+  ],
+  "routes": [
+    {
+      "id": "R5-LINE-4PL7002020-BA21",
+      "service_tag": "4-PL-7002020-BA21 (box label) / 4-PL-3204005 (Region 4 label at x=2670, unreconciled)",
+      "measured_segments": [
+        {"col_x_px": 2670, "y_span_px": [2788, 2833]},
+        {"col_x_px": 2670, "y_span_px": [2843, 3142]},
+        {"col_x_px": 2670, "y_span_px": [3173, 3280]}
+      ],
+      "gaps": [
+        {"col_x_px": 2670, "y_span_px": [2757, 2787], "reason": "unclassified gap at the Region 4 seam, 31 px"},
+        {"col_x_px": 2670, "y_span_px": [2834, 2842], "reason": "instrument connection glyph at y~2838"},
+        {"col_x_px": 2670, "y_span_px": [3143, 3172], "reason": "EBV(B) valve glyph"}
+      ],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": ["Upper end at the y=2790 seam is open at 2757-2787 against the Region 4 segment ending at 2756."],
+      "unresolved_items": ["Junction at (2670,2800) with the horizontal 3/4-inch run: tee or elbow not classified.", "Flow direction not measured. No arrowhead recorded."]
+    },
+    {
+      "id": "R5-LINE-6PL7002012-BA21",
+      "service_tag": "6-PL-7002012-BA21 (box label); Region 4 read 6-PL-3204002 at x=3075 (unreconciled)",
+      "measured_segments": [
+        {"col_x_px": 3075, "y_span_px": [2788, 2833]},
+        {"col_x_px": 3075, "y_span_px": [2843, 3142]},
+        {"col_x_px": 3075, "y_span_px": [3173, 3280]}
+      ],
+      "gaps": [
+        {"col_x_px": 3075, "y_span_px": [2757, 2787], "reason": "unclassified gap at the Region 4 seam, 31 px"},
+        {"col_x_px": 3075, "y_span_px": [2834, 2842], "reason": "instrument connection glyph at y~2838"},
+        {"col_x_px": 3075, "y_span_px": [3143, 3172], "reason": "EBV(B) valve glyph"}
+      ],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": ["Upper end at the y=2790 seam is open at 2757-2787 against the Region 4 segment ending at 2756."],
+      "unresolved_items": ["Junction with the 3/4-inch branch at y~2810 is not classified.", "The dashed parallel line beside the arrow is visual only."]
+    },
+    {
+      "id": "R5-LINE-6PL7001003-BA51",
+      "service_tag": "6-PL-7001003-BA51 (box label); Region 4 read 6-PL-3204001 on this column (unreconciled)",
+      "measured_segments": [
+        {"col_x_px": 3819, "y_span_px": [2740, 2833]},
+        {"col_x_px": 3819, "y_span_px": [2843, 3142]},
+        {"col_x_px": 3819, "y_span_px": [3173, 3280]}
+      ],
+      "gaps": [
+        {"col_x_px": 3819, "y_span_px": [2834, 2842], "reason": "instrument connection glyph at y~2838"},
+        {"col_x_px": 3819, "y_span_px": [3143, 3172], "reason": "EBV(B) valve glyph"}
+      ],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": ["Continuous through the y=2790 seam (solid from 2740 in this region, Region 4 solid to 2789)."],
+      "unresolved_items": ["Label conflict with Region 4 (6-PL-3204001) is not merged.", "Flow direction not measured."]
+    },
+    {
+      "id": "R5-HORIZ-3-4IN-Y2800",
+      "service_tag": "3/4-inch piping (not labelled in measured segment)",
+      "measured_segments": [
+        {"row_y_px": 2800, "x_span_px": [2670, 2715]},
+        {"row_y_px": 2800, "x_span_px": [2747, 2909]}
+      ],
+      "gaps": [{"row_y_px": 2800, "x_span_px": [2716, 2746], "reason": "gate valve glyph at x~2730"}],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": ["East end at x=2909 steps up as a stub into Region 4 (see R5-STUB-2909)."],
+      "unresolved_items": ["Connection to the x=2670 line at its corner is unclassified."]
+    },
+    {
+      "id": "R5-STUB-2909",
+      "service_tag": "unlabelled stub",
+      "measured_segments": [{"col_x_px": 2909, "y_span_px": [2740, 2800]}],
+      "gaps": [],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": ["Runs up into the Region 4 band (y<2790). The continuation above 2740 was not measured in the Region 4 scan (threshold 120 px)."],
+      "unresolved_items": ["Terminal of the stub above y=2740 is unknown."]
+    },
+    {
+      "id": "R5-DRAIN-X2792",
+      "service_tag": "3/4-inch drain branch (not labelled)",
+      "measured_segments": [{"col_x_px": 2792, "y_span_px": [2800, 2821]}, {"col_x_px": 2792, "y_span_px": [2836, 2839]}],
+      "gaps": [{"col_x_px": 2792, "y_span_px": [2822, 2835], "reason": "valve glyph"}],
+      "status": "PARTIAL_UNRESOLVED",
+      "handoffs": [],
+      "unresolved_items": ["Downstream terminal of the drain branch is not measured."]
+    },
+    {
+      "id": "R5-DOTTED-X3269",
+      "service_tag": "dotted signal (visual only)",
+      "measured_segments": [],
+      "gaps": [],
+      "status": "VISUAL_ONLY",
+      "handoffs": ["Runs to the top of box SIGNAL FROM 60-TI-106 ON TK-06 at y=3280. The continuation above y=2790 is not confirmed."],
+      "unresolved_items": ["Signal identity not confirmed. Not merged with any Region 4 dotted vertical."]
+    },
+    {
+      "id": "R5-DOTTED-X3443",
+      "service_tag": "dotted signal (visual only)",
+      "measured_segments": [],
+      "gaps": [],
+      "status": "VISUAL_ONLY",
+      "handoffs": ["Runs to the top of box LKGD FROM TANKAGE TK-11 (HOLD 1) at y=3280. The continuation above y=2790 is not confirmed."],
+      "unresolved_items": ["Region 4 lists a dotted vertical at x=3496 that does not appear at this box. Cross-check only."]
+    }
+  ],
+  "junction_manifold_tracing": [
+    {"id": "J-R5-2670-2800", "location_px": [2670, 2800], "members": ["x=2670 vertical (seam segment 2788-2833)", "horizontal 3/4-inch run y=2800 (2670-2715)"], "status": "UNRESOLVED_JUNCTION_TYPE"},
+    {"id": "J-R5-3075-2810", "location_px": [3075, 2810], "members": ["x=3075 vertical", "3/4-inch valve branch at y~2810 (west)"], "status": "UNRESOLVED_JUNCTION_TYPE"},
+    {"id": "J-R5-3819-SEAM", "location_px": [3819, 2790], "members": ["x=3819 vertical (Region 4 solid to 2789)", "x=3819 vertical (Region 5 solid from 2740)"], "status": "CONTINUOUS_MEASURED"}
+  ],
+  "orientation_evidence": [
+    {"id": "ORI-R5-EBV-VALVES", "evidence": "EBV(B) valves on x=2670, x=3075 and x=3819 are drawn in the flow direction toward the destination boxes (visual)", "status": "VISUAL_ONLY"},
+    {"id": "ORI-R5-ARROWS-BOXES", "evidence": "Solid arrowheads point down into the box tops for the three outbound lines (visual)", "status": "VISUAL_ONLY"}
+  ],
+  "handoff_records": [
+    {"id": "H-R5-R4-4PL7002020-X2670", "boundary": "y=2790", "col_x_px": 2670, "to_region": 4, "status": "OPEN_GAP_31PX", "note": "Region 4 ends at 2756 and Region 5 starts at 2788. Label conflict 4-PL-3204005 vs 4-PL-7002020-BA21."},
+    {"id": "H-R5-R4-6PL7002012-X3075", "boundary": "y=2790", "col_x_px": 3075, "to_region": 4, "status": "OPEN_GAP_31PX", "note": "Region 4 ends at 2756 and Region 5 starts at 2788. Label conflict 6-PL-3204002 vs 6-PL-7002012-BA21."},
+    {"id": "H-R5-R4-6PL7001003-X3819", "boundary": "y=2790", "col_x_px": 3819, "to_region": 4, "status": "CONTINUATION_SOLID", "note": "Solid through the seam. Label conflict 6-PL-3204001 vs 6-PL-7001003-BA51."},
+    {"id": "H-R5-R4-STUB-2909", "boundary": "y=2790", "col_x_px": 2909, "to_region": 4, "status": "OPEN_STUB", "note": "Stub at x=2909 runs from 2800 up to 2740 into Region 4 and is not classified there."},
+    {"id": "H-R5-R4-FLAG-32-50-049-LC254", "boundary": "y=2790", "col_x_px": 4015, "to_region": 4, "status": "TEXT_CONTINUATION", "note": "Descriptive text below the Region 4 tag box. The Region 4 bbox is not extended."},
+    {"id": "H-R5-R4-DOTTED-X3269-X3443", "boundary": "y=2790", "col_x_px": 3269, "to_region": 4, "status": "OPEN_CONTINUATION", "note": "Dotted chains at x~3269 and x~3443 are not confirmed above the seam."}
+  ],
+  "unresolved_routes": [
+    {"id": "UR-P46-R5-01", "description": "Gap 2757-2787 on x=2670 and x=3075 at the Region 4 seam is unclassified (31 px).", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-02", "description": "Junction at (2670,2800) between the vertical and the 3/4-inch horizontal run is not classified (tee or elbow).", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-03", "description": "Stub at x=2909 (2740-2800) continues into Region 4 and its terminal is unknown.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-04", "description": "Drain branch at x=2792 (2800-2839) ends without a measured terminal.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-05", "description": "Dotted chains at x~3269 and x~3443 run into the top of boxes 3 and 4. Upper continuation and identity are not confirmed. Region 4 x=3496 not confirmed here.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-06", "description": "Line label conflict at x=2670: Region 4 4-PL-3204005 vs box 4-PL-7002020-BA21. Not merged.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-07", "description": "Line label conflict at x=3075: Region 4 6-PL-3204002 vs box 6-PL-7002012-BA21. Not merged.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-08", "description": "Line label conflict at x=3819: Region 4 6-PL-3204001 vs box 6-PL-7001003-BA51. Not merged.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-09", "description": "Dashed line parallel to the solid arrow near x~3090 at the LKGD TO TANKAGE box is visual only and unclassified.", "status": "UNRESOLVED"},
+    {"id": "UR-P46-R5-10", "description": "The 32-50-049 LC-254 descriptive text lies outside the Region 4 flag bbox. The flag occurrence is not merged with the other 32-50-049 flags.", "status": "UNRESOLVED"}
+  ],
+  "semantic_candidates": []
+}

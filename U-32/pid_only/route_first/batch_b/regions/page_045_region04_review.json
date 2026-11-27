@@ -1,0 +1,272 @@
+{
+ "page": 45,
+ "drawing_number": "222-32-50-039",
+ "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 4: right-hand process column (native raster x 3800-5000, y 0-2600): off-page flags 32-50-041/069/076, the 4-PL-3203911 turn-down, and the Detail A inset with PSV-601B/C and connectors 59/54/59",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Region 4 bounds were chosen by engineering continuity: the process lines that leave Regions 2 and 3 at x=3800 (6-PL-3204103, 4-PL-3204102, 3-HC-3203926-D, 4-PL-3203911 and the LC-426 high-level signal) all terminate at off-page flags or at the Detail A inset in this column. The bottom bound y=2600 matches Region 3, and the 4-PL-3203911 vertical is handed off there to the bottom band. Regions 1-3 were read back and not modified. The title block, revision block, nomenclature, design data and general/specific notes (x>4080 at y<2100 and the title block at y>2560) are non-process and were not traced. Left-edge matches: HO-R4-L-6PL3204103 and HO-R4-L-4PL3204102 match Region 2 unresolved routes UR-P45-R2-01 and UR-P45-R2-02 (native rows 462-471 and 748-756 at x=3797-3800). HO-R4-L-3HC3926 matches Region 3 HO-R3-R-2PHASE-3HC (row 1823). HO-R4-L-4PL3911 matches HO-R3-R-4PL3911 (row 2228). Region 3 HO-R3-R-UNID-2411 is identified in this region as the signal line that terminates at off-page flag 32-50-076 (HIGH LEVEL SIGNAL FROM LC-426); the marker circles on the line are not interpreted. Two flags carry the same tag 32-50-041 at different native positions; identity is not asserted. Connectors 59, 54 and 59 in Detail A are distinct from the Region 2 and Region 3 connectors with the same tags. Detail A internal piping, the PSV-601B/C inlet and outlet, and the unlabelled central square are not traced. topology_approved and graph_approved remain false.",
+ "targeted_regions": [
+  {
+   "id": "P45_R4_RIGHT_COLUMN_DETAIL_A",
+   "purpose": "Right-hand process column: BPA bypass/supply flags 32-50-041 (two), CONDENSATE TO 32-V-033 flag 32-50-069, HIGH LEVEL SIGNAL FROM LC-426 flag 32-50-076, the 4-PL-3203911 turn-down to the bottom band, and the Detail A inset (32-F-200A/B) with PSV-601B/C and connectors 59/54/59",
+   "bbox": [0.76, 0.0, 1.0, 0.73613],
+   "native_bounds_px": [3800, 0, 5000, 2600]
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "P45R4-OPC-041-6PL",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-041",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.773, 0.12656, 0.8132, 0.13562],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Upper off-page flag labelled BPA BYPASS FROM 32-P-014A/B. Native-measured object bbox; the 6-inch walls at rows 462-463 and 470-471 run into it from the Region 2 edge. Partner sheet not identified."
+  },
+  {
+   "id": "P45R4-OPC-041-4PL",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-041",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.773, 0.20753, 0.8132, 0.21659],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Lower off-page flag labelled BPA FROM 32-P-014A/B. Native-measured object bbox; the 4-inch walls at rows 748 and 756 run into it from the Region 2 edge. Same tag as the upper flag at a different position; identity not asserted. Partner sheet not identified."
+  },
+  {
+   "id": "P45R4-OPC-069",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-069",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.773, 0.51189, 0.8132, 0.52095],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled CONDENSATE TO 32-V-033. The 3-HC-3203926-D line runs into it along row 1823-1824 from the Region 3 edge. Partner sheet not identified."
+  },
+  {
+   "id": "P45R4-OPC-076",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-076",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.773, 0.67809, 0.8132, 0.68715],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled HIGH LEVEL SIGNAL FROM LC-426. The signal line at rows 2410-2411 runs into it from the Region 3 edge. Partner (LC-426) not on this page."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-L",
+   "category": "connector",
+   "kind": "connector_square",
+   "tag": "59",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.849, 0.62429, 0.855, 0.63279],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square connector 59 at the left of the Detail A inset, reached by a SLOPE CSD line with a leftward arrow. Partner unresolved; not the same object as Region 2 or Region 3 connector 59."
+  },
+  {
+   "id": "P45R4-DA-OPC-54",
+   "category": "connector",
+   "kind": "connector_square",
+   "tag": "54",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.8986, 0.62712, 0.9046, 0.63562],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square connector 54 at the top of the Detail A inset, on the vertical BA51/AA21 line. Partner unresolved."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-B",
+   "category": "connector",
+   "kind": "connector_square",
+   "tag": "59",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.9424, 0.70555, 0.9484, 0.71404],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square connector 59 at the lower right of the Detail A inset, on the AA51 line with the BA51 label. Partner unresolved; distinct from connector 59-L."
+  },
+  {
+   "id": "P45R4-PSV-601BC",
+   "category": "instrument",
+   "kind": "pressure_safety_valve",
+   "tag": "32-PSV-601B/C",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.8776, 0.62656, 0.8806, 0.6308],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Relief valve symbol at the top-left of the Detail A inset, native-measured symbol bbox. Its label box (native 4531-4661, 2130-2232) is separate and is recorded in the sidecar. Inlet and outlet not traced."
+  },
+  {
+   "id": "P45R4-DA-SQ-UNLABELLED",
+   "category": "equipment",
+   "kind": "unlabelled_square",
+   "tag": "UNLABELLED (detail title 32-F-200A/B)",
+   "source_regions": ["P45_R4_RIGHT_COLUMN_DETAIL_A"],
+   "bbox": [0.9044, 0.67497, 0.9178, 0.69253],
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Unlabelled central square inside the Detail A inset. The detail title names 32-F-200A/B; the square itself carries no tag, so the identity is not asserted. Its nozzles and attachments are not traced."
+  }
+ ],
+ "off_page_connectors": [
+  {
+   "id": "P45R4-OPC-041-6PL",
+   "tag": "32-50-041",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Flag reads BPA BYPASS FROM 32-P-014A/B. Partner sheet not identified from this region's evidence."
+  },
+  {
+   "id": "P45R4-OPC-041-4PL",
+   "tag": "32-50-041",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Flag reads BPA FROM 32-P-014A/B. Same tag as the upper flag, different position; not asserted to be the same object."
+  },
+  {
+   "id": "P45R4-OPC-069",
+   "tag": "32-50-069",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Flag reads CONDENSATE TO 32-V-033. Partner sheet not identified."
+  },
+  {
+   "id": "P45R4-OPC-076",
+   "tag": "32-50-076",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Flag reads HIGH LEVEL SIGNAL FROM LC-426. LC-426 is not on this page; partner sheet not identified."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-L",
+   "tag": "59",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Connector 59 in the Detail A inset. Partner not identified; not inferred from the Region 2 or Region 3 connectors with the same tag."
+  },
+  {
+   "id": "P45R4-DA-OPC-54",
+   "tag": "54",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Connector 54 in the Detail A inset. Partner not identified; not inferred from Region 2 connector 54."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-B",
+   "tag": "59",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Connector 59 at the lower right of the Detail A inset. Partner not identified."
+  }
+ ],
+ "signals_traced": [
+  {
+   "id": "SIG-R4-01",
+   "route": "HIGH LEVEL SIGNAL FROM LC-426 to off-page flag 32-50-076",
+   "status": "EDGE_CROSSING_AND_PARTIAL",
+   "evidence": "Horizontal signal line at rows 2410-2411 from the Region 3 edge (x=3800) to flag 32-50-076 (x=3865). Two small circle markers sit on the line near x 3800 and x 3843. They are not interpreted, and the signal's upstream LC-426 end is off page."
+  }
+ ],
+ "routes": [
+  {
+   "id": "RT-R4-6PL3204103",
+   "line": "6-PL-3204103-BF51 (359 C-ST) continuation to BPA bypass flag",
+   "status": "ENDS_AT_OFF_PAGE_CONNECTOR",
+   "handoffs": ["left edge at native (3800,466) matches Region 2 UR-P45-R2-01"],
+   "end": "P45R4-OPC-041-6PL",
+   "note": "Walls at rows 462-463 and 470-471 run continuously from the Region 2 edge into the flag. Flow direction shown by the flag arrow only (visual)."
+  },
+  {
+   "id": "RT-R4-4PL3204102",
+   "line": "4-PL-3204102-BF51 (359 C-ST) continuation to BPA flag",
+   "status": "ENDS_AT_OFF_PAGE_CONNECTOR",
+   "handoffs": ["left edge at native (3800,748) matches Region 2 UR-P45-R2-02"],
+   "end": "P45R4-OPC-041-4PL",
+   "note": "Walls at rows 748 and 756 run from the Region 2 edge into the flag."
+  },
+  {
+   "id": "RT-R4-3HC3926",
+   "line": "3-HC-3203926-D (263 C-HC) continuation to CONDENSATE TO 32-V-033 flag",
+   "status": "ENDS_AT_OFF_PAGE_CONNECTOR",
+   "handoffs": ["left edge at native (3800,1823) matches Region 3 HO-R3-R-2PHASE-3HC"],
+   "end": "P45R4-OPC-069",
+   "note": "Continuous run at rows 1823-1824 from the Region 3 edge into the flag."
+  },
+  {
+   "id": "RT-R4-SIG-LC426",
+   "line": "HIGH LEVEL SIGNAL FROM LC-426 (signal line to flag 32-50-076)",
+   "status": "ENDS_AT_OFF_PAGE_CONNECTOR_MARKERS_UNINTERPRETED",
+   "handoffs": ["left edge at native (3800,2410) matches Region 3 HO-R3-R-UNID-2411"],
+   "end": "P45R4-OPC-076",
+   "note": "Identity resolved by the flag tag. Circle markers near x 3800 and 3843 are not interpreted."
+  },
+  {
+   "id": "RT-R4-4PL3911",
+   "line": "4-PL-3203911-BA51 (90 C-ST) branch from the Region 3 edge",
+   "status": "EDGE_CROSSING_AND_PARTIAL",
+   "handoffs": ["left edge at native (3800,2228) matches Region 3 HO-R3-R-4PL3911", "bottom edge at native (3818-3827,2600) into the bottom band"],
+   "note": "Horizontal at rows 2228-2229 from x 3800 to x 3827 turns down into a vertical pair: solid wall at x 3818-3819 and dashed wall at x 3826-3827, both continuous from y 2230 to y 2600. Arrowhead near (3810,2222) is visual only. Far end is in the bottom band."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {
+   "id": "JM-R4-01",
+   "location": "native (3818-3827, 2228) 4-PL-3203911 turn-down",
+   "type": "process_bend",
+   "status": "COMPLETE_IN_REGION",
+   "evidence": "Single continuous path from the left edge along row 2228 that turns down into the vertical pair. No branch is visible inside the region."
+  },
+  {
+   "id": "JM-R4-02",
+   "location": "native (3800-3843, 2410) signal line markers",
+   "type": "signal_markers",
+   "status": "UNRESOLVED",
+   "evidence": "Two circle markers on the LC-426 signal line. They are not interpreted as junctions or breaks."
+  },
+  {
+   "id": "JM-R4-03",
+   "location": "native (4388-4403, 2213-2228) PSV-601B/C inlet and outlet",
+   "type": "valve_attachment",
+   "status": "UNRESOLVED",
+   "evidence": "PSV-601B/C symbol is measured, but its inlet and outlet pipes are not traced."
+  }
+ ],
+ "orientation_evidence": [
+  {"id": "OR-R4-01", "element": "Flag 32-50-041 upper (BPA BYPASS)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrow point at left end. Not pixel-measured."},
+  {"id": "OR-R4-02", "element": "Flag 32-50-041 lower (BPA FROM)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrow point at left end. Not pixel-measured."},
+  {"id": "OR-R4-03", "element": "Flag 32-50-069 (CONDENSATE TO 32-V-033)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrow point at right end. Not pixel-measured."},
+  {"id": "OR-R4-04", "element": "Flag 32-50-076 (HIGH LEVEL SIGNAL FROM LC-426)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrow point at left end. Not pixel-measured."},
+  {"id": "OR-R4-05", "element": "4-PL-3203911 turn at native (3810,2222)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrowhead points right. Not pixel-measured."},
+  {"id": "OR-R4-06", "element": "Detail A connector 59-L SLOPE CSD line", "status": "VISUAL_ONLY_UNMEASURED", "note": "Leftward arrow into connector 59. Not pixel-measured."}
+ ],
+ "handoff_records": [
+  {"id": "HO-R4-L-6PL3204103", "edge": "left", "native_xy": [3800, 466], "line": "6-PL-3204103-BF51", "region_side": "inside", "partner_region": "Region 2 (UR-P45-R2-01)", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R4-L-4PL3204102", "edge": "left", "native_xy": [3800, 748], "line": "4-PL-3204102-BF51 (rows 748 and 756)", "region_side": "inside", "partner_region": "Region 2 (UR-P45-R2-02)", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R4-L-3HC3926", "edge": "left", "native_xy": [3800, 1823], "line": "3-HC-3203926-D (263 C-HC)", "region_side": "inside", "partner_region": "Region 3 (HO-R3-R-2PHASE-3HC)", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R4-L-4PL3911", "edge": "left", "native_xy": [3800, 2228], "line": "4-PL-3203911-BA51", "region_side": "inside", "partner_region": "Region 3 (HO-R3-R-4PL3911)", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R4-L-SIG-LC426", "edge": "left", "native_xy": [3800, 2410], "line": "HIGH LEVEL SIGNAL FROM LC-426", "region_side": "inside", "partner_region": "Region 3 (HO-R3-R-UNID-2411)", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R4-B-4PL3911", "edge": "bottom", "native_xy": [3818, 2600], "line": "4-PL-3203911-BA51 vertical pair (solid 3818-3819, dashed 3826-3827)", "region_side": "inside", "partner_region": "UNRESOLVED (bottom band, Region 5)", "status": "OPEN_HANDOFF"}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-R4-01", "from": "P45R4-OPC-041-6PL", "to": "UNRESOLVED", "reason": "BPA BYPASS FROM 32-P-014A/B. The partner sheet is not identified on this page; not inferred."},
+  {"id": "UR-R4-02", "from": "P45R4-OPC-041-4PL", "to": "UNRESOLVED", "reason": "BPA FROM 32-P-014A/B. Partner sheet not identified; same tag as the upper flag but not asserted to be the same object."},
+  {"id": "UR-R4-03", "from": "P45R4-OPC-069", "to": "UNRESOLVED", "reason": "CONDENSATE TO 32-V-033. Partner sheet not identified."},
+  {"id": "UR-R4-04", "from": "P45R4-OPC-076", "to": "UNRESOLVED", "reason": "HIGH LEVEL SIGNAL FROM LC-426. LC-426 is off page. The signal markers near x 3800 and 3843 are not interpreted."},
+  {"id": "UR-R4-05", "from": "RT-R4-4PL3911 vertical pair", "to": "UNRESOLVED (bottom band)", "reason": "Solid and dashed walls descend from y 2228 to the bottom edge at y 2600. Far end, and which wall is the process pipe, are resolved in the bottom band. Continuity is not asserted until Region 5 is reviewed."},
+  {"id": "UR-R4-06", "from": "P45R4-DA-OPC-59-L", "to": "UNRESOLVED", "reason": "Connector 59 in the Detail A inset, reached by the SLOPE CSD line. Partner not identified."},
+  {"id": "UR-R4-07", "from": "P45R4-DA-OPC-54", "to": "UNRESOLVED", "reason": "Connector 54 in the Detail A inset, on the vertical BA51/AA21 line. Partner not identified."},
+  {"id": "UR-R4-08", "from": "P45R4-DA-OPC-59-B", "to": "UNRESOLVED", "reason": "Connector 59 at the lower right of the Detail A inset. Partner not identified."},
+  {"id": "UR-R4-09", "from": "P45R4-PSV-601BC", "to": "UNRESOLVED", "reason": "PSV-601B/C inlet and outlet pipes are not traced; the relieving destination is not asserted."},
+  {"id": "UR-R4-10", "from": "P45R4-DA-SQ-UNLABELLED", "to": "UNRESOLVED", "reason": "Unlabelled central square in the Detail A inset. Its nozzles and attachments are not traced."}
+ ],
+ "semantic_candidates": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "page": 48,
+  "drawing_number": "01990-32-50-042",
+  "title": "Fractionator overhead condensers & distillate drum - piping & instrument diagram",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_size_px": [5000, 3537],
+  "page_class": "vector_text",
+  "raster_route": "Vector drawing with text layer; 5000 px render matches the page 46 vector route (no higher-res source used).",
+  "artifact_scope": "REGION_PLAN",
+  "graph_approved": false,
+  "topology_approved": false,
+  "measurement_method": "Least-ink row/column search on the native render (threshold <128 grey) near nominal cuts. Cut ink scores are mean ink fraction along the cut line. Values above 0.01 are crossed by pipe runs and are recorded as boundary crossings, not clean gaps.",
+  "frame_px": [104, 28, 4969, 3508],
+  "cuts": {
+    "x_px": [
+      {"nominal": 1500, "measured": 1500, "ink_score": 0.0249, "status": "VISUAL_ESTIMATE_SEARCH_MINIMUM_AT_WINDOW_EDGE_NOT_CONFIRMED"},
+      {"nominal": 2810, "measured": 2826, "ink_score": 0.0229, "status": "CROSSED_BY_PIPING_ESTIMATE"},
+      {"nominal": 4175, "measured": 4175, "ink_score": 0.004, "status": "CLEAN_GAP_MEASURED"}
+    ],
+    "y_px": [
+      {"nominal": 1170, "measured": 1170, "ink_score": 0.0054, "status": "CLEAN_GAP_MEASURED"},
+      {"nominal": 2176, "measured": 2176, "ink_score": 0.0132, "status": "CROSSED_BY_PIPING_ESTIMATE"},
+      {"nominal": 2891, "measured": 2891, "ink_score": 0.0172, "status": "CROSSED_BY_PIPING_ESTIMATE"}
+    ]
+  },
+  "regions": [
+    {"region": 1, "bounds_px": [104, 28, 1500, 1170], "name": "Top-left: fractionator overhead condenser E-011A/D header area, PSV-208 series, spare PSV-208F, FT/FC instruments", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 2, "bounds_px": [1500, 28, 2826, 1170], "name": "Top-centre-left: PSV-208A/B/C/D and FDR gas start-up, SELF DRAINING / WET H2S header", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 3, "bounds_px": [2826, 28, 4175, 1170], "name": "Top-right: E-011A/D trim, V-008 distillate drum top, 36-PG/MIN header, FC/FT drum instruments", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 4, "bounds_px": [104, 1170, 1500, 2176], "name": "Mid-left: E-011A/E-011B/E-011C/E-011R condenser train, PSV-238A/B, 14-CR-3204236 line", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 5, "bounds_px": [1500, 1170, 2826, 2176], "name": "Mid-centre-left: E-011B/C/D condenser shell and tube connections, LC/LT drum level, 24-CL300 headers", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 6, "bounds_px": [2826, 1170, 4175, 2176], "name": "Mid-right: 1-LS-3204225/3204226 level signals, E-011C/D overhead, FC/PV-208/209 valves, TSH/PSV trim", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 7, "bounds_px": [104, 2176, 1500, 2891], "name": "Lower-left: 3-PL-3204253 BA21 and 24-PZ/6-3204216 lines, FREE DRAINING, 32-TC-202 signal", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 8, "bounds_px": [1500, 2176, 2826, 2891], "name": "Lower-centre-left: V-008 drum shell, LG/LT/LC instruments, 3/4-inch-line drains, EBV vents", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 9, "bounds_px": [2826, 2176, 4175, 2891], "name": "Lower-right: V-008 right nozzles, PV-206/PV-205 valves, 20-PZ-3204205 line, 24-PZ-3204207 drain, 8-PL-3204204", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 10, "bounds_px": [104, 2891, 1500, 3508], "name": "Bottom-left: detail B fractionator drum, LS/LT/XA-002 trip, 2oo3 logic, EBV/PSV instruments", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 11, "bounds_px": [1500, 2891, 2826, 3508], "name": "Bottom-centre-left: pump P-019A/B suction and discharge, 2-CD-3204261/3204262 lines, LP/LT drum", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 12, "bounds_px": [2826, 2891, 4175, 3508], "name": "Bottom-right: 3/4-PV-3204251/3204252 distillate and sour water lines, pump shutdown 32-50-043/044 tags, LOW POINT drains", "status": "PROVISIONAL_VISUAL_ESTIMATE"},
+    {"region": 13, "bounds_px": [4175, 28, 5000, 3537], "name": "Right strip: nomenclature, general notes, specific notes, design data, revisions, title block (annotation only)", "status": "PROVISIONAL_VISUAL_ESTIMATE"}
+  ],
+  "regions_status": "PLAN_PERSISTED_REGIONS_NOT_YET_REVIEWED",
+  "restart_point": "Page 48 plan persisted. Next: confirm each region bbox against the native render, then review Region 1 first."
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "scope": "U-32 P&ID-only route-first Batch A, pages 8-12",
+  "note": "Sidecar only. Completed page results and checkpoints for pages 8-12 are not modified. Their bboxes are approximate quadrant-scale values, so spatial provenance is flagged and these pages are not eligible for graph approval until re-measured at native resolution.",
+  "graph_approved": false,
+  "pages": [
+    {"page": 8, "drawing_number": "222-32-50-006", "needs_coordinate_review": true, "eligible_for_graph_approval": false, "spatial_provenance": "approximate quadrant-scale bboxes; not re-measured"},
+    {"page": 9, "drawing_number": "222-32-50-007", "needs_coordinate_review": true, "eligible_for_graph_approval": false, "spatial_provenance": "approximate quadrant-scale bboxes; not re-measured"},
+    {"page": 10, "drawing_number": "222-32-50-008", "needs_coordinate_review": true, "eligible_for_graph_approval": false, "spatial_provenance": "approximate quadrant-scale bboxes; not re-measured"},
+    {"page": 11, "drawing_number": "222-32-50-009", "needs_coordinate_review": true, "eligible_for_graph_approval": false, "spatial_provenance": "approximate quadrant-scale bboxes; not re-measured"},
+    {"page": 12, "drawing_number": "222-32-50-010", "needs_coordinate_review": true, "eligible_for_graph_approval": false, "spatial_provenance": "approximate quadrant-scale bboxes; not re-measured"}
+  ]
+}

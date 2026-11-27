@@ -1,0 +1,60 @@
+{
+  "page": 11,
+  "scope": "approval-readiness proof for page 11 only; no other page modified; no graph, DuckDB or explorer output",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_011.json",
+  "backup_file": "U-32/pid_only/route_first/batch_a/qa/page_011.before_approval_proof.json",
+  "canonical_source": "work/U-32/incoming/pids-process/222-32-50-009.pdf",
+  "canonical_source_map_row": 12,
+  "title_block_drawing_number": "01990-32-50-009",
+  "equivalence_asserted": false,
+  "native_raster": "work/U-32/rebuild/pages/page_11/page.png (5000x3538)",
+  "bbox_method": "OCR tag-text extent of the flag or label, normalized by native pixel size; symbol outlines were not measured",
+  "bboxes": {
+    "connectors_verified": 18,
+    "connectors_needs_coordinate_review": 8,
+    "endpoints_object_bbox_verified": 0,
+    "endpoints_needs_coordinate_review": 19,
+    "endpoint_label_extents_not_promoted": {
+      "32-R-002-HEATER": [0.1944, 0.0424, 0.2248, 0.0489],
+      "FE-024": [0.1266, 0.3997, 0.1314, 0.4098],
+      "PT-039": [0.5678, 0.2284, 0.5728, 0.2386]
+    }
+  },
+  "provenance_counts": {
+    "endpoints_complete": "0 of 19",
+    "routes_complete": "0 of 6",
+    "signals_complete": "0 of 4",
+    "connectors_complete": "18 of 26"
+  },
+  "semantic_candidates": {
+    "validated": 0,
+    "rejected": 0,
+    "unresolved": 2,
+    "details": [
+      {"id": "P11-R001-14-EMERGENCY-STEAM-4IN", "was": "FLOWS_TO 14 -> FV-024A", "now": "UNRESOLVED", "reason": "continuity interrupted at two vertical lines; direction unknown"},
+      {"id": "P11-R002-46-BFW-3IN-MB3200908", "was": "FLOWS_TO 46 -> FV-024B", "now": "UNRESOLVED", "reason": "FV-024B symbol sits above the traced line; direction unknown"}
+    ]
+  },
+  "corrections_applied": [
+    "RD-021E reclassified from series element to branch off the 4-inch run (vertical 3/4-inch branch, not on the serial path)",
+    "18 connector bboxes replaced with measured native-raster flag-label extents",
+    "source_identity and bbox_provenance blocks added to the review; equivalence_asserted false"
+  ],
+  "remaining_blockers": [
+    "endpoint object outlines not measured (19 endpoints)",
+    "8 connectors need coordinate review: C002, C003, C007, C008, C020, C023, C024, C026",
+    "R001 continuity gap at two vertical lines near native x 475-500, y 1027 (break vs crossing undetermined)",
+    "R002 FV-024B termination not on traced 3-inch line",
+    "unresolved routes U001-U008 remain unresolved",
+    "off-page connectors not paired with other Batch A pages",
+    "C026 OCR reads 32-50-0162; identity conflicts with 32-50-013 PDT-062 and needs review",
+    "HS-008 review position conflicts with OCR location near native y 2170",
+    "01990-32-50-009 title block identifier kept separate from 222-32-50-009; no equivalence asserted"
+  ],
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "eligibility": {
+    "TOPOLOGY_APPROVED": false,
+    "graph_approved": false
+  },
+  "approval_contract": "approval_workflow.py does not read route-first reviews; its gate reads manifest last_validation_result.graph_approved, which does not exist for page 11, so it cannot pass or fail this page"
+}

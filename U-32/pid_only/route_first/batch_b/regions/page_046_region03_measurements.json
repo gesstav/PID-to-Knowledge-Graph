@@ -1,0 +1,67 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 46,
+ "region": 3,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 46 Region 3. Provisional source evidence for page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [0, 1350, 2613, 2790],
+ "measurement_method": "Solid horizontal runs (gray<110, length>=150 px) and vertical runs (length>=120 px) scanned in the region. Instrument bubble bboxes from HoughCircles in a 120 px window around each estimated centre, accepted when within 25 px of the estimate and confirmed by overlay on the raster for all 14 bubbles. Off-sheet flag bbox from the box-edge runs. Dotted lines, arrowheads and attachments are visual only and are not measured.",
+ "endpoints": [
+  {"id": "P46R3-PY-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1712, 2102, 1767, 2157], "overlay_confirmed": true},
+  {"id": "P46R3-PY-215A", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1770, 2308, 1825, 2363], "overlay_confirmed": true},
+  {"id": "P46R3-PC-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1474, 2334, 1529, 2389], "overlay_confirmed": true},
+  {"id": "P46R3-PT-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1312, 2333, 1368, 2389], "overlay_confirmed": true},
+  {"id": "P46R3-PI-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1905, 2338, 1960, 2393], "overlay_confirmed": true},
+  {"id": "P46R3-PT-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2005, 2332, 2061, 2388], "overlay_confirmed": true},
+  {"id": "P46R3-FC-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2076, 2231, 2134, 2289], "overlay_confirmed": true},
+  {"id": "P46R3-FT-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2077, 2334, 2133, 2390], "overlay_confirmed": true},
+  {"id": "P46R3-FE-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2152, 2357, 2207, 2412], "overlay_confirmed": true},
+  {"id": "P46R3-TT-241", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2236, 2351, 2292, 2407], "overlay_confirmed": true},
+  {"id": "P46R3-TC-241", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2237, 2103, 2292, 2158], "overlay_confirmed": true},
+  {"id": "P46R3-PV-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1826, 2374, 1887, 2435], "overlay_confirmed": true},
+  {"id": "P46R3-HS-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1770, 2677, 1826, 2733], "overlay_confirmed": true},
+  {"id": "P46R3-TG-116", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1843, 1650, 1899, 1706], "overlay_confirmed": true},
+  {"id": "P46R3-FLAG-32-50-037-LC211", "measurement_status": "NATIVE_MEASURED_PARTIAL", "binding": "UNIQUE", "object_bbox_px": [141, 2115, 336, 2145], "label_extent_px": null, "note": "Box-edge runs only. Text below not measured."},
+  {"id": "P46R3-BOX-11", "measurement_status": "UNMEASURED", "binding": "NONE", "object_bbox_px": null},
+  {"id": "P46R3-BOX-12", "measurement_status": "UNMEASURED", "binding": "NONE", "object_bbox_px": null},
+  {"id": "P46R3-BOX-26", "measurement_status": "UNMEASURED", "binding": "NONE", "object_bbox_px": null}
+ ],
+ "connector_measurements": [
+  {"id": "P46R3-FLAG-32-50-037-LC211", "tag_bbox_px": [141, 2115, 336, 2145], "measurement_status": "NATIVE_MEASURED_PARTIAL"}
+ ],
+ "route_geometry": [
+  {"id": "R3-LINE-6PL3204002-MAIN", "row_y_px": 2455, "x_span_px": [877, 2612], "gap_px": [[1631, 1935], [2102, 2110]], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-VERT-878-FEED", "col_x_px": 878, "y_span_px": [1350, 2456], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-LINE-4CR-3204012-AA58", "row_y_px": 1745, "x_span_px": [947, 1268], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-LINE-4CR-3204011-BA51", "row_y_px": 1745, "x_span_px": [1299, 1955], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-LINE-4CS-3204013-BA51", "row_y_px": 1893, "x_span_px": [1318, 1955], "gap_px": [1592, 1622], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-LINE-6PL3204024-RIGHT", "row_y_px": 1784, "x_span_px": [2457, 2612], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-VERT-2014-HEADER-DROP", "col_x_px": 2014, "y_span_px": [1350, 1682], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R3-FREE-DRAINING-WAVY-1474", "col_x_px": 1474, "y_span_px": [1620, 1745], "measurement_status": "NATIVE_MEASURED_UNCLASSIFIED"},
+  {"id": "R3-ROW-1676-UNCLASSIFIED", "row_y_px": 1676, "x_span_px": [1505, 1747], "measurement_status": "NATIVE_MEASURED_UNCLASSIFIED"},
+  {"id": "R3-ROW-1700-UNCLASSIFIED", "row_y_px": 1700, "x_span_px": [2335, 2556], "measurement_status": "NATIVE_MEASURED_UNCLASSIFIED"}
+ ],
+ "off_sheet_partners": [
+  {"id": "P46R3-FLAG-32-50-037-LC211", "tag": "32-50-037", "text": "SIGNAL FROM LC-211", "expected_destination": "LC-211 loop (drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "page 45 32-50-037 -> LC-209"}
+ ],
+ "unresolved_in_region": [
+  "Gaps at x 1631-1935 and 2102-2110 on row 2455 are not classified.",
+  "Junction type at (878, 2455) and crossing at (878, 2130) not confirmed by pixel.",
+  "Vertical x=878 top at y=1350 under the 6-PL-3204016 header row 1341: tie vs cross not confirmed.",
+  "Arrowheads (CR row west end, 878 bottom, PY 215 inputs) are visual only.",
+  "Dotted signal lines and dashed PT/PC, TC/TT links are visual only.",
+  "Cooler nozzle contacts (32-E-018A/B), valve glyphs at x 1269-1298 and 1592-1622 not measured as endpoints.",
+  "Boxes 11, 12, 26 not measured.",
+  "Row 1676, row 1700, x=1474 wavy tube, x=2440/2557/2582 verticals: unclassified."
+ ]
+}

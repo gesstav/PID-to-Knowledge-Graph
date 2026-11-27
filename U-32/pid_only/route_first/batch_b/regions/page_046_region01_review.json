@@ -1,0 +1,87 @@
+{
+ "page": 46,
+ "drawing_number": "222-32-50-040",
+ "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 1: top-left 32-EA-001 LKGD/sponge oil air cooler A, free-drain run, 203A/203C loops, TG 143/145, TI/TT 216 and TI/TT 240 with the 6-PL-3204001 and 6-PL-3204016 headers",
+ "native_region_px": [0, 0, 2450, 1350],
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Only circle instrument bubbles (TG 143, TG 145, TI/TT 216, TI/TT 240) are native-measured. Air-cooler nozzles, the 203A-D loop boxes, the 3/4-inch drain valves, the 6x4 reducers and the 6-PL-3204907 line were not measured to bboxes and are carried as unresolved. The 6-PL-3204001 line at native row 1219 is continuous across the full region width and exits to Region 2 at x=2450. The 6-PL-3204016 header at row 1341 is the Region 1/3 boundary line. No continuous vertical pipe links the 6-PL-3204907 drop to row 1219 at x 1255-1280 (the vertical there is the 15 DIA dimension line), so no such route is recorded.",
+ "targeted_regions": [
+  {
+   "id": "P46_R1_LKGD_AIRCOOLER_A",
+   "purpose": "Air cooler A inlet/outlet headers, free-drain run, 203A/203C electrical loops, TG 143/145 and the TI/TT 216 and TI/TT 240 instrument pairs",
+   "bbox": [0, 0, 2450, 1350]
+  }
+ ],
+ "discovered_endpoints": [
+  {"id": "P46R1-TG-143", "category": "instrument", "kind": "temperature_gauge_bubble", "tag": "TG 143", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [134, 890, 194, 950], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble with a short leader to the left of the 203A HS box. Leader attachment is not traced to a pipe, so it stays unresolved."},
+  {"id": "P46R1-TG-144", "category": "instrument", "kind": "temperature_gauge_bubble", "tag": "TG 144", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1084, 868, 1144, 928], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble to the right of the 203B loop. Leader attachment not traced."},
+  {"id": "P46R1-TG-145", "category": "instrument", "kind": "temperature_gauge_bubble", "tag": "TG 145", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1396, 868, 1454, 926], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble with leader toward the 203C loop. Leader attachment not traced."},
+  {"id": "P46R1-TG-146", "category": "instrument", "kind": "temperature_gauge_bubble", "tag": "TG 146", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [2368, 869, 2428, 929], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble at the right end of the 203D loop, near the Region 2 boundary. Leader attachment not traced."},
+  {"id": "P46R1-TI-216", "category": "instrument", "kind": "indicator_bubble", "tag": "TI 216", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1043, 1079, 1100, 1136], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble of the TI/TT 216 pair. Its square mounting outline was not separated from pipe ink and is not part of this bbox."},
+  {"id": "P46R1-TT-216", "category": "instrument", "kind": "transmitter_bubble", "tag": "TT 216", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1157, 1077, 1215, 1135], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble, dashed-line signal link to TI 216 is visible. Process connection not traced."},
+  {"id": "P46R1-TI-240", "category": "instrument", "kind": "indicator_bubble", "tag": "TI 240", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1530, 1246, 1588, 1304], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble, dashed link to TT 240. Process connection not traced."},
+  {"id": "P46R1-TT-240", "category": "instrument", "kind": "transmitter_bubble", "tag": "TT 240", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": [1651, 1244, 1713, 1306], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Circle bubble. A stem runs from its bottom toward the 6-PL-3204016 header at row 1341. Attachment is visible but its exact measured end is unresolved."},
+  {"id": "P46R1-AC-A-NOZZLES", "category": "equipment", "kind": "air_cooler_A_nozzles", "tag": "32-EA-001 A", "source_regions": ["P46_R1_LKGD_AIRCOOLER_A"], "bbox": null, "confidence": 0.7, "review_status": "SOURCE_REVIEWED_UNMEASURED", "evidence_note": "Cooler A has 4-inch nozzles on the top and bottom at both ends (x about 240 and 1040 in the crop). Object bbox not measured in this pass."}
+ ],
+ "off_page_connectors": [],
+ "signals_traced": [
+  {"id": "SIG-R1-203A-D", "tags": ["HS 203A", "YL 203A", "YA 203A", "HS 203B", "YL 203B", "YA 203B", "HS 203C", "YL 203C", "YA 203C", "HS 203D", "YL 203D", "YA 203D"], "status": "SOURCE_REVIEWED_UNTRACED", "note": "Electrical loop symbols (EMMS, PB START/STOP, VSH, M motor boxes) are visible. The discrete signal wiring between them is dashed and is not traced to endpoints in this pass."}
+ ],
+ "routes": [
+  {
+   "id": "R1-LINE-6PL3204001",
+   "tag": "6-PL-3204001-BA51",
+   "service_note": "50 C-NI",
+   "status": "CONTINUOUS_IN_REGION",
+   "geometry_px": {"row_y": 1219, "x_span": [11, 2449]},
+   "end_handoffs": ["H-R1-R2-6PL3204001 at x=2450", "west end at drawing frame x=11 (no endpoint)"],
+   "evidence_note": "Continuous dark horizontal run at row 1219 spanning the full region width. Direction: no arrowhead observed on this run inside Region 1."
+  },
+  {
+   "id": "R1-LINE-6PL3204016-HDR",
+   "tag": "6-PL-3204016",
+   "status": "PARTIAL_IN_REGION",
+   "geometry_px": {"row_y": 1341, "x_span_observed": [11, 2014]},
+   "end_handoffs": ["Region 1/3 boundary at y=1350 (header lies on the cut line, above the cut)"],
+   "evidence_note": "Continuous run at row 1341 to x about 2014. Its east end beyond x 2014 is not confirmed in this pass and is carried to the Region 2/4 reconciliation."
+  },
+  {
+   "id": "R1-LINE-6PL3204907",
+   "tag": "6-PL-3204907-BA51",
+   "service_note": "190 C-PP",
+   "status": "UNRESOLVED_SEGMENT",
+   "end_handoffs": ["enters from the Region 2 side along the top run"],
+   "evidence_note": "Top header text is visible at native x about 1270-2200, but its horizontal line is not confirmed as a dark run at the measured rows (row 198 dark fraction 0.001). Its drop into the 6x4 reducer at x about 1265 is not confirmed as continuous. Left unresolved."
+  },
+  {
+   "id": "R1-FREE-DRAIN-RUN",
+   "tag": "FREE DRAINING (unnumbered)",
+   "status": "UNRESOLVED_SEGMENT",
+   "evidence_note": "Free-drain run at about row 288 carries leftward and rightward arrowheads at the cooler A and B nozzle ends. The arrowhead sense at each drop is recorded as observed but is not used for topology. Connection of the run to the 3/4-inch drain valves and the 6x4 reducers is unresolved."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "J-R1-TT240-STEM", "status": "UNRESOLVED", "note": "TT 240 stem toward the 6-PL-3204016 header at row 1341: attachment point not measured, so no junction is admitted."}
+ ],
+ "orientation_evidence": [
+  {"id": "OR-R1-FREE-DRAIN", "status": "ARROW_OBSERVED_NOT_MEASURED", "note": "Arrowheads on the free-drain run were observed visually. They are not measured and not used for topology."}
+ ],
+ "handoff_records": [
+  {"id": "H-R1-R2-6PL3204001", "from_region": 1, "to_region": 2, "boundary": "x=2450", "line_tag": "6-PL-3204001-BA51", "row_y": 1219, "status": "OPEN_HANDOFF", "evidence_note": "Continuous 6-PL-3204001 line at row 1219 exits east across x=2450."},
+  {"id": "H-R1-R3-6PL3204016", "from_region": 1, "to_region": 3, "boundary": "y=1350", "line_tag": "6-PL-3204016", "row_y": 1341, "status": "OPEN_HANDOFF", "evidence_note": "6-PL-3204016 header lies at row 1341 inside Region 1. Its continuation into Region 3 is carried to the Region 3 review."},
+  {"id": "H-R1-R2-6PL3204907", "from_region": 1, "to_region": 2, "boundary": "x=2450", "line_tag": "6-PL-3204907-BA51", "status": "OPEN_HANDOFF_UNCONFIRMED", "evidence_note": "Top header enters from the east. Continuity into Region 1 not confirmed as a native run."}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-P46-R1-01", "from": "P46R1-AC-A-NOZZLES", "to": "UNRESOLVED", "reason": "Cooler A nozzle connections to the free-drain run and to the 4-inch headers are visible but their endpoints and sense were not measured or traced."},
+  {"id": "UR-P46-R1-02", "from": "P46R1-TG-143/145", "to": "UNRESOLVED", "reason": "Temperature bubble leaders not traced to a pipe or loop device."},
+  {"id": "UR-P46-R1-03", "from": "P46R1-TT-216", "to": "UNRESOLVED", "reason": "Dashed TI/TT 216 signal link visible; process connection and the line the 216 pair measures are not traced."},
+  {"id": "UR-P46-R1-04", "from": "P46R1-TT-240", "to": "6-PL-3204016 header (candidate)", "reason": "Stem toward row 1341 header is visible but the connection point is not measured, so the candidate is not admitted."},
+  {"id": "UR-P46-R1-05", "from": "R1-FREE-DRAIN-RUN", "to": "UNRESOLVED", "reason": "Free-drain run endpoints, drain valve connections and arrowhead sense are not settled."},
+  {"id": "UR-P46-R1-06", "from": "R1-LINE-6PL3204907", "to": "UNRESOLVED", "reason": "Header line not confirmed as a native dark run; drop into the 6x4 reducer not confirmed."}
+ ],
+ "semantic_candidates": []
+}

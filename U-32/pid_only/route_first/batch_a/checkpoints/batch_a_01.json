@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "batch": "A",
+  "group": "batch_a_01",
+  "pages": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "page_count": 5,
+  "graph_approved": false,
+  "pfd_inputs_used": false,
+  "pages_detail": [
+    {
+      "page": 8,
+      "drawing_number": "222-32-50-006",
+      "topology_state": "TOPOLOGY_PARTIAL",
+      "lines": 1,
+      "signals": 0,
+      "off_page_connectors": 10,
+      "new_endpoints": 6,
+      "unresolved_routes": 7,
+      "semantic_edge_candidates": 1
+    },
+    {
+      "page": 9,
+      "drawing_number": "222-32-50-007",
+      "topology_state": "TOPOLOGY_PARTIAL",
+      "lines": 0,
+      "signals": 2,
+      "off_page_connectors": 9,
+      "new_endpoints": 13,
+      "unresolved_routes": 8,
+      "semantic_edge_candidates": 2
+    },
+    {
+      "page": 10,
+      "drawing_number": "222-32-50-008",
+      "topology_state": "TOPOLOGY_PARTIAL",
+      "lines": 1,
+      "signals": 6,
+      "off_page_connectors": 10,
+      "new_endpoints": 13,
+      "unresolved_routes": 8,
+      "semantic_edge_candidates": 7
+    },
+    {
+      "page": 11,
+      "drawing_number": "222-32-50-009",
+      "topology_state": "TOPOLOGY_PARTIAL",
+      "lines": 2,
+      "signals": 4,
+      "off_page_connectors": 26,
+      "new_endpoints": 19,
+      "unresolved_routes": 8,
+      "semantic_edge_candidates": 6
+    },
+    {
+      "page": 12,
+      "drawing_number": "222-32-50-010",
+      "topology_state": "TOPOLOGY_PARTIAL",
+      "lines": 5,
+      "signals": 0,
+      "off_page_connectors": 24,
+      "new_endpoints": 32,
+      "unresolved_routes": 8,
+      "semantic_edge_candidates": 5
+    }
+  ],
+  "read_back_verified": true
+}

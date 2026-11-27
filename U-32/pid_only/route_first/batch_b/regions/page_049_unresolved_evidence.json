@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "source_page": 49,
+  "drawing_number": "01990-32-50-043",
+  "artifact_scope": "unresolved evidence retained for page-level reconciliation; no regional review was modified",
+  "topology_approved": false,
+  "graph_approved": false,
+  "items": [
+    {"id": "U49-01", "category": "unpaired_handoff", "description": "Region 2 left edge at y 1955 has no Region 1 right-edge record.", "regions": ["1", "2"], "status": "OPEN", "resolution_needed": "Native check of Region 1 right boundary near y 1955 (display-scale reading may be off by about 10 px)."},
+    {"id": "U49-02", "category": "unpaired_handoff", "description": "Region 4 top edge at x 2539 and x 2768 have no Region 1 bottom-edge record.", "regions": ["1", "4"], "status": "OPEN", "resolution_needed": "Confirm Region 1 bottom boundary crossings; these may be bounded-grid artifacts."},
+    {"id": "U49-03", "category": "boundary_mismatch", "description": "Region 5 left edge at y 2505 does not match Region 4 dotted terminus P49-R04-E02, which has no Region 4 handoff record.", "regions": ["4", "5"], "status": "OPEN"},
+    {"id": "U49-04", "category": "boundary_mismatch", "description": "Region 5 left edge at y 2990 is a bubble straddling the boundary; no Region 4 record.", "regions": ["4", "5"], "status": "OPEN"},
+    {"id": "U49-05", "category": "unpaired_handoff", "description": "Region 10 top edge at x 2503 has no Region 7 bottom-edge record (U09).", "regions": ["7", "10"], "status": "OPEN"},
+    {"id": "U49-06", "category": "unpaired_handoff", "description": "Region 9 top edges at x 5487 and x 7612 have no Region 6 bottom-edge record.", "regions": ["6", "9"], "status": "OPEN"},
+    {"id": "U49-07", "category": "unpaired_handoff", "description": "Region 9 left edges at y 4809 (Flag 15) and y 5276 (Flag 38) have no Region 8 right-edge record.", "regions": ["8", "9"], "status": "OPEN", "resolution_needed": "Flag straddling; confirm whether these are flag boxes or line crossings."},
+    {"id": "U49-08", "category": "size_conflict", "description": "Region 9 6-in PW-3204207 at x 5510 versus printed 3-in suction to 32-P-019A.", "regions": ["9"], "status": "OPEN", "conflict_ids": ["SZ-01"]},
+    {"id": "U49-09", "category": "size_conflict", "description": "Region 9 3-in PW-3204306 at x 6062 and x 7435 versus printed 2-in discharge on 32-P-019A/B.", "regions": ["6", "9", "12"], "status": "OPEN", "conflict_ids": ["SZ-02"]},
+    {"id": "U49-10", "category": "identity_conflict", "description": "Flag 59 carried from Page 47: Region 5 attributes it to 1-CD-3204142; Page 47 Region 4 P47-R04-E02 attributes it to 2-CD-3204117. Page 49 Flag 59 occurrences are not linked to either.", "regions": ["4", "6", "8", "10", "11", "12"], "status": "OPEN", "conflict_ids": ["ID-01"]},
+    {"id": "U49-11", "category": "identity_conflict", "description": "Printed line numbers differ across regions: PL-3204323 vs 3204324, CD-3204327 vs 3204328, CD-3204342/3204343-AA53. Kept separate.", "regions": ["8", "9", "10", "11", "12"], "status": "OPEN", "conflict_ids": ["ID-02"]},
+    {"id": "U49-12", "category": "dashed_continuation", "description": "EBV-202 dashed connector meets IS 759 018A in Region 10 and bends into IS 759 018B in Region 11. Whether it feeds both is unresolved.", "regions": ["10", "11"], "status": "OPEN"},
+    {"id": "U49-13", "category": "dashed_continuation", "description": "EBV-203 dashed path runs Region 10 to Region 11 to Region 12, terminating at IS 761 A and IS 761 B. Whether it is one signal or two is unresolved.", "regions": ["10", "11", "12"], "status": "OPEN"},
+    {"id": "U49-14", "category": "ambiguous_crossing", "description": "Second 32-50-046 crossing at y 6172 is an ink run in the same box; not separately identified (U13-01).", "regions": ["12", "13"], "status": "OPEN", "resolution_needed": "Native review of Region 12 box at x 7739-8097 with raster crop."},
+    {"id": "U49-15", "category": "symbol_meaning_unknown", "description": "Wavy/loop outline symbols are recorded as not_handoffs. Meaning is unknown and is not inferred as connectivity or service.", "regions": ["various"], "status": "OPEN"},
+    {"id": "U49-16", "category": "geometry_estimate", "description": "Region bounds are visual-grid estimates confirmed only at edges; endpoint bboxes are VISUAL_ESTIMATE in all Page 49 sidecars.", "regions": ["all"], "status": "OPEN_ESTIMATE"},
+    {"id": "U49-17", "category": "continuation_assumption", "description": "Region 9 R9-06 is assumed to continue the Region 6 3-in PW-3204306 leg. Region 7 6-in PL 3204302 (x about 2121) and Region 8 6-in (x about 3772) may or may not be the same line.", "regions": ["6", "7", "8", "9"], "status": "OPEN_ASSUMPTION"},
+    {"id": "U49-18", "category": "printed_suffix", "description": "Printed suffixes (HC, PP, W, AMB-W, NI, 43C-NI, AA51/52/53/58, PW, WS) are printed text only; service and medium remain UNKNOWN.", "regions": ["various"], "status": "PRINTED_TEXT_ONLY"}
+  ],
+  "page_49_resolved_items": [],
+  "note": "No item is closed by this page. Page-level native reconciliation is recorded in page_049_reconciliation.json."
+}

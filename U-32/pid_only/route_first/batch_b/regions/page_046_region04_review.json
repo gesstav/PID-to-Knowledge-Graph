@@ -1,0 +1,221 @@
+{
+ "page": 46,
+ "drawing_number": "222-32-50-040",
+ "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": 4,
+ "native_region_px": [2613, 1350, 4200, 2790],
+ "region_crop_px": [2613, 1350, 4200, 2790],
+ "region_selection_basis": "Right-centre engineering band between the x=2613 cut from Region 3 and the x=4200 sheet edge, bounded by the y=1350 cut from Region 2 and the y=2790 cut into Region 5. Contains the TI/TT/FT/FC/FE/FV 215 and 213 instrument bubbles, the PI/PT 214 pair, HS 241, S-006, the cooler loop (TYPE J, NOTE 6), the 6-PL-3204001 vertical at x=3818, the 4-PL-3204026 line, the 10-inch 3204006 line into box 34, and the 32-50-049 and 32-50-053 off-sheet flags. The x=4174 vertical is the margin ruler, not a process line.",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "NOT_FINAL",
+ "reconciliation_notes": [
+  "Label correction against Region 3. Row y=1784 is labelled 4-PL-3204003-BA51 (38 C-NI) on the approach at the x=2613 cut (zoom verified). Region 3 H-R3-R4-6PL3204024 and UR-P46-R3-07 read it as 6-PL-3204024. Recorded here as a correction only. Region 3 is not edited.",
+  "Handoff ID typo in Region 3. H-R3-R4-6PL3202002-MAIN should read 3204002. The row y=2455 match is exact (solid right end x=2612 in Region 3, solid left start x=2613 here).",
+  "Row y=2455 6-PL-3204002 main line is the same line as the Region 3 main line. Label confirmed in this region.",
+  "Row y=1784 has an unclassified gap x=2613-2725 between the Region 3 right end (x=2612) and the first solid run here (x=2726). Continuity across the boundary is open.",
+  "Region 3 x=2014 continuation is still probable only. Nothing in Region 4 supports or refutes it.",
+  "Bubble boxes are Hough circle extents confirmed by overlay on the native raster (14 of 14). They are not square mounting outlines.",
+  "Off-sheet flag tags 32-50-049 and 32-50-053 are not identified to any cross-sheet destination. The 32-50-049 SPONGE OIL flag (x 3952-4147) and the 32-50-049 LEVEL SIGNAL FROM LC-254 flag (x 3966-4161) are separate occurrences and are not merged with each other or with the Region 2 32-50-049 LKGD FROM 32-E-040 flag.",
+  "The y=2376 horizontal run (x 3849-4091) is the leader line of the 6-PL-3204001-BA51 (50 C-NI) label. It is annotation and not a route.",
+  "Solid-run geometry is measured. Dotted and dashed signals, arrowheads, cooler-nozzle contacts and valve attachments are visual only and are kept unresolved where no pixel measurement supports them."
+ ],
+ "targeted_regions": [2, 3, 5],
+ "discovered_endpoints": [
+  {"id": "P46R4-TI-235", "type": "instrument_bubble", "tag": "TI 235", "bbox_px": [2852, 1679, 2909, 1736], "binding": "UNIQUE"},
+  {"id": "P46R4-TT-235", "type": "instrument_bubble", "tag": "TT 235", "bbox_px": [2952, 1678, 3008, 1734], "binding": "UNIQUE"},
+  {"id": "P46R4-FT-215", "type": "instrument_bubble", "tag": "FT 215", "bbox_px": [3032, 1660, 3088, 1716], "binding": "UNIQUE"},
+  {"id": "P46R4-FE-215", "type": "instrument_bubble", "tag": "FE 215", "bbox_px": [3086, 1697, 3147, 1758], "binding": "UNIQUE"},
+  {"id": "P46R4-FC-215", "type": "instrument_bubble", "tag": "FC 215", "bbox_px": [3154, 1661, 3211, 1718], "binding": "UNIQUE"},
+  {"id": "P46R4-FV-215", "type": "instrument_bubble", "tag": "FV 215", "bbox_px": [3278, 1694, 3339, 1755], "binding": "UNIQUE"},
+  {"id": "P46R4-S-006", "type": "instrument_bubble", "tag": "S-006", "bbox_px": [3206, 1924, 3261, 1979], "binding": "UNIQUE", "note": "Sits on the cooler bottom leg (visual)."},
+  {"id": "P46R4-FE-213", "type": "instrument_bubble", "tag": "FE 213", "bbox_px": [3727, 1829, 3788, 1890], "binding": "UNIQUE"},
+  {"id": "P46R4-FT-213", "type": "instrument_bubble", "tag": "FT 213", "bbox_px": [3696, 1904, 3752, 1960], "binding": "UNIQUE"},
+  {"id": "P46R4-FC-213", "type": "instrument_bubble", "tag": "FC 213", "bbox_px": [3697, 2035, 3752, 2090], "binding": "UNIQUE"},
+  {"id": "P46R4-FV-213", "type": "instrument_bubble", "tag": "FV 213", "bbox_px": [3732, 2144, 3793, 2205], "binding": "UNIQUE"},
+  {"id": "P46R4-HS-241", "type": "instrument_bubble", "tag": "HS 241", "bbox_px": [3058, 2102, 3115, 2159], "binding": "UNIQUE"},
+  {"id": "P46R4-PI-214", "type": "instrument_bubble", "tag": "PI 214", "bbox_px": [3595, 2444, 3652, 2501], "binding": "UNIQUE"},
+  {"id": "P46R4-PT-214", "type": "instrument_bubble", "tag": "PT 214", "bbox_px": [3715, 2444, 3772, 2501], "binding": "UNIQUE"},
+  {"id": "P46R4-BOX-34", "type": "off_sheet_reference_box", "tag": "34", "bbox_px": [3125, 1502, 3159, 1535], "binding": "UNIQUE", "note": "Continuation box at the east end of the 10-inch 3204006 line. Destination not identified."},
+  {"id": "P46R4-FLAG-32-50-049-SPONGE", "type": "off_sheet_connector", "tag": "32-50-049", "text": "SPONGE OIL TO 32-C-012", "bbox_px": [3952, 1769, 4147, 1798], "binding": "UNIQUE"},
+  {"id": "P46R4-FLAG-32-50-053", "type": "off_sheet_connector", "tag": "32-50-053", "text": "32-50-053 (no further text in the box)", "bbox_px": [3964, 2684, 4160, 2713], "binding": "UNIQUE"},
+  {"id": "P46R4-FLAG-32-50-049-LC254", "type": "off_sheet_connector", "tag": "32-50-049", "text": "LEVEL SIGNAL FROM LC-254", "bbox_px": [3966, 2747, 4161, 2776], "binding": "UNIQUE", "note": "Continues into Region 5 at its lower edge. Label text below the box is not separately measured."}
+ ],
+ "off_page_connectors": [
+  {"id": "P46R4-FLAG-32-50-049-SPONGE", "tag": "32-50-049", "text": "SPONGE OIL TO 32-C-012", "bbox_px": [3952, 1769, 4147, 1798], "connector_type": "continuation_flag_outbound", "destination_drawing": "32-C-012 (equipment reference, drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as the Region 2 LKGD flag (32-50-049 LKGD FROM 32-E-040) and the Region 4 LC-254 flag. Kept as separate occurrences."},
+  {"id": "P46R4-FLAG-32-50-053", "tag": "32-50-053", "text": "32-50-053 (no further text in the box)", "bbox_px": [3964, 2684, 4160, 2713], "connector_type": "continuation_flag_outbound", "destination_drawing": "not identified", "status": "DEFERRED_CROSS_SHEET", "note": "Destination text not present in the flag. Triage lists it with the LC-254 level signal, but the flag itself carries no LC text."},
+  {"id": "P46R4-FLAG-32-50-049-LC254", "tag": "32-50-049", "text": "LEVEL SIGNAL FROM LC-254", "bbox_px": [3966, 2747, 4161, 2776], "connector_type": "signal_flag_inbound", "destination_drawing": "LC-254 (loop reference; drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as the SPONGE OIL flag and the LKGD flag. Kept as separate occurrences."},
+  {"id": "P46R4-BOX-34", "tag": "34", "connector_type": "continuation_box", "bbox_px": [3125, 1502, 3159, 1535], "status": "DEFERRED_CROSS_SHEET", "note": "Same numeral as page 45 XS-002, a different sheet object. Not merged."}
+ ],
+ "signals_traced": [
+  {"id": "SIG-P46R4-TOPLOOP-2062-FC213", "description": "Dotted row at y~2062 enters from the Region 3 top loop at x=2613 and ends in an arrowhead at FC 213 (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R4-ROW2130-HS241", "description": "Dotted row at y~2130 enters from x=2613 and ends at the HS 241 left side (visual). Its identity (LC-211 flag or TC 241 OVERRIDE) is not resolved here.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R4-LC254-LEVEL", "description": "LEVEL SIGNAL FROM LC-254 flag (x 3966-4161, y 2747-2776) carries a signal into the Region 5 lower edge. Destination on the sheet not traced.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R4-COOLER-LOOP-TYPEJ", "description": "Cooler loop (TYPE J, NOTE 6): flow arrows point down the left leg (x=3077) and up the right leg (x=3431). S-006 sits on the bottom leg. Bottom horizontal is measured only at x 3260-3431 (y 1954). The 3077-3206 span is interrupted by S-006.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R4-DOTTED-VERTS-2026", "description": "Dotted verticals at x=3269, x=3443 and x=3496 cross the 4-PL-3204026 line (y 2699) without junction glyphs (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R4-INSTRUMENT-LINKS", "description": "Dashed and dotted links among the 213/215 bubbles and PI/PT 214 were not traced at pixel level. No instrument-to-instrument edge is asserted.", "status": "UNRESOLVED", "source": "visual"}
+ ],
+ "routes": [
+  {
+   "id": "R4-LINE-6PL3204002-MAIN",
+   "service_tag": "6-PL-3204002-BA51 (50 C-NI)",
+   "measured_segments": [{"row_y_px": 2455, "x_span_px": [2613, 3075]}],
+   "gaps": [],
+   "status": "PARTIAL_UNRESOLVED",
+   "handoffs": ["West end at x=2613 continues from the Region 3 main line (exact row match at y=2455)."],
+   "unresolved_items": ["East of x=3075 no solid continuation is measured. The junction to the 3075 vertical is not confirmed as a tee.", "Flow direction unknown. No arrowhead measured."]
+  },
+  {
+   "id": "R4-VERT-3075-6PL3204002",
+   "service_tag": "6-PL-3204002-BA51 vertical (label not read at this segment)",
+   "measured_segments": [{"col_x_px": 3075, "y_span_px": [2523, 2756]}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Top at y=2523 is 68 px below the y=2455 row, with no solid run joining them. The connection is unresolved.", "Bottom at y=2756 does not reach the y=2790 boundary. Continuation or tie is unresolved."]
+  },
+  {
+   "id": "R4-VERT-2670-4PL3204005",
+   "service_tag": "4-PL-3204005-BA51 (visual)",
+   "measured_segments": [{"col_x_px": 2670, "y_span_px": [2523, 2756]}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["NC valve near y~2510 (visual). Its attachment is not measured.", "Bottom at y=2756 does not reach the y=2790 boundary. Continuation or tie is unresolved."]
+  },
+  {
+   "id": "R4-LINE-4PL3204003-ROW1784",
+   "service_tag": "4-PL-3204003-BA51 (38 C-NI)",
+   "measured_segments": [
+    {"row_y_px": 1784, "x_span_px": [2726, 3054]},
+    {"row_y_px": 1784, "x_span_px": [3391, 3952]}
+   ],
+   "gaps": [
+    {"x_span_px": [2613, 2725], "classification": "Unclassified. Between the Region 3 right end (x=2612) and the first solid run (x=2726)."},
+    {"x_span_px": [3055, 3390], "classification": "Valve and cooler-loop cluster (visual). Attachments not measured."}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "handoffs": ["West end at x=2613 to Region 3 (see H-R4-R3-4PL3204003-ROW1784)."],
+   "unresolved_items": ["East end at x=3952 meets the 32-50-049 SPONGE OIL flag (x 3952-4147, y 1769-1798). Probable off-sheet outlet; not confirmed as a connection.", "Flow direction not measured.", "Crossing with the x=3818 vertical at y 1776-1791 is classified under R4-VERT-3818-6PL3204001."]
+  },
+  {
+   "id": "R4-LINE-10BD3204006-AA52",
+   "service_tag": "10-BD-3204006-AA52 (visual)",
+   "measured_segments": [{"row_y_px": 1519, "x_span_px": [2715, 3125]}],
+   "gaps": [{"x_span_px": [2613, 2714], "classification": "Unclassified in this region. Includes the 3/4-inch vent at x~2650 (visual)."}],
+   "handoffs": ["East end at x=3125 terminates at the box 34 continuation box (x 3125-3159, y 1502-1535)."],
+   "orientation_evidence": [{"evidence": "SLOPE arrow on the line (visual)", "status": "VISUAL_ONLY"}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["West end at the tee near x~2580 is in Region 3 and is not measured here.", "Box 34 destination not identified."]
+  },
+  {
+   "id": "R4-VERT-3818-6PL3204001",
+   "service_tag": "6-PL-3204001-BA51 (50 C-NI)",
+   "measured_segments": [
+    {"col_x_px": 3818, "y_span_px": [1350, 1775]},
+    {"col_x_px": 3818, "y_span_px": [1792, 1926]},
+    {"col_x_px": 3818, "y_span_px": [2271, 2539]},
+    {"col_x_px": 3818, "y_span_px": [2620, 2789]}
+   ],
+   "gaps": [
+    {"y_span_px": [1776, 1791], "classification": "Crossing with row y=1784 (4-PL-3204003). Line-jump versus junction is not resolved."},
+    {"y_span_px": [1927, 2270], "classification": "Unclassified gap. No instrument bubble sits on x=3818 in this span."},
+    {"y_span_px": [2540, 2619], "classification": "Gate and check valves and the PI/PT 214 tap near y~2472 (visual)."}
+   ],
+   "handoffs": ["Top at y=1350 continues from the Region 2 drop (H-R2-R4-6PL3204001-DROP).", "Bottom at y=2789 meets the y=2790 boundary (H-R4-R5-6PL3204001-DROP)."],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Upper gap 1927-2270 not classified.", "Label-leader y~2376 is annotation and not a route segment."]
+  },
+  {
+   "id": "R4-VERT-3940-3IN-BYPASS",
+   "service_tag": "3-inch bypass (service tag not read)",
+   "measured_segments": [
+    {"col_x_px": 3940, "y_span_px": [1961, 2106]},
+    {"col_x_px": 3940, "y_span_px": [2138, 2283]}
+   ],
+   "gaps": [{"y_span_px": [2107, 2137], "classification": "Unclassified gap."}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Ends at y=1961 and y=2283 have no measured horizontal tie."]
+  },
+  {
+   "id": "R4-VERT-3077-COOLER-LEG-W",
+   "service_tag": "Cooler loop left leg (TYPE J, NOTE 6)",
+   "measured_segments": [{"col_x_px": 3077, "y_span_px": [1784, 1954]}],
+   "orientation_evidence": [{"evidence": "Flow arrow down the leg (visual)", "status": "VISUAL_ONLY"}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Bottom leg from x=3077 to x=3206 is interrupted by S-006 (x 3206-3261). Not measured."]
+  },
+  {
+   "id": "R4-VERT-3431-COOLER-LEG-E",
+   "service_tag": "Cooler loop right leg (TYPE J, NOTE 6)",
+   "measured_segments": [{"col_x_px": 3431, "y_span_px": [1784, 1954]}],
+   "horizontal_segments": [{"row_y_px": 1954, "x_span_px": [3260, 3431]}],
+   "orientation_evidence": [{"evidence": "Flow arrow up the leg (visual)", "status": "VISUAL_ONLY"}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Connection of the top of both legs to row 1784 is inside the valve cluster gap and is not measured."]
+  },
+  {
+   "id": "R4-LINE-4PL3204026",
+   "service_tag": "4-PL-3204026-BA51 (visual)",
+   "measured_segments": [
+    {"row_y_px": 2699, "x_span_px": [3109, 3430]},
+    {"row_y_px": 2699, "x_span_px": [3512, 3810]}
+   ],
+   "gaps": [
+    {"x_span_px": [3035, 3108], "classification": "Break-glyph pair at x~3035 and x~3110 (visual)."},
+    {"x_span_px": [3431, 3511], "classification": "Break-glyph pair at x~3430 and x~3512 flanking dotted verticals x=3443 and x=3496 (visual)."}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["East end at x=3810 is adjacent to the x=3818 vertical. Junction or continuation is unresolved.", "West side of the 3035 break leads to the stub at x=2910 (visual). Identity of the stub is unresolved."]
+  },
+  {
+   "id": "R4-STUB-2910-FROM-2699",
+   "service_tag": "Unlabelled stub (visual)",
+   "measured_segments": [],
+   "orientation_evidence": [{"evidence": "Stub drops from y~2698 at x=2910 (visual)", "status": "VISUAL_ONLY"}],
+   "status": "UNRESOLVED_VISUAL_ONLY",
+   "unresolved_items": ["Not measured as a solid run. Identity and end point unresolved."]
+  },
+  {
+   "id": "R4-ANNOT-6PL3204001-LEADER",
+   "note": "Horizontal run y=2376 x 3849-4091 is the leader for the 6-PL-3204001-BA51 (50 C-NI) label. Excluded as a route."
+  },
+  {
+   "id": "R4-EXCL-9-NOTE-TRIANGLE",
+   "note": "Note triangle '9' near x 2918-3033, y 1890-1990 is a note, not a route. Excluded."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "J-R4-3075-2455", "location_px": [3075, 2455], "members": ["row y=2455 6-PL-3204002 east end", "vertical x=3075 top (starts at y=2523)"], "status": "UNRESOLVED_GAP_68PX"},
+  {"id": "J-R4-3818-1784", "location_px": [3818, 1784], "members": ["x=3818 6-PL-3204001 vertical (gap 1776-1791)", "row y=1784 4-PL-3204003"], "status": "CROSSING_GAP_NOT_CLASSIFIED"},
+  {"id": "J-R4-3818-2699", "location_px": [3818, 2699], "members": ["x=3818 6-PL-3204001 vertical", "row y=2699 4-PL-3204026 east end"], "status": "UNRESOLVED_JUNCTION_TYPE"},
+  {"id": "J-R4-2613-1350-PASS", "location_px": [2613, 1784], "members": ["Region 3 row y=1784", "Region 4 solid start x=2726"], "status": "OPEN_GAP_113PX"}
+ ],
+ "orientation_evidence": [
+  {"id": "ORI-R4-SLOPE-10BD", "evidence": "SLOPE arrow on the 10-inch line (visual)", "status": "VISUAL_ONLY"},
+  {"id": "ORI-R4-COOLER-LEGS", "evidence": "Left leg flows down, right leg flows up (visual)", "status": "VISUAL_ONLY"},
+  {"id": "ORI-R4-2062-FC213", "evidence": "Arrowhead at FC 213 end of the dotted y~2062 row (visual)", "status": "VISUAL_ONLY"}
+ ],
+ "handoff_records": [
+  {"id": "H-R4-R3-6PL3204002-MAIN", "boundary": "x=2613", "row_y_px": 2455, "to_region": 3, "status": "CONTINUATION_EXACT_ROW_MATCH", "note": "Replaces the mistyped Region 3 ID H-R3-R4-6PL3202002-MAIN (3202002 should be 3204002)."},
+  {"id": "H-R4-R3-4PL3204003-ROW1784", "boundary": "x=2613", "row_y_px": 1784, "to_region": 3, "status": "OPEN_GAP_113PX", "note": "Region 3 labelled this 6-PL-3204024 (H-R3-R4-6PL3204024). Zoom shows 4-PL-3204003-BA51. Label correction only."},
+  {"id": "H-R4-R3-10BD3204006-ROW1519", "boundary": "x=2613", "row_y_px": 1519, "to_region": 3, "status": "OPEN_NOT_CROSSING_IN_SOLID_SCAN", "note": "Solid run starts at x=2715. West tee near x~2580 is in Region 3."},
+  {"id": "H-R4-R3-DOTTED-ROW2062", "boundary": "x=2613", "row_y_px": 2062, "to_region": 3, "status": "OPEN_VISUAL_ONLY"},
+  {"id": "H-R4-R3-DOTTED-ROW2130", "boundary": "x=2613", "row_y_px": 2130, "to_region": 3, "status": "OPEN_VISUAL_ONLY", "note": "Identity LC-211 flag or TC 241 OVERRIDE unresolved. Extends UR-P46-R3-04."},
+  {"id": "H-R4-R2-6PL3204001-DROP", "boundary": "y=1350", "col_x_px": 3818, "to_region": 2, "status": "CONTINUOUS_SOLID_MATCH", "note": "Solid vertical starts at y=1350 at x=3818."},
+  {"id": "H-R4-R5-6PL3204001-DROP", "boundary": "y=2790", "col_x_px": 3818, "to_region": 5, "status": "PROBABLE_CONTINUATION_1PX", "note": "Solid run ends at y=2789."},
+  {"id": "H-R4-R5-VERTS-2670-3075", "boundary": "y=2790", "col_x_px": [2670, 3075], "to_region": 5, "status": "OPEN_NO_SOLID_CROSSING", "note": "Both verticals end at y=2756, 34 px above the boundary."},
+  {"id": "H-R4-R5-FLAG-32-50-049-LC254", "boundary": "y=2790", "col_x_px": [3966, 4161], "to_region": 5, "status": "CONTINUES_INTO_R5_LABEL_UNVERIFIED", "note": "Flag box ends at y=2776. Continuation at its lower edge is not measured."}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-P46-R4-01", "description": "Row y=1784 gap x=2613-2725 and the valve/cooler cluster gap x=3055-3390 are not classified. East end at x=3952 meets the SPONGE OIL flag (probable, not confirmed).", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-02", "description": "Row y=2455 east end at x=3075 and the vertical top at y=2523 are not joined by a solid run.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-03", "description": "Verticals x=2670 and x=3075 end at y=2756 and do not reach the y=2790 boundary.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-04", "description": "x=3818 vertical crossing at y 1776-1791 (row 1784) and unclassified gap y 1927-2270. The gate/check valve gap at y 2540-2619 is visual only.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-05", "description": "4-PL-3204026 break-glyph pairs at x~3035/3110 and x~3430/3512 and dotted verticals x=3269, 3443, 3496 without junction glyphs. East end at x=3810 next to the 3818 vertical is unresolved.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-06", "description": "Stub at x=2910 from y~2698 is visual only.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-07", "description": "Cooler loop: connection of the legs to row 1784, valve attachments, S-006 bottom-leg interruption at x 3077-3206, and flow directions are visual only.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-08", "description": "10-inch 3204006 line: west gap x 2613-2714 with 3/4-inch vent at x~2650, box 34 destination, SLOPE arrow (visual).", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-09", "description": "3-inch bypass at x=3940: gap y 2107-2137 unclassified; service tag not read.", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-10", "description": "Dotted rows y~2062 and y~2130 and their identities (LC-211 flag or TC 241 OVERRIDE) and destinations (FC 213, HS 241).", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R4-11", "description": "Off-sheet flags 32-50-049 SPONGE OIL TO 32-C-012, 32-50-053, 32-50-049 LEVEL SIGNAL FROM LC-254 and box 34: deferred to the cross-sheet queue. No identity asserted.", "status": "DEFERRED_CROSS_SHEET"}
+ ],
+ "semantic_candidates": []
+}

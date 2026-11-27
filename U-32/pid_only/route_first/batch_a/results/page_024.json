@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 24,
+  "drawing_number": "222-32-50-020",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_024.json",
+  "candidate_extraction_sha256": "8d16cec5687891e7e17e60c684741c7223771d165e69457324f0e9bce99b664a",
+  "native_image_sha256": "90cca7c8b85d3cd71b73090d853bf61624903c7e5401a87dfdbf4e2b6cbb0cf3",
+  "summary": {
+    "page": 24,
+    "drawing_number": "222-32-50-020",
+    "targeted_source_regions_created": 10,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 5,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 2,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 2,
+      "topology_total": 2
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P24_E_043_A",
+      "purpose": "equipment_tag_32-E-043_upper_left",
+      "bbox": [
+        0.455,
+        0.0828,
+        0.4852,
+        0.0895
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/01_P24_E_043_A.jpg",
+      "sha256": "f22c7291444f3ba61bf7d1fc0156d46607afeb453487f7a9f3b67c59d4ac00e3"
+    },
+    {
+      "id": "P24_E_043_B",
+      "purpose": "equipment_tag_32-E-043_right",
+      "bbox": [
+        0.8255,
+        0.3475,
+        0.8409,
+        0.3518
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/02_P24_E_043_B.jpg",
+      "sha256": "2271b0bd1274a2f25585ed04e27f093e72918f84d333481cc082df376297bb5e"
+    },
+    {
+      "id": "P24_V_003_A",
+      "purpose": "equipment_tag_32-V-003_upper_left",
+      "bbox": [
+        0.3879,
+        0.1482,
+        0.4062,
+        0.1529
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/03_P24_V_003_A.jpg",
+      "sha256": "de1e64658747b233bde7c8777d4644b0290de565d54959393f9f56e68f82a68c"
+    },
+    {
+      "id": "P24_V_003_B",
+      "purpose": "equipment_tag_32-V-003_left_lower",
+      "bbox": [
+        0.3813,
+        0.2335,
+        0.4118,
+        0.2412
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/04_P24_V_003_B.jpg",
+      "sha256": "fe436a958bc19aad011eaa20445813054be560050a88ff38f39c5a35f596db3a"
+    },
+    {
+      "id": "P24_V_003_C",
+      "purpose": "equipment_tag_32-V-003_right",
+      "bbox": [
+        0.8403,
+        0.4555,
+        0.8585,
+        0.4601
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/05_P24_V_003_C.jpg",
+      "sha256": "04165dffcb70a451f3a9fc6b9f70db6088e9fa199ea97d0a1ac8fa380977dcd1"
+    },
+    {
+      "id": "P24_DETAIL_SEE",
+      "purpose": "DETAIL_and_SEE_DWG_references_left",
+      "bbox": [
+        0.385,
+        0.1337,
+        0.4299,
+        0.1941
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/06_P24_DETAIL_SEE.jpg",
+      "sha256": "e39708e16b6e233c70559d5f612ae30ba147cfd8e843460cb7bcf1bdb51b2152"
+    },
+    {
+      "id": "P24_SEE_DWG_R",
+      "purpose": "SEE_DWG_reference_01990-00-50-001_right",
+      "bbox": [
+        0.8309,
+        0.4236,
+        0.8954,
+        0.4343
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/07_P24_SEE_DWG_R.jpg",
+      "sha256": "d352ac4b49b94d07ae67217ce31f2f3c2987b848f329d51ca36ffdf8f9a7ca21"
+    },
+    {
+      "id": "P24_INCINERATOR",
+      "purpose": "callout_TO_INCINERATOR",
+      "bbox": [
+        0.9088,
+        0.3077,
+        0.9268,
+        0.3114
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/08_P24_INCINERATOR.jpg",
+      "sha256": "5b2635274b32bbd5fa28c68f2199ddfe914cb5dae6ccfd7ffebcc6de97916fee"
+    },
+    {
+      "id": "P24_FLEXICOKING",
+      "purpose": "label_32-FLEXICOKING",
+      "bbox": [
+        0.8531,
+        0.8965,
+        0.884,
+        0.9008
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/09_P24_FLEXICOKING.jpg",
+      "sha256": "9f5fe6179476671ec54b96cdf544f4e4becdc20bd2154d71bf55d724d015b8c7"
+    },
+    {
+      "id": "P24_TB_DWG",
+      "purpose": "title_block_drawing_number",
+      "bbox": [
+        0.8463,
+        0.9748,
+        0.8761,
+        0.9789
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_24/10_P24_TB_DWG.jpg",
+      "sha256": "3fb8a1ff0c5a9ce26ee5ea9e75886b477badedc5a9d8704995de02227155f623"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P24-C-TO-INCINERATOR",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "TO INCINERATOR callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P24_INCINERATOR"
+      ],
+      "bbox": [
+        0.9088,
+        0.3077,
+        0.9268,
+        0.3114
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout 'INCINERATOR' (OCR conf 97) beside a 'TO' label. The line and far end are not traced."
+    },
+    {
+      "id": "P24-C-SEE-DWG-01990-00-50-001",
+      "direction": "unknown",
+      "other_drawing": "01990-00-50-001 (as printed on this sheet)",
+      "other_item": "SEE DWG callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P24_SEE_DWG_R"
+      ],
+      "bbox": [
+        0.8309,
+        0.4236,
+        0.8954,
+        0.4343
+      ],
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Printed reference '01990-00-50-001' (OCR conf 87) with 'SEE' and 'DETAILS' labels. It is recorded as printed and is not mapped to a source_map identity."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P24-E-E-043-A",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-E-043",
+      "source_regions": [
+        "P24_E_043_A"
+      ],
+      "bbox": [
+        0.455,
+        0.0828,
+        0.4852,
+        0.0895
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-E-043' upper left, OCR conf 85. Second instance P24-E-E-043-B is a separate drawing occurrence."
+    },
+    {
+      "id": "P24-E-E-043-B",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-E-043",
+      "source_regions": [
+        "P24_E_043_B"
+      ],
+      "bbox": [
+        0.8255,
+        0.3475,
+        0.8409,
+        0.3518
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-E-043' right side, OCR conf 85. Identity with P24-E-E-043-A is not established from the drawing."
+    },
+    {
+      "id": "P24-E-V-003-A",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-V-003",
+      "source_regions": [
+        "P24_V_003_A"
+      ],
+      "bbox": [
+        0.3879,
+        0.1482,
+        0.4062,
+        0.1529
+      ],
+      "confidence": 0.91,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-V-003' upper left, OCR conf 91."
+    },
+    {
+      "id": "P24-E-V-003-B",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-V-003",
+      "source_regions": [
+        "P24_V_003_B"
+      ],
+      "bbox": [
+        0.3813,
+        0.2335,
+        0.4118,
+        0.2412
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-V-003' lower left, OCR conf 70. Identity with P24-E-V-003-A is not established."
+    },
+    {
+      "id": "P24-E-V-003-C",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-V-003",
+      "source_regions": [
+        "P24_V_003_C"
+      ],
+      "bbox": [
+        0.8403,
+        0.4555,
+        0.8585,
+        0.4601
+      ],
+      "confidence": 0.82,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-V-003' right side, OCR conf 82."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P24-U001-PROCESS-ROUTES",
+      "kind": "process",
+      "visible_path_evidence": "Multiple 32-E-043 and 32-V-003 equipment tags are OCR-visible in the upper and lower sections. The nozzle connections between them were not traced to defensible endpoints.",
+      "source_regions": [
+        "P24_E_043_A",
+        "P24_V_003_A",
+        "P24_V_003_B"
+      ],
+      "blocking_reason": "needs-coordinate-review: route continuity, manifold versus serial flow, and direction are not established. No bbox was estimated for the routes."
+    },
+    {
+      "id": "P24-U002-DETAIL-AND-SEE-REFERENCES",
+      "kind": "process",
+      "visible_path_evidence": "OCR-confirmed DETAIL and SEE DWG references are at the upper left and right. They point to other views.",
+      "source_regions": [
+        "P24_DETAIL_SEE",
+        "P24_SEE_DWG_R"
+      ],
+      "blocking_reason": "needs-coordinate-review: the referenced views are not in this review. No continuity is inferred."
+    },
+    {
+      "id": "P24-U003-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument tag was confidently OCR-confirmed on this sheet. Signal paths were not traced.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal connectivity is not established."
+    },
+    {
+      "id": "P24-U004-FLEXICOKING-LABEL",
+      "kind": "utility",
+      "visible_path_evidence": "The label '32-FLEXICOKING' is OCR-visible at the lower right, OCR conf 88. The line that it labels is not traced.",
+      "source_regions": [
+        "P24_FLEXICOKING"
+      ],
+      "blocking_reason": "needs-coordinate-review: the label's line termination and direction are not established."
+    }
+  ]
+}

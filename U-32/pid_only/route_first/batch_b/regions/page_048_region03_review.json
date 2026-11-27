@@ -1,0 +1,72 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 3,
+  "region_label": "Top-right: 32-V-008 distillate drum trim, 3-PL/PW/WS water-wash branches, FT/FE/FI-612 loop, 12-PG spillback, TT/TI-634B signal chains",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [2826, 28, 4175, 1170],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "native-pixel route-first: 1:1 crop of native bounds plus scripted ink-run scan of left, right, bottom and top edges; left-edge runs cross-checked against Region 2 right-edge records",
+  "plan_corrections": [
+    "Bounds [2826,28,4175,1170] confirmed by ink scan; no ink crosses the right edge except frame lines, so the right cut is a clean boundary for this page.",
+    "Left-edge run at y 944 is a second line below 936 that Region 2 did not record as a handoff."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R03-E01", "kind": "off_sheet_connector", "label": "32-50-053 NAPHTHA FROM 32-P-028A/B", "bbox_px": [3956, 311, 4166, 340], "binding": "32-50-053", "note": "Right-side connector box, contained within region."},
+    {"endpoint_id": "P48-R03-E02", "kind": "line_tag", "label": "3in-PL-3205306-BA51 (198C-HC)", "bbox_px": [3636, 298, 3846, 348], "binding": "3in-PL-3205306-BA51", "note": "Tag differs from Region 2 label 3in-PL-3204202-AA52; not merged."},
+    {"endpoint_id": "P48-R03-E03", "kind": "valve", "label": "check valve on 3in PL line", "bbox_px": [3116, 313, 3148, 333], "binding": "check valve", "note": "Visual symbol."},
+    {"endpoint_id": "P48-R03-E04", "kind": "valve", "label": "gate valve on 3in PL line", "bbox_px": [2861, 316, 2896, 333], "binding": "gate valve", "note": "Visual symbol."},
+    {"endpoint_id": "P48-R03-E05", "kind": "valve", "label": "3/4in drain valve with cap", "bbox_px": [3041, 343, 3058, 383], "binding": "3/4in drain", "note": "Size read visually."},
+    {"endpoint_id": "P48-R03-E06", "kind": "line_tag", "label": "3in-PW-3204305-AA52 (43C-NI)", "bbox_px": [3576, 528, 3801, 573], "binding": "3in-PW-3204305-AA52", "note": "Tag read; continuity from Region 2 handoff at y 552 is by line geometry only."},
+    {"endpoint_id": "P48-R03-E07", "kind": "off_sheet_connector", "label": "32-50-043 CONTINUOUS WATER WASH FROM PUMP 32-P-019A/B", "bbox_px": [3956, 536, 4166, 568], "binding": "32-50-043", "note": "Same tag number as the lower LEVEL SIGNAL connector; not merged."},
+    {"endpoint_id": "P48-R03-E08", "kind": "line_tag", "label": "1in-WS-3204206-AA58 (AMB-W)", "bbox_px": [3266, 743, 3486, 788], "binding": "1in-WS-3204206-AA58", "note": "Tag read visually."},
+    {"endpoint_id": "P48-R03-E09", "kind": "valve", "label": "3/4in valve with drain on WS branch", "bbox_px": [3626, 773, 3656, 823], "binding": "3/4in", "note": "Size read visually."},
+    {"endpoint_id": "P48-R03-E10", "kind": "valve", "label": "3/4in valve on WS line", "bbox_px": [3696, 768, 3726, 818], "binding": "3/4in", "note": "Size read visually."},
+    {"endpoint_id": "P48-R03-E11", "kind": "terminal", "label": "box 38 WATER WASH", "bbox_px": [3898, 748, 3932, 783], "binding": "38", "note": "Number box and label; sheet reference not read."},
+    {"endpoint_id": "P48-R03-E12", "kind": "instrument", "label": "FT-612 / FE-612 / FI-612A / FI-612 loop", "bbox_px": [3083, 566, 3384, 748], "binding": "FT-612, FE-612, FI-612A, FI-612", "note": "Loop geometry only; no line tag."},
+    {"endpoint_id": "P48-R03-E13", "kind": "line_tag", "label": "12in-PG-3204401-AA52 (110C-ST)", "bbox_px": [3616, 913, 3836, 943], "binding": "12in-PG-3204401-AA52", "note": "Solid line; Region 2 recorded this height as dashed envelope top."},
+    {"endpoint_id": "P48-R03-E14", "kind": "off_sheet_connector", "label": "32-50-044 SPILLBACK FROM 32-K-002", "bbox_px": [3956, 918, 4166, 953], "binding": "32-50-044", "note": "Right-side connector box."},
+    {"endpoint_id": "P48-R03-E15", "kind": "instrument", "label": "TT-634B / TI-634B signal chain", "bbox_px": [3006, 988, 3158, 1048], "binding": "TT-634B, TI-634B", "note": "Circle chain is drawn as signal tubing."},
+    {"endpoint_id": "P48-R03-E16", "kind": "off_sheet_connector", "label": "32-50-035 SIGNAL TO 32-TC-202", "bbox_px": [3956, 1003, 4171, 1038], "binding": "32-50-035", "note": "Signal connector; not a process line."},
+    {"endpoint_id": "P48-R03-E17", "kind": "off_sheet_connector", "label": "32-50-043 LEVEL SIGNAL TO FC-235", "bbox_px": [3956, 1108, 4166, 1143], "binding": "32-50-043", "note": "Same tag number as E07; not merged."},
+    {"endpoint_id": "P48-R03-E18", "kind": "line_end", "label": "24in PG down leg at x 2888 with arrowhead left of bend", "bbox_px": [2884, 980, 2892, 1170], "binding": "24in-PG-3203501-AA52 continuation (candidate)", "note": "Continuation identity is by line geometry from Region 2 handoff at y 980."}
+  ],
+  "routes": [
+    {"route_id": "P48-R03-R01", "lines": ["MIN. line (Region 2 handoff y 260)"], "from": "H_LEFT_2826_0260", "to": "E03 check valve line at x~3149 via down-going terminal", "status": "ARROW_TERMINATION_ON_LINE", "flow_evidence": "Terminates against 3in PL near E03; no junction symbol; MIN. is a dimension-like annotation with arrowheads."},
+    {"route_id": "P48-R03-R02", "lines": ["3in PL (Region 2 handoff y 324), tag 3in-PL-3204202-AA52 read in Region 2"], "from": "H_LEFT_2826_0324", "to": "E04 gate valve, E03 check valve, E02 3in-PL-3205306-BA51, E01 32-50-053", "status": "TAG_CHANGE_UNRESOLVED", "flow_evidence": "Tag change between Region 2 label and E02 is not at a read valve or reducer; not merged."},
+    {"route_id": "P48-R03-R03", "lines": ["3/4in drain branch on R02"], "from": "E05", "to": "drain terminal", "status": "BRANCH_TERMINATION_UNRESOLVED", "flow_evidence": "Branch from R02 with drain valve symbol; no connection to another region."},
+    {"route_id": "P48-R03-R04", "lines": ["3in-PW-3204305-AA52 (Region 2 handoff y 552)"], "from": "H_LEFT_2826_0552", "to": "E06 then E07 32-50-043 CONTINUOUS WATER WASH", "status": "CONTINUITY_CANDIDATE", "flow_evidence": "Horizontal ink continuous from x 2826 to connector; Region 2 recorded this handoff as UNRESOLVED_IDENTITY."},
+    {"route_id": "P48-R03-R05", "lines": ["1in-WS-3204206-AA58 (AMB-W)"], "from": "FE/FT-612 tapping with 2in x 1in reducers", "to": "E09, E10, E11, E09 drain branches, E12 terminal box 38", "status": "VISUAL_CONTINUITY", "flow_evidence": "Valves on the line are gate-type and check-type symbols; direction not inferred."},
+    {"route_id": "P48-R03-R06", "lines": ["FT-612 / FE-612 / FI-612A / FI-612 instrument loop"], "from": "E12", "to": "E12", "status": "INSTRUMENT_LOOP_NO_LINE_TAG", "flow_evidence": "Loop geometry only."},
+    {"route_id": "P48-R03-R07", "lines": ["12in-PG-3204401-AA52 (Region 2 handoff y 936 recorded dashed)"], "from": "H_LEFT_2826_0936", "to": "E13 then E14 32-50-044 SPILLBACK", "status": "CONTINUITY_CANDIDATE_LINE_STYLE_CONFLICT", "flow_evidence": "Region 3 shows solid line; Region 2 described dashed envelope. Preserved for page reconciliation."},
+    {"route_id": "P48-R03-R08", "lines": ["24in-PG-3203501-AA52 (Region 2 handoff y 980)"], "from": "H_LEFT_2826_0980", "to": "H_BOTTOM_2888_1170 via down leg at x 2888", "status": "VISUAL_CONTINUITY", "flow_evidence": "Left-pointing arrowhead on horizontal, bend down at x~2888; direction not inferred."},
+    {"route_id": "P48-R03-R09", "lines": ["TT/TI-634B signal chain"], "from": "E15", "to": "E16 32-50-035 SIGNAL TO 32-TC-202", "status": "SIGNAL_LINE_NOT_PROCESS", "flow_evidence": "Signal connector label present; not a process route."},
+    {"route_id": "P48-R03-R10", "lines": ["lower circle chain (Region 2 14in-CR label on same chain)"], "from": "H_LEFT_2826_1093 candidate", "to": "E17 32-50-043 LEVEL SIGNAL TO FC-235", "status": "CLASSIFICATION_CONFLICT_UNRESOLVED", "flow_evidence": "Region 2 read 14in-CR-3204219-AA58 on this chain; Region 3 labels it LEVEL SIGNAL; no identity chosen."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_LEFT_2826_0260", "line": "MIN. line", "boundary": "left", "boundary_px": [2826, 260], "to_region": 2, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 2 H_RIGHT_2826_0260."},
+    {"handoff_id": "H_LEFT_2826_0324", "line": "3in PL line", "boundary": "left", "boundary_px": [2826, 324], "to_region": 2, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 2 H_RIGHT_2826_0324; tag changes to BA51 inside Region 3."},
+    {"handoff_id": "H_LEFT_2826_0552", "line": "3in PW-3204305-AA52 (candidate)", "boundary": "left", "boundary_px": [2826, 552], "to_region": 2, "status": "CONTINUATION_CANDIDATE", "evidence": "Matches Region 2 H_RIGHT_2826_0552 (unlabelled there); tag read in Region 3."},
+    {"handoff_id": "H_LEFT_2826_0936", "line": "12in PG-3204401-AA52", "boundary": "left", "boundary_px": [2826, 936], "to_region": 2, "status": "CONTINUATION_LINE_STYLE_CONFLICT", "evidence": "Region 2 recorded dashed envelope top at this height; Region 3 shows solid line. Preserved for reconciliation."},
+    {"handoff_id": "H_LEFT_2826_0944", "line": "dashed line below 12in PG", "boundary": "left", "boundary_px": [2826, 944], "to_region": 2, "status": "UNRECORDED_IN_REGION_2", "evidence": "Ink run 944 at left edge; Region 2 did not record this height. Region 2 not modified."},
+    {"handoff_id": "H_LEFT_2826_0980", "line": "24in-PG-3203501-AA52", "boundary": "left", "boundary_px": [2826, 980], "to_region": 2, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 2 H_RIGHT_2826_0980."},
+    {"handoff_id": "H_LEFT_2826_1093", "line": "lower circle chain (14in-CR label in Region 2)", "boundary": "left", "boundary_px": [2826, 1093], "to_region": 2, "status": "UNRESOLVED_Y_MISMATCH", "evidence": "Left-edge ink at 1093; the visible chain in this crop is nearer y~1128. Not reconciled here."},
+    {"handoff_id": "H_BOTTOM_2888_1170", "line": "24in-PG down leg", "boundary": "bottom", "boundary_px": [2888, 1170], "to_region": "lower", "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2888-2889 at bottom edge; continues the 24in-PG line from left at y 980."}
+  ],
+  "not_handoffs": [
+    "Left-edge runs 751-752, 842, 875-879, 903-904 are Region 2 text and valve glyphs, not line crossings.",
+    "Right edge has frame lines only; the connector boxes end at x 4171, inside the region."
+  ],
+  "unresolved_routes": [
+    "P48-R03-R02 tag change 3in-PL-3204202-AA52 to 3in-PL-3205306-BA51 has no read break.",
+    "P48-R03-R10 circle chain carries a 14in-CR label in Region 2 and a LEVEL SIGNAL label here."
+  ],
+  "annotations_not_routes": [
+    "32-V-008 FRACTIONATOR DIST. DRUM title block, TRIM MQP-3204203-AA52 / MQP-3204204-BA52, (START UP), (AMB-W), (NI), (W), MIN., NOTE 2 reference, READABLE, AA52/AA58/BA51/HC leaders, SEE DETAIL A text, NO POCKETS, (WALL:EXTRA STRONG)."
+  ],
+  "restart_point": "Page 48 Region 3 persisted and validated. Next: Region 4 (bounds confirmed by edge scan)."
+}

@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 4,
+  "region_label": "Left-middle: 32-50-042 LEVEL SIGNAL FROM LC-215 dotted signal, revision-cloud 3/4-in 3204309-AA51 (43C-NI) branch with flag 59, 4-in U-line at top, solid 3204-series lines with crossings to bottom and right, dotted signal line to bottom and right",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [446, 2103, 2806, 3697],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN (top y=2103: handoffs at x 2146, 2539, 2768 with label glyphs at 2313-2337, 2564-2592 above the border line, not pipe. Right x=2806: handoffs at y 3258 (dotted) and 3616 (solid), instrument bubble ring cut at y 2959-3053. Bottom y=3697: handoffs at x 1233 (dotted), 1682 and 1963 (solid). Left x=446: ruler text only. Region bounds themselves are VISUAL_GRID_ESTIMATE, confirmed only as to edge content.)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png crop (2360x1594, offset 446,2103; displayed at 2000 px wide, scale 1.18). Edge ink checked by script (threshold <128) on the four edges. Native zoom crops checked the revision-cloud branch and flag 59, the 4-in U-line top junction at x 2539, the solid crossing at (1960,3624), the dotted crossing at (1960,3265), and the instrument bubble. Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar). Connectivity is drawn connectivity only. No junction is inferred at any crossing or at touching runs. Flow direction is recorded only where an explicit arrowhead is drawn on a segment.",
+  "plan_corrections": [
+    "Region 4 bounds accepted on native raster. Top-edge handoff at x 2146 matches Region 1 H_BOTTOM_2145_2103 (6-in PL drop).",
+    "Region 4 top-edge handoffs at x 2539 and x 2768 have no matching record in Region 1. Preserved as mismatches for page-level reconciliation. Region 1 was not modified.",
+    "Dotted signal line at y 2506 stops about 5 px short of the right boundary (no ink at x 2805). Preserved as a terminus, not as a handoff."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "None printed in this region. The title block is not in this region.",
+    "service_codes_printed": ["3/4\"-CD-3204309-AA51 (43C-NI) on the 3/4-in vertical branch (suffix NI printed; meaning not defined on this region)", "4\" valve label on the top U-line (no line identity printed for the U-line in this region)"],
+    "service_text_printed": ["LEVEL SIGNAL FROM LC-215 on off-sheet connector 32-50-042"],
+    "medium_service_classification": "UNKNOWN for 3204309-AA51 and for the solid lines. The printed suffix NI is recorded as printed text only. LEVEL SIGNAL FROM LC-215 is the printed function of the dotted line, not a medium classification.",
+    "package_system_membership": "NOT_ESTABLISHED. No package or system text in this region. Flag 59 is a printed number only.",
+    "utility_offsite_battery_limit_evidence": ["None printed in this region."],
+    "instrument_control_signal_classes": [
+      "INSTRUMENT_SIGNAL_PRINTED_TEXT: dotted line from connector 32-50-042 is printed LEVEL SIGNAL FROM LC-215 (controller identity LC-215 printed, not drawn here)",
+      "DOTTED_CIRCLE_SIGNAL_LINE_UNCLASSIFIED: lower dotted line from corner at (1231,3278) to the bottom edge and to the right edge (no printed text in region)",
+      "INSTRUMENT_BUBBLE_UNCLASSIFIED: bubble with S over 00 and text TYPE (NOT ... ), cut by the right boundary"
+    ],
+    "apc_evidence": "NONE_IN_REGION",
+    "interlock_c_and_e_evidence": "NONE_IN_REGION. Flag 59 is a printed number at the 3/4-in branch end and is not an interlock classification.",
+    "off_page_cross_pid_evidence": [
+      "Top U-line left leg enters from Region 1 at x 2146 (H_TOP_2146_2103), matching Region 1 bottom handoff 2145",
+      "3/4-in 3204309-AA51 vertical enters from the top at x 2539 (H_TOP_2539_2103). No matching Region 1 record.",
+      "U-line right leg enters from the top at x 2768 (H_TOP_2768_2103). No matching Region 1 record.",
+      "Solid line at x 1963 leaves to the bottom (H_BOTTOM_1963_3697) and solid line at x 1682 leaves to the bottom (H_BOTTOM_1682_3697), both to Region 7",
+      "Dotted line at x 1233 leaves to the bottom (H_BOTTOM_1233_3697) to Region 7",
+      "Solid line at y 3616 leaves to the right (H_RIGHT_2806_3616) and dotted line at y 3258 leaves to the right (H_RIGHT_2806_3258), both to Region 5",
+      "Off-sheet connector 32-50-042 LEVEL SIGNAL FROM LC-215 is the left-hand origin of the dotted signal line. Its target sheet and controller are not established."
+    ],
+    "direction_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: (a) upward triangle on the 3/4-in 3204309 vertical above the 4-in U-line, pointing toward the top boundary (E05); (b) upward arrowhead on the solid vertical near corner (1955,3024) pointing toward the corner (E18); (c) upward arrowhead on the solid vertical near corner (1681,3631) pointing toward the corner (E20); (d) upward arrowhead on the dotted vertical near corner (1233,3280) pointing toward the corner (E22). Each is recorded for its own segment only. No direction is propagated to any route. Off-sheet connector 32-50-042 shape is not used as direction evidence."
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R04-E01", "kind": "OFFSHEET_CONNECTOR", "label": "32-50-042 LEVEL SIGNAL FROM LC-215", "bbox_px": [573, 2495, 965, 2560], "binding": "UNIQUE", "note": "Off-sheet connector at the left end of the dotted signal line. Target sheet not established; controller LC-215 is printed but not drawn here."},
+    {"endpoint_id": "P49-R04-E02", "kind": "LINE_TERMINUS", "label": "Dotted signal line right terminus at x about 2800", "bbox_px": [2775, 2490, 2805, 2520], "binding": "UNIQUE", "note": "Dotted signal line ends with a circle about 5 px short of the boundary. No ink at x 2805."},
+    {"endpoint_id": "P49-R04-E03", "kind": "CROSSING_GAP", "label": "Dotted signal crossing 3/4-in 3204309 vertical at about (2542,2507)", "bbox_px": [2520, 2490, 2565, 2525], "binding": "UNIQUE", "note": "Signal line is broken at the continuous vertical. Not a junction."},
+    {"endpoint_id": "P49-R04-E04", "kind": "ANNOTATION_CLOUD", "label": "Revision-style scalloped cloud around the 3/4-in branch", "bbox_px": [2446, 2191, 2748, 2528], "binding": "UNIQUE", "note": "Scalloped outline. Meaning is UNKNOWN. Not a route."},
+    {"endpoint_id": "P49-R04-E05", "kind": "ARROWHEAD", "label": "Upward triangle on 3/4-in 3204309 vertical above the U-line", "bbox_px": [2520, 2103, 2560, 2130], "binding": "UNIQUE", "note": "Explicit arrowhead on the stub from top boundary to the U-line. Segment direction only. Bbox clipped at region top edge y=2103 (glyph tip extends to about y=2095 in the page above)."},
+    {"endpoint_id": "P49-R04-E06", "kind": "CROSSING_GAP", "label": "3/4-in 3204309 vertical crossing the 4-in U-line at about (2540,2184)", "bbox_px": [2520, 2160, 2560, 2200], "binding": "UNIQUE", "note": "Vertical is broken where the continuous 4-in horizontal passes. Not a junction."},
+    {"endpoint_id": "P49-R04-E07", "kind": "VALVE", "label": "4-in valve on the U-line (bow-tie gate symbol)", "bbox_px": [2385, 2170, 2425, 2200], "binding": "UNIQUE", "note": "Valve type from symbol only. Label 4 inch printed."},
+    {"endpoint_id": "P49-R04-E08", "kind": "CHECK_VALVE", "label": "Check-valve style symbol on 3/4-in vertical in the cloud", "bbox_px": [2520, 2210, 2570, 2270], "binding": "UNIQUE", "note": "Symbol identified by shape only. Not a route endpoint."},
+    {"endpoint_id": "P49-R04-E09", "kind": "VALVE", "label": "3/4-in valve branch A to the right, with square end cap", "bbox_px": [2565, 2280, 2650, 2320], "binding": "UNIQUE", "note": "Branch from the 3/4-in vertical. Printed 3/4 inch label. Function UNKNOWN."},
+    {"endpoint_id": "P49-R04-E10", "kind": "VALVE", "label": "3/4-in valve branch B to the right, with square end cap", "bbox_px": [2565, 2355, 2650, 2395], "binding": "UNIQUE", "note": "Branch from the 3/4-in vertical. Printed 3/4 inch label. Function UNKNOWN."},
+    {"endpoint_id": "P49-R04-E11", "kind": "UNKNOWN_TAP_SYMBOL", "label": "Hatched circle with open circle, short stub to 3/4-in vertical", "bbox_px": [2470, 2320, 2510, 2345], "binding": "UNIQUE", "note": "Symbol UNKNOWN. Stub is a short touch to the vertical and is not treated as connectivity."},
+    {"endpoint_id": "P49-R04-E12", "kind": "VALVE", "label": "Triangle-bodied valve on 3/4-in vertical above flag 59", "bbox_px": [2520, 2420, 2560, 2460], "binding": "UNIQUE", "note": "Valve type from symbol only."},
+    {"endpoint_id": "P49-R04-E13", "kind": "FLAG", "label": "Flag 59 at the bottom end of the 3/4-in vertical", "bbox_px": [2505, 2625, 2585, 2700], "binding": "UNIQUE", "note": "Printed flag number 59 only. The identity of flag 59 is NOT resolved in this region (see U01)."},
+    {"endpoint_id": "P49-R04-E14", "kind": "LINE_LABEL", "label": "3/4-CD-3204309-AA51 (43C-NI) with leader to the vertical", "bbox_px": [2050, 2550, 2505, 2645], "binding": "UNIQUE", "note": "Leader points to the 3/4-in vertical."},
+    {"endpoint_id": "P49-R04-E15", "kind": "LINE_LABEL", "label": "LEVEL SIGNAL FROM LC-215 text beside connector", "bbox_px": [570, 2565, 975, 2645], "binding": "UNIQUE", "note": "Printed text for the connector function."},
+    {"endpoint_id": "P49-R04-E16", "kind": "INSTRUMENT_BUBBLE", "label": "Instrument bubble S over 00 with TYPE (NOT ...) text below, cut by right boundary", "bbox_px": [2736, 2950, 2806, 3050], "binding": "UNIQUE", "note": "Bubble is truncated by the right boundary. Continuation is in Region 5 and is not established here."},
+    {"endpoint_id": "P49-R04-E17", "kind": "LINE_ELBOW", "label": "Solid corner at top of the vertical near (1956,3012)", "bbox_px": [1940, 2995, 1975, 3030], "binding": "UNIQUE", "note": "Drawn corner from the horizontal to the south vertical."},
+    {"endpoint_id": "P49-R04-E18", "kind": "ARROWHEAD", "label": "Upward arrowhead on solid vertical near corner E17", "bbox_px": [1940, 3010, 1972, 3040], "binding": "UNIQUE", "note": "Segment direction only."},
+    {"endpoint_id": "P49-R04-E19", "kind": "CROSSING_GAP", "label": "Solid vertical with gap where it meets the solid horizontal at y 3624", "bbox_px": [1940, 3600, 1980, 3650], "binding": "UNIQUE", "note": "Vertical is broken; the horizontal passes over it. Not a junction."},
+    {"endpoint_id": "P49-R04-E20", "kind": "LINE_ELBOW", "label": "Solid corner with upward arrowhead at about (1681,3631)", "bbox_px": [1660, 3610, 1700, 3650], "binding": "UNIQUE", "note": "Drawn corner from the east horizontal to the south vertical. Arrowhead on the vertical only."},
+    {"endpoint_id": "P49-R04-E21", "kind": "LINE_ELBOW", "label": "Dotted signal corner at about (1231,3278)", "bbox_px": [1215, 3260, 1250, 3300], "binding": "UNIQUE", "note": "Drawn corner from the south dotted vertical to the east dotted horizontal."},
+    {"endpoint_id": "P49-R04-E22", "kind": "ARROWHEAD", "label": "Upward arrowhead on dotted vertical near corner E21", "bbox_px": [1220, 3265, 1245, 3295], "binding": "UNIQUE", "note": "Segment direction only."},
+    {"endpoint_id": "P49-R04-E23", "kind": "CROSSING_GAP", "label": "Dotted horizontal broken at solid vertical at about (1960,3265)", "bbox_px": [1940, 3250, 1980, 3280], "binding": "UNIQUE", "note": "Dotted line is broken at the continuous solid vertical. Not a junction."}
+  ],
+  "routes": [
+    {
+      "route_id": "P49-R04-R01",
+      "lines": ["Dotted signal line from off-sheet connector 32-50-042 (LEVEL SIGNAL FROM LC-215)"],
+      "from": "P49-R04-E01 off-sheet connector",
+      "to": "P49-R04-E02 right terminus at x about 2800",
+      "status": "CONTINUOUS_IN_REGION_WITH_CROSSING_GAP",
+      "semantic_relationship": "INSTRUMENT_SIGNAL_OFF_SHEET_CONNECTOR_TERMINUS",
+      "flow_evidence": "NOT_ESTABLISHED. No arrowhead on the signal line. Connector shape is not used as direction evidence.",
+      "passes": ["cloud region with circle markers", "crossing E03 at the 3/4-in 3204309 vertical with the signal line broken and no junction"],
+      "service_metadata": {"printed_service_code": "None on the dotted line itself (printed function text LEVEL SIGNAL FROM LC-215 on connector)", "service_classification": "INSTRUMENT_SIGNAL (printed text only)"}
+    },
+    {
+      "route_id": "P49-R04-R02",
+      "lines": ["3/4-in 3204309-AA51 (43C-NI) vertical branch"],
+      "from": "H_TOP_2539_2103 (top boundary, upward triangle E05)",
+      "to": "P49-R04-E13 flag 59 at bottom end",
+      "status": "CONTINUOUS_IN_REGION_WITH_CROSSING_GAP_AND_CLOUD_CONTENTS",
+      "semantic_relationship": "PROCESS_LINE_BRANCH_WITH_PRINTED_LINE_IDENTITY",
+      "flow_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: upward triangle E05 on the stub between top boundary and the U-line. Route direction NOT_ESTABLISHED.",
+      "passes": ["crossing E06 with the 4-in U-line (vertical broken, no junction)", "crossing E03 with the signal line (signal broken, no junction)", "check valve E08", "branch valves E09 and E10", "tap symbol E11 with short stub (not connectivity)", "valve E12", "flag 59 E13 at bottom end"],
+      "service_metadata": {"printed_service_code": "3/4-CD-3204309-AA51 (43C-NI) on E14 (NI suffix printed; meaning not defined on this region)", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R04-R03",
+      "lines": ["4-in U-line (line identity not printed in this region)"],
+      "from": "H_TOP_2146_2103 (top boundary, 6-in PL drop matched to Region 1)",
+      "to": "H_TOP_2768_2103 (top boundary, no Region 1 record)",
+      "status": "CONTINUOUS_IN_REGION_OVER_CROSSING_AT_2539",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION_BOTH_ENDS_TO_REGION_1_UNMATCHED_AT_RIGHT",
+      "flow_evidence": "NOT_ESTABLISHED. No arrowhead on the U-line.",
+      "passes": ["valve E07 (4-in bow-tie symbol)", "crossing E06 where the U-line is continuous and the 3/4-in vertical is broken"],
+      "service_metadata": {"printed_service_code": "4 inch printed on E07 only", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R04-R04",
+      "lines": ["Solid line from the south vertical near x 1963 to the instrument bubble E16 (horizontal at y 3012)"],
+      "from": "H_BOTTOM_1963_3697 (bottom boundary)",
+      "to": "P49-R04-E16 instrument bubble (truncated by right boundary)",
+      "status": "CONTINUOUS_IN_REGION_TO_BUBBLE_WITH_CROSSING_GAP_AT_1960_3624",
+      "semantic_relationship": "UNKNOWN_CONNECTION_TO_INSTRUMENT_BUBBLE",
+      "flow_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: upward arrowhead E18 on the vertical near corner E17. Route direction NOT_ESTABLISHED.",
+      "passes": ["crossing E19 with the solid horizontal of R05 (vertical broken, no junction)"],
+      "service_metadata": {"printed_service_code": "None printed in this region", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R04-R05",
+      "lines": ["Solid line from the south vertical at x 1682 to the right boundary at y 3616"],
+      "from": "H_BOTTOM_1682_3697 (bottom boundary)",
+      "to": "H_RIGHT_2806_3616 (right boundary)",
+      "status": "CONTINUOUS_IN_REGION_THROUGH_CORNER_E20_OVER_CROSSING_AT_1960_3624",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: upward arrowhead at E20 on the south vertical. Route direction NOT_ESTABLISHED.",
+      "passes": ["corner E20", "passes over the gap of R04 at E19 (horizontal continuous, no junction)"],
+      "service_metadata": {"printed_service_code": "None printed in this region", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R04-R06",
+      "lines": ["Dotted circle-marked signal line from corner E21 to the bottom and right boundaries"],
+      "from": "H_BOTTOM_1233_3697 (bottom boundary) via south dotted vertical",
+      "to": "H_RIGHT_2806_3258 (right boundary)",
+      "status": "CONTINUOUS_IN_REGION_WITH_CROSSING_GAP_AT_1960_3265",
+      "semantic_relationship": "INSTRUMENT_SIGNAL_LINE_CLASS_UNCLASSIFIED",
+      "flow_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: upward arrowhead E22 on the south dotted vertical near corner E21. Route direction NOT_ESTABLISHED.",
+      "passes": ["corner E21", "crossing E23 with the solid vertical of R04 (dotted line broken, no junction)"],
+      "service_metadata": {"printed_service_code": "None printed in this region", "service_classification": "UNKNOWN (signal class not printed)"}
+    }
+  ],
+  "handoff_records": [
+    {
+      "handoff_id": "H_TOP_2146_2103",
+      "line": "6-in PL drop (from Region 1 H_BOTTOM_2145_2103), feeding the 4-in U-line left leg",
+      "boundary": "top",
+      "boundary_px": [2146, 2103],
+      "to_region": "1",
+      "status": "CONTINUOUS_FROM_REGION_1",
+      "evidence": "Scripted ink at y=2103 cols 2144-2147 (single vertical). Matches Region 1 H_BOTTOM_2145_2103 within 1 px."
+    },
+    {
+      "handoff_id": "H_TOP_2539_2103",
+      "line": "3/4-in 3204309-AA51 (43C-NI) vertical, upward triangle on the stub",
+      "boundary": "top",
+      "boundary_px": [2539, 2103],
+      "to_region": "1",
+      "status": "CONTINUOUS_TO_REGION_1_UNMATCHED",
+      "evidence": "Scripted ink at y=2103 cols 2534-2543 (vertical with upward triangle at 2095-2127). No matching Region 1 bottom-edge record at this x. Preserved as mismatch (U03)."
+    },
+    {
+      "handoff_id": "H_TOP_2768_2103",
+      "line": "4-in U-line right leg",
+      "boundary": "top",
+      "boundary_px": [2768, 2103],
+      "to_region": "1",
+      "status": "CONTINUOUS_TO_REGION_1_UNMATCHED",
+      "evidence": "Scripted ink at y=2103 cols 2767-2770 (single vertical). No matching Region 1 bottom-edge record at this x. Preserved as mismatch (U04)."
+    },
+    {
+      "handoff_id": "H_BOTTOM_1233_3697",
+      "line": "Dotted circle-marked signal line (corner E21 south leg)",
+      "boundary": "bottom",
+      "boundary_px": [1233, 3697],
+      "to_region": "7",
+      "status": "CONTINUOUS_SOUTH_LEG_LEAVES_REGION",
+      "evidence": "Scripted ink at y=3696 cols 1231-1240 (dotted vertical). Region 7 is the region directly below (not yet reviewed)."
+    },
+    {
+      "handoff_id": "H_BOTTOM_1682_3697",
+      "line": "Solid line south leg from corner E20",
+      "boundary": "bottom",
+      "boundary_px": [1682, 3697],
+      "to_region": "7",
+      "status": "CONTINUOUS_SOUTH_LEG_LEAVES_REGION",
+      "evidence": "Scripted ink at y=3696 cols 1680-1684 (single solid vertical)."
+    },
+    {
+      "handoff_id": "H_BOTTOM_1963_3697",
+      "line": "Solid line south leg from the vertical with arrowhead E18",
+      "boundary": "bottom",
+      "boundary_px": [1963, 3697],
+      "to_region": "7",
+      "status": "CONTINUOUS_SOUTH_LEG_LEAVES_REGION",
+      "evidence": "Scripted ink at y=3696 cols 1962-1965 (single solid vertical). Crossing gap at 3624 is inside the region."
+    },
+    {
+      "handoff_id": "H_RIGHT_2806_3616",
+      "line": "Solid line from corner E20 eastward",
+      "boundary": "right",
+      "boundary_px": [2806, 3616],
+      "to_region": "5",
+      "status": "CONTINUOUS_EAST_LEAVES_REGION",
+      "evidence": "Scripted ink at x=2805 rows 3614-3618 (single solid horizontal)."
+    },
+    {
+      "handoff_id": "H_RIGHT_2806_3258",
+      "line": "Dotted circle-marked signal line east leg",
+      "boundary": "right",
+      "boundary_px": [2806, 3258],
+      "to_region": "5",
+      "status": "CONTINUOUS_EAST_LEAVES_REGION",
+      "evidence": "Scripted ink at x=2805 rows 3257-3260 (dotted segment at boundary)."
+    }
+  ],
+  "not_handoffs": [
+    {"at": "left x=446 rows 2103-3697", "reason": "Left margin ruler and vertical text only (EES OF THIRD PARTIES ...). Not topology."},
+    {"at": "bottom y=3696 cols 466-469 and 561-569", "reason": "Left margin ruler text glyphs. Not topology."},
+    {"at": "right x=2805 rows 2959-3053, 3058-3089", "reason": "Instrument bubble ring and TYPE (NOT ...) glyphs. The bubble is recorded as E16 and not as a process handoff."},
+    {"at": "top y=2103 cols 2313-2337, 2564-2592, 2622-2623", "reason": "Label glyph strokes of the 3/4 label above the border. Not verified as pipe. See U14."}
+  ],
+  "unresolved_routes": [
+    {"id": "P49-R04-U01", "item": "Flag 59 at the bottom end of the 3/4-in 3204309-AA51 vertical. Its identity is NOT resolved here. Region 5 and the Page 47 Region 4 record attribute flag 59 to different CD identities. Do not choose either identity. Carry to page-level reconciliation.", "severity": "HIGH"},
+    {"id": "P49-R04-U02", "item": "Crossing at about (2540,2184): the 3/4-in vertical is broken where the continuous 4-in U-line passes. No junction symbol. Drawn crossing only; no connectivity inferred from touch.", "severity": "MEDIUM"},
+    {"id": "P49-R04-U03", "item": "Top-edge handoff at x 2539 (3204309 vertical with upward triangle) has no matching bottom-edge record in Region 1. Preserved for page reconciliation. Region 1 not modified.", "severity": "HIGH"},
+    {"id": "P49-R04-U04", "item": "Top-edge handoff at x 2768 (right leg of 4-in U-line) has no matching bottom-edge record in Region 1. Preserved for page reconciliation. Region 1 not modified.", "severity": "HIGH"},
+    {"id": "P49-R04-U05", "item": "Dotted signal line R01 ends about 5 px short of the right boundary (no ink at x 2805). Whether it continues into Region 5 is not established.", "severity": "MEDIUM"},
+    {"id": "P49-R04-U06", "item": "Instrument bubble E16 is cut by the right boundary at x 2806. Continuation in Region 5 is not established. Bubble identity and function are UNKNOWN.", "severity": "MEDIUM"},
+    {"id": "P49-R04-U07", "item": "Hatched-circle symbol E11 with a short stub to the 3/4-in vertical. Symbol meaning UNKNOWN. The stub is a touch and is not treated as connectivity.", "severity": "LOW"},
+    {"id": "P49-R04-U08", "item": "Solid crossing at (1960,3624): the vertical of R04 is broken where the solid horizontal of R05 passes. No junction. Not inferred as connected.", "severity": "MEDIUM"},
+    {"id": "P49-R04-U09", "item": "Explicit upward arrowheads E18, E20 and E22 are each on a single segment. Their direction is not propagated to any full route. Carry to page-level reconciliation.", "severity": "MEDIUM"},
+    {"id": "P49-R04-U10", "item": "Dotted signal line R06 is circle-marked with no printed text in the region. Signal class UNKNOWN. It crosses the solid R04 vertical with a gap and no junction.", "severity": "LOW"},
+    {"id": "P49-R04-U11", "item": "Off-sheet connector 32-50-042 LEVEL SIGNAL FROM LC-215: controller LC-215 and target sheet are printed but not drawn here. Deferred to cross-sheet reconciliation.", "severity": "HIGH"},
+    {"id": "P49-R04-U12", "item": "U-line 4-in identity is not printed in this region (only the 4-in valve label). Its size and service remain UNKNOWN.", "severity": "LOW"},
+    {"id": "P49-R04-U14", "item": "Label glyph strokes above the top border at x 2313-2337 and 2564-2592 were not verified as pipe. Recorded in not_handoffs as unverified. Check during Region 1 reconciliation.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "Left margin ruler text (EES OF THIRD PARTIES ..., 32-C-005)",
+    "Flag 59 printed number",
+    "3/4-CD-3204309-AA51 (43C-NI) label text",
+    "LEVEL SIGNAL FROM LC-215 text",
+    "TYPE (NOT ...) text and S/00 bubble text",
+    "Scalloped revision-style cloud outline (meaning UNKNOWN)",
+    "Valve size labels 3/4 and 4 inch"
+  ],
+  "restart_point": "Region 4 persisted (after validate, rename, readback). Next: Region 5 triage per page_049_region_plan.json (bounds [2806,2103,5420,3697]), confirm bounds on native raster, then trace. Carry Flag 59 and top-edge mismatches x 2539 and x 2768 to page reconciliation."
+}

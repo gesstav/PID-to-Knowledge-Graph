@@ -1,0 +1,81 @@
+{
+  "page": 38,
+  "drawing_number": "222-32-50-032",
+  "native_image": "work/U-32/rebuild/pages/page_38/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-032 (visual reading of the title block at overview scale; not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-032",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-032. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-032."
+  },
+  "targeted_regions": [
+    {"id": "P38_TK015", "purpose": "equipment_32-TK-015_water_seal_drum", "bbox": [0.1645, 0.0812, 0.2168, 0.2572]},
+    {"id": "P38_F002A", "purpose": "equipment_32-F-002A_bag_filter", "bbox": [0.1977, 0.5686, 0.2551, 0.7401]},
+    {"id": "P38_F002B", "purpose": "equipment_32-F-002B_bag_filter", "bbox": [0.3125, 0.5686, 0.3699, 0.7401]},
+    {"id": "P38_F002C", "purpose": "equipment_32-F-002C_bag_filter", "bbox": [0.4911, 0.5776, 0.5420, 0.7401]},
+    {"id": "P38_F002D", "purpose": "equipment_32-F-002D_bag_filter", "bbox": [0.6122, 0.5776, 0.6633, 0.7401]},
+    {"id": "P38_VR004A", "purpose": "equipment_32-VR-004A_rotary_feeder", "bbox": [0.2041, 0.7131, 0.2359, 0.7491]},
+    {"id": "P38_VR004B", "purpose": "equipment_32-VR-004B_rotary_feeder", "bbox": [0.3699, 0.7131, 0.3985, 0.7491]},
+    {"id": "P38_VR004C", "purpose": "equipment_32-VR-004C_rotary_feeder", "bbox": [0.4975, 0.7131, 0.5293, 0.7491]},
+    {"id": "P38_VR004D", "purpose": "equipment_32-VR-004D_rotary_feeder", "bbox": [0.6441, 0.7131, 0.6760, 0.7491]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P38-E-TK-015", "category": "equipment", "kind": "equipment_tag", "tag": "32-TK-015", "source_regions": ["P38_TK015"], "bbox": [0.1645, 0.0812, 0.2168, 0.2572], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Water seal drum 32-TK-015 (EL 46400 mm, 1500 mm). The bbox was read at overview scale and needs-coordinate-review=true. It is not native-measured."},
+    {"id": "P38-E-F-002A", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-002A", "source_regions": ["P38_F002A"], "bbox": [0.2058, 0.4746, 0.2457, 0.6736], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter 32-F-002A housing, native-measured from the solid walls and cone tip. Its top edge is the solid horizontal line below the dashed plenum. Its nozzles and branches are not traced."},
+    {"id": "P38-E-F-002B", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-002B", "source_regions": ["P38_F002B"], "bbox": [0.3125, 0.5686, 0.3699, 0.7401], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter 32-F-002B. The bbox was read at overview scale and needs-coordinate-review=true. Its nozzles and branches are not traced."},
+    {"id": "P38-E-F-002C", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-002C", "source_regions": ["P38_F002C"], "bbox": [0.4911, 0.5776, 0.5420, 0.7401], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter 32-F-002C. The bbox was read at overview scale and needs-coordinate-review=true. Its nozzles and branches are not traced."},
+    {"id": "P38-E-F-002D", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-002D", "source_regions": ["P38_F002D"], "bbox": [0.6122, 0.5776, 0.6633, 0.7401], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter 32-F-002D. The bbox was read at overview scale and needs-coordinate-review=true. Its nozzles and branches are not traced."},
+    {"id": "P38-E-VR-004A", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-004A", "source_regions": ["P38_VR004A"], "bbox": [0.2197, 0.7258, 0.2309, 0.7417], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter rotary feeder 32-VR-004A, native-measured as the circle with the X. Its inlet is the vertical run from the SLV valve; its outlet is not traced."},
+    {"id": "P38-E-VR-004B", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-004B", "source_regions": ["P38_VR004B"], "bbox": [0.3699, 0.7131, 0.3985, 0.7491], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter rotary feeder 32-VR-004B. The bbox was read at overview scale and needs-coordinate-review=true. Its inlet and outlet are not traced."},
+    {"id": "P38-E-VR-004C", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-004C", "source_regions": ["P38_VR004C"], "bbox": [0.4975, 0.7131, 0.5293, 0.7491], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter rotary feeder 32-VR-004C. The bbox was read at overview scale and needs-coordinate-review=true. Its inlet and outlet are not traced."},
+    {"id": "P38-E-VR-004D", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-004D", "source_regions": ["P38_VR004D"], "bbox": [0.6441, 0.7131, 0.6760, 0.7491], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bag filter rotary feeder 32-VR-004D. The bbox was read at overview scale and needs-coordinate-review=true. Its inlet and outlet are not traced."}
+  ],
+  "routes": [
+    {
+      "id": "P38-R001-F002A-HOPPER-TO-VR004A",
+      "kind": "process",
+      "source_endpoint": "P38-E-F-002A",
+      "target_endpoint": "P38-E-VR-004A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The filter 32-F-002A cone tip (native y about 8921) drops a 10 inch stub to a slide valve SLV on the same vertical run.",
+        "Below the SLV valve the vertical run continues down into the 32-VR-004A rotary feeder circle with the X at native x about 4240."
+      ],
+      "branch_decisions": [
+        {
+          "location": "SLV slide valve on the 10 inch run",
+          "decision": "SLV is an in-line valve on the run. It is noted here as evidence and is not a separate endpoint in the inventory, so the route is not split at it.",
+          "evidence_note": "Native overlay at the SLV symbol, directly below the cone tip and above the VR-004A circle."
+        }
+      ],
+      "source_regions": [
+        "P38_F002A",
+        "P38_VR004A"
+      ],
+      "line_identifier": "10 inch hopper outlet (line tag not read at native scale)",
+      "service": "not stated on this sheet",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead is shown on this run; direction is not shown.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous vertical drawn run from the F-002A hopper outlet through SLV to the VR-004A feeder inlet. Recorded as non-directional CONNECTED_TO; no direction is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P38-E-F-002A",
+        "to": "P38-E-VR-004A",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {"id": "P38-C-50-030-LEFT", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-030", "line_identifier": "AIR/COKE FROM BED COKE SILO", "source_regions": [], "bbox": [0.0230, 0.3180, 0.0680, 0.3320], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-030 (AIR/COKE FROM BED COKE SILO) entering the sheet. Read at overview scale and needs-coordinate-review=true. The partner drawing is not confirmed, so the pairing is not established."},
+    {"id": "P38-C-50-033-RIGHT", "direction": "out", "other_drawing": "unresolved", "other_item": "32-50-033", "line_identifier": "AIR TO 32-VR-005", "source_regions": [], "bbox": [0.7880, 0.2550, 0.8320, 0.2720], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Right-edge callout 32-50-033 (AIR TO 32-VR-005) leaving the sheet. Read at overview scale and needs-coordinate-review=true. The partner is not paired."}
+  ],
+  "unresolved_routes": [
+    {"id": "P38-U001-AIR-HEADER-TO-FILTERS", "kind": "process", "visible_path_evidence": "A 12 inch line (PC-3203205-AA51) and 18 inch lines run across the top, with branches to the four bag filter inlets and to the water seal drum.", "source_regions": ["P38_TK015", "P38_F002A"], "blocking_reason": "unresolved: whether the branches form a shared manifold or serial flow is not established, and the header-to-filter junctions are not measured as native objects."},
+    {"id": "P38-U002-FILTER-TO-FEEDER-OUTLETS", "kind": "process", "visible_path_evidence": "The hopper-to-feeder connection for 32-VR-004A is completed as P38-R001. The hopper outlets for the B, C and D feeders run down to 32-VR-004B/C/D, with feeder outlets to the lower header.", "source_regions": ["P38_F002A", "P38_VR004A"], "blocking_reason": "unresolved: the B, C and D feeder hopper-to-feeder continuity and feeder-to-header continuity are not measured at native resolution. Feeder A to the header is also unconfirmed."},
+    {"id": "P38-U003-FILTER-INSTRUMENT-LOOPS", "kind": "signal", "visible_path_evidence": "Instrument tags (PDT, TI, LI, FIC, FE, TAHH and similar) appear on the bag filters and rotary feeders at overview scale.", "source_regions": ["P38_F002A", "P38_F002B"], "blocking_reason": "unresolved: the tags were read at overview scale and are below the endpoint threshold for measured bboxes. Signal direction is not shown, so no CONTROLS or MEASURES relation is admitted."},
+    {"id": "P38-U004-SEAL-DRUM-LINES", "kind": "process", "visible_path_evidence": "Lines from the 32-TK-015 water seal drum (3 inch PV-3203217-AA51 and 2 inch PV-3203219-AA51 labels at overview scale) run to the drum nozzles and the lower-left branch.", "source_regions": ["P38_TK015"], "blocking_reason": "unresolved: the drum nozzles are not measured, and the downstream lines are not confirmed at native resolution."},
+    {"id": "P38-U005-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-032 at overview scale. The canonical source identity is 222-32-50-032.", "source_regions": [], "blocking_reason": "identifier: recorded as a conflicting identifier only. 01990-32-50-032 and 222-32-50-032 are not treated as equivalent."}
+  ]
+}

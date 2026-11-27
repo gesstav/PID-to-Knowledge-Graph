@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "Batch B route completion pages 36-40",
+  "pages": [36, 37, 38, 39, 40],
+  "graph_approved": false,
+  "gate_output": "batch_b/gate_batch_b_036_040_route_completion.json",
+  "pages_detail": {
+    "36": {
+      "unresolved_routes_before": 5,
+      "routes_completed": 2,
+      "routes": ["P36-R001 CONNECTED_TO", "P36-R002 MEASURES"],
+      "endpoints_newly_native_measured": 1,
+      "endpoints_newly_native_measured_ids": ["TEM504"],
+      "gate_state": "PARTIAL_ADMISSION",
+      "gate_admitted": 2,
+      "gate_unresolved": 0,
+      "gate_rejected": 0,
+      "unresolved_entries_remaining": ["P36-U001-COIL-INLET-3IN-AA21", "P36-U002-COIL-OUTLET-TO-3018-AAQ1", "P36-U004-XS036-REMAINING-SIGNALS"]
+    },
+    "37": {
+      "unresolved_routes_before": 5,
+      "routes_completed": 1,
+      "routes": ["P37-R001 CONNECTED_TO"],
+      "endpoints_newly_native_measured": 2,
+      "endpoints_newly_native_measured_ids": ["V-015", "PG-630"],
+      "gate_state": "PARTIAL_ADMISSION",
+      "gate_admitted": 1,
+      "gate_unresolved": 0,
+      "gate_rejected": 0,
+      "unresolved_entries_remaining": ["P37-U001-PRESSURIZING-AIR-HEADER", "P37-U002-COOLER-OUTLET-NOZZLES", "P37-U003-KO-DRUM-INLET-OUTLET", "P37-U004-LEVEL-PRESSURE-INSTRUMENTS", "P37-U005-TITLE-BLOCK-CONFLICT"]
+    },
+    "38": {
+      "unresolved_routes_before": 5,
+      "routes_completed": 1,
+      "routes": ["P38-R001 CONNECTED_TO (F-002A to VR-004A)"],
+      "endpoints_newly_native_measured": 2,
+      "endpoints_newly_native_measured_ids": ["F-002A", "VR-004A"],
+      "gate_state": "PARTIAL_ADMISSION",
+      "gate_admitted": 1,
+      "gate_unresolved": 0,
+      "gate_rejected": 0,
+      "unresolved_entries_remaining": ["P38-U001-AIR-HEADER-TO-FILTERS", "P38-U002-FILTER-TO-FEEDER-OUTLETS", "P38-U003-FILTER-INSTRUMENT-LOOPS", "P38-U004-SEAL-DRUM-LINES", "P38-U005-TITLE-BLOCK-CONFLICT"]
+    },
+    "39": {
+      "unresolved_routes_before": 6,
+      "routes_completed": 1,
+      "routes": ["P39-R001 CONNECTED_TO (VR-005 to TK-007)"],
+      "endpoints_newly_native_measured": 2,
+      "endpoints_newly_native_measured_ids": ["VR-005", "TK-007"],
+      "gate_state": "PARTIAL_ADMISSION",
+      "gate_admitted": 1,
+      "gate_unresolved": 0,
+      "gate_rejected": 0,
+      "unresolved_entries_remaining": ["P39-U001-VR-005-HEADERS", "P39-U002-TK-007-CIRCULATION", "P39-U003-K-003-FAN-WASH", "P39-U004-PK-010-SEPARATOR", "P39-U005-INSTRUMENT-SIGNALS", "P39-U006-TITLE-BLOCK-CONFLICT"]
+    },
+    "40": {
+      "unresolved_routes_before": 6,
+      "routes_completed": 1,
+      "routes": ["P40-R001 CONNECTED_TO (VR-009 to VR-010)"],
+      "endpoints_newly_native_measured": 2,
+      "endpoints_newly_native_measured_ids": ["VR-009", "VR-010"],
+      "gate_state": "PARTIAL_ADMISSION",
+      "gate_admitted": 1,
+      "gate_unresolved": 0,
+      "gate_rejected": 0,
+      "unresolved_entries_remaining": ["P40-U001-COKE-FEED-HEADERS", "P40-U002-FEED-TO-CHUTE-SEQUENCE", "P40-U003-TRUCK-LOADING-PACKAGE", "P40-U004-MOISTURE-SEPARATOR-LINES", "P40-U005-INSTRUMENT-SIGNALS", "P40-U006-TITLE-BLOCK-CONFLICT"]
+    }
+  },
+  "totals": {
+    "routes_completed": 6,
+    "semantic_candidates_by_type": {"CONNECTED_TO": 5, "MEASURES": 1, "FLOWS_TO": 0, "CONTROLS": 0, "CONTINUES_ON": 0},
+    "gate_admitted": 6,
+    "gate_unresolved": 0,
+    "gate_rejected": 0,
+    "endpoints_newly_native_measured": 9,
+    "unresolved_entries_before": 27,
+    "unresolved_entries_after": 25
+  },
+  "tests": "test_route_review_workflow.py and test_route_first_gate.py: 55 passed",
+  "readback": "All five page reviews validated with validate_review and read back. Sidecars parsed. Gate output written and read back.",
+  "not_started": ["page 41+", "Batch C", "graph.json", "DuckDB", "explorer.html"]
+}

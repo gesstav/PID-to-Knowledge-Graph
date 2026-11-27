@@ -1,0 +1,241 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 44,
+  "region": 1,
+  "artifact_scope": "REGION_PROVISIONAL",
+  "purpose": "Native measurement sidecar for page 44 Region 1 (32-E-013 HP steam generator). Provisional evidence for later page reconciliation; not a page-level approval.",
+  "source_identity": {
+    "drawing_number": "222-32-50-038",
+    "native_image": "work/U-32/rebuild/pages/page_44/page.png",
+    "extraction": "U-32/pid_only/extract/page_044.json (IDs and labels only)"
+  },
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3538,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "region_crop_px": [600, 424, 2300, 1698],
+  "measurement_method": "Manual native-pixel placement on a 1:1 crop of page.png, each box checked against a rendered overlay of the candidate boxes. This is NOT an automated tight-bbox pixel fit and no ring-fit or edge detection was run. Boxes are accurate to roughly 5-10 native px. Values are normalized to 5000 x 3538 for the review artifact.",
+  "endpoints": [
+    {
+      "id": "32-E-013#2",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [928, 897, 1664, 1038],
+      "tag_bbox_px": [1208, 952, 1362, 982],
+      "note": "Vessel body. The extraction bbox covers only the tag text and is not used as the object."
+    },
+    {
+      "id": "P44R1-PSE-203A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1775, 1272, 1805, 1302],
+      "tag_bbox_px": [1650, 1174, 1765, 1259],
+      "note": "Relief valve X-symbol. Tag box is separate."
+    },
+    {
+      "id": "P44R1-PSE-203B",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [2072, 1272, 2102, 1302],
+      "tag_bbox_px": [1922, 1154, 2037, 1239],
+      "note": "Relief valve X-symbol. Tag box is separate."
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1775, 1421, 1805, 1451],
+      "note": "Junction under PSE-203A."
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-B",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [2073, 1421, 2103, 1451],
+      "note": "Junction under PSE-203B."
+    },
+    {
+      "id": "P44R1-TAP-TT221",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1775, 541, 1795, 561],
+      "note": "Tap from top header to TT 221."
+    },
+    {
+      "id": "P44R1-TT-221",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1755, 454, 1813, 512],
+      "note": "Bubble with tag inside. Object and tag are the same box."
+    },
+    {
+      "id": "P44R1-TAP-PT212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [953, 696, 963, 706],
+      "note": "Short stub to PT 212."
+    },
+    {
+      "id": "P44R1-PT-212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [930, 612, 986, 668],
+      "note": "Bubble with tag inside."
+    },
+    {
+      "id": "P44R1-PI-212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [930, 514, 986, 570],
+      "note": "Square-in-circle indicator."
+    },
+    {
+      "id": "P44R1-TAP-TT220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1070, 696, 1080, 706],
+      "note": "Short stub to TT 220."
+    },
+    {
+      "id": "P44R1-TT-220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1046, 612, 1102, 668],
+      "note": "Bubble with tag inside."
+    },
+    {
+      "id": "P44R1-TI-220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1046, 514, 1102, 570],
+      "note": "Square-in-circle indicator."
+    },
+    {
+      "id": "P44R1-TW-655",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1153, 612, 1209, 668],
+      "note": "Thermowell bubble. Process attachment is UNRESOLVED (UR-09)."
+    },
+    {
+      "id": "P44R1-PG-256",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1536, 748, 1592, 804],
+      "note": "Gauge bubble."
+    },
+    {
+      "id": "P44R1-TAP-PG256",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1623, 771, 1633, 781],
+      "note": "Stub on dashed loop to PG 256."
+    },
+    {
+      "id": "P44R1-PG-257",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1536, 1244, 1592, 1300],
+      "note": "Gauge bubble."
+    },
+    {
+      "id": "P44R1-TAP-PG257",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1623, 1267, 1633, 1277],
+      "note": "Stub on dashed loop to PG 257."
+    },
+    {
+      "id": "P44R1-VE-03801",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1575, 584, 1690, 669],
+      "tag_bbox_px": [1425, 598, 1525, 628],
+      "note": "Valve group. Tag box is separate."
+    },
+    {
+      "id": "P44R1-TOP-JCT-3827",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [2147, 541, 2167, 561],
+      "note": "Top 4-inch junction at x about 2157."
+    },
+    {
+      "id": "P44R1-BOT-JCT-3827",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [2147, 1589, 2167, 1609],
+      "note": "Bottom 4-inch junction."
+    },
+    {
+      "id": "P44R1-TW-611",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [958, 1568, 1014, 1624],
+      "note": "Thermowell bubble. Tap line not confirmed (UR-10)."
+    },
+    {
+      "id": "P44R1-PG-682",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [1072, 1568, 1128, 1624],
+      "note": "Gauge bubble. Tap line not confirmed (UR-10)."
+    }
+  ],
+  "route_geometry": [
+    {
+      "id": "P44R1-RT-01-BD-3203810",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [1780, 820, 1800, 1302],
+      "note": "Vertical 6-inch BD-3203810 from PSE-203A junction to boxed 34 connector."
+    },
+    {
+      "id": "P44R1-RT-02-BD-3203811",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [2078, 820, 2098, 1302],
+      "note": "Vertical 6-inch BD-3203811 from PSE-203B junction to boxed 34 connector."
+    },
+    {
+      "id": "P44R1-RT-05-4in-3827",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [2152, 541, 2162, 1609],
+      "note": "Vertical 4-inch 3827 between top and bottom junctions."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P44R1-OPC-34-L",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox_px": [1772, 820, 1804, 852],
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet"
+    },
+    {
+      "id": "P44R1-OPC-34-R",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox_px": [2072, 820, 2104, 852],
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet"
+    },
+    {
+      "id": "P44R1-OPC-54",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox_px": [2072, 695, 2104, 727],
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet"
+    },
+    {
+      "id": "P44R1-OPC-59",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox_px": [1308, 1440, 1340, 1472],
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet"
+    }
+  ],
+  "off_sheet_partners": [],
+  "unresolved_in_region": [
+    "UR-01 to UR-12 as recorded in the region review artifact"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    45
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "gate_basis": "Page-level reconciliation of persisted regional reviews and measurement sidecars for regions 1-6 (regions/page_045_region01..06), plus the read-only boundary addendum (regions/page_045_boundary_reconciliation_addendum.json) and cross-sheet queue (regions/page_045_cross_sheet_resolution_queue.json). The batch_a route_first_gate.py evaluator needs a canonical page review that page 45 does not have, so it was not run. Schema compliance is recorded in regions/page_045_gate_schema_validation.json. No edge is admitted by hand.",
+  "page_results": [
+    {
+      "page": 45,
+      "drawing_number": "222-32-50-039",
+      "canonical_drawing": "222-32-50-039",
+      "page_state": "PARTIAL_ADMISSION",
+      "page_disposition": "NOT_FINAL",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "regions": {
+        "region01": {"bounds_px": [0, 0, 2500, 1400], "endpoints": 2, "handoffs": 0, "unresolved_routes": 2, "status": "PERSISTED"},
+        "region02": {"bounds_px": [2400, 0, 3800, 1400], "endpoints": 12, "handoffs": 0, "unresolved_routes": 11, "status": "PERSISTED"},
+        "region03": {"bounds_px": [1800, 1400, 3800, 2600], "endpoints": 30, "handoffs": 19, "unresolved_routes": 8, "status": "PERSISTED"},
+        "region04": {"bounds_px": [3800, 0, 5000, 2600], "endpoints": 9, "handoffs": 6, "unresolved_routes": 10, "status": "PERSISTED"},
+        "region05": {"bounds_px": [1800, 2600, 5000, 3532], "endpoints": 5, "handoffs": 11, "unresolved_routes": 9, "status": "PERSISTED"},
+        "region06": {"bounds_px": [0, 1400, 1800, 3532], "endpoints": 9, "handoffs": 10, "unresolved_routes": 10, "status": "PERSISTED"}
+      },
+      "metrics": {
+        "regions": 6,
+        "endpoint_records_across_regions": 67,
+        "handoff_records": 46,
+        "unresolved_routes_across_regions": 50,
+        "mutually_referenced_handoff_pairs_total": 15,
+        "boundary_reconciled_pairs": 2,
+        "mutually_referenced_pairs_pending_boundary_check": 7,
+        "id_only_pairs": 2,
+        "conflicting_pairs": 4,
+        "weak_pairs": 1,
+        "band_level_reference_only": 1,
+        "top_edge_y1400_handoffs_checked": 10,
+        "top_edge_resolved_to_admitted_edge": 0,
+        "open_handoffs_to_region01_region02": 10,
+        "open_handoffs_no_partner_record": 12,
+        "unmatched_open_handoffs": 5,
+        "cross_sheet_queue_items": 29,
+        "edges": 0,
+        "admitted_edges": 0,
+        "unresolved_edges": 50
+      },
+      "boundary_reconciled_pairs": [
+        {"pair": ["HO-R4-L-6PL3204103", "UR-P45-R2-01 (Region 2 wall, PL-3204103 6-inch)"], "edge": "x=3797-3800, rows 462-471", "evidence": "BOUNDARY_RECONCILED in addendum (BND-R2R4-3204103). Continuous wall pair. Not admitted: Region 2 has no traced downstream endpoint for this route."},
+        {"pair": ["HO-R4-L-4PL3204102", "UR-P45-R2-02 (Region 2 wall, PL-3204102 4-inch)"], "edge": "x=3797-3800, rows 748-756", "evidence": "BOUNDARY_RECONCILED in addendum (BND-R2R4-3204102). Continuous wall pair. Not admitted: Region 2 has no traced downstream endpoint for this route."}
+      ],
+      "mutually_referenced_handoff_pairs": [
+        {"pair": ["HO-R3-R-2PHASE-3HC", "HO-R4-L-3HC3926"], "evidence": "Both regions reference each other; 3HC 2-phase. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R3-R-4PL3911", "HO-R4-L-4PL3911"], "evidence": "Both regions reference each other; 4PL3911. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R4-B-4PL3911", "HO-R5-T-4PL3911"], "evidence": "Both regions reference each other; 4PL3911. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R3-B-FC219BYPASS-2844", "HO-R5-T-FC219-2844"], "evidence": "Both reference each other; FC-219 bypass loop. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R3-B-FC219BYPASS-3158", "HO-R5-T-FC219-3158"], "evidence": "Both reference each other; FC-219 bypass loop. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R3-B-4PL3905-3360", "HO-R5-T-4PL3905-3360"], "evidence": "Both reference each other; 4PL3905. Boundary coordinates not yet measured in the reconciliation pass."},
+        {"pair": ["HO-R3-L-2PHASE", "HO-R6-R-R3-1823"], "evidence": "Both reference each other; x=1800 row 1823. Boundary coordinates not yet measured in the reconciliation pass."}
+      ],
+      "id_only_pairs": [
+        {"pair": ["HO-R3-B-DASHED-2852", "HO-R5-T-DASHED-2852"], "evidence": "Matched by ID only; dashed line. Not admitted."},
+        {"pair": ["HO-R3-B-DASHED-3166", "HO-R5-T-DASHED-3166"], "evidence": "Matched by ID only; dashed line. Not admitted."}
+      ],
+      "conflicting_pairs": [
+        {"pair": ["HO-R3-R-UNID-2411", "HO-R4-L-SIG-LC426"], "conflict": "UNID-2411 (Region 3) vs LC-426 signal (Region 4) at the Region 3/4 boundary.", "status": "CONFLICT_OPEN"},
+        {"pair": ["HO-R3-L-6PL3902-1793", "HO-R6-R-R3-1793"], "conflict": "6-inch (Region 3) vs 4-inch (Region 6) at row 1793.", "status": "CONFLICT_OPEN"},
+        {"pair": ["HO-R3-L-PY219LOOP", "HO-R6-R-R3-2145"], "conflict": "PY219LOOP (Region 3) vs 32-50-037 SIGNAL LC-209 (Region 6) at row 2145.", "status": "CONFLICT_OPEN"},
+        {"pair": ["HO-R3-L-4PL3905-2542", "HO-R6-R-R3-2542"], "conflict": "4PL3905 (Region 3) vs 3203806-BA51 (Region 6) at row 2542.", "status": "CONFLICT_OPEN"}
+      ],
+      "weak_pairs": [
+        {"pair": ["HO-R3-L-2CD3950-2345", "HO-R6-R-R3-2345"], "evidence": "Weak match at row 2345; not reconciled by name.", "status": "UNCONFIRMED"}
+      ],
+      "band_level_reference_only": [
+        {"pair": ["HO-R5-L-ROWS-2600-3426", "HO-R6-R-RAW-1800-2600-3427"], "evidence": "Band-level reference only (x=1800, y 2600-3426). Individual rows not counted.", "status": "NOT_COUNTED"}
+      ],
+      "top_edge_y1400_reconciliation": [
+        {"handoff": "HO-R3-T-1BD-2705", "addendum_status": "OPEN_GEOMETRY_ONLY"},
+        {"handoff": "HO-R3-T-6PL-3270", "addendum_status": "OPEN_GEOMETRY_ONLY"},
+        {"handoff": "HO-R3-T-6PL-3298", "addendum_status": "OPEN_GEOMETRY_ONLY"},
+        {"handoff": "HO-R3-T-1BD-3400", "addendum_status": "OPEN_GEOMETRY_ONLY"},
+        {"handoff": "HO-R3-T-QIA-3488", "addendum_status": "OPEN_ROUTE_CONSISTENT_TAG_UNCONFIRMED"},
+        {"handoff": "HO-R3-T-QIA-3568", "addendum_status": "IDENTITY_CONFLICT"},
+        {"handoff": "HO-R6-T-R1-938", "addendum_status": "OPEN_GEOMETRY_ONLY"},
+        {"handoff": "HO-R6-T-R1-1373", "addendum_status": "NOT_SUPPORTED_AS_BOUNDARY_CROSSING"},
+        {"handoff": "HO-R6-T-R1-1535", "addendum_status": "OPEN_R1_SIDE_UNRECORDED"},
+        {"handoff": "HO-R6-T-R1-1741", "addendum_status": "OPEN_R1_SIDE_UNRECORDED"}
+      ],
+      "open_handoffs_to_region01_region02": [
+        "HO-R3-T-QIA-3488",
+        "HO-R3-T-QIA-3568",
+        "HO-R3-T-1BD-3400",
+        "HO-R3-T-6PL-3270",
+        "HO-R3-T-6PL-3298",
+        "HO-R3-T-1BD-2705",
+        "HO-R6-T-R1-938",
+        "HO-R6-T-R1-1373",
+        "HO-R6-T-R1-1535",
+        "HO-R6-T-R1-1741"
+      ],
+      "unmatched_open_handoffs": [
+        {"id": "HO-R5-T-UNMATCHED-1800-1934", "region": 5, "note": "No Region 3 bottom-edge record at x 1800-1934."},
+        {"id": "HO-R5-T-UNMATCHED-3298", "region": 5, "note": "No Region 3 bottom-edge record at x 3298."},
+        {"id": "HO-R5-T-UNMATCHED-3368", "region": 5, "note": "No Region 3 bottom-edge record at x 3368."},
+        {"id": "HO-R5-T-UNMATCHED-3607", "region": 5, "note": "No Region 3 bottom-edge record at x 3607/3614."},
+        {"id": "HO-R4-L-6PL3204103 and HO-R4-L-4PL3204102", "region": 4, "note": "Cite Region 2. Region 2 has no handoff records. Both are now BOUNDARY_RECONCILED (see boundary_reconciled_pairs) but still have no admitted downstream route."}
+      ],
+      "blockers": {
+        "spatial_unmeasured_endpoints": [],
+        "spatial_unmeasured_notes": [
+          "Region 5: two 32-50-216 flags have no closed outline and are not measured."
+        ],
+        "identifier": [
+          "Region 3 row 1793: 6-inch (Region 3) vs 4-inch (Region 6).",
+          "Region 3 row 2542: 4PL3905 vs 3203806-BA51.",
+          "Region 3 row 2145: PY219LOOP vs 32-50-037 SIGNAL LC-209.",
+          "Region 3/4 boundary: UNID-2411 vs LC-426 signal identity.",
+          "Duplicate tags 32-50-019 (Regions 1 and 6), 32-50-037 (Region 6, two flags) and 32-50-216 (Region 5, two flags) are not merged. Identity not asserted."
+        ],
+        "boundary": [
+          "Region 3 top-edge y=1400: 5 OPEN_GEOMETRY_ONLY, 1 OPEN_ROUTE_CONSISTENT_TAG_UNCONFIRMED, 1 IDENTITY_CONFLICT, 1 NOT_SUPPORTED_AS_BOUNDARY_CROSSING, 2 OPEN_R1_SIDE_UNRECORDED. See addendum.",
+          "Region 1 and Region 2 have no handoff_records; their unresolved routes are the only record of boundary crossings at x=2402 and x=3797."
+        ],
+        "connectors_unpaired": [
+          "Region 1: 2 unresolved route records; no endpoint-partner pairing recorded.",
+          "Region 2: 11 unresolved route records; no endpoint-partner pairing recorded.",
+          "All off-page connectors and B.L. blocks listed in cross_sheet_resolution_queue (29 items, all DEFERRED_UNRESOLVED)."
+        ],
+        "semantic": [
+          "No region has a complete defensible route that reaches an admitted endpoint pair on this page. Semantic candidates are empty in Regions 1-6."
+        ]
+      },
+      "derived_edges": [],
+      "admitted_nodes": [],
+      "edges": [],
+      "unresolved_routes_summary": "50 unresolved route records across Regions 1-6, retained as unresolved. Branch/junction topology (for example JN-R6-TV242-LOOP and JN-R6-TW-3203934-TEE) is not confirmed.",
+      "direction_evidence": "Arrow directions recorded in Regions 3, 5 and 6 (for example the TW tee at about (633, 2327)) are not confirmed as flow. No direction is admitted."
+    }
+  ]
+}

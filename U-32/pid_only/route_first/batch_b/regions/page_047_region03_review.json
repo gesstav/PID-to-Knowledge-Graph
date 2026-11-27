@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 3,
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [500, 3311, 3829, 4578],
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native crop review of region 3 (crop scale 0.4806). Bboxes are VISUAL_GRID_ESTIMATE, not pixel-measured. Instrument bubbles are classified as instrument devices, not process endpoints.",
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R03-E07", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-035 MPA FROM 32-C-005", "bbox_px": [558, 3432, 947, 3488]},
+    {"endpoint_id": "P47-R03-E08", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-035 SIGNAL FROM EBV-221", "bbox_px": [558, 4175, 947, 4227]},
+    {"endpoint_id": "P47-R03-E09", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-035 BPA FROM 32-C-005", "bbox_px": [558, 4368, 947, 4425]},
+    {"endpoint_id": "P47-R03-I01", "kind": "INSTRUMENT_BUBBLE", "label": "PI-287 (local)", "bbox_px": [3080, 4140, 3200, 4260]},
+    {"endpoint_id": "P47-R03-I02", "kind": "INSTRUMENT_BUBBLE", "label": "IS-763 (diamond)", "bbox_px": [3285, 4140, 3400, 4260]},
+    {"endpoint_id": "P47-R03-I03", "kind": "INSTRUMENT_BUBBLE", "label": "PALL-287 (panel)", "bbox_px": [3285, 3945, 3400, 4065]},
+    {"endpoint_id": "P47-R03-D01", "kind": "CONTROL_STATION_ROW", "label": "XHL/XHS 020 series pushbutton stations", "bbox_px": [2800, 4430, 3829, 4570]},
+    {"endpoint_id": "P47-R03-J01", "kind": "TEE_ON_HEADER", "label": "branch from 12-PL-3203504 at native x 1187 (arrow points up into header)", "bbox_px": [1160, 4370, 1215, 4425]},
+    {"endpoint_id": "P47-R03-V01", "kind": "GATE_VALVE", "label": "valve on branch below 12-PL-3203504", "bbox_px": [1155, 4470, 1220, 4530]},
+    {"endpoint_id": "P47-R03-J02", "kind": "CORNER_10IN_RISER", "label": "10-PL-3204108 riser corner (arrow up) at native x 1640", "bbox_px": [1610, 3885, 1670, 3945]},
+    {"endpoint_id": "P47-R03-C01", "kind": "CROSSING_NO_JUNCTION", "label": "10-PL-3204108 riser crosses 12-PL-3203504 with no junction symbol", "bbox_px": [1610, 4370, 1670, 4425]}
+  ],
+  "routes": [
+    {"route_id": "P47-R03-RT01", "lines": ["12-PL-3203503-AA51"], "from": "P47-R03-E07", "to": "H4", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "UNVERIFIED"},
+    {"route_id": "P47-R03-RT02", "lines": ["12-PL-3203504-BF51"], "from": "P47-R03-E09", "to": "H5", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "UNVERIFIED", "note": "Passes tee J01 and crossing C01."},
+    {"route_id": "P47-R03-RT03", "lines": ["branch below 12-PL-3203504 through valve V01"], "from": "H9", "to": "P47-R03-J01", "status": "PROBABLE_BRANCH", "flow_evidence": "ARROWHEAD_OBSERVED at J01 pointing up into the 12-inch header"},
+    {"route_id": "P47-R03-RT04", "lines": ["10-PL-3204108-BF51 riser and horizontal"], "from": "H7", "to": "H8", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "ARROWHEAD_OBSERVED at J02 pointing up at the corner"},
+    {"route_id": "P47-R03-RT05", "lines": ["SIGNAL FROM EBV-221 dashed line and drop at native x 1343"], "from": "P47-R03-E08", "to": "H6", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "ARROWHEAD_OBSERVED at native (1333, 4201) pointing right, then downward; signal line, not process"},
+    {"route_id": "P47-R03-RT06", "lines": ["PSLL dashed signal from IS-763"], "from": "P47-R03-I02", "to": "H10", "status": "SIGNAL_CONTINUOUS_TO_BOUNDARY", "flow_evidence": "NONE (signal)"},
+    {"route_id": "P47-R03-RT07", "lines": ["PALL-287 to IS-763 link"], "from": "P47-R03-I03", "to": "P47-R03-I02", "status": "INSTRUMENT_LINK", "flow_evidence": "NONE (instrument signal link)"},
+    {"route_id": "P47-R03-RT08", "lines": ["PI-287 to IS-763 link"], "from": "P47-R03-I01", "to": "P47-R03-I02", "status": "INSTRUMENT_LINK", "flow_evidence": "NONE (instrument signal link)"}
+  ],
+  "handoff_records": [
+    {"handoff_id": "P47-R03-H4", "line": "12-PL-3203503-AA51", "boundary": "right", "boundary_px": [3829, 3461], "to_region": 8, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R03-H5", "line": "12-PL-3203504-BF51", "boundary": "right", "boundary_px": [3829, 4397], "to_region": 8, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R03-H8", "line": "10-PL-3204108-BF51", "boundary": "right", "boundary_px": [3829, 3914], "to_region": 8, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R03-H10", "line": "PSLL signal", "boundary": "right", "boundary_px": [3829, 4201], "to_region": 8, "status": "SIGNAL"},
+    {"handoff_id": "P47-R03-H6", "line": "SIGNAL FROM EBV-221 drop", "boundary": "bottom", "boundary_px": [1343, 4578], "to_region": 4, "status": "SIGNAL"},
+    {"handoff_id": "P47-R03-H7", "line": "10-PL-3204108 riser", "boundary": "bottom", "boundary_px": [1640, 4578], "to_region": 4, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R03-H9", "line": "branch through V01 below 12-PL-3203504", "boundary": "bottom", "boundary_px": [1187, 4578], "to_region": 4, "status": "PROBABLE"}
+  ],
+  "unresolved_routes": [
+    {"id": "P47-R03-U01", "item": "Arrowhead at native (2748, 4337) on an unidentified line; not bound"},
+    {"id": "P47-R03-U02", "item": "Branch V01 at native x 1187: the upstream source below region 3 must be confirmed in region 4 before the tie is accepted"}
+  ],
+  "annotations_not_routes": ["Dimension labels (359 C-ST, 281 HC, 359 C-ST) are text.", "Dashed parallel lines are double-line representations of the same pipe.", "XHL/XHS labels are device tags, not routes."],
+  "restart_point": "Region 3 persisted; continue with region 4."
+}

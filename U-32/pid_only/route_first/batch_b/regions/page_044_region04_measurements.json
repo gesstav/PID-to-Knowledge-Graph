@@ -1,0 +1,83 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 44,
+  "region": "Region 4: 32-V-004 / 32-C-007 areas",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "purpose": "Native-pixel object measurements for Region 4 connector candidates. Companion to page_044_region04_review.json.",
+  "source_identity": "work/U-32/rebuild/pages/page_44/page.png",
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3538,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "region_crop_px": [0, 1061, 1900, 3361],
+  "measurement_method": "Native-pixel measurement on work/U-32/rebuild/pages/page_44/page.png (5000 x 3538). Connector label boxes: ink threshold (<128) inside a narrow window around each label at the left margin (x 190 to 400). The right edge is clipped at the window boundary, so it may be slightly short. Tag boxes are not separated because the connector text is the object itself.",
+  "endpoints": [
+    {
+      "id": "P44R4-OPC-C007",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [190, 1158, 399, 1199],
+      "tag_bbox_px": null,
+      "note": "Inbound connector label FROM 32-C-007. Native ink fit within the narrow window. Right edge clipped at x 399."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [190, 2138, 399, 2174],
+      "tag_bbox_px": null,
+      "note": "Connector 32-50-020 HKGO HP blowdown TO 32-V-004. Native ink fit within the narrow window. Right edge clipped at x 399."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [190, 2976, 399, 2999],
+      "tag_bbox_px": null,
+      "note": "Connector 32-50-020 HKGO LP blowdown TO 32-V-004. Native ink fit within the narrow window. Right edge clipped at x 399."
+    }
+  ],
+  "demoted_records": [
+    {
+      "id": "32-V-004 (extraction box at native x 4175 to 4862, y 1960 to 2000)",
+      "reason": "This is General Note 8 text, not a drawn vessel. It is not a native endpoint and is not measured."
+    },
+    {
+      "id": "32-V-004#2 (extraction box at native y 2180 to 2220)",
+      "reason": "This is the text of connector 32-50-020 HP blowdown, which is measured as P44R4-OPC-HPBD. It is not a separate endpoint."
+    }
+  ],
+  "route_geometry": [],
+  "connector_measurements": [
+    {
+      "id": "P44R4-OPC-C007",
+      "direction": "in",
+      "other_drawing": "32-C-007 (label text names the source)",
+      "object_bbox_px": [190, 1158, 399, 1199],
+      "note": "Native ink fit. Direction from explicit label text FROM 32-C-007."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox_px": [190, 2138, 399, 2174],
+      "note": "Native ink fit. Label reads TO 32-V-004. Direction relative to this sheet not shown."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox_px": [190, 2976, 399, 2999],
+      "note": "Native ink fit. Label reads TO 32-V-004. Direction not shown."
+    }
+  ],
+  "off_sheet_partners": [],
+  "unresolved_in_region": [
+    "UR-R4-01 to UR-R4-05: no route in Region 4 is complete. Every traced line leaves the region or ends at an unmeasured symbol.",
+    "The NOTE 8 valve/FS, 3/4-inch bowties, valve 32-Z-004, and vent valves VE-03806/03807 are visible but were not native-measured as endpoints in this pass. They are not in the endpoint inventory.",
+    "No instrument or control signal lines were identified in Region 4, so none were traced.",
+    "The 2-inch LP blowdown north turn at x 2330 has no located destination in Region 4."
+  ]
+}

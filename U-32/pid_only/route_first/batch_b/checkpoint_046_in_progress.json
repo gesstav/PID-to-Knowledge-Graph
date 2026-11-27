@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "page_046_in_progress",
+  "assigned_range": "pages 36-69 (review_manifest_036_069.json)",
+  "completed_pages": {
+    "36-40": "route completion checkpoint",
+    "41-43": "route-first gates only",
+    "44": "PARTIAL_ADMISSION",
+    "45": "PARTIAL_ADMISSION, NOT_FINAL, reconciliation package persisted",
+    "46": "PARTIAL_ADMISSION, NOT_FINAL, regions 1-5 persisted and validated, reconciliation, cross-sheet queue, and gate persisted and read back"
+  },
+  "current_page": {
+    "page": 47,
+    "state": "NOT_STARTED",
+    "previous_page_46_artifacts": [
+      "regions/page_046_triage.json",
+      "regions/page_046_region01_review.json",
+      "regions/page_046_region01_measurements.json",
+      "regions/page_046_region02_review.json",
+      "regions/page_046_region02_measurements.json",
+      "regions/page_046_region03_review.json",
+      "regions/page_046_region03_measurements.json",
+      "regions/page_046_region04_review.json",
+      "regions/page_046_region04_measurements.json",
+      "regions/page_046_region05_review.json",
+      "regions/page_046_region05_measurements.json",
+      "regions/page_046_reconciliation.json",
+      "regions/page_046_cross_sheet_resolution_queue.json",
+      "gate_batch_b_046_route_first.json"
+    ],
+    "page_46_status": "PARTIAL_ADMISSION, NOT_FINAL. topology_approved false, graph_approved false. 63 endpoints, 41 routes, 27 handoffs, 17 boundary records (4 continuous, 1 probable-only, 9 open, 2 no crossing, 1 continuous with open label conflict), 14 deferred cross-sheet queue items. 32-50-037 LC-211 kept separate from Page 45 XS-025 LC-209. 32-50-049 occurrences kept separate.",
+    "regions_modified": false
+  },
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 46 is complete at PARTIAL_ADMISSION, NOT_FINAL. Start Page 47 from its triage, following the route-first workflow: triage, regional split, native-pixel route-first region reviews with atomic temp-validate-rename persistence, then reconciliation, queue, gate, and checkpoint. Do not start a page until the previous page's checkpoint is persisted and read back."
+}

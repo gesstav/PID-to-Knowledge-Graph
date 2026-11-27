@@ -1,0 +1,760 @@
+{
+  "page": 11,
+  "drawing_number": "222-32-50-009",
+  "native_image": "work/U-32/rebuild/pages/page_11/page.png",
+  "targeted_regions": [
+    {"id": "P11_TL", "purpose": "full_quadrant_route_survey", "bbox": [0.0, 0.0, 0.5, 0.5]},
+    {"id": "P11_TR", "purpose": "full_quadrant_route_survey", "bbox": [0.5, 0.0, 1.0, 0.5]},
+    {"id": "P11_BL", "purpose": "full_quadrant_route_survey", "bbox": [0.0, 0.5, 0.5, 1.0]},
+    {"id": "P11_BR", "purpose": "full_quadrant_route_survey", "bbox": [0.5, 0.5, 1.0, 1.0]}
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "32-R-002-HEATER",
+      "category": "equipment",
+      "kind": "heater",
+      "tag": "32-R-002",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1850, 0.0370, 0.2350, 0.0530],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-R-002 HEATER title block at the top of the left half."
+    },
+    {
+      "id": "XV-008",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "XV-008",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1500, 0.3300, 0.1590, 0.3440],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "XV 008 valve symbol on the heater emergency steam 4-inch run, with FOR TSD 4 CL300 note."
+    },
+    {
+      "id": "XV-009",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "XV-009",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1430, 0.4340, 0.1510, 0.4480],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "XV 009 valve symbol on the 3-inch MB-3200908 run, with the EMRE-004 note."
+    },
+    {
+      "id": "FV-024A",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "FV-024A",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1600, 0.2640, 0.1720, 0.2790],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FV 024A control valve on the heater emergency steam 4-inch line."
+    },
+    {
+      "id": "FV-024B",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "FV-024B",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1620, 0.3900, 0.1700, 0.4040],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FV 024B control valve on the 3-inch MB-3200908 manifold line."
+    },
+    {
+      "id": "FC-024",
+      "category": "instrument",
+      "kind": "flow_controller",
+      "tag": "FC-024",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1360, 0.3840, 0.1450, 0.3960],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FC 024 flow controller in the 024 instrument group below the heater."
+    },
+    {
+      "id": "FT-024",
+      "category": "instrument",
+      "kind": "flow_transmitter",
+      "tag": "FT-024",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1160, 0.3840, 0.1260, 0.3960],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FT 024 flow transmitter, paired with FC 024."
+    },
+    {
+      "id": "FE-024",
+      "category": "instrument",
+      "kind": "flow_element",
+      "tag": "FE-024",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.122, 0.398, 0.135, 0.413],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FE 024 flow element tap on the 3-inch MB-3200908 line, below the FC/FT 024 group."
+    },
+    {
+      "id": "RD-021E",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-021E",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.1700, 0.2950, 0.1790, 0.3060],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 021E restriction orifice on the heater emergency steam 4-inch run."
+    },
+    {
+      "id": "PDT-029",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-029",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.3270, 0.1460, 0.3370, 0.1580],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 029 pressure transmitter on the cyclone overhead line, NOTE 2 applies."
+    },
+    {
+      "id": "PDI-029",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-029",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.3020, 0.1450, 0.3110, 0.1580],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 029 indicator paired with PDT 029."
+    },
+    {
+      "id": "PDT-030",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-030",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.2470, 0.4790, 0.2600, 0.4930],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 030 circle in the lower-middle differential-pressure group."
+    },
+    {
+      "id": "IS-651",
+      "category": "instrument",
+      "kind": "logic_solver",
+      "tag": "IS-651",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.2180, 0.4640, 0.2330, 0.4790],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "IS 651 interlock block with the PDSL/PDSH dashed signal lines."
+    },
+    {
+      "id": "PT-039",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PT-039",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.5660, 0.2280, 0.5750, 0.2390],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PT 039 circle on the 5CN tap line, NOTE 2 applies."
+    },
+    {
+      "id": "PI-039",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PI-039",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.5890, 0.2290, 0.5975, 0.2395],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PI 039 indicator paired with PT 039 by the local tap."
+    },
+    {
+      "id": "PSV-012",
+      "category": "equipment",
+      "kind": "relief_valve",
+      "tag": "PSV-012",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.5600, 0.3380, 0.6200, 0.3780],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PSV 012 relief valve box with its 3-inch inlet and 4-inch outlet notes."
+    },
+    {
+      "id": "PDT-038",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-038",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.6740, 0.2970, 0.6840, 0.3085],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 038 circle with NOTE 2 in the reactor-side differential group."
+    },
+    {
+      "id": "PDI-038",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-038",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.6900, 0.3110, 0.6990, 0.3240],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 038 square box paired with PDT 038 by a dashed line."
+    },
+    {
+      "id": "HS-008",
+      "category": "instrument",
+      "kind": "hand_switch",
+      "tag": "HS-008",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.6000, 0.1100, 0.6150, 0.1290],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "HS 008 box on the heater overhead dashed signal line."
+    }
+  ],
+  "routes": [
+    {
+      "id": "P11-R001-14-EMERGENCY-STEAM-4IN",
+      "kind": "process",
+      "source_endpoint": "P11-C008-14-HEATER-EMERGENCY-STEAM",
+      "target_endpoint": "FV-024A",
+      "intermediate_components": ["RD-021E"],
+      "ordered_path_evidence": [
+        "flag 14 HEATER EMERGENCY STEAM ATOMIZATION at the left edge",
+        "valves and steam supply run right along the 4-inch MS-3200909 line",
+        "RD 021E orifice sits on the same run before the FV 024A control valve group"
+      ],
+      "branch_decisions": [
+        {
+          "location": "orifice and valve group",
+          "decision": "treat RD-021E and FV-024A as series elements on the 4-inch run; no branch is drawn here",
+          "evidence_note": "Both elements lie on the same horizontal 4-inch line between the flag and the FV group."
+        }
+      ],
+      "source_regions": ["P11_TL"],
+      "line_identifier": "4\"-MS-3200909-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the 4-inch run; direction is retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous 4-inch line from the flag 14 connector through the FV 024A group.",
+      "semantic_edge_candidate": {
+        "type": "FLOWS_TO",
+        "from": "P11-C008-14-HEATER-EMERGENCY-STEAM",
+        "to": "FV-024A",
+        "confidence": 0.7
+      }
+    },
+    {
+      "id": "P11-R002-46-BFW-3IN-MB3200908",
+      "kind": "process",
+      "source_endpoint": "P11-C009-46-BFW",
+      "target_endpoint": "FV-024B",
+      "intermediate_components": ["FE-024", "XV-009"],
+      "ordered_path_evidence": [
+        "flag 46 MP BOILER FEED WATER at the left edge",
+        "3-inch MB-3200908 line runs right through the FE 024 tap",
+        "XV 009 valve group and FV 024B sit on the same horizontal run"
+      ],
+      "branch_decisions": [
+        {
+          "location": "FE-024 and XV-009 tap group",
+          "decision": "treat XV-009 and FV-024B as serial elements on the 3-inch run, with FE-024 as a tap",
+          "evidence_note": "The valves and the FE tap sit on the same horizontal 3-inch line."
+        }
+      ],
+      "source_regions": ["P11_TL"],
+      "line_identifier": "3\"-MB-3200908-BA22",
+      "service": "MB",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the 3-inch run; direction is retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous 3-inch line from the flag 46 connector to the FV 024B group.",
+      "semantic_edge_candidate": {
+        "type": "FLOWS_TO",
+        "from": "P11-C009-46-BFW",
+        "to": "FV-024B",
+        "confidence": 0.65
+      }
+    },
+    {
+      "id": "P11-S001-PDT029-PDI029",
+      "kind": "signal",
+      "source_endpoint": "PDT-029",
+      "target_endpoint": "PDI-029",
+      "intermediate_components": [],
+      "ordered_path_evidence": ["dashed signal between PDT 029 and PDI 029"],
+      "branch_decisions": [],
+      "source_regions": ["P11_TL"],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Direct dashed link between the transmitter and indicator pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-029",
+        "to": "PDI-029",
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "P11-S002-PT039-PI039",
+      "kind": "signal",
+      "source_endpoint": "PT-039",
+      "target_endpoint": "PI-039",
+      "intermediate_components": [],
+      "ordered_path_evidence": ["local tap and signal link between PT 039 and PI 039"],
+      "branch_decisions": [],
+      "source_regions": ["P11_TR"],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the link.",
+      "off_page_flag": null,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PT 039 and PI 039 are drawn as a pair on the 5CN tap line.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PT-039",
+        "to": "PI-039",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P11-S003-PDT038-PDI038",
+      "kind": "signal",
+      "source_endpoint": "PDT-038",
+      "target_endpoint": "PDI-038",
+      "intermediate_components": [],
+      "ordered_path_evidence": ["dashed signal between PDT 038 and PDI 038"],
+      "branch_decisions": [],
+      "source_regions": ["P11_TR"],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed link pairs PDT 038 with PDI 038.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-038",
+        "to": "PDI-038",
+        "confidence": 0.75
+      }
+    },
+    {
+      "id": "P11-S004-PDT030-IS651",
+      "kind": "signal",
+      "source_endpoint": "PDT-030",
+      "target_endpoint": "IS-651",
+      "intermediate_components": [],
+      "ordered_path_evidence": ["dashed PDSL/PDSH lines from PDT 030 and PDA 030A/B to the IS 651 block"],
+      "branch_decisions": [],
+      "source_regions": ["P11_TL"],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed lines without arrowheads.",
+      "off_page_flag": null,
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed PDSL/PDSH signal reaches the IS 651 block; the PDA 030A/B members are not separated from PDT 030 at this scale.",
+      "semantic_edge_candidate": {
+        "type": "CONTROLS",
+        "from": "IS-651",
+        "to": "PDT-030",
+        "confidence": 0.6
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "id": "P11-C001-32-50-007-COLD-COKE",
+      "direction": "out",
+      "other_drawing": "32-50-007",
+      "other_item": "COLD COKE TRANSFER LINE",
+      "line_identifier": "32-50-007 COLD COKE TRANSFER LINE",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.0590, 0.0790, 0.0690],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-007 COLD COKE TRANSFER LINE with the arrow pointing right."
+    },
+    {
+      "id": "P11-C002-32-50-007-HOT-COKE",
+      "direction": "unknown",
+      "other_drawing": "32-50-007",
+      "other_item": "HOT COKE TRANSFER LINE",
+      "line_identifier": "32-50-007 HOT COKE TRANSFER LINE",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.0880, 0.0790, 0.0980],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-007 HOT COKE TRANSFER LINE; the arrow sense is not clear enough to assign direction."
+    },
+    {
+      "id": "P11-C003-32-50-007-TO-COLD-COKE",
+      "direction": "out",
+      "other_drawing": "32-50-007",
+      "other_item": "TO COLD COKE LINE",
+      "line_identifier": "32-50-007 TO COLD COKE LINE",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.1060, 0.0790, 0.1160],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-007 with the line leaving toward TO COLD COKE LINE."
+    },
+    {
+      "id": "P11-C004-32-50-006-PDI-CONN-1",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONN FROM 32-R-001",
+      "line_identifier": "32-50-006 PDI CONN FROM 32-R-001",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.1160, 0.0790, 0.1260],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "First of three 32-50-006 PDI CONN FROM 32-R-001 flags on the left edge."
+    },
+    {
+      "id": "P11-C005-32-50-006-PDI-CONN-2",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONN FROM 32-R-001",
+      "line_identifier": "32-50-006 PDI CONN FROM 32-R-001",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.1290, 0.0790, 0.1390],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Second 32-50-006 PDI CONN FROM 32-R-001 flag on the left edge."
+    },
+    {
+      "id": "P11-C006-32-50-006-PDI-CONN-3",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONN FROM 32-R-001",
+      "line_identifier": "32-50-006 PDI CONN FROM 32-R-001",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0375, 0.1700, 0.0790, 0.1790],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Third 32-50-006 PDI CONN FROM 32-R-001 flag on the left edge."
+    },
+    {
+      "id": "P11-C007-14-MEDIUM-PRESSURE-STEAM",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "14 flag",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0355, 0.2215, 0.0470, 0.2315],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the left end of the 2-inch MS-3200916 shroud purge run."
+    },
+    {
+      "id": "P11-C008-14-HEATER-EMERGENCY-STEAM",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "14 flag, HEATER EMERGENCY STEAM ATOMIZATION",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0355, 0.2855, 0.0470, 0.2955],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 labelled HEATER EMERGENCY STEAM ATOMIZATION."
+    },
+    {
+      "id": "P11-C009-46-BFW",
+      "direction": "in",
+      "other_drawing": "46",
+      "other_item": "MP BOILER FEED WATER",
+      "line_identifier": "46 flag, 3-inch MB-3200908",
+      "source_regions": ["P11_TL"],
+      "bbox": [0.0355, 0.4120, 0.0470, 0.4225],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 46 at the left end of the 3-inch MB-3200908 line."
+    },
+    {
+      "id": "P11-C010-32-50-013-SHT2-GASIFIER-FEED",
+      "direction": "in",
+      "other_drawing": "32-50-013 SHT 2",
+      "other_item": "GASIFIER FEED COKE LINE",
+      "line_identifier": "32-50-013 SHT 2",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.0530, 0.8229, 0.0630],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-013 SHT 2 GASIFIER FEED COKE LINE at the top right."
+    },
+    {
+      "id": "P11-C011-32-50-019-HEATER-OVERHEAD-GAS",
+      "direction": "out",
+      "other_drawing": "32-50-019",
+      "other_item": "TO 32-E-003",
+      "line_identifier": "32-50-019 HEATER OVERHEAD GAS",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.0700, 0.8229, 0.0800],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-019 HEATER OVERHEAD GAS TO 32-E-003."
+    },
+    {
+      "id": "P11-C012-32-50-013-SHT1-COKE-RETURN",
+      "direction": "in",
+      "other_drawing": "32-50-013 SHT 1",
+      "other_item": "32-R-003",
+      "line_identifier": "32-50-013 SHT 1",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.0930, 0.8229, 0.1030],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-013 SHT 1 GASIFIER COKE RETURN FROM 32-R-003."
+    },
+    {
+      "id": "P11-C013-32-50-020-IS301-A",
+      "direction": "in",
+      "other_drawing": "32-50-020",
+      "other_item": "IS-301",
+      "line_identifier": "32-50-020 FROM IS-301",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.1190, 0.8229, 0.1290],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-020 FROM IS-301 with the dashed signal line."
+    },
+    {
+      "id": "P11-C014-32-50-012-HEATED-AIR",
+      "direction": "in",
+      "other_drawing": "32-50-012",
+      "other_item": "32-H-002",
+      "line_identifier": "32-50-012 HEATED AIR FROM 32-H-002",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.1430, 0.8229, 0.1530],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-012 HEATED AIR FROM 32-H-002."
+    },
+    {
+      "id": "P11-C015-32-50-020-IS301-B",
+      "direction": "in",
+      "other_drawing": "32-50-020",
+      "other_item": "IS-301",
+      "line_identifier": "32-50-020 FROM IS-301",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.1840, 0.8229, 0.1940],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Second 32-50-020 FROM IS-301 flag, lower on the right edge."
+    },
+    {
+      "id": "P11-C016-32-50-013-PDT-062",
+      "direction": "out",
+      "other_drawing": "32-50-013",
+      "other_item": "PDT-062",
+      "line_identifier": "32-50-013 PRESSURE DIFFERENTIAL LINE",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.2200, 0.8229, 0.2300],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-013 PRESSURE DIFFERENTIAL LINE TO PDT-062."
+    },
+    {
+      "id": "P11-C017-32-50-014-DILUTE-PHASE",
+      "direction": "out",
+      "other_drawing": "32-50-014",
+      "other_item": "32-R-003 DILUTE PHASE",
+      "line_identifier": "32-50-014 TO GASIFIER 32-R-003",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.3440, 0.8229, 0.3530],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-014 TO GASIFIER 32-R-003 DILUTE PHASE."
+    },
+    {
+      "id": "P11-C018-32-50-012-PDT-052",
+      "direction": "out",
+      "other_drawing": "32-50-012",
+      "other_item": "PDT-052",
+      "line_identifier": "32-50-012 PRESSURE INSTRUMENT LINE",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.3840, 0.8229, 0.3930],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-012 PRESSURE INSTRUMENT LINE TO PDT-052."
+    },
+    {
+      "id": "P11-C019-32-50-013-HV-008",
+      "direction": "out",
+      "other_drawing": "32-50-013 2/2",
+      "other_item": "HV-008",
+      "line_identifier": "32-50-013 2/2",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.4090, 0.8229, 0.4180],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-013 2/2 TO HV-008."
+    },
+    {
+      "id": "P11-C020-32-50-011-OVERHEAD-RETURN",
+      "direction": "in",
+      "other_drawing": "32-50-011",
+      "other_item": "32-V-002",
+      "line_identifier": "32-50-011 OVERHEAD RETURN FROM 32-V-002",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.4420, 0.8229, 0.4520],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-011 OVERHEAD RETURN FROM 32-V-002."
+    },
+    {
+      "id": "P11-C021-32-50-012-PDT-058A",
+      "direction": "out",
+      "other_drawing": "32-50-012",
+      "other_item": "PDT-058A",
+      "line_identifier": "32-50-012 PRESSURE INSTRUMENT LINE",
+      "source_regions": ["P11_TR"],
+      "bbox": [0.7825, 0.4770, 0.8229, 0.4860],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-012 PRESSURE INSTRUMENT LINE TO PDT-058A."
+    },
+    {
+      "id": "P11-C022-32-50-010-QUENCH-CIRCULATION",
+      "direction": "out",
+      "other_drawing": "32-50-010",
+      "other_item": "HEATER QUENCH SECTION CIRCULATION LINE",
+      "line_identifier": "14-PC-3201005 32-50-010",
+      "source_regions": ["P11_BR"],
+      "bbox": [0.7825, 0.6580, 0.8229, 0.6700],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-010 on the 14-inch PC-3201005 HEATER QUENCH SECTION CIRCULATION LINE."
+    },
+    {
+      "id": "P11-C023-32-50-010-TO-TV063",
+      "direction": "out",
+      "other_drawing": "32-50-010",
+      "other_item": "TV-063",
+      "line_identifier": "32-50-010 TO TV-063",
+      "source_regions": ["P11_BR"],
+      "bbox": [0.7825, 0.9310, 0.8229, 0.9420],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-010 TO TV-063 at the lower right."
+    },
+    {
+      "id": "P11-C024-32-50-012-FROM-FC-034",
+      "direction": "in",
+      "other_drawing": "32-50-012 2/2",
+      "other_item": "FC-034",
+      "line_identifier": "32-50-012 FROM FC-034",
+      "source_regions": ["P11_BR"],
+      "bbox": [0.7825, 0.9600, 0.8229, 0.9710],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-012 FROM FC-034 at the bottom right."
+    },
+    {
+      "id": "P11-C025-32-50-012-COKE-FROM-BN002",
+      "direction": "in",
+      "other_drawing": "32-50-012",
+      "other_item": "32-BN-002",
+      "line_identifier": "32-50-012 COKE FROM 32-BN-002",
+      "source_regions": ["P11_BR"],
+      "bbox": [0.7825, 0.8510, 0.8229, 0.8610],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-012 COKE FROM 32-BN-002 with the 6-inch PC-3201203 line."
+    },
+    {
+      "id": "P11-C026-32-50-062-PRESSURE-SIGNAL",
+      "direction": "out",
+      "other_drawing": "32-50-062",
+      "other_item": "PC-324A",
+      "line_identifier": "32-50-062 PRESSURE SIGNAL TO PC-324A",
+      "source_regions": ["P11_BR"],
+      "bbox": [0.7825, 0.5480, 0.8229, 0.5600],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-062 PRESSURE SIGNAL TO PC-324A."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P11-U001-COLD-HOT-COKE-TRANSFER-LINES",
+      "kind": "process",
+      "visible_path_evidence": "32-50-007 COLD COKE TRANSFER and HOT COKE TRANSFER flags run right to a vertical line at the left of the heater",
+      "source_regions": ["P11_TL", "P11_BL"],
+      "blocking_reason": "The vertical run continues below the quadrant and its connection to the heater nozzle is not traced here."
+    },
+    {
+      "id": "P11-U002-PDI-CONN-FROM-R001-HEADER",
+      "kind": "process",
+      "visible_path_evidence": "Three 32-50-006 PDI CONN FROM 32-R-001 flags run right toward a vertical header and the PDT-029 / PDI-029 pair",
+      "source_regions": ["P11_TL"],
+      "blocking_reason": "The header splits into several taps and the branch to PDT-029 is not separable from the adjacent PDT-030 group at this scale."
+    },
+    {
+      "id": "P11-U003-HEATER-OVERHEAD-GAS-TO-E003",
+      "kind": "process",
+      "visible_path_evidence": "32-50-019 HEATER OVERHEAD GAS TO 32-E-003 leaves the top of the cyclone group toward the right",
+      "source_regions": ["P11_TR"],
+      "blocking_reason": "The overhead run crosses the cyclone and 32-VR-017 group; the route is not continuous to the E-003 side at quadrant scale."
+    },
+    {
+      "id": "P11-U004-PSV-012-VENT-TO-FLAG35",
+      "kind": "process",
+      "visible_path_evidence": "4-inch V-3200917 outlet from PSV-012 rises to flag 35 and FREE DRAINING legs",
+      "source_regions": ["P11_TR"],
+      "blocking_reason": "The FREE DRAINING legs and the 3/4-inch drain valves are not separately traced; only the flag 35 termination is captioned."
+    },
+    {
+      "id": "P11-U005-DASHED-IS301-SIGNAL-NETWORK",
+      "kind": "signal",
+      "visible_path_evidence": "Dashed OPENS VALVE and IS-301 signal lines run from 32-50-020 flags across the heater trim group to the HS/TT 081 array",
+      "source_regions": ["P11_TL", "P11_TR"],
+      "blocking_reason": "Several dashed signal paths cross one another above the cyclones; the destination of each is not uniquely separable."
+    },
+    {
+      "id": "P11-U006-QUENCH-CIRCULATION-TO-TV063",
+      "kind": "process",
+      "visible_path_evidence": "14-inch PC-3201005 HEATER QUENCH SECTION CIRCULATION LINE runs left from flag 32-50-010 to the vertical line toward TV-063",
+      "source_regions": ["P11_BR", "P11_BL"],
+      "blocking_reason": "The route passes the quadrant boundary and the TV-063 connection is not confirmed."
+    },
+    {
+      "id": "P11-U007-COKE-FROM-BN002-6IN-LINE",
+      "kind": "process",
+      "visible_path_evidence": "6-inch PC-3201203 BA51 COKE FROM 32-BN-002 line runs left to the heater side of the sheet",
+      "source_regions": ["P11_BR", "P11_TR"],
+      "blocking_reason": "The line crosses the quadrant boundary; the termination at the heater nozzle is not resolved at this scale."
+    },
+    {
+      "id": "P11-U008-TRIM-AIR-AND-STEAM-FLAG-14-TR",
+      "kind": "process",
+      "visible_path_evidence": "Flag 14 MEDIUM PRESSURE STEAM at the right of the heater cyclones feeds the 3-inch MS-3200914 run",
+      "source_regions": ["P11_TR"],
+      "blocking_reason": "The 3-inch MS-3200914 branch splits into several valves and the RD-024 / FV-107 group; the individual branch termination is not resolved."
+    }
+  ]
+}

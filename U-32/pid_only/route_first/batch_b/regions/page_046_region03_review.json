@@ -1,0 +1,189 @@
+{
+ "page": 46,
+ "drawing_number": "222-32-50-040",
+ "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": 3,
+ "native_region_px": [0, 1350, 2613, 2790],
+ "region_crop_px": [0, 1350, 2613, 2790],
+ "region_selection_basis": "Lower-left engineering band below the y=1350 cut and left of the x=2613 cut. Contains the 32-E-018A/B trim cooler pair with its 4-CR/4-CS process lines, the PSV-205 outlet tube, the TG 116 gauge, the 6-PL-3204002-BA51 main line, the 32-50-037 LC-211 signal flag and the PY/PC/PT/PI/PV/FC/FT/FE/TT/TC/HS 215-241 instrument cluster. The y=2790 cut sits in the blank band below the HS 215 loop.",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "NOT_FINAL",
+ "reconciliation_notes": [
+  "Vertical x=2014 (y 1350-1682) starts at the Region 1 boundary and matches the end of the Region 1 6-PL-3204016 header at x=2014. Boundary tolerance is 9 px in y, so the continuity is probable but not yet confirmed.",
+  "32-50-037 'SIGNAL FROM LC-211' flag here conflicts with the page-45 32-50-037 occurrence (LC-209). Kept as a separate occurrence, not merged.",
+  "Bubble boxes were confirmed by overlay of all 14 Hough-located circles on the raster. They are circle extents, not square mounting outlines.",
+  "Solid runs are measured. Dotted signal lines, arrow directions and attachments are visual only and are marked unresolved where no pixel measurement supports them."
+ ],
+ "targeted_regions": [1, 4, 5],
+ "discovered_endpoints": [
+  {"id": "P46R3-PY-215", "type": "instrument_bubble", "tag": "PY 215", "bbox_px": [1712, 2102, 1767, 2157], "binding": "UNIQUE"},
+  {"id": "P46R3-PY-215A", "type": "instrument_bubble", "tag": "PY 215A", "bbox_px": [1770, 2308, 1825, 2363], "binding": "UNIQUE"},
+  {"id": "P46R3-PC-215", "type": "instrument_bubble", "tag": "PC 215", "bbox_px": [1474, 2334, 1529, 2389], "binding": "UNIQUE"},
+  {"id": "P46R3-PT-215", "type": "instrument_bubble", "tag": "PT 215", "bbox_px": [1312, 2333, 1368, 2389], "binding": "UNIQUE"},
+  {"id": "P46R3-PI-216", "type": "instrument_bubble", "tag": "PI 216", "bbox_px": [1905, 2338, 1960, 2393], "binding": "UNIQUE"},
+  {"id": "P46R3-PT-216", "type": "instrument_bubble", "tag": "PT 216", "bbox_px": [2005, 2332, 2061, 2388], "binding": "UNIQUE"},
+  {"id": "P46R3-FC-216", "type": "instrument_bubble", "tag": "FC 216", "bbox_px": [2076, 2231, 2134, 2289], "binding": "UNIQUE"},
+  {"id": "P46R3-FT-216", "type": "instrument_bubble", "tag": "FT 216", "bbox_px": [2077, 2334, 2133, 2390], "binding": "UNIQUE"},
+  {"id": "P46R3-FE-216", "type": "instrument_bubble", "tag": "FE 216", "bbox_px": [2152, 2357, 2207, 2412], "binding": "UNIQUE"},
+  {"id": "P46R3-TT-241", "type": "instrument_bubble", "tag": "TT 241", "bbox_px": [2236, 2351, 2292, 2407], "binding": "UNIQUE"},
+  {"id": "P46R3-TC-241", "type": "instrument_bubble", "tag": "TC 241", "bbox_px": [2237, 2103, 2292, 2158], "binding": "UNIQUE"},
+  {"id": "P46R3-PV-215", "type": "instrument_bubble", "tag": "PV 215", "bbox_px": [1826, 2374, 1887, 2435], "binding": "UNIQUE"},
+  {"id": "P46R3-HS-215", "type": "instrument_bubble", "tag": "HS 215", "bbox_px": [1770, 2677, 1826, 2733], "binding": "UNIQUE"},
+  {"id": "P46R3-TG-116", "type": "instrument_bubble", "tag": "TG 116", "bbox_px": [1843, 1650, 1899, 1706], "binding": "UNIQUE"},
+  {"id": "P46R3-FLAG-32-50-037-LC211", "type": "off_sheet_connector", "tag": "32-50-037", "text": "SIGNAL FROM LC-211", "bbox_px": [141, 2115, 336, 2145], "binding": "UNIQUE", "note": "Box edges measured; label text below not measured."},
+  {"id": "P46R3-BOX-11", "type": "off_sheet_reference_box", "tag": "11", "bbox_px": null, "binding": "UNMEASURED", "note": "Continuation box for 4-CS-3204014-AA58 (west end of CS row). Not measured."},
+  {"id": "P46R3-BOX-12", "type": "off_sheet_reference_box", "tag": "12", "bbox_px": null, "binding": "UNMEASURED", "note": "Continuation box at west end of 4-CR-3204012-AA58. Not measured."},
+  {"id": "P46R3-BOX-26", "type": "off_sheet_reference_box", "tag": "26", "bbox_px": null, "binding": "UNMEASURED", "note": "Vent/drain continuation for 2-D-3204015-AA51. Not measured."}
+ ],
+ "off_page_connectors": [
+  {"id": "P46R3-FLAG-32-50-037-LC211", "tag": "32-50-037", "text": "SIGNAL FROM LC-211", "bbox_px": [141, 2115, 336, 2145], "connector_type": "signal_flag_inbound", "destination_drawing": "LC-211 (loop reference; drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Page 45 32-50-037 points to LC-209; not merged"},
+  {"id": "P46R3-BOX-11", "tag": "11", "connector_type": "continuation_box", "status": "DEFERRED_CROSS_SHEET", "bbox_px": null},
+  {"id": "P46R3-BOX-12", "tag": "12", "connector_type": "continuation_box", "status": "DEFERRED_CROSS_SHEET", "bbox_px": null},
+  {"id": "P46R3-BOX-26", "tag": "26", "connector_type": "continuation_box", "status": "DEFERRED_CROSS_SHEET", "bbox_px": null}
+ ],
+ "signals_traced": [
+  {"id": "SIG-P46R3-LC211-PY215", "description": "Dotted signal from 32-50-037 flag east along y~2130 to PY 215 left side (x 1712). Crosses the x=878 vertical at y~2130 with a gap and no junction glyph.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R3-OVERRIDE-TC241-PY215", "description": "Dotted OVERRIDE signal from TC 241 west along y~2130 to PY 215 right side. Arrowhead into PY 215 (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R3-PY215-TOPLOOP", "description": "Dotted loop along y~2062 from x~1605 east to the right edge of the region. Its west end joins the 32-50-037 dotted line at x~1605 (visual). Not confirmed at pixel level.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R3-PT215-PC215", "description": "Dashed link PT 215 to PC 215 at y~2360 (visual). Measured bubble edges only.", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R3-TC241-TT241", "description": "Dashed link from TC 241 down to TT 241 at x~2264 (visual).", "status": "PARTIAL_UNRESOLVED", "source": "visual"},
+  {"id": "SIG-P46R3-HS215", "description": "Dotted loops into HS 215 IN1 and IN2 (visual). Loops from PC 215 bottom and FE 216 bottom are not traced at pixel level.", "status": "PARTIAL_UNRESOLVED", "source": "visual"}
+ ],
+ "routes": [
+  {
+   "id": "R3-LINE-6PL3204002-MAIN",
+   "service_tag": "6-PL-3204002-BA51 (50C-NI)",
+   "measured_segments": [
+    {"row_y_px": 2455, "x_span_px": [877, 1630]},
+    {"row_y_px": 2455, "x_span_px": [1936, 2101]},
+    {"row_y_px": 2455, "x_span_px": [2111, 2612]}
+   ],
+   "gaps": [
+    {"x_span_px": [1631, 1935], "classification": "FC 215 valve and 3-inch bypass cluster (visual). Attachments not measured."},
+    {"x_span_px": [2102, 2110], "classification": "FT 216 flange tap (visual)."}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "handoffs": ["Right end at x=2612 handed to Region 4 (row 2455)."],
+   "unresolved_items": ["West end at x=877 joins the vertical at x=878. Junction vs crossing not confirmed.", "Flow direction along the main line is unknown. No arrowhead measured on the horizontal."]
+  },
+  {
+   "id": "R3-VERT-878-FEED",
+   "service_tag": "Unlabelled vertical feeding the 6-PL-3204002 main line",
+   "measured_segments": [
+    {"col_x_px": 878, "y_span_px": [1350, 2456]}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "orientation_evidence": "Arrowhead at (878, 2455) points down (visual).",
+   "unresolved_items": ["Top at y=1350 sits directly below the 6-PL-3204016 header row 1341 from Region 1. Whether it ties into or crosses that header is not resolved (no junction glyph measured).", "Service tag not read from the vertical itself."]
+  },
+  {
+   "id": "R3-LINE-4CR-3204012-AA58",
+   "service_tag": "4-CR-3204012-AA58 (42C-NI) to box 12",
+   "measured_segments": [
+    {"row_y_px": 1745, "x_span_px": [947, 1268]}
+   ],
+   "orientation_evidence": "Arrowhead near x~955 points west toward box 12 (visual).",
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Box 12 bbox not measured.", "Valve at x 1269-1298 on the row (visual), attachment not measured."]
+  },
+  {
+   "id": "R3-LINE-4CR-3204011-BA51",
+   "service_tag": "4-CR-3204011-BA51 (42C-NI) to 32-E-018A",
+   "measured_segments": [
+    {"row_y_px": 1745, "x_span_px": [1299, 1955]}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Connection at x~1955 to 32-E-018A nozzle not confirmed (nozzle outline not measured).", "Upper-left 2-D-3204015 / CSD outlet branch at x~1474 not traced."]
+  },
+  {
+   "id": "R3-LINE-4CS-3204013-BA51",
+   "service_tag": "4-CS-3204013-BA51 (32C-NI) from 32-E-018B to 4-CS-3204014-AA58",
+   "measured_segments": [
+    {"row_y_px": 1893, "x_span_px": [1318, 1591]},
+    {"row_y_px": 1893, "x_span_px": [1623, 1955]}
+   ],
+   "gaps": [{"x_span_px": [1592, 1622], "classification": "Valve glyph on the CS row (visual)."}],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["West end at x~1318 to box 11: box not measured.", "East connection at x~1955 to 32-E-018B nozzle not confirmed."]
+  },
+  {
+   "id": "R3-LINE-6PL3204024-RIGHT",
+   "service_tag": "6-PL-3204024-BA51 (38C-NI) approach from east",
+   "measured_segments": [
+    {"row_y_px": 1784, "x_span_px": [2457, 2612]},
+    {"row_y_px": 1700, "x_span_px": [2335, 2556], "note": "Probable leader for the 6-PL-3204024 label (visual). Route identity not confirmed."}
+   ],
+   "vertical_segments": [
+    {"col_x_px": 2457, "y_span_px": [1784, 1996]}
+   ],
+   "handoffs": ["Row 1784 reaches the right edge x=2612 and crosses into Region 4."],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Vertical at x=2457 ends at y=1996 with no measured horizontal at that row.", "Row 1700 identity not confirmed."]
+  },
+  {
+   "id": "R3-VERT-2014-HEADER-DROP",
+   "service_tag": "6-PL-3204016 header drop (continuation from Region 1)",
+   "measured_segments": [
+    {"col_x_px": 2014, "y_span_px": [1350, 1682]}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Lower end at y=1682 near the 32-E-018A top 6-inch nozzle (visual). Nozzle contact not measured."]
+  },
+  {
+   "id": "R3-FREE-DRAINING-WAVY-1474",
+   "service_tag": "FREE DRAINING tube below PSV-205 (visual)",
+   "measured_segments": [
+    {"col_x_px": 1474, "y_span_px": [1620, 1745]}
+   ],
+   "status": "UNRESOLVED_SERVICE",
+   "unresolved_items": ["Wavy tube is not a straight pipe. Its ink is not a clean route and is left unresolved.", "Service and end points not confirmed."]
+  },
+  {
+   "id": "R3-PSV235-EDGE-ITEMS",
+   "service_tag": "PSV-235 / PSV-205 table and nearby verticals (not route evidence)",
+   "measured_segments": [
+    {"col_x_px": 2440, "y_span_px": [1350, 1493]},
+    {"col_x_px": 2557, "y_span_px": [1350, 1494]},
+    {"col_x_px": 2582, "y_span_px": [1561, 1720]},
+    {"row_y_px": 1676, "x_span_px": [1505, 1747], "note": "Unclassified horizontal near the PSV-205 table base."}
+   ],
+   "status": "UNRESOLVED",
+   "unresolved_items": ["Not classified as routes.", "PSV-235 outlet and table edges need the adjacent region."]
+  },
+  {
+   "id": "R3-PSV205-TABLE",
+   "note": "Vertical x=1508 and x=1625 (y 1358-1505) are PSV-205 table edges, not routes. Excluded."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "J-R3-878-2455", "location_px": [878, 2455], "members": ["vertical x=878 bottom (arrow down)", "6-PL-3204002 main row west end"], "status": "UNRESOLVED_JUNCTION_TYPE"},
+  {"id": "J-R3-878-2130-SIGNAL", "location_px": [878, 2130], "members": ["dotted 32-50-037 signal", "vertical x=878"], "status": "CROSSING_NO_JUNCTION_MEASURED"},
+  {"id": "J-R3-2014-1350", "location_px": [2014, 1350], "members": ["6-PL-3204016 header end (Region 1)", "vertical x=2014 start"], "status": "PROBABLE_CONTINUATION_BOUNDARY_9PX"}
+ ],
+ "orientation_evidence": [
+  {"id": "ORI-R3-CR-3204012", "evidence": "Arrowhead near x~955 at row 1745 points west (visual)", "status": "VISUAL_ONLY"},
+  {"id": "ORI-R3-878-VERT", "evidence": "Arrowhead at (878, 2455) points down (visual)", "status": "VISUAL_ONLY"},
+  {"id": "ORI-R3-PY215-INPUTS", "evidence": "Arrowheads into PY 215 from both sides at y~2130 (visual). Direction of the signal along the dotted line is not confirmed.", "status": "VISUAL_ONLY"}
+ ],
+ "handoff_records": [
+  {"id": "H-R3-R1-6PL3204016-DROP", "boundary": "y=1350", "col_x_px": 2014, "to_region": 1, "status": "PROBABLE_CONTINUATION_TOLERANCE_9PX"},
+  {"id": "H-R3-R1-VERT-878", "boundary": "y=1350", "col_x_px": 878, "to_region": 1, "status": "OPEN_UNRESOLVED_CROSSING_OR_JUNCTION"},
+  {"id": "H-R3-R4-6PL3202002-MAIN", "boundary": "x=2613", "row_y_px": 2455, "to_region": 4, "status": "OPEN_HANDOFF"},
+  {"id": "H-R3-R4-6PL3204024", "boundary": "x=2613", "row_y_px": 1784, "to_region": 4, "status": "OPEN_HANDOFF"},
+  {"id": "H-R3-R5-NONE", "boundary": "y=2790", "status": "NO_ROUTE_CROSSES_THIS_BOUNDARY_EXCEPT_FRAME"}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-P46-R3-01", "description": "6-PL-3204002 main line direction and junction at x=878 unknown; gaps at 1631-1935 and 2102-2110 not classified", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-02", "description": "Vertical x=878 top at y=1350 under the 6-PL-3204016 header row 1341 (junction vs crossing)", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-03", "description": "32-50-037 LC-211 dotted signal and its crossing at x=878", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-04", "description": "OVERRIDE and top-loop dotted signals into PY 215 (visual)", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-05", "description": "4-CR-3204012 / 4-CR-3204011 cooler connections and valve at x 1269-1298", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-06", "description": "4-CS-3204013 / 4-CS-3204014 cooler connections, valve at x 1592-1622, box 11", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-07", "description": "6-PL-3204024 right approach (row 1784) and row 1700 identity", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-08", "description": "Free-draining wavy tube at x~1474 (not a straight pipe)", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R3-09", "description": "Signal loops to HS 215 IN1/IN2 and PT/PC/PV dashed links (visual only)", "status": "UNRESOLVED"}
+ ],
+ "semantic_candidates": []
+}

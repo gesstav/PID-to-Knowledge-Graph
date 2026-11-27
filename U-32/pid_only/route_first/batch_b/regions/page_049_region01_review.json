@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 1,
+  "region_label": "Top-left: 32-P-018A/B fractionator distillate pump title; 2-in WS water wash with FT/FE/FI 112; 3-in PW line; 6-in PL reflux line with FV/FC/FE 234 loop; TC-202 temperature signal",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [446, 382, 2806, 2103],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN (right x=2806 ink rows 1430-1436, 1693-1696, 2007-2011 and unidentified 1953-1956; bottom y=2103 ink x=2144-2147 drop plus text/caps; left x=446 is the margin ruler; top y=382 has no ink). Region bounds themselves are VISUAL_GRID_ESTIMATE from the overview, confirmed only as to edge content.",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png crop (2360x1721, offset 446,382). Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar page_049_region01_measurements.json). Edge ink checked by script (threshold <128). Connectivity is drawn connectivity only. No junctions are inferred at crossings or at touching elbows.",
+  "plan_corrections": [
+    "Region 1 bounds accepted on native raster. The 6-in PL line, 3-in PW line and FC 234 dashed signal leave the region at the right edge and are recorded as handoffs. No subdivision needed."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "32-P-018A/B FRACTIONATOR DIST. P... (title text, cut at crop edge). Candidate classification only; not a final section assignment.",
+    "service_codes_printed": ["WS", "PW", "PL", "HBG-style tags not present in this region"],
+    "service_text_printed": ["CONTINUOUS WATER WASH TO 32-E-011", "WATER WASH (AMB-W)", "REFLUX TO", "TEMP SIGNAL FROM TC-202"],
+    "medium_service_classification": "UNKNOWN (service codes printed; legend not in this region; WATER WASH text is a printed service label only)",
+    "package_system_membership": "NOT_STATED (32-P-018A/B pump title is printed; no package boundary drawn in this region)",
+    "utility_offsite_battery_limit_evidence": ["Box 38 on 2-in WS line (identity not resolved in region)", "32-50-042 CONTINUOUS WATER WASH TO 32-E-011 off-sheet connector", "32-50-035 REFLUX TO off-sheet connector", "32-50-035 TEMP SIGNAL FROM TC-202"],
+    "instrument_control_signal_classes": ["FI 112, FT 112, FE 112, FI 112A (flow instrumentation on 2-in WS line)", "FC 234 with S.P. input from TC-202 signal", "FV 234 control valve on 6-in PL with dashed pneumatic/electric signal path from FC 234 (signal type not printed in region)", "FE 234 bubble at right edge"],
+    "apc_evidence": "NONE_IN_REGION",
+    "interlock_c_and_e_evidence": "NONE_IN_REGION",
+    "off_page_cross_pid_evidence": ["32-50-042 box (to 32-E-011)", "32-50-035 box (REFLUX TO, label cut at region bottom edge)", "32-50-035 box (TEMP SIGNAL FROM TC-202)", "2-in WS line west end at box 38", "3-in PW line east handoff", "6-in PL east handoff", "unlabelled drop south handoff at x 2145"],
+    "direction_evidence": "Explicit only for TEMP SIGNAL: text FROM TC-202 with chevron and arrowhead entering FC 234 S.P. All process line directions NOT_ESTABLISHED (chevrons on REFLUX TO and WATER WASH TO boxes are recorded but not used to infer flow direction)."
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R01-E01", "kind": "OFFSITE_CONNECTOR", "label": "32-50-035 TEMP SIGNAL FROM TC-202", "bbox_px": [558, 1261, 953, 1320], "binding": "UNIQUE", "note": "Chevron points right toward the signal line."},
+    {"endpoint_id": "P49-R01-E02", "kind": "OFFSITE_CONNECTOR", "label": "32-50-035 REFLUX TO", "bbox_px": [564, 2005, 959, 2064], "binding": "UNIQUE", "note": "Label continues below the region edge; destination text is in the region below."},
+    {"endpoint_id": "P49-R01-E03", "kind": "OFFSITE_CONNECTOR", "label": "32-50-042 CONTINUOUS WATER WASH TO 32-E-011", "bbox_px": [558, 1426, 953, 1485], "binding": "UNIQUE", "note": "Chevron orientation recorded. Flow direction not established."},
+    {"endpoint_id": "P49-R01-E04", "kind": "BOX_NUMBER", "label": "38", "bbox_px": [560, 1816, 625, 1878], "binding": "UNIQUE", "note": "Box numbered 38 at the west end of the 2-in WS line. Identity of the referenced sheet is not printed in this region."},
+    {"endpoint_id": "P49-R01-E05", "kind": "INSTRUMENT_FI", "label": "FI 112", "bbox_px": [1466, 1450, 1577, 1562], "binding": "UNIQUE", "note": "Indicator on top of FT 112 via short solid link. Its top edge lies close to the 3-in PW line; no contact is claimed."},
+    {"endpoint_id": "P49-R01-E06", "kind": "INSTRUMENT_FI", "label": "FI 112A (READABLE)", "bbox_px": [1659, 1515, 1767, 1624], "binding": "UNIQUE", "note": "Local readable indicator, dashed link from FI 112."},
+    {"endpoint_id": "P49-R01-E07", "kind": "INSTRUMENT_FT", "label": "FT 112", "bbox_px": [1463, 1604, 1581, 1722], "binding": "UNIQUE", "note": "Transmitter with dashed impulse line down to the 2-in WS line."},
+    {"endpoint_id": "P49-R01-E08", "kind": "INSTRUMENT_FE", "label": "FE 112", "bbox_px": [1349, 1662, 1458, 1774], "binding": "UNIQUE", "note": "Flow element leader to the 2-in WS line at x about 1522 (tap-style)."},
+    {"endpoint_id": "P49-R01-E09", "kind": "VALVE_GATE", "label": "gate valve, 2-in WS line", "bbox_px": [1390, 1822, 1449, 1855], "binding": "UNIQUE", "note": "On 2-in WS line."},
+    {"endpoint_id": "P49-R01-E10", "kind": "VALVE_MANUAL_UNSPECIFIED", "label": "valve with leader from READABLE note", "bbox_px": [1649, 1800, 1708, 1855], "binding": "UNIQUE", "note": "Valve type not confirmed. Leader from READABLE text ends on this valve."},
+    {"endpoint_id": "P49-R01-E11", "kind": "VALVE_CHECK", "label": "check valve, 2-in WS line", "bbox_px": [1868, 1816, 1927, 1852], "binding": "UNIQUE", "note": "Diagonal check valve."},
+    {"endpoint_id": "P49-R01-E12", "kind": "VALVE_GATE", "label": "gate valve, 2-in WS line (east)", "bbox_px": [1998, 1812, 2063, 1845], "binding": "UNIQUE", "note": "2-in WS line ends at elbow to the 6-in PL contact (see U01)."},
+    {"endpoint_id": "P49-R01-E13", "kind": "DRAIN_VALVE_3_4", "label": "3/4 in drain, left", "bbox_px": [1160, 1875, 1187, 1951], "binding": "UNIQUE", "note": "Drain leg below 2-in WS line, cap drawn at the end."},
+    {"endpoint_id": "P49-R01-E14", "kind": "DRAIN_VALVE_3_4", "label": "3/4 in drain, middle", "bbox_px": [1252, 1875, 1281, 1951], "binding": "UNIQUE", "note": "Drain leg below 2-in WS line, cap drawn at the end."},
+    {"endpoint_id": "P49-R01-E15", "kind": "DRAIN_VALVE_3_4", "label": "3/4 in drain, right", "bbox_px": [1950, 1863, 1977, 1940], "binding": "UNIQUE", "note": "Drain leg below 2-in WS line, cap drawn at the end."},
+    {"endpoint_id": "P49-R01-E16", "kind": "VENT_RING", "label": "vent on 2-in WS line", "bbox_px": [1201, 1768, 1231, 1810], "binding": "UNIQUE", "note": "Vent symbol above 2-in WS line."},
+    {"endpoint_id": "P49-R01-E17", "kind": "VALVE_CHECK", "label": "check valve, 6-in PL", "bbox_px": [2186, 2001, 2216, 2028], "binding": "UNIQUE", "note": "Triangle check valve on 6-in PL line."},
+    {"endpoint_id": "P49-R01-E18", "kind": "VALVE_GATE", "label": "4-in gate valve, 6-in PL (west)", "bbox_px": [2246, 2000, 2309, 2032], "binding": "UNIQUE", "note": "Size 4 in printed."},
+    {"endpoint_id": "P49-R01-E19", "kind": "VALVE_CONTROL", "label": "FV 234 control valve body on 6-in PL", "bbox_px": [2372, 2000, 2435, 2032], "binding": "UNIQUE", "note": "Control valve body; 4 in CL300 printed below."},
+    {"endpoint_id": "P49-R01-E20", "kind": "INSTRUMENT_FV", "label": "FV 234", "bbox_px": [2435, 1851, 2541, 1958], "binding": "UNIQUE", "note": "Instrument bubble above the valve body."},
+    {"endpoint_id": "P49-R01-E21", "kind": "ACTUATOR_DIAPHRAGM", "label": "FV 234 diaphragm actuator", "bbox_px": [2375, 1922, 2429, 1946], "binding": "UNIQUE", "note": "Actuator dome at the top of the dashed signal line from FC 234."},
+    {"endpoint_id": "P49-R01-E22", "kind": "VALVE_GATE", "label": "4-in gate valve, 6-in PL (east)", "bbox_px": [2601, 2000, 2659, 2032], "binding": "UNIQUE", "note": "Size 4 in printed."},
+    {"endpoint_id": "P49-R01-E23", "kind": "INSTRUMENT_FE", "label": "FE 234 (cut by right edge)", "bbox_px": [2688, 1816, 2800, 1928], "binding": "UNIQUE", "note": "Instrument bubble inside the region edge; its connection leaves the region on the right and is not claimed as a handoff."},
+    {"endpoint_id": "P49-R01-E24", "kind": "INSTRUMENT_FC", "label": "FC 234", "bbox_px": [2576, 1638, 2685, 1751], "binding": "UNIQUE", "note": "Controller box with S.P. input from TEMP SIGNAL."},
+    {"endpoint_id": "P49-R01-E25", "kind": "DRAIN_VALVE_3_4", "label": "3/4 in drain below 6-in PL", "bbox_px": [2529, 2058, 2559, 2099], "binding": "UNIQUE", "note": "Drain leg on the 6-in PL line, cap drawn at the end."},
+    {"endpoint_id": "P49-R01-E26", "kind": "DRAIN_VALVE_SMALL", "label": "small closed drain below 6-in PL", "bbox_px": [2316, 2058, 2334, 2099], "binding": "UNIQUE", "note": "Small drain/valve symbol below 6-in PL; type not labelled."},
+    {"endpoint_id": "P49-R01-E27", "kind": "SIGNAL_SETPOINT", "label": "S.P. arrowhead entering FC 234", "bbox_px": [2610, 1600, 2690, 1640], "binding": "UNIQUE", "note": "Set-point arrow from TEMP SIGNAL line into FC 234."}
+  ],
+  "routes": [
+    {
+      "route_id": "P49-R01-R01",
+      "lines": ["3-in-PW-3204305-AA52 (43 C-NI)"],
+      "from": "P49-R01-E03 (32-50-042 CONTINUOUS WATER WASH TO 32-E-011 box)",
+      "to": "handoff H_RIGHT_2806_1433",
+      "status": "CONTINUOUS_TO_REGION_2",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "NOT_ESTABLISHED. No flow arrow on line.",
+      "service_metadata": {"printed_service_code": "PW", "service_classification": "UNKNOWN", "printed_temperature_note": "43 C-NI"}
+    },
+    {
+      "route_id": "P49-R01-R02",
+      "lines": ["2-in-WS-3204307-AA58 (AMB-W) WATER WASH"],
+      "from": "P49-R01-E04 (box 38)",
+      "to": "UNRESOLVED_DROP_CONTACT_TO_6IN_PL at (2096, 2022) (see U01)",
+      "status": "TERMINATES_AT_UNRESOLVED_CONTACT",
+      "semantic_relationship": "PROCESS_LINE_WITH_INSTRUMENT_TAPS_AND_VALVES",
+      "contained_endpoints": ["P49-R01-E09", "P49-R01-E08", "P49-R01-E07", "P49-R01-E10", "P49-R01-E11", "P49-R01-E12", "P49-R01-E13", "P49-R01-E14", "P49-R01-E15", "P49-R01-E16"],
+      "flow_evidence": "NOT_ESTABLISHED. Chevron-free line; AMB-W and WATER WASH text are service labels only.",
+      "service_metadata": {"printed_service_code": "WS", "printed_service_text": "WATER WASH (AMB-W)", "service_classification": "UNKNOWN (text printed; not a legend class)", "printed_temperature_note": "AMB-W"}
+    },
+    {
+      "route_id": "P49-R01-R03",
+      "lines": ["6-in-PL-3204301-AA52 (43 C-NI)"],
+      "from": "P49-R01-E02 (32-50-035 REFLUX TO box)",
+      "to": "handoff H_RIGHT_2806_2009",
+      "status": "CONTINUOUS_TO_REGION_2",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "contained_endpoints": ["P49-R01-E17", "P49-R01-E18", "P49-R01-E19", "P49-R01-E22", "P49-R01-E25", "P49-R01-E26"],
+      "flow_evidence": "NOT_ESTABLISHED. No flow arrow on line. REFLUX TO chevron is not used for direction.",
+      "service_metadata": {"printed_service_code": "PL", "printed_service_text": "REFLUX TO (destination cut at region edge)", "service_classification": "UNKNOWN (reflux text printed; not a legend class)", "printed_temperature_note": "43 C-NI"}
+    },
+    {
+      "route_id": "P49-R01-R04",
+      "lines": ["UNLABELLED_LINE_IN_REGION_1 (identity not printed in this region)"],
+      "from": "UNRESOLVED_DROP_CONTACT_ON_6IN_PL at (2145, 2022)",
+      "to": "handoff H_BOTTOM_2145_2103",
+      "status": "CONTINUOUS_TO_REGION_BELOW",
+      "semantic_relationship": "UNKNOWN_DROP",
+      "flow_evidence": "NOT_ESTABLISHED.",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED_IN_REGION", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R01-R05",
+      "lines": ["32-50-035 TEMP SIGNAL (circle-style signal line)"],
+      "from": "P49-R01-E01 (TEMP SIGNAL FROM TC-202)",
+      "to": "P49-R01-E27 (S.P. arrowhead entering FC 234)",
+      "status": "CLOSED_IN_REGION",
+      "semantic_relationship": "CONTROLLER_SIGNAL_TEMPERATURE_SETPOINT",
+      "flow_evidence": "EXPLICIT_SIGNAL_DIRECTION: text FROM TC-202 and arrowhead into FC 234 S.P.",
+      "instrument_signal_class": "TEMPERATURE_SIGNAL_TC_202_TO_FC_234"
+    },
+    {
+      "route_id": "P49-R01-R06",
+      "lines": ["Dashed instrument signal path (signal type not printed in region)"],
+      "from": "P49-R01-E24 (FC 234)",
+      "to": "P49-R01-E21 (FV 234 actuator) and handoff H_RIGHT_2806_1694 (dashed line continues east)",
+      "status": "PARTIAL_TO_REGION_2",
+      "semantic_relationship": "CONTROLLER_TO_VALVE_SIGNAL_DRAWN",
+      "flow_evidence": "SIGNAL_DIRECTION_NOT_ESTABLISHED. No arrow on dashed path. Dashed path drawn from FC 234 west to the actuator and east through the FC box to the right edge.",
+      "instrument_signal_class": "CONTROLLER_SIGNAL_FC_234_TO_FV_234_DRAWN"
+    },
+    {
+      "route_id": "P49-R01-R07",
+      "lines": ["Instrument impulse and link lines for FI/FT/FE 112"],
+      "from": "P49-R01-E05 / E06 / E07 / E08",
+      "to": "2-in WS line at x about 1522",
+      "status": "CLOSED_IN_REGION",
+      "semantic_relationship": "INSTRUMENT_TAP_DRAWN",
+      "flow_evidence": "NOT_APPLICABLE",
+      "instrument_signal_class": "FLOW_AND_TRANSMITTER_LOOP_112_DRAWN"
+    }
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_RIGHT_2806_1433", "line": "3-in-PW-3204305-AA52 (43 C-NI)", "boundary": "right", "boundary_px": [2806, 1433], "to_region": "2", "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR", "evidence": "Scripted ink at x=2806 rows 1430-1436 (line)."},
+    {"handoff_id": "H_RIGHT_2806_1694", "line": "dashed instrument signal from FC 234", "boundary": "right", "boundary_px": [2806, 1694], "to_region": "2", "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR", "evidence": "Scripted ink at x=2806 rows 1693-1696 (dashed line)."},
+    {"handoff_id": "H_RIGHT_2806_2009", "line": "6-in-PL-3204301-AA52 (43 C-NI)", "boundary": "right", "boundary_px": [2806, 2009], "to_region": "2", "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR", "evidence": "Scripted ink at x=2806 rows 2007-2011 (line)."},
+    {"handoff_id": "H_BOTTOM_2145_2103", "line": "UNLABELLED_LINE_IN_REGION_1", "boundary": "bottom", "boundary_px": [2145, 2103], "to_region": "UNRESOLVED_REGION_BELOW", "status": "CONTINUOUS_TO_REGION_BELOW", "evidence": "Scripted ink at y=2103 cols 2144-2147 (drop from 6-in PL)."}
+  ],
+  "not_handoffs": [
+    {"at": "bottom y=2103 ink at x 542-676 and 2313-2337 and 2534-2592", "reason": "Text and drain caps on the frame edge. The REFLUX TO text continues in the region below and is not a pipe handoff. Drain caps end inside the region."},
+    {"at": "left x=446", "reason": "Margin ruler ticks (145/140/135/130/125) only. No pipe ink."},
+    {"at": "top y=382", "reason": "No pipe ink on the top edge."},
+    {"at": "right x=2806 rows 1953-1956", "reason": "Unidentified ink run. Not claimed as a handoff. See U02."},
+    {"at": "x 2096 drop (2-in WS to 6-in PL) and x 2121 MIN. dimension", "reason": "Both end on the 6-in PL line inside the region. Neither is a handoff. The MIN. item is a dimension, not process line."}
+  ],
+  "unresolved_routes": [
+    {"id": "P49-R01-U01", "item": "2-in WS line elbow at x about 2096 ends on the 6-in PL line (y 2022) with no junction symbol. Drawn contact only. Do not infer a junction or connectivity from the touch.", "severity": "HIGH"},
+    {"id": "P49-R01-U02", "item": "Right edge ink at x=2806 rows 1953-1956 is not identified as a line in this region. Not a handoff until traced in region 2 or the page-level reconciliation.", "severity": "MEDIUM"},
+    {"id": "P49-R01-U03", "item": "Unlabelled drop from 6-in PL at x about 2145 to the bottom edge. Identity, size and service not printed in region. Do not infer from neighbour sizes.", "severity": "HIGH"},
+    {"id": "P49-R01-U04", "item": "FI 112 box top lies a few pixels from the 3-in PW line at y about 1433-1450. No tap symbol. Contact not claimed. Flow indicator 112 connects to the 2-in WS line via FT 112 impulse.", "severity": "MEDIUM"},
+    {"id": "P49-R01-U05", "item": "No flow arrows on 2-in WS, 3-in PW, 6-in PL or the unlabelled drop. Chevrons on REFLUX TO and WATER WASH TO boxes are recorded but not used for direction.", "severity": "MEDIUM"},
+    {"id": "P49-R01-U06", "item": "Box 38 identity and destination sheet are not printed in this region.", "severity": "MEDIUM"},
+    {"id": "P49-R01-U07", "item": "Dashed FC 234 signal path: signal type (pneumatic or electric) and direction not printed. Not inferred.", "severity": "LOW"},
+    {"id": "P49-R01-U08", "item": "MIN. flow dimension and leader ending on the 6-in PL line. Treated as an annotation. Not a process line.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "32-P-018A/B FRACTIONATOR DIST. P... title",
+    "3/4 in drain labels",
+    "4 in CL300 rating text",
+    "AA58 / AA52 spec break markers",
+    "W and NI notes near the 2-in WS line",
+    "READABLE note",
+    "MIN. dimension",
+    "cloud-shaped revision marks on the 2-in WS line (not topology)",
+    "S.P. label",
+    "Grid letters A-F and margin ruler"
+  ],
+  "restart_point": "Region 1 review and sidecar pending validation. Next: validate, rename, read back, then review region 2."
+}

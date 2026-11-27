@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 5,
+  "region_label": "Center-middle: 6-in 3204301-AA52 (43C-NI) vertical from top with reducer-like symbol and corner, 6-in 3204302-AA52 (43C-NI) vertical to bottom, dotted signal at top, solid and dotted lines crossing to the right, bubble straddling left boundary",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [2806, 2103, 5420, 3697],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN (top y=2103: one handoff at x 3038. Left x=2806: handoffs at y 2505 (dotted, see mismatch note), 2990 (bubble straddle), 3258 (dotted), 3616 (solid). Right x=5420: handoffs at y 2477, 2580 (partial bubble), 2759, 2977, 3127 (partial valve), 3229, 3586, and unexplained run 3640. Bottom y=3697: one handoff at x 3772. Region bounds are VISUAL_GRID_ESTIMATE, confirmed only as to edge content.)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png crop (2614x1594, offset 2806,2103; displayed at 1307 px wide, scale 2.0). Edge ink checked by script (threshold <128) on the four edges. Native zoom crops checked the top-left crossing at x 3038, y 2503 (dotted line has a clear gap at the continuous vertical), the 6-in corner and reducer, the touch at (3772,2781), and the bubble. Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar). Connectivity is drawn connectivity only. No junction is inferred at any crossing or at touching runs. Flow direction is recorded only where an explicit arrowhead is drawn on a segment.",
+  "plan_corrections": [
+    "Region 5 bounds accepted on native raster as the Page 49 row-2 column-2 cell.",
+    "Top-edge handoff at x 3038 matches Region 2 H_BOTTOM_3038_2103 (6-in PL 3204301-AA52 vertical). Region 2 was not modified.",
+    "Left-edge dotted signal at y 2505 has ink on both sides of x 2806 (x 2802 and x 2810). Region 4 P49-R04-E02 records a terminus about 5 px short of the boundary. This is a boundary mismatch for page-level reconciliation. Region 4 was NOT modified.",
+    "Right-edge runs at 2757-2762 and 2975-2979 are preserved as handoffs. Run 3638-3642 is not attached to any drawn route in this region and is recorded as unresolved, not as a handoff."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "None printed in this region. The title block is not in this region.",
+    "service_codes_printed": [
+      "6\"-PL-3204301-AA52 (43C-NI) vertical label, reading down from the top boundary (suffix NI and 43 C printed; meaning UNKNOWN)",
+      "6\"-PL-3204302-AA52 (43C-NI) vertical to bottom boundary (line label near the vertical; suffix printed only)",
+      "6\"X3\" label beside the reducer-like triangle symbol on the 6-in line (printed text only)",
+      "Partial tags beneath instrument bubble: 'E B' and '(E4)' (not fully readable)",
+      "Partial tag beginning '3/' at the right edge near valve symbol (not fully readable)"
+    ],
+    "service_text_printed": ["None beyond line identities above."],
+    "medium_service_classification": "UNKNOWN for 3204301-AA52, 3204302-AA52, and the solid and dotted lines. The printed suffixes NI, HC, and 43 C are recorded as printed text only.",
+    "package_system_membership": "NOT_ESTABLISHED. No package or system text in this region.",
+    "utility_offsite_battery_limit_evidence": ["None printed in this region."],
+    "instrument_control_signal_classes": [
+      "DOTTED_SIGNAL_LINE_UNCLASSIFIED: dotted line at y about 2505 from left boundary to right handoff at y 2477, with circle markers (no printed function in region)",
+      "INSTRUMENT_BUBBLE_UNCLASSIFIED: bubble straddling left boundary near y 2960-3090, with solid line leaving at y 3005 to right handoff at y 2977. Tag is not fully readable (7 inside, E B and (E4) below).",
+      "DOTTED_SIGNAL_LINE_UNCLASSIFIED: dotted line at y 3258 with circle markers, left handoff matching Region 4 H_RIGHT_2806_3258, right handoff at y 3229",
+      "PARTIAL_BUBBLE_UNATTACHED: partial instrument bubble at right edge near (5400-5420, 2565-2595). No drawn connection in region."
+    ],
+    "apc_evidence": "NONE_IN_REGION",
+    "interlock_c_and_e_evidence": "NONE_IN_REGION",
+    "off_page_cross_pid_evidence": [
+      "Top handoff at x 3038 from Region 2 (6-in 3204301-AA52). Matches Region 2 H_BOTTOM_3038_2103.",
+      "Left handoffs at y 2505, 2990, 3258, 3616 to Region 4. Y 3258 and 3616 match Region 4 right handoffs. Y 2505 is a mismatch to reconcile (see plan_corrections). Y 2990 is the bubble straddle (Region 4 P49-R04-E16).",
+      "Right handoffs at y 2477, 2580, 2759, 2977, 3127, 3229, 3586 to Region 6. Targets are not yet established.",
+      "Bottom handoff at x 3772 (6-in 3204302-AA52) to Region 8."
+    ],
+    "direction_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: (a) arrowhead on the horizontal just east of the 6-in corner at (3047,2784), pointing west toward the corner (E03). This is segment direction only and does not establish the direction of the 6-in run as a whole. (b) upward arrowhead at (3772,2781) on the 3204302 vertical, pointing toward the touch with the 3204301 horizontal (E05). It is a touch candidate only and not a confirmed junction. No direction is propagated to any route. The 4-inch orientation mark is not present in this region."
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R05-E01", "kind": "LINE_LABEL", "label": "6\"-PL-3204301-AA52 (43C-NI) vertical label", "bbox_px": [3015, 2250, 3055, 2450], "binding": "UNIQUE", "note": "Label beside the 6-in vertical from the top boundary. Printed suffix only."},
+    {"endpoint_id": "P49-R05-E02", "kind": "CORNER", "label": "6-in 3204301 corner at about (3047,2784)", "bbox_px": [3030, 2770, 3065, 2800], "binding": "UNIQUE", "note": "Vertical turns east to the horizontal. Corner is drawn connectivity only."},
+    {"endpoint_id": "P49-R05-E03", "kind": "ARROWHEAD", "label": "Arrowhead on the 6-in horizontal just east of the corner, pointing west", "bbox_px": [3060, 2760, 3110, 2800], "binding": "UNIQUE", "note": "Segment direction only. Does not extend to the whole route."},
+    {"endpoint_id": "P49-R05-E04", "kind": "REDUCER_SYMBOL_UNIDENTIFIED", "label": "Reducer-like triangle symbol with label 6\"X3\"", "bbox_px": [3780, 2740, 3830, 2800], "binding": "UNIQUE", "note": "Symbol type and function UNKNOWN. Not treated as equipment or as a junction."},
+    {"endpoint_id": "P49-R05-E05", "kind": "TOUCH_CANDIDATE", "label": "Upward arrowhead on 3204302 vertical touching the 3204301 horizontal at (3772,2781)", "bbox_px": [3760, 2770, 3785, 2795], "binding": "UNIQUE", "note": "Touch only. Not a confirmed junction. No connectivity inferred from touching geometry."},
+    {"endpoint_id": "P49-R05-E06", "kind": "CROSSING_GAP", "label": "3204302 vertical gap at crossing with horizontal at about y 2997", "bbox_px": [3760, 2980, 3785, 3015], "binding": "UNIQUE", "note": "Vertical is broken at the crossing. Horizontal route is not identified in this region. Not a junction."},
+    {"endpoint_id": "P49-R05-E07", "kind": "CROSSING_GAP", "label": "3204302 vertical gap at crossing with dotted line at about y 3249", "bbox_px": [3760, 3235, 3785, 3265], "binding": "UNIQUE", "note": "Dotted line is broken at the vertical. Not a junction."},
+    {"endpoint_id": "P49-R05-E08", "kind": "CROSSING_GAP", "label": "Solid line jump over 3204302 vertical and its label at about y 3616", "bbox_px": [3750, 3600, 3800, 3630], "binding": "UNIQUE", "note": "Solid line is interrupted around the vertical and its label. Not a junction."},
+    {"endpoint_id": "P49-R05-E09", "kind": "CROSSING_GAP", "label": "Dotted signal gap at the 6-in 3204301 vertical at about (3038,2503)", "bbox_px": [3025, 2490, 3055, 2520], "binding": "UNIQUE", "note": "Confirmed by native zoom: dotted line is broken at the continuous vertical. Not a junction."},
+    {"endpoint_id": "P49-R05-E10", "kind": "INSTRUMENT_BUBBLE", "label": "Instrument bubble straddling the left boundary, tag '7' inside", "bbox_px": [2806, 2955, 2836, 3095], "binding": "UNIQUE", "note": "Continuation of Region 4 P49-R04-E16. Tag not fully readable. Function UNKNOWN."},
+    {"endpoint_id": "P49-R05-E11", "kind": "LINE_LABEL", "label": "Partial tag 'E B' and '(E4)' below the bubble", "bbox_px": [2806, 3090, 2880, 3125], "binding": "UNIQUE", "note": "Partial text, not fully readable. Printed text only."},
+    {"endpoint_id": "P49-R05-E12", "kind": "INSTRUMENT_BUBBLE_PARTIAL", "label": "Partial instrument bubble at the right edge", "bbox_px": [5395, 2560, 5420, 2600], "binding": "UNIQUE", "note": "No drawn connection in region. Unattached."},
+    {"endpoint_id": "P49-R05-E13", "kind": "VALVE_PARTIAL", "label": "Partial valve symbol with tag beginning '3/' at the right edge", "bbox_px": [5370, 3110, 5420, 3150], "binding": "UNIQUE", "note": "Tag not fully readable. Unattached in region."},
+    {"endpoint_id": "P49-R05-E14", "kind": "UNKNOWN_CIRCLE", "label": "Partial circle crossing the solid line near x 5395", "bbox_px": [5385, 3550, 5405, 3630], "binding": "UNIQUE", "note": "Unclassified ring. No junction inferred at the crossing."}
+  ],
+  "routes": [
+    {"route_id": "R5-01", "lines": ["6\"-PL-3204301-AA52 (43C-NI)"], "from": "H_TOP_3038_2103 (top boundary, from Region 2)", "to": "H_RIGHT_5420_2759 (right boundary, to Region 6)", "status": "DRAWN_CONNECTIVITY_IN_REGION", "semantic_relationship": "PIPE_ROUTE_CONTINUATION (drawn connectivity only)", "flow_evidence": "Arrowhead on the horizontal just east of the corner points west toward the corner (E03). Segment direction only. Route direction is NOT established.", "passes": ["Corner at (3047,2784)", "Reducer-like symbol with label 6\"X3\" at about (3780-3830,2740-2800), UNIDENTIFIED", "Touch candidate with 3204302 at (3772,2781) (not a junction)"], "service_metadata": {"service_name_printed": "PL, 43C-NI suffix printed", "medium_class": "UNKNOWN", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Region 5"}},
+    {"route_id": "R5-02", "lines": ["6\"-PL-3204302-AA52 (43C-NI)"], "from": "Touch candidate at (3772,2781) on R5-01 (no connectivity established)", "to": "H_BOTTOM_3772_3697 (bottom boundary, to Region 8)", "status": "DRAWN_CONNECTIVITY_IN_REGION_TOP_END_UNRESOLVED", "semantic_relationship": "PIPE_ROUTE_CONTINUATION (drawn connectivity only)", "flow_evidence": "Upward arrowhead at (3772,2781) points toward the touch with R5-01. Segment direction only. No route direction established.", "passes": ["Crossing gap at horizontal y 2997 (no junction)", "Crossing gap at dotted line y 3249 (no junction)", "Solid jump at y 3616 (no junction)"], "service_metadata": {"service_name_printed": "PL, 43C-NI suffix printed", "medium_class": "UNKNOWN", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Region 5"}},
+    {"route_id": "R5-03", "lines": ["solid instrument signal from bubble"], "from": "H_LEFT_2806_2990 (bubble straddle, Region 4 P49-R04-E16)", "to": "H_RIGHT_5420_2977 (right boundary, to Region 6)", "status": "DRAWN_CONNECTIVITY_IN_REGION_BUBBLE_TAG_UNREADABLE", "semantic_relationship": "INSTRUMENT_OR_SIGNAL_LINE_UNCLASSIFIED", "flow_evidence": "NONE", "passes": ["Bubble straddling the boundary at about (2806-2836,2955-3095)"], "service_metadata": {"service_name_printed": "None readable (partial tag 'E B', '(E4)')", "medium_class": "UNKNOWN", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Region 5"}},
+    {"route_id": "R5-04", "lines": ["dotted signal line with circle markers"], "from": "H_LEFT_2806_2505 (left boundary, mismatch with Region 4 P49-R04-E02)", "to": "H_RIGHT_5420_2477 (right boundary, to Region 6)", "status": "DRAWN_CONNECTIVITY_IN_REGION_BOUNDARY_MISMATCH_TO_RECONCILE", "semantic_relationship": "INSTRUMENT_OR_SIGNAL_LINE_UNCLASSIFIED", "flow_evidence": "NONE", "passes": ["Dotted gap at the 3204301 vertical at (3038,2503) (no junction)"], "service_metadata": {"service_name_printed": "None printed in region", "medium_class": "NOT_APPLICABLE_SIGNAL_LINE_UNCLASSIFIED", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Regions 4 and 5"}},
+    {"route_id": "R5-05", "lines": ["dotted signal line with circle markers"], "from": "H_LEFT_2806_3258 (matches Region 4 H_RIGHT_2806_3258)", "to": "H_RIGHT_5420_3229 (right boundary, to Region 6)", "status": "DRAWN_CONNECTIVITY_IN_REGION", "semantic_relationship": "INSTRUMENT_OR_SIGNAL_LINE_UNCLASSIFIED", "flow_evidence": "NONE", "passes": ["Dotted gap at the 3204302 vertical at (3772,3249) (no junction)"], "service_metadata": {"service_name_printed": "None printed in region", "medium_class": "NOT_APPLICABLE_SIGNAL_LINE_UNCLASSIFIED", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Regions 4 and 5"}},
+    {"route_id": "R5-06", "lines": ["solid line"], "from": "H_LEFT_2806_3616 (matches Region 4 H_RIGHT_2806_3616)", "to": "H_RIGHT_5420_3586 (right boundary, to Region 6)", "status": "DRAWN_CONNECTIVITY_IN_REGION", "semantic_relationship": "PIPE_OR_LINE_UNCLASSIFIED", "flow_evidence": "NONE", "passes": ["Jump over 3204302 vertical at (3772,3616) (no junction)", "Partial ring at about (5395,3555-3625) (unclassified; no junction)"], "service_metadata": {"service_name_printed": "None printed in region", "medium_class": "UNKNOWN", "equipment_train": "NOT_ESTABLISHED", "package_membership": "NOT_ESTABLISHED", "process_area_text": "None printed", "canonical_pid_provenance": "01990-32-50-043 Page 49, Regions 4 and 5"}}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_3038_2103", "line": "6\"-PL-3204301-AA52 (43C-NI)", "boundary": "top", "boundary_px": [3038, 2103], "to_region": "2", "status": "MATCHES_REGION_2 H_BOTTOM_3038_2103", "evidence": "Single ink run at x 3037-3040 on the top edge."},
+    {"handoff_id": "H_LEFT_2806_2505", "line": "dotted signal (R5-04)", "boundary": "left", "boundary_px": [2806, 2505], "to_region": "4", "status": "MISMATCH_TO_RECONCILE: Region 4 P49-R04-E02 terminus about 5 px short of boundary; ink on both sides at y 2503-2508", "evidence": "Ink at x 2802 and x 2810 at y 2503-2508. Region 4 was not modified."},
+    {"handoff_id": "H_LEFT_2806_2990", "line": "solid signal from bubble (R5-03)", "boundary": "left", "boundary_px": [2806, 2990], "to_region": "4", "status": "PARTIAL_BUBBLE_STRADDLE", "evidence": "Bubble ring is cut by the boundary at y 2955-3095. Region 4 records the bubble as P49-R04-E16."},
+    {"handoff_id": "H_LEFT_2806_3258", "line": "dotted signal (R5-05)", "boundary": "left", "boundary_px": [2806, 3258], "to_region": "4", "status": "MATCHES_REGION_4 H_RIGHT_2806_3258", "evidence": "Ink rows 3257-3260 at x 2806."},
+    {"handoff_id": "H_LEFT_2806_3616", "line": "solid (R5-06)", "boundary": "left", "boundary_px": [2806, 3616], "to_region": "4", "status": "MATCHES_REGION_4 H_RIGHT_2806_3616", "evidence": "Ink rows 3614-3618 at x 2806."},
+    {"handoff_id": "H_RIGHT_5420_2477", "line": "dotted signal (R5-04)", "boundary": "right", "boundary_px": [5420, 2477], "to_region": "6", "status": "UNRESOLVED_TARGET", "evidence": "Right-edge ink run 2475-2477."},
+    {"handoff_id": "H_RIGHT_5420_2580", "line": "partial instrument bubble (E12)", "boundary": "right", "boundary_px": [5420, 2580], "to_region": "6", "status": "UNATTACHED_PARTIAL", "evidence": "Right-edge ink run 2569-2590. No drawn connection in Region 5."},
+    {"handoff_id": "H_RIGHT_5420_2759", "line": "6\"-PL-3204301-AA52 (R5-01)", "boundary": "right", "boundary_px": [5420, 2759], "to_region": "6", "status": "UNRESOLVED_TARGET", "evidence": "Right-edge ink run 2757-2762."},
+    {"handoff_id": "H_RIGHT_5420_2977", "line": "solid signal from bubble (R5-03)", "boundary": "right", "boundary_px": [5420, 2977], "to_region": "6", "status": "UNRESOLVED_TARGET", "evidence": "Right-edge ink run 2975-2979."},
+    {"handoff_id": "H_RIGHT_5420_3127", "line": "partial valve tag '3/' (E13)", "boundary": "right", "boundary_px": [5420, 3127], "to_region": "6", "status": "UNATTACHED_PARTIAL", "evidence": "Right-edge ink run 3122-3133. No drawn connection in Region 5."},
+    {"handoff_id": "H_RIGHT_5420_3229", "line": "dotted signal (R5-05)", "boundary": "right", "boundary_px": [5420, 3229], "to_region": "6", "status": "UNRESOLVED_TARGET", "evidence": "Right-edge ink run 3228-3230."},
+    {"handoff_id": "H_RIGHT_5420_3586", "line": "solid (R5-06)", "boundary": "right", "boundary_px": [5420, 3586], "to_region": "6", "status": "UNRESOLVED_TARGET", "evidence": "Right-edge ink run 3584-3588."},
+    {"handoff_id": "H_BOTTOM_3772_3697", "line": "6\"-PL-3204302-AA52 (43C-NI) (R5-02)", "boundary": "bottom", "boundary_px": [3772, 3697], "to_region": "8", "status": "UNRESOLVED_TARGET", "evidence": "Single ink run at x 3770-3774 on the bottom edge."}
+  ],
+  "not_handoffs": [
+    "Right-edge run 3638-3642: not attached to any drawn route in Region 5. Not recorded as a handoff pending page-level tracing.",
+    "Right-edge ink in the bubble arc at 2569-2590 is the partial bubble (H_RIGHT_5420_2580), not a route."
+  ],
+  "unresolved_routes": [
+    {"id": "U01", "item": "Region 4 dotted terminus (P49-R04-E02, about 5 px short of boundary) versus Region 5 dotted line running to the boundary at y 2505. Page-level reconciliation required. Neither region is modified.", "severity": "HIGH"},
+    {"id": "U02", "item": "Instrument bubble straddling Region 4 and Region 5 boundary near y 2955-3095. Tag incomplete. Continuation of the solid line at y 3005 to the right handoff at y 2977 is drawn in Region 5 only.", "severity": "MEDIUM"},
+    {"id": "U03", "item": "Reducer-like triangle symbol on the 6-in 3204301 line with label 6\"X3\". Symbol identity and function UNKNOWN.", "severity": "MEDIUM"},
+    {"id": "U04", "item": "Touch between the 3204302 vertical arrowhead and the 3204301 horizontal at (3772,2781). Touch only. Junction status NOT established. The top end of R5-02 is therefore unresolved.", "severity": "HIGH"},
+    {"id": "U05", "item": "Corner-adjacent arrowhead on the 6-in 3204301 horizontal (E03) points toward the corner. Segment direction only. Route direction NOT established.", "severity": "MEDIUM"},
+    {"id": "U06", "item": "Partial tags 'E B', '(E4)', '7', and '3/' are not fully readable. Identities and functions UNKNOWN.", "severity": "MEDIUM"},
+    {"id": "U07", "item": "Partial instrument bubble at the right edge near y 2565-2595 and partial valve at about y 3115-3145 are not connected within Region 5. Target regions and identities UNRESOLVED.", "severity": "LOW"},
+    {"id": "U08", "item": "Right-edge run at 3638-3642 has no attached route in Region 5. Left unresolved.", "severity": "LOW"},
+    {"id": "U09", "item": "Crossings at (3772,2997), (3772,3249), (3772,3616), (3038,2503) are gaps in one line at a continuous line. No junctions inferred. Crossing partners beyond the drawn gap are not identified where marked as unidentified.", "severity": "LOW"},
+    {"id": "U10", "item": "Flag 59 has no drawn flag in Region 5. It is not attributed here. The Page 49 Region 4 flag 59 (P49-R04-E13) identity is unresolved, and the Page 47 Flag 59 conflict (Region 5 1-CD-3204142 versus Region 4 2-CD-3204117) is carried forward unchanged for page-level reconciliation.", "severity": "HIGH"},
+    {"id": "U11", "item": "The partial ring crossing the solid line near x 5395, y 3555-3625, has no identified function. No junction inferred.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "Labels for 6\"-PL-3204301 and 6\"-PL-3204302 are printed line identities, not routes."
+  ],
+  "restart_point": "Page 49 Region 6 (row 2, column 3). Use the right-edge handoffs at y 2477, 2580, 2759, 2977, 3127, 3229, 3586, and 3640 (unattached) as inputs. Region 6 must be confirmed on the native raster before review."
+}

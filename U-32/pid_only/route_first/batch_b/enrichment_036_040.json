@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Batch B native measurement enrichment for pages 36-40. Reviews, validator and gate are unchanged; the gate was rerun with REVIEW_DIR=batch_b/reviews and QA_DIR=batch_b/qa.",
+  "graph_approved": false,
+  "pages": {
+    "36": {"endpoints_required": 2, "endpoints_native_measured": 2, "connectors_required": 0, "connectors_native_measured": 0, "unresolved_routes_before": 5, "unresolved_routes_after": 5},
+    "37": {"endpoints_required": 5, "endpoints_native_measured": 0, "connectors_required": 3, "connectors_native_measured": 2, "unresolved_routes_before": 5, "unresolved_routes_after": 5},
+    "38": {"endpoints_required": 9, "endpoints_native_measured": 0, "connectors_required": 2, "connectors_native_measured": 1, "unresolved_routes_before": 5, "unresolved_routes_after": 5},
+    "39": {"endpoints_required": 9, "endpoints_native_measured": 0, "connectors_required": 4, "connectors_native_measured": 3, "unresolved_routes_before": 6, "unresolved_routes_after": 6},
+    "40": {"endpoints_required": 16, "endpoints_native_measured": 0, "connectors_required": 2, "connectors_native_measured": 2, "unresolved_routes_before": 6, "unresolved_routes_after": 6}
+  },
+  "totals": {"endpoints_required": 41, "endpoints_native_measured": 2, "connectors_required": 11, "connectors_native_measured": 8, "unresolved_routes_before": 27, "unresolved_routes_after": 27, "candidate_semantic_edges": 0, "admitted_edges": 0, "rejected_edges": 0, "unresolved_edges": 0},
+  "rejected_snaps": ["P37-E-E-030 (min edge fraction 0.17)", "P37-PSV-442 and P37-PSV-418 (nameplate labels, not valve symbols)", "P38-C-50-033-RIGHT (AIR TO 32-VR-005 text block)", "P38-E-TK-015 and P38-E-VR-004A-D (loose or misplaced boxes)", "P39-E-VR-005 and P39-E-PK-010 (dashed boundaries)", "P40-E-* equipment and PSV boxes (loose or nameplate captures)"],
+  "blocker_notes": ["Routes have no semantic_edge_candidate, so the gate cannot create edges regardless of measurement.", "Title-block identifiers 01990-32-50-031..034 are overview-scale readings and are not equated with 222-32-50-03N."],
+  "outputs": ["batch_b/qa/page_036_endpoint_measurements.json", "batch_b/qa/page_037_endpoint_measurements.json", "batch_b/qa/page_038_endpoint_measurements.json", "batch_b/qa/page_039_endpoint_measurements.json", "batch_b/qa/page_040_endpoint_measurements.json", "batch_b/gate_batch_b_036_040_enriched.json"]
+}

@@ -1,0 +1,35 @@
+{
+  "page": 27,
+  "drawing_number": "222-32-50-023",
+  "native_image": "work/U-32/rebuild/pages/page_27/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-023 (OCR conf 43, low confidence, bottom right)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-023",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-023. The title block OCR reads 01990-32-50-023 at only conf 43, so it is recorded as a low-confidence conflicting identifier and not as confirmed evidence."
+  },
+  "targeted_regions": [
+    {"id": "P27_TK_012", "purpose": "equipment_tag_32-TK-012_upper_left", "bbox": [0.1431, 0.132, 0.1757, 0.1385]},
+    {"id": "P27_PK_001", "purpose": "equipment_tag_32-PK-001_top", "bbox": [0.3304, 0.1323, 0.3624, 0.1387]},
+    {"id": "P27_E_032", "purpose": "equipment_tag_32-E-032_left", "bbox": [0.0773, 0.5475, 0.0954, 0.5522]},
+    {"id": "P27_INCINERATOR", "purpose": "callout_INCINERATOR", "bbox": [0.9082, 0.312, 0.926, 0.3157]},
+    {"id": "P27_FLEXICOKING", "purpose": "label_32-FLEXICOKING", "bbox": [0.8601, 0.8941, 0.8841, 0.9027]},
+    {"id": "P27_PK_001_LOW", "purpose": "equipment_tag_32-PK-001_mid_low_conf_evidence_only", "bbox": [0.5035, 0.3173, 0.5353, 0.3237]},
+    {"id": "P27_P_045B_LOW", "purpose": "equipment_tag_32-P-045B_low_conf_evidence_only", "bbox": [0.4911, 0.5713, 0.5177, 0.5763]},
+    {"id": "P27_TB_DWG", "purpose": "title_block_drawing_number_low_conf", "bbox": [0.8463, 0.9792, 0.8761, 0.9833]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P27-E-TK-012", "category": "equipment", "kind": "equipment_tag", "tag": "32-TK-012", "source_regions": ["P27_TK_012"], "bbox": [0.1431, 0.132, 0.1757, 0.1385], "confidence": 0.74, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-TK-012' upper left, OCR conf 74. A second reading at lower left (conf 58) is not used."},
+    {"id": "P27-E-PK-001", "category": "equipment", "kind": "equipment_tag", "tag": "32-PK-001", "source_regions": ["P27_PK_001"], "bbox": [0.3304, 0.1323, 0.3624, 0.1387], "confidence": 0.73, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-PK-001' top, OCR conf 73. A mid-sheet reading (conf 55) is not used as an endpoint."},
+    {"id": "P27-E-E-032", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-032", "source_regions": ["P27_E_032"], "bbox": [0.0773, 0.5475, 0.0954, 0.5522], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-E-032' left, OCR conf 75."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P27-C-TO-INCINERATOR", "direction": "unknown", "other_drawing": "unresolved", "other_item": "INCINERATOR callout", "line_identifier": "unresolved", "source_regions": ["P27_INCINERATOR"], "bbox": [0.9082, 0.312, 0.926, 0.3157], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'INCINERATOR' (OCR conf 94) with a 'TO' label. The line and far end are not traced."}
+  ],
+  "unresolved_routes": [
+    {"id": "P27-U001-PROCESS-ROUTES", "kind": "process", "visible_path_evidence": "Equipment tags 32-TK-012, 32-PK-001 and 32-E-032 are OCR-visible. Route connections between them were not traced to defensible endpoints. A 'STOP' label (conf 86) is visible at the lower centre without a confirmed line.", "source_regions": ["P27_TK_012", "P27_PK_001", "P27_E_032"], "blocking_reason": "needs-coordinate-review: route continuity, manifold versus serial flow, and direction are not established. No bbox was estimated for the routes."},
+    {"id": "P27-U002-LOW-CONFIDENCE-TAGS", "kind": "process", "visible_path_evidence": "32-P-045B (OCR conf 38), 32-P-045A/B/C (conf 30), 32-PK-001 mid-sheet reading (conf 55) and 32-TK-012 lower-left reading (conf 58) are below the endpoint threshold. The 32-P-045B candidate-extraction entry is not confirmed by OCR and is not used as an endpoint.", "source_regions": ["P27_P_045B_LOW", "P27_PK_001_LOW"], "blocking_reason": "needs-coordinate-review: low-confidence tag readings are not confirmed, so their identity and connectivity are unresolved."},
+    {"id": "P27-U003-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "No instrument tag was confidently OCR-confirmed on this sheet. Signal paths were not traced.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal connectivity is not established."},
+    {"id": "P27-U004-FLEXICOKING-LABEL", "kind": "utility", "visible_path_evidence": "The label '32-FLEXICOKING' is OCR-visible at the lower right (conf 92). The line that it labels is not traced.", "source_regions": ["P27_FLEXICOKING"], "blocking_reason": "needs-coordinate-review: the label's line termination and direction are not established."}
+  ]
+}

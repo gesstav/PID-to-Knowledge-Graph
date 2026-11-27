@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "drawing_number": "01990-32-50-043",
+  "sheet": "2 OF 2",
+  "status": "IN_PROGRESS_TRIAGE_ONLY",
+  "resume_from": "checkpoint_049_complete.json",
+  "completed_pages": {
+    "47": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL",
+    "48": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL",
+    "49": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL"
+  },
+  "completed_regions": [],
+  "pending_regions": [1, 2, 3, 4, 5],
+  "triage_artifact": "U-32/pid_only/route_first/batch_b/regions/page_050_triage.json",
+  "open_finding": "Page 49 is recorded as drawing 01990-32-50-043 without a sheet check. Page 50 is sheet 2 OF 2 of that drawing. Page 49 R3 E01 (32-50-043 2/2 POLYSULFIDE FROM 32-PK-006) is a candidate pair with Page 50's 32-50-043 1/2 connector. Keep as DEFERRED. Verify the Page 49 title-block sheet number before using it.",
+  "graph_approved": false,
+  "topology_approved": false,
+  "region1_bounds_check": {
+    "native_crop_checked": [900, 1400, 3300, 5000],
+    "finding": "Dash-dot section boundary at about native x 1574 (top edge near y 1626). Region 1 content lies to the left of it and around it. Estimated bounds [900,1400,3300,5000] include outside-boundary feed and connector content. Confirm the final bounds before persisting Region 1.",
+    "status": "BOUNDS_NOT_YET_FINAL"
+  },
+  "restart_point": "Page 50 Region 1: finalize bounds (dash-dot boundary at native about x 1574, y 1626), then persist region review and sidecar."
+}

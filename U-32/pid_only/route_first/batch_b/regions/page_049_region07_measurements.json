@@ -1,0 +1,39 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 49,
+  "region": 7,
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [446, 3697, 2806, 5291],
+  "bounds_status": "EDGE_CONTENT_CONFIRMED_BY_NATIVE_INK_SCAN; region bounds VISUAL_GRID_ESTIMATE",
+  "measurement_basis": "Endpoint bboxes are VISUAL_ESTIMATE from a display crop (scale about 1.852, error up to about 10 px) and are NOT native-measured. Edge handoff x/y positions are measured from native ink scan (threshold <128) to +/- about 5 px. Region bounds are visual-grid estimates confirmed only by edge content.",
+  "edge_checks": {
+    "top_y_3697": "ink at x 1229-1242 (dotted), 1680-1684, 1962-1965",
+    "bottom_y_5291": "ink at x 1460-1464, 1700-1704, 2119-2123; unresolved at 2232-2238, 2316-2321, 2501-2504; label glyphs 580-589",
+    "right_x_2806": "ink at y 3855-3860, 4080-4119 (cluster), 4348-4353, 5088-5151 (cluster)",
+    "left_x_446": "ruler and border text only; no route handoffs"
+  },
+  "endpoints": [
+    {"endpoint_id": "P49-R07-E01", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [600, 5130, 990, 5200], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E02", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2205, 5190, 2300, 5275], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E03", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2080, 3930, 2130, 3995], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E04", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2030, 3985, 2070, 4010], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E05", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2215, 4105, 2270, 4145], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E06", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2340, 4110, 2385, 4140], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E07", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2480, 4040, 2515, 4130], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E08", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2595, 4100, 2650, 4140], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E09", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2420, 4165, 2470, 4230], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E10", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2530, 4165, 2580, 4230], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E11", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2520, 3995, 2800, 4030], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E12", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2700, 4095, 2806, 4140], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E13", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [1385, 4880, 1470, 5130], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E14", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [1645, 4740, 1740, 5130], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E15", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2060, 4540, 2165, 4870], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E16", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2105, 4480, 2250, 4610], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E17", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2530, 5105, 2806, 5160], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E18", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2420, 4935, 2520, 5035], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E19", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [1950, 4325, 1990, 4365], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E20", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2475, 4335, 2510, 4370], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E21", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2490, 5115, 2520, 5150], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R07-E22", "measurement_status": "VISUAL_ESTIMATE", "bbox_px": [2090, 3875, 2115, 3900], "binding": "UNIQUE"}
+  ]
+}

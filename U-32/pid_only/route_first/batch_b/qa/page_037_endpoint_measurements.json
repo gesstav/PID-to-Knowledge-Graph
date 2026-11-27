@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "page": 37,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 37 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-031.pdf",
+    "title_block_drawing_number": "01990-32-50-031",
+    "title_block_evidence": "Visual reading of the title block at overview scale; not OCR-confirmed. Recorded as a conflicting identifier only.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_37/page.png",
+    "width_px": 9927,
+    "height_px": 7016,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "connector_flags": "Flag outline snapped to the strong ink edges of the flag body, then checked visually against a native crop with the box overlaid. The pipe leaving the flag is excluded.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance.",
+    "not_measured": "Equipment and PSV bboxes were not accepted; the snapped boxes captured nameplates or were too loose."
+  },
+  "endpoints": [
+    {
+      "id": "P37-E-V-015",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3373, 4200, 3647, 5179],
+      "tag_bbox": null,
+      "note": "32-V-015 vessel outline: dome top to bottom head; left and right walls at native x 3373-3375 and 3644-3647 (strong ink on each wall). Tag text is not the object."
+    },
+    {
+      "id": "P37-E-PG-630",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3122, 3823, 3230, 3931],
+      "tag_bbox": null,
+      "note": "PG 630 gauge circle; ring fit centre (3176, 3877), r 54, ring-ink fraction 1.0. The tag text is not the object."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P37-C-50-030-LEFT",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [536, 3251, 947, 3306],
+      "tag_bbox": null
+    },
+    {
+      "id": "P37-C-50-070-BR",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [7426, 6608, 8084, 6636],
+      "tag_bbox": null
+    }
+  ]
+}

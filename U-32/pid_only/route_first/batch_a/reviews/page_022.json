@@ -1,0 +1,31 @@
+{
+  "page": 22,
+  "drawing_number": "222-32-50-018",
+  "native_image": "work/U-32/rebuild/pages/page_22/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "222-32-50-018 (visual read; OCR did not confirm the title block)",
+    "dwg_replacement_reference": "01990-32-50-018 (visual read; not OCR-confirmed)",
+    "evidence": "The overview shows 222-32-50-018 with a DWG REPLACEMENT reference to 01990-32-50-018. Title-block OCR did not confirm either form. Not treated as equivalent (unresolved identifier conflict)."
+  },
+  "targeted_regions": [
+    {"id": "P22_MS_3200645", "purpose": "2in_MS-3200645_line_label", "bbox": [0.9437, 0.4934, 0.9842, 0.4981]},
+    {"id": "P22_DETAIL_A", "purpose": "DETAIL_flag_upper_right", "bbox": [0.7023, 0.0833, 0.7226, 0.0891]},
+    {"id": "P22_DETAIL_B", "purpose": "DETAILS_flag_centre_right", "bbox": [0.7379, 0.0988, 0.7539, 0.1034]},
+    {"id": "P22_DETAIL_C", "purpose": "DETAIL_flag_lower_right", "bbox": [0.7874, 0.1868, 0.8008, 0.1914]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P22-E-LN-MS-3200645", "category": "component", "kind": "line_number", "tag": "2in-MS-3200645-BD", "source_regions": ["P22_MS_3200645"], "bbox": [0.9437, 0.4934, 0.9842, 0.4981], "confidence": 0.3, "review_status": "SOURCE_REVIEWED", "evidence_note": "2in-MS-3200645 OCR box [17718,6535,18478,6597] native px, very low OCR confidence (33). The BD suffix is garbled and the line is not traced. Needs coordinate review before any reliance."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P22-C-DETAIL-A", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (upper right)", "line_identifier": "unresolved", "source_regions": ["P22_DETAIL_A"], "bbox": [0.7023, 0.0833, 0.7226, 0.0891], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [13185,1103,13567,1180] native px. The referenced detail and line are not identified."},
+    {"id": "P22-C-DETAIL-B", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAILS flag (centre right)", "line_identifier": "unresolved", "source_regions": ["P22_DETAIL_B"], "bbox": [0.7379, 0.0988, 0.7539, 0.1034], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAILS OCR box [13855,1308,14155,1369] native px. The referenced detail and line are not identified."},
+    {"id": "P22-C-DETAIL-C", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (lower right)", "line_identifier": "unresolved", "source_regions": ["P22_DETAIL_C"], "bbox": [0.7874, 0.1868, 0.8008, 0.1914], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [14784,2474,15035,2535] native px. The referenced detail and line are not identified."}
+  ],
+  "unresolved_routes": [
+    {"id": "P22-U001-MFZ-3200616-BRANCH", "kind": "utility", "visible_path_evidence": "The overview shows a 2in MFZ-3200616-BD22 line on the sheet; this label was not OCR-confirmed.", "source_regions": [], "blocking_reason": "needs-coordinate-review: no bbox is measured for the MFZ line, and its route, service and direction are not established."},
+    {"id": "P22-U002-SCRUBBER-PUMPAROUND-AND-ATTRITION-STEAM", "kind": "process", "visible_path_evidence": "Overview-read content (not OCR-confirmed): scrubber pumparound and attrition steam piping, with the 2in MS-3200645-BD line label at the right edge.", "source_regions": ["P22_MS_3200645"], "blocking_reason": "needs-coordinate-review: the line-label OCR confidence is 33 and its suffix is garbled; the pumparound and attrition-steam routes are not traced, and shared manifold versus serial flow is not decided."},
+    {"id": "P22-U003-DETAIL-REFERENCES", "kind": "process", "visible_path_evidence": "Three DETAIL flags point to other views.", "source_regions": ["P22_DETAIL_A", "P22_DETAIL_B", "P22_DETAIL_C"], "blocking_reason": "needs-coordinate-review: the referenced detail and line for each flag are unresolved; no continuity is inferred."},
+    {"id": "P22-U004-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "No instrument or control signal tag was OCR-confirmed on this sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."}
+  ]
+}

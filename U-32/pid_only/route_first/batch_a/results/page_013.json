@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 13,
+  "drawing_number": "222-32-50-011",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_013.json",
+  "candidate_extraction_sha256": "ee1a842fc4390d7fbcff777866061d9c0f896aa8893c7e2e71496d3cb8994f38",
+  "native_image_sha256": "5998ef7e1dbbc78d5863fae2aca61c82b223efe56531abdef4dc8f718ec1d23c",
+  "summary": {
+    "page": 13,
+    "drawing_number": "222-32-50-011",
+    "targeted_source_regions_created": 8,
+    "process_utility_routes_traced": 1,
+    "junctions_branches_reviewed": 1,
+    "new_source_reviewed_endpoints_discovered": 6,
+    "lines_populated": 1,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 4,
+    "unresolved_routes": 7,
+    "semantic_edge_candidates": 1,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 1,
+      "signals": 0,
+      "off_page_connectors": 4,
+      "topology_total": 5
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P13_VESSEL_TOP",
+      "purpose": "vessel_top_nozzles_and_overhead_route",
+      "bbox": [
+        0.3077,
+        0.1169,
+        0.4036,
+        0.2566
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/01_P13_VESSEL_TOP.jpg",
+      "sha256": "314a3c4cffdb293eb0fd48505b9ddb7e0ec4aba4b78fd769991904410f7d266b"
+    },
+    {
+      "id": "P13_FEED_FLAG",
+      "purpose": "feed_coke_flag_label",
+      "bbox": [
+        0.0545,
+        0.1411,
+        0.0772,
+        0.1497
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/02_P13_FEED_FLAG.jpg",
+      "sha256": "daf5e0b19f4cbd309e32db3eaf7e1fd62c37d58e1d11b4eae645ba293d490397"
+    },
+    {
+      "id": "P13_OVHD_FLAG",
+      "purpose": "quench_overhead_flag_label",
+      "bbox": [
+        0.0545,
+        0.4689,
+        0.111,
+        0.4818
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/03_P13_OVHD_FLAG.jpg",
+      "sha256": "2e3493a5aa514427e510b4f601a9f2400dd72e62a207545bacb91e00e140a39b"
+    },
+    {
+      "id": "P13_SIGNAL_FLAG",
+      "purpose": "signal_to_lv020_flag_label",
+      "bbox": [
+        0.0545,
+        0.7968,
+        0.0938,
+        0.8067
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/04_P13_SIGNAL_FLAG.jpg",
+      "sha256": "bb1ed0f9c504ec66de87e30f18478f216cd1ef6f72ee5bbdc913fe2bb80d855a"
+    },
+    {
+      "id": "P13_PURGE_FLAG",
+      "purpose": "purge_coke_flag_label",
+      "bbox": [
+        0.781,
+        0.2537,
+        0.7951,
+        0.2623
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/05_P13_PURGE_FLAG.jpg",
+      "sha256": "e65f2516b202564d76a754b2b12caa5340a437f5dde4bbdf721bf9e18b7f8cfc"
+    },
+    {
+      "id": "P13_NOZZLE_4N",
+      "purpose": "lower_nozzle_4N",
+      "bbox": [
+        0.3309,
+        0.4661,
+        0.34,
+        0.4753
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/06_P13_NOZZLE_4N.jpg",
+      "sha256": "78cf85a7973c6f91a0af1e00ea1c2d33de6a13678c54ee0537a66e051408acb1"
+    },
+    {
+      "id": "P13_NOZZLE_3CN",
+      "purpose": "nozzle_3CN",
+      "bbox": [
+        0.3874,
+        0.1767,
+        0.3985,
+        0.186
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/07_P13_NOZZLE_3CN.jpg",
+      "sha256": "6904fc6022bdda6b826b7c73be34858f41208d0d04f611f64000233faa4903bf"
+    },
+    {
+      "id": "P13_V007",
+      "purpose": "vessel_32-V-007_tag",
+      "bbox": [
+        0.901,
+        0.4361,
+        0.9232,
+        0.4454
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_13/08_P13_V007.jpg",
+      "sha256": "f94c4fe35e27021b1a05fb44938bdcfec0065db815e5aa468a711f28a94734f8"
+    }
+  ],
+  "lines": [
+    {
+      "id": "P13-R001-6N-OVHD-TO-C009",
+      "kind": "process",
+      "source_endpoint": "P13-E-6N",
+      "target_endpoint": "P13-C009-QUENCH-OVHD-OUT",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "24-inch PG line 3201103 leaves the 6N nozzle at the top of 32-V-002",
+        "the line runs up, then left and down the left side of the drawing",
+        "it ends at the QUENCH VESSEL OVERHEAD TO 32-R-002 flag"
+      ],
+      "branch_decisions": [
+        {
+          "location": "6N nozzle top",
+          "decision": "single run, no branch identified",
+          "evidence_note": "No junction or tee is visible on the top run in the quadrant crops."
+        }
+      ],
+      "source_regions": [
+        "P13_VESSEL_TOP",
+        "P13_OVHD_FLAG"
+      ],
+      "line_identifier": "24\"-PG-3201103 (32-VR-031)",
+      "service": "PG",
+      "direction": "unknown",
+      "direction_evidence": "The run has no flow arrow. The flag wording names the overhead destination but does not establish flow direction on this run, so direction is kept as unknown.",
+      "off_page_flag": {
+        "drawing": "32-50-009 (flag number read from crop, not OCR-confirmed)",
+        "description": "QUENCH VESSEL OVERHEAD TO 32-R-002"
+      },
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous visible run from 6N to the overhead flag. Endpoints are OCR-measured. Route geometry is read from crops; route-level bbox is not stored.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P13-E-6N",
+        "to": "P13-C009-QUENCH-OVHD-OUT",
+        "confidence": 0.6
+      },
+      "page": 13,
+      "drawing_number": "222-32-50-011"
+    }
+  ],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P13-C008-FEED-COKE-IN",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FEED COKE FROM 32-R-002",
+      "line_identifier": "14\"-PC-3200902 (32-VR-030)",
+      "source_regions": [
+        "P13_FEED_FLAG"
+      ],
+      "bbox": [
+        0.0559,
+        0.1442,
+        0.0766,
+        0.1491
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FEED COKE text box [554,1012,759,1046] native px. The flag number 32-50-008 was read from the crop and is not OCR-confirmed."
+    },
+    {
+      "id": "P13-C009-QUENCH-OVHD-OUT",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "QUENCH VESSEL OVERHEAD TO 32-R-002",
+      "line_identifier": "24\"-PG-3201103 (32-VR-031)",
+      "source_regions": [
+        "P13_OVHD_FLAG"
+      ],
+      "bbox": [
+        0.0559,
+        0.4712,
+        0.1087,
+        0.4796
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "QUENCH OVERHEAD text box [554,3306,1077,3365] native px. The flag number 32-50-009 was read from the crop and is not OCR-confirmed."
+    },
+    {
+      "id": "P13-C-SIGNAL-LV020",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "SIGNAL TO LV-020",
+      "line_identifier": "signal",
+      "source_regions": [
+        "P13_SIGNAL_FLAG"
+      ],
+      "bbox": [
+        0.0559,
+        0.7996,
+        0.0688,
+        0.8043
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "SIGNAL text box [554,5610,682,5643] native px. The flag number and the originating instrument are not confirmed, so the link is held in unresolved routes."
+    },
+    {
+      "id": "P13-C-PURGE-COKE-OUT",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "PURGE COKE TO 32-V-007",
+      "line_identifier": "2\"-MS-3201105/106/112/113",
+      "source_regions": [
+        "P13_PURGE_FLAG"
+      ],
+      "bbox": [
+        0.7824,
+        0.2554,
+        0.7936,
+        0.26
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PURGE text box [7754,1792,7865,1824] native px. The flag number 32-50-030 was read from the crop and is not OCR-confirmed. The 32-V-007 destination is in the flag text."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P13-E-V002",
+      "category": "equipment",
+      "kind": "quench_vessel",
+      "tag": "32-V-002",
+      "source_regions": [
+        "P13_VESSEL_TOP"
+      ],
+      "bbox": [
+        0.3415,
+        0.2366,
+        0.3722,
+        0.2489
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-V-002 vessel tag; OCR word box [3385,1660,3689,1746] native px."
+    },
+    {
+      "id": "P13-E-6N",
+      "category": "component",
+      "kind": "vessel_top_nozzle",
+      "tag": "6N",
+      "source_regions": [
+        "P13_VESSEL_TOP"
+      ],
+      "bbox": [
+        0.3601,
+        0.1246,
+        0.3643,
+        0.1293
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "6N nozzle tag at the top of 32-V-002; OCR box [3569,874,3611,907] native px. The 24-inch overhead line leaves from this nozzle."
+    },
+    {
+      "id": "P13-E-3CN",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "3CN",
+      "source_regions": [
+        "P13_NOZZLE_3CN"
+      ],
+      "bbox": [
+        0.3897,
+        0.1792,
+        0.3962,
+        0.1839
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "3CN nozzle tag; OCR box [3862,1257,3927,1290] native px. Its connected line is not traced in this review."
+    },
+    {
+      "id": "P13-E-4N",
+      "category": "component",
+      "kind": "nozzle",
+      "tag": "4N",
+      "source_regions": [
+        "P13_NOZZLE_4N"
+      ],
+      "bbox": [
+        0.3334,
+        0.4685,
+        0.3376,
+        0.4731
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "4N nozzle tag; OCR box [3304,3287,3346,3319] native px. The 4-inch BFS1 line is not traced to it."
+    },
+    {
+      "id": "P13-E-LV020",
+      "category": "instrument",
+      "kind": "level_valve",
+      "tag": "LV-020",
+      "source_regions": [
+        "P13_SIGNAL_FLAG"
+      ],
+      "bbox": [
+        0.0785,
+        0.7996,
+        0.0923,
+        0.8042
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "LV-020 in the SIGNAL TO LV-020 flag text; OCR box [778,5610,915,5642] native px."
+    },
+    {
+      "id": "P13-E-V007",
+      "category": "equipment",
+      "kind": "vessel",
+      "tag": "32-V-007",
+      "source_regions": [
+        "P13_V007"
+      ],
+      "bbox": [
+        0.9028,
+        0.4387,
+        0.9211,
+        0.4433
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-V-007 vessel tag; OCR box [8948,3078,9129,3110] native px. Destination named by the PURGE COKE flag."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P13-U001-FEED-14PC-TO-1N",
+      "kind": "process",
+      "visible_path_evidence": "14-inch 3200902 run from the FEED COKE flag rises and runs diagonally to the 1N nozzle of 32-V-002.",
+      "source_regions": [
+        "P13_FEED_FLAG"
+      ],
+      "blocking_reason": "needs-coordinate-review: the 1N nozzle tag is not OCR-located, so no exact endpoint bbox can be stored. The line label 14\"-PC-3200902 is at [1561,934,1853,969] native px."
+    },
+    {
+      "id": "P13-U002-LEVEL-1CNA-1CNB-LT-LC-020",
+      "kind": "signal",
+      "visible_path_evidence": "Level-instrument legs 1CNA/VER-01101 and 1CNB/VER-01102 run toward LT-020 and LC-020.",
+      "source_regions": [
+        "P13_VESSEL_TOP"
+      ],
+      "blocking_reason": "needs-coordinate-review: LT-020 and LC-020 tags and the leg endpoints are not OCR-located; the signal linkage is not inferred."
+    },
+    {
+      "id": "P13-U003-SIGNAL-LV020-SOURCE",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed signal from the level instrument area is associated with the SIGNAL TO LV-020 flag.",
+      "source_regions": [
+        "P13_SIGNAL_FLAG"
+      ],
+      "blocking_reason": "needs-coordinate-review: the originating instrument for the SIGNAL TO LV-020 connector is not confirmed; the flag number 32-50-008 mapping is unconfirmed."
+    },
+    {
+      "id": "P13-U004-PURGE-2IN-MS-SOURCE",
+      "kind": "process",
+      "visible_path_evidence": "2-inch MS lines 3201105, 3201106, 3201112 and 3201113 run to the PURGE COKE TO 32-V-007 flag.",
+      "source_regions": [
+        "P13_PURGE_FLAG"
+      ],
+      "blocking_reason": "needs-coordinate-review: the upstream endpoints of these lines are not located, so shared manifold versus serial flow cannot be decided."
+    },
+    {
+      "id": "P13-U005-BAQ1-4IN-6IN-PC-3201102",
+      "kind": "process",
+      "visible_path_evidence": "4-inch and 6-inch PC-3201102-BAQ1 lines are visible on the lower-left and mid-left of the sheet.",
+      "source_regions": [
+        "P13_VESSEL_TOP"
+      ],
+      "blocking_reason": "needs-coordinate-review: neither line has OCR-located endpoints; the lines are not traced to defensible termination."
+    },
+    {
+      "id": "P13-U006-BFS1-4PC-TO-4N",
+      "kind": "process",
+      "visible_path_evidence": "4-inch PC-3201101-BFS1 line label is at [3151,3635,3516,3668] native px, below the 4N nozzle.",
+      "source_regions": [
+        "P13_NOZZLE_4N"
+      ],
+      "blocking_reason": "needs-coordinate-review: the path from the line label to 4N is not continuous at the available crop scale, so no connection is stored."
+    },
+    {
+      "id": "P13-U007-SIGNAL-14IN-UNRESOLVED",
+      "kind": "signal",
+      "visible_path_evidence": "A SIGNAL text at [4454,4280,4580,4312] native px and a 14-inch label at [5472,4252,5526,4284] native px sit on the mid-right of the sheet.",
+      "source_regions": [
+        "P13_VESSEL_TOP"
+      ],
+      "blocking_reason": "needs-coordinate-review: the relationship between the signal text and the 14-inch line is not established; no connection is inferred."
+    }
+  ]
+}

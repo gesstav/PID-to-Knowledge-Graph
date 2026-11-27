@@ -1,0 +1,32 @@
+{
+  "page": 20,
+  "drawing_number": "222-32-50-016",
+  "native_image": "work/U-32/rebuild/pages/page_20/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "unresolved",
+    "dwg_replacement_reference": "01990-32-50-016 (visual read of the overview; not OCR-confirmed)",
+    "evidence": "Title-block OCR did not confirm a drawing number on this page. The 01990-32-50-016 form is visible in the overview only. Not treated as equivalent to 222-32-50-016 (unresolved identifier conflict)."
+  },
+  "targeted_regions": [
+    {"id": "P20_MS_3200622", "purpose": "6in_MS-3200622-BD22_line_label", "bbox": [0.4517, 0.3357, 0.4918, 0.3402]},
+    {"id": "P20_MS_3200621", "purpose": "6in_MS-3200621-BD22_line_label", "bbox": [0.4304, 0.6519, 0.4697, 0.6566]},
+    {"id": "P20_DETAIL_A", "purpose": "DETAIL_flag_upper_centre", "bbox": [0.3855, 0.0965, 0.4046, 0.1022]},
+    {"id": "P20_DETAIL_B", "purpose": "DETAIL_flag_upper_right", "bbox": [0.6672, 0.0827, 0.6862, 0.0885]},
+    {"id": "P20_DETAIL_C", "purpose": "DETAIL_flag_left", "bbox": [0.1286, 0.1492, 0.1477, 0.1549]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P20-E-LN-MS-3200622", "category": "component", "kind": "line_number", "tag": "6in-MS-3200622-BD22", "source_regions": ["P20_MS_3200622"], "bbox": [0.4517, 0.3357, 0.4918, 0.3402], "confidence": 0.4, "review_status": "SOURCE_REVIEWED", "evidence_note": "6in-MS-3200622-BD22 OCR box [4483,2355,4881,2387] native px, low OCR confidence (44). The line is not traced."},
+    {"id": "P20-E-LN-MS-3200621", "category": "component", "kind": "line_number", "tag": "6in-MS-3200621-BD22", "source_regions": ["P20_MS_3200621"], "bbox": [0.4304, 0.6519, 0.4697, 0.6566], "confidence": 0.6, "review_status": "SOURCE_REVIEWED", "evidence_note": "6in-MS-3200621-BD22 OCR box [4272,4574,4662,4607] native px. The line is not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P20-C-DETAIL-A", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (upper centre)", "line_identifier": "unresolved", "source_regions": ["P20_DETAIL_A"], "bbox": [0.3855, 0.0965, 0.4046, 0.1022], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [3826,677,4016,717] native px. The referenced detail and line are not identified."},
+    {"id": "P20-C-DETAIL-B", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (upper right)", "line_identifier": "unresolved", "source_regions": ["P20_DETAIL_B"], "bbox": [0.6672, 0.0827, 0.6862, 0.0885], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [6622,580,6811,621] native px. The referenced detail and line are not identified."},
+    {"id": "P20-C-DETAIL-C", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (left)", "line_identifier": "unresolved", "source_regions": ["P20_DETAIL_C"], "bbox": [0.1286, 0.1492, 0.1477, 0.1549], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [1276,1047,1466,1087] native px. The referenced detail and line are not identified."}
+  ],
+  "unresolved_routes": [
+    {"id": "P20-U001-STRIPPING-STEAM-NOZZLES", "kind": "utility", "visible_path_evidence": "STRIPPING STEAM NOZZLES and NITROGEN / TEMPERED labels sit on the upper and right side of the sheet, with the 6in MS-3200622 and MS-3200621 BD22 lines.", "source_regions": ["P20_MS_3200622", "P20_MS_3200621"], "blocking_reason": "needs-coordinate-review: the nozzle-to-line continuity and the serial versus manifold status of the stripping steam piping are not traced at native resolution."},
+    {"id": "P20-U002-DETAIL-REFERENCES", "kind": "process", "visible_path_evidence": "Three DETAIL flags point to other views.", "source_regions": ["P20_DETAIL_A", "P20_DETAIL_B", "P20_DETAIL_C"], "blocking_reason": "needs-coordinate-review: the referenced detail and line for each flag are unresolved; no continuity is inferred."},
+    {"id": "P20-U003-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "No instrument or control signal tag was OCR-confirmed on this sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."}
+  ]
+}

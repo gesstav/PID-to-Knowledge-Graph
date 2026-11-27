@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 2,
+  "region_label": "Top-centre-left: 3-in PW line with 2-in CL300 FV 286 loop/bypass-like run, FT/FE/FC/FV 286 instrumentation and 3/4-in drains; FT 234 bubble with dashed signal and 6-in PL tap/elbow to bottom; equipment titles 32-P-056A/B, 32-PK-006, 32-TK-011",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [2806, 382, 5420, 2103],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN (left x=2806 ink rows 1432-1436 3-in PW, 1693-1696 dashed FT 234 signal, 1953-1956 FE 234 diagonal leader crossing from region 1, 2007-2011 6-in PL; right x=5420 ink rows 1402-1406 3-in PW only; bottom y=2103 ink x 3037-3040 6-in PL drop, with '52' text at x 3018-3027; top y=382 no pipe ink. Left-edge rows 421-749 and right-edge rows 391-494 are grid/title text only. Region bounds themselves are VISUAL_GRID_ESTIMATE from the overview, confirmed only as to edge content.)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png crop (2614x1721, offset 2806,382; displayed at 2000 px wide, scale 1.307). Native zoom crops checked the FE/FT 234 bubble pair (two separate bubbles), the 6-in PL tap/elbow/drop, and the right-edge 3-in PW. Edge ink checked by script (threshold <128) and the FE 234 leader traced column by column at x 2796-2856. Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar). Connectivity is drawn connectivity only. No junctions are inferred at loop ends, touching runs or taps. Flow direction is not inferred from chevrons, triangles or arrowheads.",
+  "plan_corrections": [
+    "Region 2 bounds accepted on native raster. Region 1 right-edge unidentified ink at rows 1953-1956 (Region 1 U02) is traced here as the FE 234 instrument leader from the region-1 FE 234 bubble to the 6-in PL tap at about (2856,2007). It is recorded as a left-edge handoff in this region. Region 1 is not modified.",
+    "Native zoom shows FE 234 (region 1, leader to tap) and FT 234 (region 2, dashed signal above, solid stem below) are two separate bubbles, not one bubble split by the cut."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "Equipment titles printed in this region: '32-P-056A/B POLYSULFIDE PUMP', '32-PK-006 POLYSULFIDE SKID', '32-TK-011 POLYSULFIDE TANK'. Printed title text only; candidate classification, not a final section assignment. Cut text 'PUMP' at the left edge belongs to the region-1 title.",
+    "service_codes_printed": ["PW (carried from region 1 3-in-PW line; not repeated on the segment in this region)", "PL (carried from region 1 6-in-PL line; not repeated on the segment in this region)", "2-in CL300 printed on FV 286", "3/4-in printed on drains"],
+    "service_text_printed": ["POLYSULFIDE PUMP / SKID / TANK titles only"],
+    "medium_service_classification": "UNKNOWN (no service text on 3-in PW, 6-in PL or loop lines in this region; polysulfide title is equipment naming only, not a service classification of these lines)",
+    "package_system_membership": "PARTIAL_PRINTED: '32-PK-006 POLYSULFIDE SKID' title is printed on this sheet. Membership of the FV/FC/FT/FE 286 instruments or the loop to this skid is not drawn in this region. Candidate only.",
+    "utility_offsite_battery_limit_evidence": ["None printed in this region for the 3-in PW line, loop, or 6-in PL line (the off-sheet connectors are in region 1)"],
+    "instrument_control_signal_classes": [
+      "FT 286 (solid stem to tap on 3-in PW) with dashed signal to FC 286 box and to FV 286 actuator (tags printed; signal type not printed)",
+      "FE 286 (leader to tap on 3-in PW) - tag printed, element type from tag letter only",
+      "FC 286 box on dashed signal path between FT 286 and FV 286 actuator (tag printed)",
+      "FV 286 2-in CL300 control valve on the 3-in PW run with diaphragm actuator",
+      "FT 234 (dashed signal from region 1 FC/FV 234 path; solid stem to 6-in PL tap)",
+      "FE 234 leader (region-1 bubble) to 6-in PL tap"
+    ],
+    "apc_evidence": "NONE_IN_REGION",
+    "interlock_c_and_e_evidence": "NONE_IN_REGION",
+    "off_page_cross_pid_evidence": [
+      "3-in PW continues east through right-edge handoff at y 1404",
+      "6-in PL drops to the bottom edge at x 3038 (handoff H_BOTTOM_3038_2103)",
+      "Dashed FT 234 signal and FE 234 leader enter from region 1 at left edge"
+    ],
+    "direction_evidence": "NOT_ESTABLISHED for all lines in this region. The dashed FT 286 / FC 286 / FV 286 signal and the dashed FT 234 signal are drawn continuity with no arrows and no printed signal direction. The triangle symbols and the upward arrowhead on the 6-in PL drop are recorded but not used to infer direction."
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R02-E01", "kind": "EQUIPMENT_TITLE", "label": "32-P-056A/B POLYSULFIDE PUMP", "bbox_px": [3714, 650, 4146, 761], "binding": "UNIQUE", "note": "Title text only. Not a route endpoint."},
+    {"endpoint_id": "P49-R02-E02", "kind": "PACKAGE_TITLE", "label": "32-PK-006 POLYSULFIDE SKID", "bbox_px": [4270, 650, 4688, 761], "binding": "UNIQUE", "note": "Title text only. Membership not drawn."},
+    {"endpoint_id": "P49-R02-E03", "kind": "EQUIPMENT_TITLE", "label": "32-TK-011 POLYSULFIDE TANK", "bbox_px": [4786, 643, 5219, 755], "binding": "UNIQUE", "note": "Title text only. Not a route endpoint."},
+    {"endpoint_id": "P49-R02-E04", "kind": "INSTRUMENT_FT", "label": "FT 286", "bbox_px": [3692, 1192, 3799, 1303], "binding": "UNIQUE", "note": "Solid stem down to tap E10; dashed signal left to FC 286 and FV 286 actuator."},
+    {"endpoint_id": "P49-R02-E05", "kind": "INSTRUMENT_FE", "label": "FE 286", "bbox_px": [3577, 1273, 3688, 1382], "binding": "UNIQUE", "note": "Leader to tap E10 on 3-in PW (leader end at flange symbol)."},
+    {"endpoint_id": "P49-R02-E06", "kind": "INSTRUMENT_FC", "label": "FC 286 (controller box)", "bbox_px": [3437, 1195, 3548, 1307], "binding": "UNIQUE", "note": "Dashed signal line passes through the box. Box is on the signal path between FT 286 and the FV 286 actuator. Controller action not inferred."},
+    {"endpoint_id": "P49-R02-E07", "kind": "INSTRUMENT_FV", "label": "FV 286", "bbox_px": [3035, 1260, 3148, 1371], "binding": "UNIQUE", "note": "Control valve bubble; leader to valve E08."},
+    {"endpoint_id": "P49-R02-E08", "kind": "VALVE_CONTROL", "label": "FV 286 2-in CL300 control valve", "bbox_px": [3161, 1405, 3227, 1447], "binding": "UNIQUE", "note": "On the top run at native y 1427."},
+    {"endpoint_id": "P49-R02-E09", "kind": "ACTUATOR", "label": "FV 286 diaphragm actuator", "bbox_px": [3172, 1333, 3222, 1365], "binding": "UNIQUE", "note": "Dashed signal from actuator up to horizontal signal line at y 1251."},
+    {"endpoint_id": "P49-R02-E10", "kind": "TAP_FLANGE", "label": "Tap/flange symbol on 3-in PW below FT 286 / FE 286", "bbox_px": [3720, 1405, 3770, 1440], "binding": "UNIQUE", "note": "Solid FT 286 stem and FE 286 leader both terminate here. Drawn connection only."},
+    {"endpoint_id": "P49-R02-E11", "kind": "VALVE_2IN", "label": "2-in valve (loop top run, left)", "bbox_px": [2996, 1408, 3057, 1447], "binding": "UNIQUE", "note": "Printed 2-in on the top run."},
+    {"endpoint_id": "P49-R02-E12", "kind": "VALVE_2IN", "label": "2-in valve (loop top run, right)", "bbox_px": [3374, 1408, 3436, 1447], "binding": "UNIQUE", "note": "Printed 2-in on the top run."},
+    {"endpoint_id": "P49-R02-E13", "kind": "VALVE_2IN", "label": "2-in valve (loop bottom run)", "bbox_px": [3161, 1578, 3227, 1617], "binding": "UNIQUE", "note": "Printed 2-in below the bottom run."},
+    {"endpoint_id": "P49-R02-E14", "kind": "DRAIN_VALVE_34IN", "label": "3/4-in drain valve (left) with cap", "bbox_px": [3067, 1464, 3109, 1543], "binding": "UNIQUE", "note": "Open-ended drain with cap. No destination printed."},
+    {"endpoint_id": "P49-R02-E15", "kind": "DRAIN_VALVE_34IN", "label": "3/4-in drain valve (right) with cap", "bbox_px": [3293, 1464, 3335, 1543], "binding": "UNIQUE", "note": "Open-ended drain with cap. No destination printed."},
+    {"endpoint_id": "P49-R02-E16", "kind": "INSTRUMENT_FT", "label": "FT 234", "bbox_px": [2810, 1774, 2921, 1892], "binding": "UNIQUE", "note": "Separate bubble from region-1 FE 234 (confirmed by native zoom). Dashed signal from left edge at y 1694; solid stem to tap E17."},
+    {"endpoint_id": "P49-R02-E17", "kind": "TAP_FLANGE", "label": "Tap/flange symbol on 6-in PL below FT 234", "bbox_px": [2846, 1995, 2886, 2020], "binding": "UNIQUE", "note": "FT 234 solid stem and FE 234 leader both terminate here. Drawn connection only."},
+    {"endpoint_id": "P49-R02-E18", "kind": "LINE_ELBOW_DROP", "label": "6-in PL elbow and south drop to bottom edge", "bbox_px": [3020, 1995, 3056, 2103], "binding": "UNIQUE", "note": "Line turns south at about x 3038 and continues to bottom edge. Upward arrowhead at the elbow is unresolved (U03)."},
+    {"endpoint_id": "P49-R02-E19", "kind": "LINE_SYMBOL_UNIDENTIFIED", "label": "Triangle symbol on 3-in PW (left)", "bbox_px": [2930, 1410, 2958, 1442], "binding": "UNIQUE", "note": "Triangle on the line; type and orientation unidentified (U02)."},
+    {"endpoint_id": "P49-R02-E20", "kind": "LINE_SYMBOL_UNIDENTIFIED", "label": "Triangle symbol on 3-in PW (right)", "bbox_px": [3472, 1410, 3500, 1442], "binding": "UNIQUE", "note": "Triangle on the line; type and orientation unidentified (U02)."}
+  ],
+  "routes": [
+    {
+      "route_id": "P49-R02-R01",
+      "lines": ["3-in-PW-3204305-AA52 (43 C-NI) (size and service carried from region 1; not repeated in region 2)"],
+      "from": "H_LEFT_2806_1433 (from region 1)",
+      "to": "H_RIGHT_5420_1404",
+      "status": "CONTINUOUS_THROUGH_REGION_2",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "NOT_ESTABLISHED. No flow arrow on the line.",
+      "passes": ["loop top run between x 2887 and 3135 (coincident drawn run, see U01)", "triangle symbols E19 and E20 (U02)", "FV 286 control valve E08 at x 3194", "tap/flange E10 at x 3744 (FT 286 stem and FE 286 leader)"],
+      "service_metadata": {"printed_service_code": "PW (region 1)", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R02",
+      "lines": ["2-in CL300 loop/bypass-like run (2-in printed on valves E11, E12, E13 and FV 286 2-in CL300)"],
+      "from": "UNRESOLVED_LOOP_LEFT_LEG_CONTACT at about (2887,1427) on the 3-in PW run",
+      "to": "UNRESOLVED_LOOP_RIGHT_LEG_CONTACT at about (3135,1427) on the 3-in PW run",
+      "status": "DRAWN_LOOP_ENDS_TOUCH_MAIN_LINE_NO_JUNCTION_SYMBOL",
+      "semantic_relationship": "UNKNOWN_BYPASS_OR_LOOP_CONNECTIVITY_NOT_ESTABLISHED",
+      "flow_evidence": "NOT_ESTABLISHED.",
+      "loop_geometry": "Left leg x about 2887 and right leg x about 3135, from y 1427 down to bottom run at y about 1597. Outline is a cloud-marked (wavy) revision mark. The cloud outline is annotation only, not topology.",
+      "service_metadata": {"printed_service_code": "2-in (valve labels only)", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R03",
+      "lines": ["Dashed FV 286 signal path (instrument signal class)"],
+      "from": "P49-R02-E09 FV 286 actuator",
+      "to": "P49-R02-E04 FT 286",
+      "status": "DRAWN_SIGNAL_THROUGH_FC_286",
+      "semantic_relationship": "INSTRUMENT_SIGNAL_PATH_THROUGH_CONTROLLER_BOX",
+      "flow_evidence": "NOT_ESTABLISHED. No arrow on the dashed path.",
+      "via": ["horizontal dashed signal at native y about 1251 passing through FC 286 box P49-R02-E06"],
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R04",
+      "lines": ["Solid FT 286 impulse stem to tap"],
+      "from": "P49-R02-E04 FT 286",
+      "to": "P49-R02-E10 tap/flange on 3-in PW",
+      "status": "DRAWN_INSTRUMENT_CONNECTION",
+      "semantic_relationship": "INSTRUMENT_TAP_CONNECTION",
+      "flow_evidence": "NOT_APPLICABLE",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R05",
+      "lines": ["Solid FE 286 leader to tap"],
+      "from": "P49-R02-E05 FE 286",
+      "to": "P49-R02-E10 tap/flange on 3-in PW",
+      "status": "DRAWN_INSTRUMENT_CONNECTION",
+      "semantic_relationship": "INSTRUMENT_TAP_CONNECTION",
+      "flow_evidence": "NOT_APPLICABLE",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R06",
+      "lines": ["Dashed FT 234 signal (instrument signal class; continues from region 1 dashed FC/FV 234 path)"],
+      "from": "H_LEFT_2806_1694 (from region 1)",
+      "to": "P49-R02-E16 FT 234",
+      "status": "CONTINUOUS_FROM_REGION_1_TO_BUBBLE",
+      "semantic_relationship": "INSTRUMENT_SIGNAL_PATH",
+      "flow_evidence": "NOT_ESTABLISHED. No arrow.",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R07",
+      "lines": ["Solid FT 234 impulse stem to tap"],
+      "from": "P49-R02-E16 FT 234",
+      "to": "P49-R02-E17 tap/flange on 6-in PL",
+      "status": "DRAWN_INSTRUMENT_CONNECTION",
+      "semantic_relationship": "INSTRUMENT_TAP_CONNECTION",
+      "flow_evidence": "NOT_APPLICABLE",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R08",
+      "lines": ["Diagonal FE 234 instrument leader (from region-1 FE 234 bubble)"],
+      "from": "H_LEFT_2806_1955 (from region 1)",
+      "to": "P49-R02-E17 tap/flange on 6-in PL",
+      "status": "CONTINUOUS_FROM_REGION_1_TO_TAP",
+      "semantic_relationship": "INSTRUMENT_TAP_CONNECTION",
+      "flow_evidence": "NOT_APPLICABLE",
+      "service_metadata": {"printed_service_code": "NOT_PRINTED", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R09",
+      "lines": ["6-in-PL-3204301-AA52 (43 C-NI) (size and service carried from region 1)"],
+      "from": "H_LEFT_2806_2009 (from region 1)",
+      "to": "H_BOTTOM_3038_2103",
+      "status": "CONTINUOUS_THROUGH_REGION_2_AND_TURNS_SOUTH",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "NOT_ESTABLISHED. Upward arrowhead at the elbow is unresolved (U03).",
+      "passes": ["tap/flange E17 at x about 2866"],
+      "service_metadata": {"printed_service_code": "PL (region 1)", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R10",
+      "lines": ["3/4-in drain (left) from loop top run to cap"],
+      "from": "loop top run at x about 3087",
+      "to": "P49-R02-E14 drain cap",
+      "status": "OPEN_DRAIN_TERMINATES_IN_CAP",
+      "semantic_relationship": "DRAIN_BRANCH_OPEN_ENDED",
+      "flow_evidence": "NOT_ESTABLISHED.",
+      "service_metadata": {"printed_service_code": "3/4-in printed", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R02-R11",
+      "lines": ["3/4-in drain (right) from loop top run to cap"],
+      "from": "loop top run at x about 3316",
+      "to": "P49-R02-E15 drain cap",
+      "status": "OPEN_DRAIN_TERMINATES_IN_CAP",
+      "semantic_relationship": "DRAIN_BRANCH_OPEN_ENDED",
+      "flow_evidence": "NOT_ESTABLISHED.",
+      "service_metadata": {"printed_service_code": "3/4-in printed", "service_classification": "UNKNOWN"}
+    }
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_LEFT_2806_1433", "line": "3-in-PW-3204305-AA52 (43 C-NI)", "boundary": "left", "boundary_px": [2806, 1433], "to_region": "1", "status": "CONTINUOUS_FROM_REGION_1", "evidence": "Scripted ink at x=2806 rows 1432-1436 (line); pairs with region-1 H_RIGHT_2806_1433."},
+    {"handoff_id": "H_LEFT_2806_1694", "line": "dashed FT 234 signal (from region-1 FC/FV 234 path)", "boundary": "left", "boundary_px": [2806, 1694], "to_region": "1", "status": "CONTINUOUS_FROM_REGION_1", "evidence": "Scripted ink at x=2806 rows 1693-1696 (dashed). Pairs with region-1 H_RIGHT_2806_1694, whose region-1 label 'dashed FC 234 signal' is not changed."},
+    {"handoff_id": "H_LEFT_2806_1955", "line": "FE 234 instrument leader (diagonal from region-1 FE 234 bubble)", "boundary": "left", "boundary_px": [2806, 1955], "to_region": "1", "status": "CONTINUOUS_FROM_REGION_1", "evidence": "Column trace: ink at x 2796 rows 1942-1946, x 2802 rows 1948-1952, x 2808 rows 1955-1958. Scripted right-edge ink rows 1953-1956 in region 1 is this leader. Resolves region-1 U02 here only; region 1 is not modified."},
+    {"handoff_id": "H_LEFT_2806_2009", "line": "6-in-PL-3204301-AA52 (43 C-NI)", "boundary": "left", "boundary_px": [2806, 2009], "to_region": "1", "status": "CONTINUOUS_FROM_REGION_1", "evidence": "Scripted ink at x=2806 rows 2007-2011. Pairs with region-1 H_RIGHT_2806_2009."},
+    {"handoff_id": "H_RIGHT_5420_1404", "line": "3-in-PW-3204305-AA52 (43 C-NI)", "boundary": "right", "boundary_px": [5420, 1404], "to_region": "3", "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR", "evidence": "Scripted ink at x=5420 rows 1402-1406 (single line). Edge-crop check confirmed one line at about y 1404."},
+    {"handoff_id": "H_BOTTOM_3038_2103", "line": "6-in-PL-3204301-AA52 (43 C-NI) south drop", "boundary": "bottom", "boundary_px": [3038, 2103], "to_region": "UNRESOLVED_REGION_BELOW", "status": "CONTINUOUS_TO_REGION_BELOW", "evidence": "Scripted ink at y=2103 cols 3037-3040 (vertical drop). Columns 3018-3027 are the '52' text annotation."}
+  ],
+  "not_handoffs": [
+    {"at": "left x=2806 rows 421-749", "reason": "Grid letters and title/top text only. No pipe handoff."},
+    {"at": "right x=5420 rows 391-494", "reason": "Grid letters only. No pipe handoff."},
+    {"at": "bottom y=2103 cols 3018-3027", "reason": "'52' annotation text beside the drop. Not a line."},
+    {"at": "top y=382", "reason": "No pipe ink on the top edge."}
+  ],
+  "unresolved_routes": [
+    {"id": "P49-R02-U01", "item": "The loop top run is drawn on the same y as the 3-in PW main line between x about 2887 and 3135. The 2-in valves sit on this run. Whether this segment is the 3-in PW line, a 2-in loop line, or both is unresolved. No tee or junction symbol is printed at either loop end. Connectivity from touch is not inferred.", "severity": "HIGH"},
+    {"id": "P49-R02-U02", "item": "Triangle symbols on the 3-in PW at about (2943,1427) and (3486,1427) are unidentified (check-valve-like outline without a bar). Orientation is recorded but not used for flow direction.", "severity": "MEDIUM"},
+    {"id": "P49-R02-U03", "item": "Upward arrowhead on the 6-in PL south drop just below the elbow at about (3038,2025). Meaning (spec-break marker or flow indicator) is not established. Not used for direction. The '52' text beside it is annotation.", "severity": "MEDIUM"},
+    {"id": "P49-R02-U04", "item": "Dashed FT 286 / FC 286 / FV 286 signal path has no arrows and no printed signal type. FC 286 controller action and signal direction are not inferred from tags.", "severity": "MEDIUM"},
+    {"id": "P49-R02-U05", "item": "3/4-in drains end in caps with no printed destination. Drain service not printed.", "severity": "LOW"},
+    {"id": "P49-R02-U06", "item": "Tap/flange E10 on the 3-in PW carries both FT 286 solid stem and FE 286 leader; tap E17 on the 6-in PL carries both FT 234 stem and FE 234 leader. Drawn instrument connections only. Not a junction on the process line.", "severity": "LOW"},
+    {"id": "P49-R02-U07", "item": "FT 234 dashed signal and FE 234 leader are drawn as two different paths into this region. FE 234 bubble is in region 1, FT 234 in region 2. Page-level reconciliation must confirm the region-1 'dashed FC 234 signal' label at H_RIGHT_2806_1694 against this FT 234 bubble.", "severity": "MEDIUM"}
+  ],
+  "annotations_not_routes": [
+    "32-P-056A/B POLYSULFIDE PUMP / 32-PK-006 POLYSULFIDE SKID / 32-TK-011 POLYSULFIDE TANK titles",
+    "2\" CL300 rating text at FV 286",
+    "3/4\" drain labels",
+    "Cloud-shaped (wavy) revision marks around the loop",
+    "'52' AA52 spec-break text beside the 6-in PL drop",
+    "Grid letters G-M and margin notes"
+  ],
+  "restart_point": "Region 2 review and sidecar pending validation. Next: validate, rename, read back, update checkpoint, then triage region 3 (bounds [5420,382,8097,2103])."
+}

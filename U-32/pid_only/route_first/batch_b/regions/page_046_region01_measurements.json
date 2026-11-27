@@ -1,0 +1,45 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 46,
+ "region": 1,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 46 Region 1. Provisional source evidence for page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+  "extraction": "Title block reads DWG N 222-32-50-040; region header reads 32-EA-001 LKGD/SPONGE OIL AIR COOLER"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [0, 0, 2450, 1350],
+ "region_selection_basis": "Cut at y=1350 (clean gap below the continuous 6-PL-3204016 header at row 1341) and at x=2450 (no vertical run of 150 px or more in y 0-1350). Keeps the PSV/TT pair and header whole.",
+ "measurement_method": "Circle bubbles located with HoughCircles (radius 15-35 px) in a 120 px window around each estimated centre; bboxes are the circle extents. Continuity checks use dark-pixel (gray<110) run lengths on rows and columns. Objects whose outline could not be separated from pipe ink are left unmeasured with bbox null.",
+ "endpoints": [
+  {"id": "P46R1-TG-143", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [134, 890, 194, 950]},
+  {"id": "P46R1-TG-144", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1084, 868, 1144, 928]},
+  {"id": "P46R1-TG-145", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1396, 868, 1454, 926]},
+  {"id": "P46R1-TG-146", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2368, 869, 2428, 929]},
+  {"id": "P46R1-TI-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1043, 1079, 1100, 1136], "note": "Circle only; square mounting outline excluded."},
+  {"id": "P46R1-TT-216", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1157, 1077, 1215, 1135]},
+  {"id": "P46R1-TI-240", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1530, 1246, 1588, 1304]},
+  {"id": "P46R1-TT-240", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [1651, 1244, 1713, 1306]},
+  {"id": "P46R1-AC-A-NOZZLES", "measurement_status": "UNMEASURED", "binding": "NONE", "object_bbox_px": null, "note": "Nozzle outlines not separated from cooler box and pipe ink in this pass."}
+ ],
+ "route_geometry": [
+  {"id": "R1-LINE-6PL3204001", "row_y_px": 1219, "x_span_px": [11, 2449], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R1-LINE-6PL3204016-HDR", "row_y_px": 1341, "x_span_observed_px": [11, 2014], "measurement_status": "NATIVE_MEASURED_PARTIAL"}
+ ],
+ "connector_measurements": [],
+ "off_sheet_partners": [],
+ "unresolved_in_region": [
+  "32-EA-001 A cooler box, nozzle bboxes and 203A/203C loop boxes (HS/YL/YA, PB, VSH, EMMS, motor boxes): not separated from adjacent ink; left unmeasured.",
+  "Free-drain run at about row 288: endpoints and arrowhead sense not measured.",
+  "6-PL-3204907-BA51 header near row 198: dark fraction 0.001, not confirmed as a native run.",
+  "6-PL-3204016 header east end beyond x 2014 at row 1341: not confirmed in Region 1.",
+  "TT 240 stem attachment to the header: exact point not measured."
+ ]
+}

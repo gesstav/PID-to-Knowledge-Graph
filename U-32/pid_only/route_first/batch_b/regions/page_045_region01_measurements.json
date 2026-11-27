@@ -1,0 +1,58 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 45,
+ "region": 1,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 45 Region 1 (top-left HP steam/BFW inlet). Provisional evidence for later page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-039",
+  "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+  "extraction": "title block identifies 222-32-50-039 as P&ID (BPA steam generator piping & instrument diagram)"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [0, 0, 2500, 1400],
+ "measurement_method": "Dark-pixel extent (gray<200) in narrow native windows, checked against an ASCII mask and a rendered 1:1 crop. Only objects whose outline was separable from adjacent pipe ink were promoted. Other objects are left unmeasured.",
+ "endpoints": [
+  {
+   "id": "P45R1-OPC-32-50-019",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [262, 1328, 461, 1358],
+   "label_extent_px": [262, 1360, 548, 1397],
+   "note": "Off-page flag outline only. The label text below it is recorded separately and is not part of the object bbox."
+  },
+  {
+   "id": "P45R1-TW-613",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [733, 651, 787, 708],
+   "note": "Thermowell bubble outline. Right-side pipe ink was excluded from the bbox using the ASCII mask."
+  }
+ ],
+ "route_geometry": [],
+ "connector_measurements": [
+  {
+   "id": "P45R1-OPC-32-50-019",
+   "measurement_status": "NATIVE_MEASURED",
+   "object_bbox_px": [262, 1328, 461, 1358],
+   "label_extent_px": [262, 1360, 548, 1397]
+  }
+ ],
+ "off_sheet_partners": [
+  {
+   "id": "P45R1-OPC-32-50-019",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED"
+  }
+ ],
+ "unresolved_in_region": [
+  "PT/TT/PI/TI 220/244 and P1 220 square tags: outlines are not separable from adjacent pipe ink under the current window method; left unmeasured.",
+  "PSV-204A/B X-symbols and the 6-inch HS line endpoints: not yet traced; left unmeasured.",
+  "Route continuity of 6-inch-HS-3203930 beyond the region edge: unresolved."
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [49],
+  "graph_approved": false,
+  "topology_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": true,
+  "gate_basis": "Page-level reconciliation of persisted regional reviews and sidecars for Regions 1-13 (Region 13 annotation only). Compared against regions/page_049_reconciliation.json (47 matched pairs, 10 unpaired or mismatched sides, 2 label corrections, identity conflicts ID-01/ID-02, size conflicts SZ-01/SZ-02), regions/page_049_cross_sheet_resolution_queue.json (20 items, all DEFERRED) and regions/page_049_unresolved_evidence.json (18 items). Earlier queues (Pages 45-48) are referenced for comparison only and were not modified. No canonical page review was produced, so the batch_a evaluator was not run. No edge is admitted.",
+  "page_results": [
+    {
+      "page": 49,
+      "drawing_number": "01990-32-50-043",
+      "native_size_px": [9996, 7016],
+      "page_state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+      "page_disposition": "NOT_FINAL",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "regions_persisted_validated": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "region_13": "ANNOTATION_ONLY_NOT_TOPOLOGY_WITH_2_HANDOFFS_TO_REGION_12",
+      "post_persistence_label_corrections": ["Region 8 bottom handoffs (2977/3992/4376) belong to Region 11", "Region 9 bottom handoffs (5510-7638) belong to Region 12"],
+      "blocking_reasons": [
+        "Flag 59 identity conflict carried from Page 47 (1-CD-3204142 vs 2-CD-3204117) remains OPEN",
+        "Identity conflicts ID-01/ID-02 unresolved",
+        "Size conflicts SZ-01/SZ-02 unresolved",
+        "10 unpaired or mismatched handoff sides preserved",
+        "Region bounds are visual-grid estimates; endpoint bboxes are VISUAL_ESTIMATE",
+        "20 cross-sheet queue items deferred",
+        "Off-sheet connector identities not established; EBV-202/203 dashed continuations unresolved",
+        "32-50-046 second crossing at y 6172 unresolved (U13-01)"
+      ]
+    }
+  ],
+  "no_edge_admission_rationale": "No connector, handoff or boundary pair is accepted as identity-complete. Coordinate-only pairs are recorded as pairs, not as edges. Printed tags (32-50-035/042/043/044/046) are not merged across regions or pages by equality. The Page 48 32-50-043 candidates are not admitted because no Page 49 connector pointing back to Page 48 has been identified.",
+  "restart_point": "Page 50 triage. Resume from checkpoint_049_complete.json."
+}

@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 32,
+  "drawing_number": "222-32-50-026",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_032.json",
+  "candidate_extraction_sha256": "0d0d771ad3d6a123169d3c5dd859a589d2936c39eecaa6db72b0e6b12cad4402",
+  "native_image_sha256": "434cb848754280491dc7c255752ecd81c074145ea4282bd605d7464320428a70",
+  "summary": {
+    "page": 32,
+    "drawing_number": "222-32-50-026",
+    "targeted_source_regions_created": 16,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 9,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 7,
+    "unresolved_routes": 5,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 7,
+      "topology_total": 7
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P32_P_008AB_TOP",
+      "purpose": "equipment_tag_32-P-008A/B_top_centre",
+      "bbox": [
+        0.4172,
+        0.0401,
+        0.4596,
+        0.0466
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/01_P32_P_008AB_TOP.jpg",
+      "sha256": "9c85429172cb9cf520384cdcf5c07746f26e80fff1bed61196a29897e2fbb28b"
+    },
+    {
+      "id": "P32_P_030AB",
+      "purpose": "equipment_tag_32-P-030A/B_upper_left",
+      "bbox": [
+        0.0588,
+        0.1552,
+        0.084,
+        0.1594
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/02_P32_P_030AB.jpg",
+      "sha256": "56768da6399bebeefa4c1ef0bcf64f41b7601b135714cc879b8184282eacf4e9"
+    },
+    {
+      "id": "P32_C_004",
+      "purpose": "equipment_tag_32-C-004_left_centre",
+      "bbox": [
+        0.175,
+        0.2482,
+        0.201,
+        0.2544
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/03_P32_C_004.jpg",
+      "sha256": "814b08c2d8df3743717d7c0498433c304bd1ad9f85dac59fce98e007b6413fe9"
+    },
+    {
+      "id": "P32_MX_O11",
+      "purpose": "equipment_tag_32-MX-O11_centre",
+      "bbox": [
+        0.3518,
+        0.2533,
+        0.384,
+        0.2598
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/04_P32_MX_O11.jpg",
+      "sha256": "8a322b8d56112ed1c840a0f3d92e5c371323ac525d2c30d7a7e152b8d2ecc2cd"
+    },
+    {
+      "id": "P32_E_007AB",
+      "purpose": "equipment_tag_32-E-007A/B_right",
+      "bbox": [
+        0.8354,
+        0.3522,
+        0.8558,
+        0.3559
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/05_P32_E_007AB.jpg",
+      "sha256": "073f5e9fb9ce1bf3afa3ec62e6d2fdf83abd46fde3b940ba9ed9d555ae20a86d"
+    },
+    {
+      "id": "P32_F_024AB",
+      "purpose": "equipment_tag_32-F-024A/B_right",
+      "bbox": [
+        0.8354,
+        0.4129,
+        0.8562,
+        0.4166
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/06_P32_F_024AB.jpg",
+      "sha256": "1395a36f2bacf4d8214285df58d1e7d15039e4374e48dce2182ac50a8cca0965"
+    },
+    {
+      "id": "P32_R_004AB",
+      "purpose": "equipment_tag_32-R-004A/B_left",
+      "bbox": [
+        0.037,
+        0.4107,
+        0.0622,
+        0.4152
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/07_P32_R_004AB.jpg",
+      "sha256": "f268e21c92cc202ae8c0bd9a45bb24a7c9ad9af515dff09fa67d3230b84ec8a1"
+    },
+    {
+      "id": "P32_E_007",
+      "purpose": "equipment_tag_32-E-007_centre",
+      "bbox": [
+        0.55,
+        0.4878,
+        0.5802,
+        0.4943
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/08_P32_E_007.jpg",
+      "sha256": "c95536391dd89dc4cddd2883f49c8fd6e80b7a525539e7fe8cc86fb85d7f6300"
+    },
+    {
+      "id": "P32_P_008AB_RIGHT",
+      "purpose": "equipment_tag_32-P-008A/B_right",
+      "bbox": [
+        0.8354,
+        0.381,
+        0.8558,
+        0.3847
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/09_P32_P_008AB_RIGHT.jpg",
+      "sha256": "93b2c52f4082f2e1947098c103d4c481998e0cd1b57a210abf2fd6c777741a18"
+    },
+    {
+      "id": "P32_CALL_50_023_A",
+      "purpose": "callout_32-50-023_upper_left",
+      "bbox": [
+        0.0472,
+        0.0865,
+        0.0676,
+        0.091
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/10_P32_CALL_50_023_A.jpg",
+      "sha256": "849edde4ebe659a7e73e0a459c307845050cfe763f9bdc5a0aea98503fc9d605"
+    },
+    {
+      "id": "P32_CALL_50_023_B",
+      "purpose": "callout_32-50-023_left",
+      "bbox": [
+        0.0472,
+        0.1153,
+        0.0676,
+        0.1198
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/11_P32_CALL_50_023_B.jpg",
+      "sha256": "81f253de0c4381d0e4b367c7978a42fedd6155bcce8aac5a8b28214d91f19c4a"
+    },
+    {
+      "id": "P32_CALL_50_023_C",
+      "purpose": "callout_32-50-023_left_lower",
+      "bbox": [
+        0.0472,
+        0.1473,
+        0.0676,
+        0.1518
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/12_P32_CALL_50_023_C.jpg",
+      "sha256": "39cc598b6cd9520020ac0f70df95ce1cc1eb006f9056065ba901e292c4773224"
+    },
+    {
+      "id": "P32_CALL_50_025",
+      "purpose": "callout_32-50-025_left",
+      "bbox": [
+        0.0472,
+        0.3974,
+        0.0676,
+        0.4016
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/13_P32_CALL_50_025.jpg",
+      "sha256": "9fe86b52f5cce35821bc4c0e5f3908c6d25e25ae70869f3196aa911012e050e8"
+    },
+    {
+      "id": "P32_CALL_50_067",
+      "purpose": "callout_32-50-067_right_upper",
+      "bbox": [
+        0.7922,
+        0.1054,
+        0.8126,
+        0.1099
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/14_P32_CALL_50_067.jpg",
+      "sha256": "641d007a18651c29453072d0bb6b5e196461d342274cf3aa3904c37d2401c638"
+    },
+    {
+      "id": "P32_CALL_50_046",
+      "purpose": "callout_32-50-046_right",
+      "bbox": [
+        0.7938,
+        0.1441,
+        0.8142,
+        0.1484
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/15_P32_CALL_50_046.jpg",
+      "sha256": "ec3b8f9161f765240723826af40d95349f3662863e4a74f2bfe748d74e0c3806"
+    },
+    {
+      "id": "P32_CALL_50_062",
+      "purpose": "callout_32-50-062_right_lower",
+      "bbox": [
+        0.7922,
+        0.1764,
+        0.8126,
+        0.1809
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_32/16_P32_CALL_50_062.jpg",
+      "sha256": "2a1984c281c9e8308d4c87d037ef7f7704a61e489ca6912c57a05e82f7c9ef33"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P32-C-50-023-A",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-023",
+      "line_identifier": "callout upper left",
+      "source_regions": [
+        "P32_CALL_50_023_A"
+      ],
+      "bbox": [
+        0.0472,
+        0.0865,
+        0.0676,
+        0.091
+      ],
+      "confidence": 0.82,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-023' (OCR conf 82). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-023-B",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-023",
+      "line_identifier": "callout left",
+      "source_regions": [
+        "P32_CALL_50_023_B"
+      ],
+      "bbox": [
+        0.0472,
+        0.1153,
+        0.0676,
+        0.1198
+      ],
+      "confidence": 0.79,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-023' (OCR conf 79). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-023-C",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-023",
+      "line_identifier": "callout left lower",
+      "source_regions": [
+        "P32_CALL_50_023_C"
+      ],
+      "bbox": [
+        0.0472,
+        0.1473,
+        0.0676,
+        0.1518
+      ],
+      "confidence": 0.83,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-023' (OCR conf 83). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-025",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-025",
+      "line_identifier": "callout left",
+      "source_regions": [
+        "P32_CALL_50_025"
+      ],
+      "bbox": [
+        0.0472,
+        0.3974,
+        0.0676,
+        0.4016
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-025' (OCR conf 80). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-067",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-067",
+      "line_identifier": "callout right upper",
+      "source_regions": [
+        "P32_CALL_50_067"
+      ],
+      "bbox": [
+        0.7922,
+        0.1054,
+        0.8126,
+        0.1099
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-067' (OCR conf 90). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-046",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-046",
+      "line_identifier": "callout right",
+      "source_regions": [
+        "P32_CALL_50_046"
+      ],
+      "bbox": [
+        0.7938,
+        0.1441,
+        0.8142,
+        0.1484
+      ],
+      "confidence": 0.89,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-046' (OCR conf 89). Its drawing is not mapped in source_map, and direction is unknown."
+    },
+    {
+      "id": "P32-C-50-062",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-062",
+      "line_identifier": "callout right lower",
+      "source_regions": [
+        "P32_CALL_50_062"
+      ],
+      "bbox": [
+        0.7922,
+        0.1764,
+        0.8126,
+        0.1809
+      ],
+      "confidence": 0.79,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout '32-50-062' (OCR conf 79). Its drawing is not mapped in source_map, and direction is unknown."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P32-E-P-008AB-TOP",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-P-008A/B",
+      "source_regions": [
+        "P32_P_008AB_TOP"
+      ],
+      "bbox": [
+        0.4172,
+        0.0401,
+        0.4596,
+        0.0466
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump label '32-P-008A/B' (OCR conf 70, at the endpoint threshold) at the top centre. The A/B routes are not traced."
+    },
+    {
+      "id": "P32-E-P-008AB-RIGHT",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-P-008A/B",
+      "source_regions": [
+        "P32_P_008AB_RIGHT"
+      ],
+      "bbox": [
+        0.8354,
+        0.381,
+        0.8558,
+        0.3847
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump label '32-P-008A/B' (OCR conf 85) at the right. This is a second, separately positioned reading of the same tag family. Its connection to the top-centre instance is not established."
+    },
+    {
+      "id": "P32-E-P-030AB",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-P-030A/B",
+      "source_regions": [
+        "P32_P_030AB"
+      ],
+      "bbox": [
+        0.0588,
+        0.1552,
+        0.084,
+        0.1594
+      ],
+      "confidence": 0.89,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump label '32-P-030A/B' (OCR conf 89) at the upper left. Its routes are not traced."
+    },
+    {
+      "id": "P32-E-C-004",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-C-004",
+      "source_regions": [
+        "P32_C_004"
+      ],
+      "bbox": [
+        0.175,
+        0.2482,
+        0.201,
+        0.2544
+      ],
+      "confidence": 0.72,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-C-004' (OCR conf 72) at the left centre. Its process lines are not traced."
+    },
+    {
+      "id": "P32-E-MX-O11",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-MX-O11",
+      "source_regions": [
+        "P32_MX_O11"
+      ],
+      "bbox": [
+        0.3518,
+        0.2533,
+        0.384,
+        0.2598
+      ],
+      "confidence": 0.73,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Mixer label read as '32-MX-O11' (OCR conf 73). The 'O' is a probable OCR error for a digit, and the tag is recorded as read without correction."
+    },
+    {
+      "id": "P32-E-E-007AB",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-E-007A/B",
+      "source_regions": [
+        "P32_E_007AB"
+      ],
+      "bbox": [
+        0.8354,
+        0.3522,
+        0.8558,
+        0.3559
+      ],
+      "confidence": 0.83,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Exchanger label '32-E-007A/B' (OCR conf 83) at the right. Its routes are not traced."
+    },
+    {
+      "id": "P32-E-F-024AB",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-F-024A/B",
+      "source_regions": [
+        "P32_F_024AB"
+      ],
+      "bbox": [
+        0.8354,
+        0.4129,
+        0.8562,
+        0.4166
+      ],
+      "confidence": 0.89,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Filter label '32-F-024A/B' (OCR conf 89) at the right. Its routes are not traced."
+    },
+    {
+      "id": "P32-E-R-004AB",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-R-004A/B",
+      "source_regions": [
+        "P32_R_004AB"
+      ],
+      "bbox": [
+        0.037,
+        0.4107,
+        0.0622,
+        0.4152
+      ],
+      "confidence": 0.77,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Reactor label '32-R-004A/B' (OCR conf 77) at the left. Its routes are not traced."
+    },
+    {
+      "id": "P32-E-E-007",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-E-007",
+      "source_regions": [
+        "P32_E_007"
+      ],
+      "bbox": [
+        0.55,
+        0.4878,
+        0.5802,
+        0.4943
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Exchanger label '32-E-007' (OCR conf 70, at the endpoint threshold) at the centre. Its routes are not traced."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P32-U001-P008AB-PUMP-ROUTES",
+      "kind": "process",
+      "visible_path_evidence": "Pump pair 32-P-008A/B is labelled at two positions (top centre, conf 70; right, conf 85). The routes from both are visibly drawn but not traced.",
+      "source_regions": [
+        "P32_P_008AB_TOP",
+        "P32_P_008AB_RIGHT"
+      ],
+      "blocking_reason": "needs-coordinate-review: the two readings may or may not be the same pump. Continuity, manifold versus serial flow, and direction are not established."
+    },
+    {
+      "id": "P32-U002-E007-E007AB-PROCESS",
+      "kind": "process",
+      "visible_path_evidence": "Exchanger tags 32-E-007 (centre, conf 70) and 32-E-007A/B (right, conf 83) are visibly drawn with process lines between them.",
+      "source_regions": [
+        "P32_E_007",
+        "P32_E_007AB"
+      ],
+      "blocking_reason": "needs-coordinate-review: continuity between the two exchanger groups and their shared or serial arrangement are not established."
+    },
+    {
+      "id": "P32-U003-R004AB-F024AB-PROCESS",
+      "kind": "process",
+      "visible_path_evidence": "Reactor 32-R-004A/B (left) and filter 32-F-024A/B (right) have visible process routes across the sheet.",
+      "source_regions": [
+        "P32_R_004AB",
+        "P32_F_024AB"
+      ],
+      "blocking_reason": "needs-coordinate-review: the routes are long and cross other equipment. Continuity, serial flow and direction are not established."
+    },
+    {
+      "id": "P32-U004-SIGNALS",
+      "kind": "signal",
+      "visible_path_evidence": "Instrument and control signal lines are visible across the upper half of the sheet.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal endpoints are not measured at the endpoint threshold. Signal tracing is not performed on this page."
+    },
+    {
+      "id": "P32-U005-TITLE-BLOCK-CONFLICT",
+      "kind": "identifier",
+      "visible_path_evidence": "The title block visually reads 01990-32-50-026. It is not OCR-confirmed, and the canonical source identity is 222-32-50-026.",
+      "source_regions": [],
+      "blocking_reason": "Identifier conflict recorded only. 01990-32-50-026 and 222-32-50-026 are not treated as equivalent."
+    }
+  ]
+}

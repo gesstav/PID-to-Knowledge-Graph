@@ -1,0 +1,74 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 10,
+  "region_label": "Lower-left: B.L. start-up naphtha line from refinery (off-sheet reference), V-008 lower nozzles with 2-inch valves, LT-216A/B/C and LAHH-216 signal lines",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [104, 2891, 1500, 3508],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; LEFT_AND_BOTTOM_EDGES_ARE_DRAWING_FRAME; RIGHT_EDGE_AT_X1500_IS_REGION_11_CUT",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "route-first native-raster review: single-column ink scans of page.png on all four region edges (threshold <128), 1:1 crop viewed. Endpoint bboxes are visual estimates. Flow directions and junctions not inferred. Off-sheet B.L. reference recorded as a reference only.",
+  "plan_corrections": [
+    "Left edge x=104 and bottom edge y=3508 coincide with the drawing frame; no process contacts there. The bounds are kept.",
+    "Region 7 recorded only 3 of its bottom-edge runs (x 298, 1243, 1382). Region 10 top-edge runs at x 641, 929, 970, 1015 and 1259 are not in Region 7's handoffs. Region 7 is frozen, so these are recorded here as unmatched boundary runs rather than by editing Region 7."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R10-E01", "kind": "line_top_contact", "label": "3-PL-3204253 BA21 down leg (vertical, top edge)", "bbox_px": [292, 2891, 304, 2990], "binding": "3-PL-3204253 BA21 (Region 7 H_BOTTOM_298_2891)", "note": "Continues down to EBV(B) and the B.L. line. Identity vs the B.L. box line 3-PL-7002081-BA21 is not merged."},
+    {"endpoint_id": "P48-R10-E02", "kind": "valve_EBV_B", "label": "EBV(B) valve on the B.L. line", "bbox_px": [290, 3108, 312, 3152], "binding": "EBV(B)", "note": "Valve symbol only; no open/closed or flow direction inferred."},
+    {"endpoint_id": "P48-R10-E03", "kind": "off_sheet_reference", "label": "B.L. box: DWG 01990-70-50-002 SH.1/2, LINE 3\"-PL-7002081-BA21", "bbox_px": [194, 3257, 404, 3341], "binding": "off-sheet reference (not on this sheet)", "note": "Reference only. Not a topology edge. Kept for the cross-sheet queue."},
+    {"endpoint_id": "P48-R10-E04", "kind": "branch_3_4_inch_valve", "label": "3/4-inch branch (upper)", "bbox_px": [319, 2961, 404, 2981], "binding": "3/4 inch branch, no destination tag", "note": "Terminates at a valve symbol inside the region."},
+    {"endpoint_id": "P48-R10-E05", "kind": "branch_3_4_inch_valve", "label": "3/4-inch branch (lower)", "bbox_px": [319, 3016, 404, 3036], "binding": "3/4 inch branch, no destination tag", "note": "Terminates at a valve symbol inside the region."},
+    {"endpoint_id": "P48-R10-E06", "kind": "equipment_drum", "label": "32-V-008 drum lower shell and nozzles", "bbox_px": [634, 2891, 994, 3128], "binding": "V-008 (drum-side, not traced)", "note": "Drum outline crossing the top edge is a boundary crossing, not a route."},
+    {"endpoint_id": "P48-R10-E07", "kind": "valve_2in_nozzle", "label": "2-inch valve (top nozzle)", "bbox_px": [1004, 2896, 1034, 2916], "binding": "2-inch nozzle valve", "note": "Drum-side nozzle valve; line size from the 2 inch label only."},
+    {"endpoint_id": "P48-R10-E08", "kind": "valve_2in_nozzle", "label": "2-inch valve (middle nozzle)", "bbox_px": [1004, 3021, 1034, 3039], "binding": "2-inch nozzle valve", "note": "Connects to LT-216A DP tap per visual route; not verified beyond the drum-side crop."},
+    {"endpoint_id": "P48-R10-E09", "kind": "valve_2in_nozzle", "label": "2-inch valve (lower nozzle)", "bbox_px": [1004, 3069, 1034, 3086], "binding": "2-inch nozzle valve", "note": "Connects toward LT-216B per visual route."},
+    {"endpoint_id": "P48-R10-E10", "kind": "valve_2in_nozzle", "label": "2-inch valve (bottom nozzle)", "bbox_px": [1004, 3104, 1034, 3123], "binding": "2-inch nozzle valve", "note": "Bottom nozzle; no destination tag in this region."},
+    {"endpoint_id": "P48-R10-E11", "kind": "instrument_LT", "label": "LT-216A", "bbox_px": [1039, 2941, 1114, 3016], "binding": "LT-216A", "note": "Instrument bubble; DP tap."},
+    {"endpoint_id": "P48-R10-E12", "kind": "instrument_LT", "label": "LT-216B", "bbox_px": [1124, 2991, 1199, 3066], "binding": "LT-216B", "note": "Instrument bubble; DP tap."},
+    {"endpoint_id": "P48-R10-E13", "kind": "instrument_LT", "label": "LT-216C", "bbox_px": [1219, 2891, 1294, 2966], "binding": "LT-216C", "note": "Instrument bubble touching the top edge. The vertical at x 1259 is recorded as an unmatched top run; no connection to Region 7 is inferred."},
+    {"endpoint_id": "P48-R10-E14", "kind": "instrument_LAHH", "label": "LAHH 216 (CRIT) with sight line", "bbox_px": [1359, 3091, 1449, 3156], "binding": "LAHH 216 CRIT", "note": "Signal line leaves to the right edge."},
+    {"endpoint_id": "P48-R10-E15", "kind": "signal_dashed_right", "label": "LSHHC / LSHHA / LSHHB dashed signal lines", "bbox_px": [1440, 2955, 1500, 3000], "binding": "LSHHC, LSHHA, LSHHB (dashed, to Region 11)", "note": "Three dashed signal lines at the right edge (scan y 2962, 2977, 2992)."},
+    {"endpoint_id": "P48-R10-E16", "kind": "annotation_frame", "label": "drawing frame / grid", "bbox_px": [104, 3480, 1500, 3508], "binding": "frame (annotation only)", "note": "Zone grid line at the bottom and the right-edge grid runs at y 3482 and 3506. Not process."}
+  ],
+  "routes": [
+    {"route_id": "P48-R10-R01", "lines": ["3-PL-3204253 BA21 down leg", "B.L. line"], "from": "P48-R10-E01 top contact", "to": "P48-R10-E02 EBV(B) then P48-R10-E03 B.L. box (off-sheet)", "status": "VISIBLE_CONTINUATION_TO_OFF_SHEET_REFERENCE", "flow_evidence": "Vertical line through EBV(B) and a check valve down to the B.L. box. Identity change to 3-PL-7002081-BA21 at the box is recorded, not merged."},
+    {"route_id": "P48-R10-R02", "lines": ["2-inch drum nozzle line to LT-216A/B"], "from": "P48-R10-E07/E08/E09 nozzle valves", "to": "P48-R10-E11/E12 LT-216A/B DP taps", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Drawn 2-inch lines and dashed impulse lines to the LT bubbles; the solid/dashed split is not resolved beyond the crop."},
+    {"route_id": "P48-R10-R03", "lines": ["LT-216C vertical"], "from": "P48-R10-E13 LT-216C", "to": "unresolved (drawn down to the lower horizontal)", "status": "UNRESOLVED_CONTINUATION", "flow_evidence": "Vertical at x~1259 runs from the LT-216C bubble down to a horizontal; top-edge contact at x 1259 is unmatched."},
+    {"route_id": "P48-R10-R04", "lines": ["LSHHC", "LSHHA", "LSHHB"], "from": "LT-216A/B/C", "to": "P48-R10-E15 right edge (Region 11)", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Dashed signal lines to the right edge at y 2962, 2977, 2992."},
+    {"route_id": "P48-R10-R05", "lines": ["LAHH 216 sight line"], "from": "P48-R10-E14", "to": "right edge at y 3120/3128 (Region 11)", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Horizontal signal to the right edge."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_298_2891", "line": "3-PL-3204253 BA21 down leg", "boundary": "top", "boundary_px": [298, 2891], "to_region": 7, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 7 H_BOTTOM_298_2891 (same x, same line)."},
+    {"handoff_id": "H_TOP_641_2891", "line": "drum outline crossing (not a route)", "boundary": "top", "boundary_px": [641, 2891], "to_region": 7, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Region 7 recorded no bottom handoff at x~642 (its scan run at 538-539 region-relative is not in the review). Drum outline, not a process route."},
+    {"handoff_id": "H_TOP_929_2891", "line": "drum outline crossing (not a route)", "boundary": "top", "boundary_px": [929, 2891], "to_region": 7, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Scan run at region-relative 825-826 (page 929) is not in Region 7 handoffs. Drum outline."},
+    {"handoff_id": "H_TOP_971_2891", "line": "drum nozzle line (candidate)", "boundary": "top", "boundary_px": [971, 2891], "to_region": 7, "status": "UNMATCHED_CANDIDATE", "evidence": "Scan run at page 971 (region-relative 866-868 in Region 7). Not recorded in Region 7."},
+    {"handoff_id": "H_TOP_1015_2891", "line": "drum nozzle line (candidate)", "boundary": "top", "boundary_px": [1015, 2891], "to_region": 7, "status": "UNMATCHED_CANDIDATE", "evidence": "Scan run at page 1015 (region-relative 911-912 in Region 7). Not recorded in Region 7."},
+    {"handoff_id": "H_TOP_1241_2891", "line": "drum outline crossing", "boundary": "top", "boundary_px": [1241, 2891], "to_region": 7, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 7 H_BOTTOM_1243_2891 (2 px scan difference). Drum outline; Region 7 marked it UNRESOLVED_BOUNDARY_RECONCILE."},
+    {"handoff_id": "H_TOP_1259_2891", "line": "LT-216C vertical", "boundary": "top", "boundary_px": [1259, 2891], "to_region": 7, "status": "UNMATCHED_CANDIDATE", "evidence": "Scan run at page 1259 (region-relative 1155-1156 in Region 7). Not recorded in Region 7; may be the LT-216C bubble top, not a route."},
+    {"handoff_id": "H_TOP_1382_2891", "line": "MID VALUE leader (candidate)", "boundary": "top", "boundary_px": [1382, 2891], "to_region": 7, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 7 H_BOTTOM_1382_2891 (MID VALUE leader, candidate)."},
+    {"handoff_id": "H_RIGHT_1500_2962", "line": "LSHHC dashed signal", "boundary": "right", "boundary_px": [1500, 2962], "to_region": 11, "status": "CONFIRMED_CONTINUATION", "evidence": "Right-edge scan run at y 2962. Matches Region 11 when reviewed."},
+    {"handoff_id": "H_RIGHT_1500_2977", "line": "LSHHA dashed signal", "boundary": "right", "boundary_px": [1500, 2977], "to_region": 11, "status": "CONFIRMED_CONTINUATION", "evidence": "Right-edge scan run at y 2977."},
+    {"handoff_id": "H_RIGHT_1500_2992", "line": "LSHHB dashed signal", "boundary": "right", "boundary_px": [1500, 2992], "to_region": 11, "status": "CONFIRMED_CONTINUATION", "evidence": "Right-edge scan run at y 2992."},
+    {"handoff_id": "H_RIGHT_1500_3124", "line": "LAHH 216 sight line", "boundary": "right", "boundary_px": [1500, 3124], "to_region": 11, "status": "CANDIDATE_UNVERIFIED", "evidence": "Right-edge scan runs at y 3120 and 3128 (one line). Continues to the right edge; identity to be verified in Region 11."}
+  ],
+  "not_handoffs": [
+    "Left edge x=104: drawing frame only (scan run at y 2891 is the corner).",
+    "Bottom edge y=3508: drawing frame and zone grid.",
+    "Right-edge runs y 3482 and 3506: zone grid lines.",
+    "Top-edge runs at 1288-1295 (region-relative 1281-1295 in Region 7): LT-216C bubble and LSHHC text, not handoffs."
+  ],
+  "unresolved_routes": [
+    "B.L. line identity: on-sheet 3-PL-3204253 BA21 (Region 7) vs B.L. box 3\"-PL-7002081-BA21 (off-sheet reference). Not merged. The off-sheet drawing 01990-70-50-002 is not in this batch.",
+    "2-inch nozzle valves to LT-216A/B: solid/dashed split not resolved beyond the crop.",
+    "LT-216C vertical at x 1259: destination not resolved.",
+    "Drum outline crossings at x 641, 929 (top edge): Region 7 did not record them. Not treated as routes.",
+    "3/4-inch branches (y 2961-2981, 3016-3036): no destination tag in this region."
+  ],
+  "annotations_not_routes": [
+    "Drawing frame and zone grid (left, bottom and right edges)."
+  ],
+  "restart_point": "Region 10 persisted and validated. Next: Region 11 [1500,2891,2826,3508] (confirm bounds first). Region 11 must check the right-edge handoffs at y 2962, 2977, 2992 and 3124 from Region 10."
+}

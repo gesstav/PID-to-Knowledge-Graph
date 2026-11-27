@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "page": 48,
+  "drawing_number": "01990-32-50-042",
+  "artifact_scope": "UNRESOLVED_EVIDENCE_INDEX_NOT_APPROVED",
+  "policy": "Each entry keeps an identity, a boundary or route question, or a flag unresolved. Nothing is resolved by equal text, equal tag, or touching geometry. Detailed pair, label, identity, boundary and unpaired records live in regions/page_048_reconciliation.json and are referenced by ID here, not repeated. Frozen Region 4 and Region 7 are not modified.",
+  "reconciliation_refs": "regions/page_048_reconciliation.json",
+  "queue_refs": "regions/page_048_cross_sheet_resolution_queue.json",
+  "items": [
+    {"evidence_id": "P48-UE-001", "category": "IDENTITY_CONFLICT", "ref": "I01", "summary": "Region 2 riser 18in/58 vs 14-CR-3204220-AA58 remain unresolved. Not equated.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-002", "category": "IDENTITY_CONFLICT", "ref": "I02", "summary": "Region 9 24-inch PZ line vs Region 6 24-PG line. Pairing P26/P27 is coordinate-only. Not equated.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-003", "category": "IDENTITY_CONFLICT", "ref": "I03", "summary": "Region 10 B.L. on-sheet 3-PL-3204253 BA21 vs off-sheet box 3\"-PL-7002081-BA21 (DWG 01990-70-50-002). Not equated.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-004", "category": "IDENTITY_CONFLICT", "ref": "I04", "summary": "Region 10 LT-216A/B/C split. Tap chains are visual only; no identity is assigned.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-005", "category": "IDENTITY_CONFLICT", "ref": "I05", "summary": "Region 4/5 boundary at x=1500 (1487 vs 1504). Region 4 is frozen and not modified. Mismatch preserved.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-006", "category": "LABEL_CONFLICT", "ref": "L01", "summary": "Region 11 right-edge records at y>=2891 are labelled to_region 9 but lie on the Region 12 boundary. Regions not edited.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-007", "category": "LABEL_CONFLICT", "ref": "L02", "summary": "to_region labels 'lower' used in Regions 2 and 3 instead of region numbers.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-008", "category": "LABEL_CONFLICT", "ref": "L03", "summary": "Region 1 to_region is string '2' instead of integer. Value treated as Region 2.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-009", "category": "BOUNDARY_GAP", "ref": "G01-G05", "summary": "Boundary records without a matching opposite-side record. Preserved for page-level review. No handoff is manufactured.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-010", "category": "UNPAIRED_RUNS", "ref": "U01-U19", "summary": "Unpaired handoff records, including Region 10 runs at 641, 929, 971, 1015 and 1259 and Region 12 at x=2904. Not paired by coordinate alone.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-011", "category": "AMBIGUOUS_RECORD", "ref": "A01", "summary": "One record could pair with two opposite-side candidates. Left ambiguous.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-012", "category": "PAGE_LOCAL_FLAG", "ref": "flag 59", "summary": "Flag 59 at Region 11 and Region 12 (twice). Flags are page-local. No cross-sheet identity is inferred.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-013", "category": "PAGE_LOCAL_FLAG", "ref": "flag 26", "summary": "Flag 26 at Region 12 (twice). Flags are page-local.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-014", "category": "ASSUMPTION_NOT_CONFIRMED", "ref": "drum/hatching", "summary": "Drum-side symbols and hatching are not traced. Dashed lines beside solid lines are treated as tracing or insulation, not routes. Not confirmed.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-015", "category": "MEASUREMENT", "ref": "bbox estimates", "summary": "Many bboxes are visual estimates. Scan values may differ by 1-8 px. Estimates remain classified as estimates.", "status": "UNRESOLVED"},
+    {"evidence_id": "P48-UE-016", "category": "DEFERRED_CROSS_SHEET", "ref": "P48-XS-001..031", "summary": "31 deferred cross-sheet queue items. 13 off-sheet and reference items; 18 numbered connector boxes. No identity assigned.", "status": "DEFERRED"}
+  ]
+}

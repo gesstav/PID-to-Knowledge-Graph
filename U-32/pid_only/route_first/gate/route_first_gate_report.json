@@ -1,0 +1,1519 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    7,
+    11,
+    30,
+    33
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 7,
+      "drawing_number": "222-32-50-005",
+      "canonical_drawing": "222-32-50-005",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 3,
+        "signals": 2,
+        "connectors": 3,
+        "endpoints": 3,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 2,
+        "candidate_edges": 3,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 3
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "32-C-001",
+          "EBV-004",
+          "IS-001"
+        ],
+        "spatial_unmeasured_connectors": [
+          "OPC_P7_32-50-003_SCRUBBER_BOTTOMS",
+          "OPC_P7_32-50-006_XV001",
+          "OPC_P7_32-50-006_XV002"
+        ],
+        "identifier": [
+          "no source_identity block recording canonical source"
+        ],
+        "connectors_unpaired": [
+          "OPC_P7_32-50-003_SCRUBBER_BOTTOMS",
+          "OPC_P7_32-50-006_XV001",
+          "OPC_P7_32-50-006_XV002"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P7-R001-C001-BOTTOMS-TO-32-50-003",
+          "page": 7,
+          "type": "CONTINUES_ON",
+          "from": "32-C-001",
+          "to": "OPC_P7_32-50-003_SCRUBBER_BOTTOMS",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "spatial: endpoint 32-C-001 bbox not native-measured",
+            "connector OPC_P7_32-50-003_SCRUBBER_BOTTOMS off-page partner not reciprocally paired",
+            "spatial: connector OPC_P7_32-50-003_SCRUBBER_BOTTOMS not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "16\"-PL-3200503-BG51",
+            "service": "PL",
+            "direction": "shown",
+            "direction_evidence": "Printed slope arrow/flow mark points toward the 32-50-003 continuation.",
+            "confidence": 0.94,
+            "evidence_note": "Continuous native line follows from the 32-C-001 bottoms nozzle through the inline valve to the printed off-page flag; the remote A/B filter arrangement is not modeled as a serial path.",
+            "endpoints": [
+              {
+                "id": "32-C-001",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": "equipment",
+                "tag": "32-C-001",
+                "bbox": [
+                  0.47,
+                  0.43,
+                  0.69,
+                  0.78
+                ],
+                "source_regions": [
+                  "P7_REACTOR_BOTTOMS",
+                  "P7_REACTOR_OVERHEAD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The reactor/scrubber vessel symbol and printed tag 32-C-001 are visible in the native drawing; the candidate-first inventory omitted it.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "OPC_P7_32-50-003_SCRUBBER_BOTTOMS",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  0.02,
+                  0.76,
+                  0.14,
+                  0.84
+                ],
+                "source_regions": [
+                  "P7_REACTOR_BOTTOMS"
+                ],
+                "native_measured": false,
+                "off_page": true,
+                "evidence_note": "The printed drawing reference and destination identify the remote A/B filter continuation.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P7-S001-IS001-TO-XV001",
+          "page": 7,
+          "type": "CONTROLS",
+          "from": "IS-001",
+          "to": "OPC_P7_32-50-006_XV001",
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "CONTROLS direction unknown",
+            "spatial: endpoint IS-001 bbox not native-measured",
+            "connector OPC_P7_32-50-006_XV001 off-page partner not reciprocally paired",
+            "spatial: connector OPC_P7_32-50-006_XV001 not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "control signal",
+            "direction": "unknown",
+            "direction_evidence": "Signal style and endpoint labels are visible; no complete unambiguous arrow direction is retained.",
+            "confidence": 0.9,
+            "evidence_note": "A dashed signal path is followed independently from the process piping to the printed XV-001 continuation.",
+            "endpoints": [
+              {
+                "id": "IS-001",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": "instrument",
+                "tag": "IS-001",
+                "bbox": [
+                  0.78,
+                  0.17,
+                  0.82,
+                  0.21
+                ],
+                "source_regions": [
+                  "P7_REACTOR_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The printed IS-001 control symbol is visible at the origin of two dashed continuation routes.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "OPC_P7_32-50-006_XV001",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  0.79,
+                  0.3,
+                  0.86,
+                  0.36
+                ],
+                "source_regions": [
+                  "P7_REACTOR_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": true,
+                "evidence_note": "The signal continuation is explicitly printed TO XV-001 and references drawing 32-50-006.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P7-S002-IS001-TO-XV002",
+          "page": 7,
+          "type": "CONTROLS",
+          "from": "IS-001",
+          "to": "OPC_P7_32-50-006_XV002",
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "CONTROLS direction unknown",
+            "spatial: endpoint IS-001 bbox not native-measured",
+            "connector OPC_P7_32-50-006_XV002 off-page partner not reciprocally paired",
+            "spatial: connector OPC_P7_32-50-006_XV002 not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "control signal",
+            "direction": "unknown",
+            "direction_evidence": "Signal style and endpoint labels are visible; no complete unambiguous arrow direction is retained.",
+            "confidence": 0.9,
+            "evidence_note": "A second independent dashed signal continuation is explicitly labeled for XV-002.",
+            "endpoints": [
+              {
+                "id": "IS-001",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": "instrument",
+                "tag": "IS-001",
+                "bbox": [
+                  0.78,
+                  0.17,
+                  0.82,
+                  0.21
+                ],
+                "source_regions": [
+                  "P7_REACTOR_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The printed IS-001 control symbol is visible at the origin of two dashed continuation routes.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "OPC_P7_32-50-006_XV002",
+                "page": 7,
+                "drawing": "222-32-50-005",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  0.79,
+                  0.38,
+                  0.86,
+                  0.44
+                ],
+                "source_regions": [
+                  "P7_REACTOR_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": true,
+                "evidence_note": "The second dashed signal continuation is explicitly printed TO XV-002 and references drawing 32-50-006.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "admitted_nodes": []
+    },
+    {
+      "page": 11,
+      "drawing_number": "222-32-50-009",
+      "canonical_drawing": "222-32-50-009",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 9,
+        "signals": 5,
+        "connectors": 26,
+        "endpoints": 19,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 8,
+        "candidate_edges": 4,
+        "admitted_edges": 0,
+        "rejected_edges": 1,
+        "unresolved_edges": 3
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "32-R-002-HEATER",
+          "FC-024",
+          "FE-024",
+          "FT-024",
+          "FV-024A",
+          "FV-024B",
+          "HS-008",
+          "IS-651",
+          "PDI-029",
+          "PDI-038",
+          "PDT-029",
+          "PDT-030",
+          "PDT-038",
+          "PI-039",
+          "PSV-012",
+          "PT-039",
+          "RD-021E",
+          "XV-008",
+          "XV-009"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P11-C002-32-50-007-HOT-COKE",
+          "P11-C003-32-50-007-TO-COLD-COKE",
+          "P11-C007-14-MEDIUM-PRESSURE-STEAM",
+          "P11-C008-14-HEATER-EMERGENCY-STEAM",
+          "P11-C020-32-50-011-OVERHEAD-RETURN",
+          "P11-C023-32-50-010-TO-TV063",
+          "P11-C024-32-50-012-FROM-FC-034",
+          "P11-C026-32-50-062-PRESSURE-SIGNAL"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P11-C001-32-50-007-COLD-COKE",
+          "P11-C002-32-50-007-HOT-COKE",
+          "P11-C003-32-50-007-TO-COLD-COKE",
+          "P11-C004-32-50-006-PDI-CONN-1",
+          "P11-C005-32-50-006-PDI-CONN-2",
+          "P11-C006-32-50-006-PDI-CONN-3",
+          "P11-C007-14-MEDIUM-PRESSURE-STEAM",
+          "P11-C008-14-HEATER-EMERGENCY-STEAM",
+          "P11-C009-46-BFW",
+          "P11-C010-32-50-013-SHT2-GASIFIER-FEED",
+          "P11-C011-32-50-019-HEATER-OVERHEAD-GAS",
+          "P11-C012-32-50-013-SHT1-COKE-RETURN",
+          "P11-C013-32-50-020-IS301-A",
+          "P11-C014-32-50-012-HEATED-AIR",
+          "P11-C015-32-50-020-IS301-B",
+          "P11-C016-32-50-013-PDT-062",
+          "P11-C017-32-50-014-DILUTE-PHASE",
+          "P11-C018-32-50-012-PDT-052",
+          "P11-C019-32-50-013-HV-008",
+          "P11-C020-32-50-011-OVERHEAD-RETURN",
+          "P11-C021-32-50-012-PDT-058A",
+          "P11-C022-32-50-010-QUENCH-CIRCULATION",
+          "P11-C023-32-50-010-TO-TV063",
+          "P11-C024-32-50-012-FROM-FC-034",
+          "P11-C025-32-50-012-COKE-FROM-BN002",
+          "P11-C026-32-50-062-PRESSURE-SIGNAL"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P11-S001-PDT029-PDI029",
+          "page": 11,
+          "type": "CONNECTED_TO",
+          "from": "PDT-029",
+          "to": "PDI-029",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "spatial: endpoint PDT-029 bbox not native-measured",
+            "spatial: endpoint PDI-029 bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "signal",
+            "service": "SIGNAL",
+            "direction": "unknown",
+            "direction_evidence": "Dashed line with no arrowhead.",
+            "confidence": 0.8,
+            "evidence_note": "Direct dashed link between the transmitter and indicator pair.",
+            "endpoints": [
+              {
+                "id": "PDT-029",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PDT-029",
+                "bbox": [
+                  0.327,
+                  0.146,
+                  0.337,
+                  0.158
+                ],
+                "source_regions": [
+                  "P11_TL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PDT 029 pressure transmitter on the cyclone overhead line, NOTE 2 applies.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "PDI-029",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PDI-029",
+                "bbox": [
+                  0.302,
+                  0.145,
+                  0.311,
+                  0.158
+                ],
+                "source_regions": [
+                  "P11_TL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PDI 029 indicator paired with PDT 029.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P11-S002-PT039-PI039",
+          "page": 11,
+          "type": "CONNECTED_TO",
+          "from": "PT-039",
+          "to": "PI-039",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "spatial: endpoint PT-039 bbox not native-measured",
+            "spatial: endpoint PI-039 bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "signal",
+            "service": "SIGNAL",
+            "direction": "unknown",
+            "direction_evidence": "No arrowhead on the link.",
+            "confidence": 0.75,
+            "evidence_note": "PT 039 and PI 039 are drawn as a pair on the 5CN tap line.",
+            "endpoints": [
+              {
+                "id": "PT-039",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PT-039",
+                "bbox": [
+                  0.566,
+                  0.228,
+                  0.575,
+                  0.239
+                ],
+                "source_regions": [
+                  "P11_TR"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PT 039 circle on the 5CN tap line, NOTE 2 applies.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "PI-039",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PI-039",
+                "bbox": [
+                  0.589,
+                  0.229,
+                  0.5975,
+                  0.2395
+                ],
+                "source_regions": [
+                  "P11_TR"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PI 039 indicator paired with PT 039 by the local tap.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P11-S003-PDT038-PDI038",
+          "page": 11,
+          "type": "CONNECTED_TO",
+          "from": "PDT-038",
+          "to": "PDI-038",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "spatial: endpoint PDT-038 bbox not native-measured",
+            "spatial: endpoint PDI-038 bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "signal",
+            "service": "SIGNAL",
+            "direction": "unknown",
+            "direction_evidence": "Dashed line with no arrowhead.",
+            "confidence": 0.75,
+            "evidence_note": "Dashed link pairs PDT 038 with PDI 038.",
+            "endpoints": [
+              {
+                "id": "PDT-038",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PDT-038",
+                "bbox": [
+                  0.674,
+                  0.297,
+                  0.684,
+                  0.3085
+                ],
+                "source_regions": [
+                  "P11_TR"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PDT 038 circle with NOTE 2 in the reactor-side differential group.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "PDI-038",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PDI-038",
+                "bbox": [
+                  0.69,
+                  0.311,
+                  0.699,
+                  0.324
+                ],
+                "source_regions": [
+                  "P11_TR"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PDI 038 square box paired with PDT 038 by a dashed line.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P11-S004-PDT030-IS651",
+          "page": 11,
+          "type": "CONTROLS",
+          "from": "IS-651",
+          "to": "PDT-030",
+          "status": "REJECTED",
+          "semantic_status": "REJECTED",
+          "rejected_reasons": [
+            "candidate endpoints differ from route endpoints"
+          ],
+          "unresolved_reasons": [
+            "CONTROLS direction unknown",
+            "spatial: endpoint PDT-030 bbox not native-measured",
+            "spatial: endpoint IS-651 bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "signal",
+            "service": "SIGNAL",
+            "direction": "unknown",
+            "direction_evidence": "Dashed lines without arrowheads.",
+            "confidence": 0.6,
+            "evidence_note": "Dashed PDSL/PDSH signal reaches the IS 651 block; the PDA 030A/B members are not separated from PDT 030 at this scale.",
+            "endpoints": [
+              {
+                "id": "PDT-030",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "PDT-030",
+                "bbox": [
+                  0.247,
+                  0.479,
+                  0.26,
+                  0.493
+                ],
+                "source_regions": [
+                  "P11_TL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "PDT 030 circle in the lower-middle differential-pressure group.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "IS-651",
+                "page": 11,
+                "drawing": "222-32-50-009",
+                "category": "instrument",
+                "tag": "IS-651",
+                "bbox": [
+                  0.218,
+                  0.464,
+                  0.233,
+                  0.479
+                ],
+                "source_regions": [
+                  "P11_TL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "IS 651 interlock block with the PDSL/PDSH dashed signal lines.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "admitted_nodes": []
+    },
+    {
+      "page": 30,
+      "drawing_number": "222-32-50-024",
+      "canonical_drawing": "222-32-50-024",
+      "page_state": "PARTIAL_ADMISSION",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 6,
+        "signals": 2,
+        "connectors": 1,
+        "endpoints": 6,
+        "endpoints_complete_provenance": 4,
+        "unresolved_routes": 3,
+        "candidate_edges": 5,
+        "admitted_edges": 2,
+        "rejected_edges": 0,
+        "unresolved_edges": 3
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "IS-612",
+          "IS-715"
+        ],
+        "spatial_unmeasured_connectors": [
+          "OPC_P30_32-50-022_PW"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "OPC_P30_32-50-022_PW"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P30-R001-E006A-TO-E006B",
+          "page": 30,
+          "type": "CONNECTED_TO",
+          "from": "32-E-006A",
+          "to": "32-E-006B",
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "16\"-CS-3202427-AA58",
+            "service": "CS",
+            "direction": "unknown",
+            "direction_evidence": "Physical continuity between nozzles is explicit; the local segment has no retained unambiguous flow arrow.",
+            "confidence": 0.95,
+            "evidence_note": "A continuous local line joins the two visible exchanger nozzles. This is physical connectivity only and is not extended into a serial six-exchanger train.",
+            "endpoints": [
+              {
+                "id": "32-E-006A",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "equipment",
+                "tag": "32-E-006A",
+                "bbox": [
+                  2965,
+                  1555,
+                  3123,
+                  1713
+                ],
+                "source_regions": [
+                  "P30_UPPER_EXCHANGERS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "evidence_note": "Shell symbol with printed 32-E-006A tag and 18-inch nozzles; the 16-inch CS line leaves its outlet.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "32-E-006B",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "equipment",
+                "tag": "32-E-006B",
+                "bbox": [
+                  4202,
+                  1555,
+                  4360,
+                  1713
+                ],
+                "source_regions": [
+                  "P30_UPPER_EXCHANGERS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "evidence_note": "The exchanger shell symbol and printed 32-E-006B tag are visible beside the CS circuit; it was omitted from the candidate-first inventory.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.67,
+                  0.36,
+                  0.75,
+                  0.43
+                ],
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P30-R002-E006D-TO-E006E",
+          "page": 30,
+          "type": "CONNECTED_TO",
+          "from": "32-E-006D",
+          "to": "32-E-006E",
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "16\"-CS-3202428-AA58",
+            "service": "CS",
+            "direction": "unknown",
+            "direction_evidence": "No unambiguous arrow is retained on this local connection.",
+            "confidence": 0.94,
+            "evidence_note": "The lower exchanger pair is joined by a visible continuous CS line; separate service circuits are excluded.",
+            "endpoints": [
+              {
+                "id": "32-E-006D",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "equipment",
+                "tag": "32-E-006D",
+                "bbox": [
+                  3266,
+                  2895,
+                  3424,
+                  3053
+                ],
+                "source_regions": [
+                  "P30_LOWER_EXCHANGERS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "evidence_note": "The lower-bank exchanger shell symbol and 32-E-006D tag are visible; it was absent from candidate-first endpoint inventory.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.53,
+                  0.45,
+                  0.61,
+                  0.53
+                ],
+                "tag_bbox": null
+              },
+              {
+                "id": "32-E-006E",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "equipment",
+                "tag": "32-E-006E",
+                "bbox": [
+                  4578,
+                  2895,
+                  4736,
+                  3053
+                ],
+                "source_regions": [
+                  "P30_LOWER_EXCHANGERS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "evidence_note": "Shell symbol with printed 32-E-006E tag and 18-inch nozzles; the 16-inch CS line enters its inlet.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P30-R003-32-50-022-TO-E006A",
+          "page": 30,
+          "type": "FLOWS_TO",
+          "from": "OPC_P30_32-50-022_PW",
+          "to": "32-E-006A",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "connector OPC_P30_32-50-022_PW off-page partner not reciprocally paired",
+            "spatial: connector OPC_P30_32-50-022_PW not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "PW",
+            "direction": "shown",
+            "direction_evidence": "The continuation arrow and line approach are shown into the exchanger-side circuit.",
+            "confidence": 0.86,
+            "evidence_note": "A printed 32-50-022 continuation is followed into the E-006A circuit; the far-side equipment description and line number are not asserted.",
+            "endpoints": [
+              {
+                "id": "OPC_P30_32-50-022_PW",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  0.01,
+                  0.3,
+                  0.17,
+                  0.38
+                ],
+                "source_regions": [
+                  "P30_LINE_LABELS_CONNECTORS"
+                ],
+                "native_measured": false,
+                "off_page": true,
+                "evidence_note": "The native drawing shows a 32-50-022 continuation and PW service into the exchanger bank; the remote item name is not legible enough to retain.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "32-E-006A",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "equipment",
+                "tag": "32-E-006A",
+                "bbox": [
+                  2965,
+                  1555,
+                  3123,
+                  1713
+                ],
+                "source_regions": [
+                  "P30_UPPER_EXCHANGERS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "evidence_note": "Shell symbol with printed 32-E-006A tag and 18-inch nozzles; the 16-inch CS line leaves its outlet.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P30-S001-LT341-TO-IS612",
+          "page": 30,
+          "type": "MEASURES",
+          "from": "LT-341",
+          "to": "IS-612",
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown",
+            "off-sheet partner: LT-341 is not drawn on this sheet",
+            "identifier: tag IS-612 occurs more than once; instance not bound"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "control signal",
+            "direction": "unknown",
+            "direction_evidence": "The dashed relationship is visible, but endpoint direction is retained as unknown.",
+            "confidence": 0.9,
+            "evidence_note": "The LT-341 dashed route terminates at the IS-612 interlock/auto-start logic independently of the process piping.",
+            "endpoints": [
+              {
+                "id": "LT-341",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": null,
+                "tag": null,
+                "bbox": null,
+                "source_regions": null,
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": null,
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "IS-612",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "instrument",
+                "tag": "IS-612",
+                "bbox": [
+                  0.57,
+                  0.71,
+                  0.64,
+                  0.77
+                ],
+                "source_regions": [
+                  "P30_PUMP_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The IS-612 box is on the dashed pump auto-start/interlock control path originating from level instrumentation.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P30-S002-LT310-TO-IS715",
+          "page": 30,
+          "type": "MEASURES",
+          "from": "LT-310",
+          "to": "IS-715",
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown",
+            "off-sheet partner: LT-310 is not drawn on this sheet",
+            "identifier: tag IS-715 occurs more than once; instance not bound"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "control signal",
+            "direction": "unknown",
+            "direction_evidence": "The dashed relationship is visible; no flow direction is asserted for the signal.",
+            "confidence": 0.88,
+            "evidence_note": "A second independent level-signal path terminates at IS-715.",
+            "endpoints": [
+              {
+                "id": "LT-310",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": null,
+                "tag": null,
+                "bbox": null,
+                "source_regions": null,
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": null,
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "IS-715",
+                "page": 30,
+                "drawing": "222-32-50-024",
+                "category": "instrument",
+                "tag": "IS-715",
+                "bbox": [
+                  0.57,
+                  0.79,
+                  0.64,
+                  0.85
+                ],
+                "source_regions": [
+                  "P30_PUMP_CONTROL"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The IS-715 box is on a second dashed pump auto-start/interlock path and is separate from IS-612.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "admitted_nodes": [
+        {
+          "id": "32-E-006A",
+          "page": 30,
+          "drawing": "222-32-50-024",
+          "category": "equipment",
+          "tag": "32-E-006A",
+          "bbox": [
+            2965,
+            1555,
+            3123,
+            1713
+          ],
+          "source_regions": [
+            "P30_UPPER_EXCHANGERS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "evidence_note": "Shell symbol with printed 32-E-006A tag and 18-inch nozzles; the 16-inch CS line leaves its outlet.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null
+        },
+        {
+          "id": "32-E-006B",
+          "page": 30,
+          "drawing": "222-32-50-024",
+          "category": "equipment",
+          "tag": "32-E-006B",
+          "bbox": [
+            4202,
+            1555,
+            4360,
+            1713
+          ],
+          "source_regions": [
+            "P30_UPPER_EXCHANGERS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "evidence_note": "The exchanger shell symbol and printed 32-E-006B tag are visible beside the CS circuit; it was omitted from the candidate-first inventory.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.67,
+            0.36,
+            0.75,
+            0.43
+          ],
+          "tag_bbox": null
+        },
+        {
+          "id": "32-E-006D",
+          "page": 30,
+          "drawing": "222-32-50-024",
+          "category": "equipment",
+          "tag": "32-E-006D",
+          "bbox": [
+            3266,
+            2895,
+            3424,
+            3053
+          ],
+          "source_regions": [
+            "P30_LOWER_EXCHANGERS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "evidence_note": "The lower-bank exchanger shell symbol and 32-E-006D tag are visible; it was absent from candidate-first endpoint inventory.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.53,
+            0.45,
+            0.61,
+            0.53
+          ],
+          "tag_bbox": null
+        },
+        {
+          "id": "32-E-006E",
+          "page": 30,
+          "drawing": "222-32-50-024",
+          "category": "equipment",
+          "tag": "32-E-006E",
+          "bbox": [
+            4578,
+            2895,
+            4736,
+            3053
+          ],
+          "source_regions": [
+            "P30_LOWER_EXCHANGERS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "evidence_note": "Shell symbol with printed 32-E-006E tag and 18-inch nozzles; the 16-inch CS line enters its inlet.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "drawing_number": "222-32-50-027",
+      "canonical_drawing": "222-32-50-027",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 7,
+        "signals": 1,
+        "connectors": 1,
+        "endpoints": 6,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 3,
+        "candidate_edges": 5,
+        "admitted_edges": 0,
+        "rejected_edges": 4,
+        "unresolved_edges": 1
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "32-C-002",
+          "32-P-009A",
+          "32-P-009B",
+          "FC-324",
+          "FV-324",
+          "P33_P009_SUCTION_MANIFOLD"
+        ],
+        "spatial_unmeasured_connectors": [
+          "OPC_P33_32-50-028_E008B_BYPASS"
+        ],
+        "identifier": [
+          "no source_identity block recording canonical source"
+        ],
+        "connectors_unpaired": [
+          "OPC_P33_32-50-028_E008B_BYPASS"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P33-R001-C002-TO-P009-SUCTION",
+          "page": 33,
+          "type": "FLOWS_TO",
+          "from": "32-C-002",
+          "to": "P33_P009_SUCTION_MANIFOLD",
+          "status": "REJECTED",
+          "semantic_status": "REJECTED",
+          "rejected_reasons": [
+            "P33_P009_SUCTION_MANIFOLD is a shared manifold; not serial flow"
+          ],
+          "unresolved_reasons": [
+            "spatial: endpoint 32-C-002 bbox not native-measured",
+            "spatial: endpoint P33_P009_SUCTION_MANIFOLD bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "6\"-PS-3202702-AA94",
+            "service": "PS",
+            "direction": "shown",
+            "direction_evidence": "The visible line and continuation identify stripper-bottoms flow toward the pump suction arrangement.",
+            "confidence": 0.93,
+            "evidence_note": "The route terminates on the shared suction manifold rather than being serialized through both pumps.",
+            "endpoints": [
+              {
+                "id": "32-C-002",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "equipment",
+                "tag": "32-C-002",
+                "bbox": [
+                  0.43,
+                  0.36,
+                  0.53,
+                  0.62
+                ],
+                "source_regions": [
+                  "P33_STRIPPER_AND_FEED",
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The stripper column symbol and printed 32-C-002 tag are visible; this physical endpoint was missing from the candidate-first extraction.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "P33_P009_SUCTION_MANIFOLD",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "boundary",
+                "tag": null,
+                "bbox": [
+                  0.54,
+                  0.65,
+                  0.65,
+                  0.77
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The common pipe junction feeds both P-009A and P-009B and is represented explicitly so no serial A-to-B flow is inferred.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P33-R002-MANIFOLD-TO-P009A",
+          "page": 33,
+          "type": "FLOWS_TO",
+          "from": "P33_P009_SUCTION_MANIFOLD",
+          "to": "32-P-009A",
+          "status": "REJECTED",
+          "semantic_status": "REJECTED",
+          "rejected_reasons": [
+            "P33_P009_SUCTION_MANIFOLD is a shared manifold; not serial flow"
+          ],
+          "unresolved_reasons": [
+            "spatial: endpoint P33_P009_SUCTION_MANIFOLD bbox not native-measured",
+            "spatial: endpoint 32-P-009A bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "PS",
+            "direction": "shown",
+            "direction_evidence": "The branch enters the P-009A suction nozzle from the common manifold.",
+            "confidence": 0.92,
+            "evidence_note": "This is one branch of a shared manifold, not a serial connection from another pump.",
+            "endpoints": [
+              {
+                "id": "P33_P009_SUCTION_MANIFOLD",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "boundary",
+                "tag": null,
+                "bbox": [
+                  0.54,
+                  0.65,
+                  0.65,
+                  0.77
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The common pipe junction feeds both P-009A and P-009B and is represented explicitly so no serial A-to-B flow is inferred.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "32-P-009A",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "equipment",
+                "tag": "32-P-009A",
+                "bbox": [
+                  0.62,
+                  0.64,
+                  0.69,
+                  0.75
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The A pump symbol and tag are visible on the shared suction arrangement.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P33-R003-MANIFOLD-TO-P009B",
+          "page": 33,
+          "type": "FLOWS_TO",
+          "from": "P33_P009_SUCTION_MANIFOLD",
+          "to": "32-P-009B",
+          "status": "REJECTED",
+          "semantic_status": "REJECTED",
+          "rejected_reasons": [
+            "P33_P009_SUCTION_MANIFOLD is a shared manifold; not serial flow"
+          ],
+          "unresolved_reasons": [
+            "spatial: endpoint P33_P009_SUCTION_MANIFOLD bbox not native-measured",
+            "spatial: endpoint 32-P-009B bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "PS",
+            "direction": "shown",
+            "direction_evidence": "The branch enters the P-009B suction nozzle from the same common manifold.",
+            "confidence": 0.92,
+            "evidence_note": "The pump B branch is separate from the A branch and shares the upstream manifold.",
+            "endpoints": [
+              {
+                "id": "P33_P009_SUCTION_MANIFOLD",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "boundary",
+                "tag": null,
+                "bbox": [
+                  0.54,
+                  0.65,
+                  0.65,
+                  0.77
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The common pipe junction feeds both P-009A and P-009B and is represented explicitly so no serial A-to-B flow is inferred.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "32-P-009B",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "equipment",
+                "tag": "32-P-009B",
+                "bbox": [
+                  0.67,
+                  0.7,
+                  0.75,
+                  0.81
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The B pump symbol and tag are visible on the same suction arrangement and are separate from pump A.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P33-R004-BYPASS-TO-32-50-028",
+          "page": 33,
+          "type": "CONTINUES_ON",
+          "from": "P33_P009_SUCTION_MANIFOLD",
+          "to": "OPC_P33_32-50-028_E008B_BYPASS",
+          "status": "REJECTED",
+          "semantic_status": "REJECTED",
+          "rejected_reasons": [
+            "P33_P009_SUCTION_MANIFOLD is a shared manifold; not serial flow"
+          ],
+          "unresolved_reasons": [
+            "CONTINUES_ON direction unknown",
+            "spatial: endpoint P33_P009_SUCTION_MANIFOLD bbox not native-measured",
+            "connector OPC_P33_32-50-028_E008B_BYPASS off-page partner not reciprocally paired",
+            "spatial: connector OPC_P33_32-50-028_E008B_BYPASS not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": "4\"-PS-3202704-AA94",
+            "service": "PS",
+            "direction": "unknown",
+            "direction_evidence": "The connector and bypass statement are visible; the local arrow direction is not retained as unambiguous.",
+            "confidence": 0.9,
+            "evidence_note": "The route is retained as a bypass continuation with explicit endpoint semantics; no serial exchanger path is asserted.",
+            "endpoints": [
+              {
+                "id": "P33_P009_SUCTION_MANIFOLD",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "boundary",
+                "tag": null,
+                "bbox": [
+                  0.54,
+                  0.65,
+                  0.65,
+                  0.77
+                ],
+                "source_regions": [
+                  "P33_PUMP_MANIFOLD"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The common pipe junction feeds both P-009A and P-009B and is represented explicitly so no serial A-to-B flow is inferred.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "OPC_P33_32-50-028_E008B_BYPASS",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  0.7,
+                  0.45,
+                  0.79,
+                  0.57
+                ],
+                "source_regions": [
+                  "P33_EXCHANGER_BYPASS"
+                ],
+                "native_measured": false,
+                "off_page": true,
+                "evidence_note": "The continuation is explicitly associated with a bypass route to 32-E-008B.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P33-S001-FC324-TO-FV324",
+          "page": 33,
+          "type": "CONTROLS",
+          "from": "FC-324",
+          "to": "FV-324",
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "spatial: endpoint FC-324 bbox not native-measured",
+            "spatial: endpoint FV-324 bbox not native-measured"
+          ],
+          "provenance": {
+            "line_identifier": null,
+            "service": "control signal",
+            "direction": "shown",
+            "direction_evidence": "Controller output is explicitly connected by a dashed line to the valve actuator.",
+            "confidence": 0.92,
+            "evidence_note": "The control path is recorded separately from the process route through FV-324.",
+            "endpoints": [
+              {
+                "id": "FC-324",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "instrument",
+                "tag": "FC-324",
+                "bbox": [
+                  0.45,
+                  0.33,
+                  0.5,
+                  0.39
+                ],
+                "source_regions": [
+                  "P33_CONTROL_SIGNALS"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "The FC-324 controller and its dashed output are visible in the flow-control loop.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              },
+              {
+                "id": "FV-324",
+                "page": 33,
+                "drawing": "222-32-50-027",
+                "category": "component",
+                "tag": "FV-324",
+                "bbox": [
+                  0.45,
+                  0.4,
+                  0.5,
+                  0.46
+                ],
+                "source_regions": [
+                  "P33_CONTROL_SIGNALS"
+                ],
+                "native_measured": false,
+                "off_page": false,
+                "evidence_note": "FV-324 is visible on the physical process line and receives the dashed FC-324 output.",
+                "bbox_space": null,
+                "review_bbox_approximate": null,
+                "tag_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "admitted_nodes": []
+    }
+  ]
+}

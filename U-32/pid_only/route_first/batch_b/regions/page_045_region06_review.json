@@ -1,0 +1,185 @@
+{
+ "page": 45,
+ "drawing_number": "222-32-50-039",
+ "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": 6,
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Region 6 is the lower-left engineering network: HKGO/BFW/BPA off-page flags, the 6-inch TW distribution runs to the vacuum-unit B.L. blocks, the TV-242 control loop, and the 32-E-037 and 32-F-200A/B service loops at the left edge. Every route that leaves the region is recorded as an open handoff and is not approved. Partner sheets are not on this page.",
+ "targeted_regions": [
+  {
+   "id": "P45_R6_LOWER_LEFT",
+   "purpose": "Lower-left process network: off-page flags, TW distribution to vacuum unit, TV-242 control loop, and the 32-E-001/032 service inlets.",
+   "bbox": [0.0, 0.39614, 0.36, 1.0],
+   "native_crop_px": [0, 1400, 1800, 3532],
+   "engineering_continuity": "Bounded by the Region 1 bottom edge at y=1400 (BFW/BPA line leaving the top-left), the Region 3 left handoffs at x=1800 (rows 1793, 1823, 2145, 2345, 2542), and the Region 5 left edge. The page frame at x about 152 and the bottom title frame at y about 3427 bound the drawing."
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "P45R6-OPC-019-BFW-FROM",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-019",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.44875, 0.092, 0.45668],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled BFW FROM 32-V-003, feeding the 6-inch HB-3201910-DA22 line east at about y 1599. This is a second flag with the same tag as the Region 1 HP STEAM/BFW TO 32-V-003 flag (P45R1-OPC-32-50-019). Identity is not asserted. The partner is not on this page."
+  },
+  {
+   "id": "P45R6-OPC-035-BPA-RETURN",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-035",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.53256, 0.092, 0.54049],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled BPA RETURN TO 32-C-005. The 10-inch PL-3203903-BF51 line runs east from the flag. Partner not on this page."
+  },
+  {
+   "id": "P45R6-OPC-020-BD-BLOWDOWN",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-020",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.55663, 0.092, 0.56455],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled BPA STEAM GENERATOR BLOWDOWN TO 32-V-004. The 2-inch BD-3203914-AA22 line runs east. Partner not on this page."
+  },
+  {
+   "id": "P45R6-OPC-037-HKGO-DISCH",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-037",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.58381, 0.092, 0.59173],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled HKGO DISCHARGE TO 32-C-007, feeding the 6-inch PL-3203929-BF51 line (slope arrow shown). Partner not on this page."
+  },
+  {
+   "id": "P45R6-OPC-037-SIGNAL-LC209",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-037",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.60362, 0.092, 0.61155],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled SIGNAL FROM LC-209 (LOW LEVEL OVERRIDE, note 4), carried on the dotted signal line east. This is a second flag with tag 32-50-037. Identity with the HKGO discharge flag is not asserted. Partner LC-209 is not on this page."
+  },
+  {
+   "id": "P45R6-OPC-038-HKGO-FROM-E012",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-038",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.71574, 0.092, 0.72367],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled HKGO FROM 32-E-012, feeding the 4-inch PL-3203806-BA51 line at about y 2544. The line reaches the Region 3 left handoff at (1800, 2542), where Region 3 names it 4PL3905. The name conflicts (3203806 vs 3905) and is not reconciled here."
+  },
+  {
+   "id": "P45R6-OPC-001-FROM-E001",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-001",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.0522, 0.80634, 0.092, 0.81427],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled FROM 32-E-001. The line runs east and then turns into the vertical 6-inch TW line near x 586 (arrow). Partner not on this page."
+  },
+  {
+   "id": "P45R6-BL-TW-TO-VAC",
+   "category": "terminal",
+   "kind": "bl_block",
+   "tag": "B.L. TEMPERED WATER TO VACUUM UNIT",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.10620, 0.90997, 0.14660, 0.93375],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Battery-limit block, LINE 6-TW-7001008-AA21, DWG 01990-70-50-001. Fed from the vertical 6-TW-3203934-AA21 line at x about 633. Partner sheet 01990-70-50-001 not on this page."
+  },
+  {
+   "id": "P45R6-BL-TW-FROM-VAC",
+   "category": "terminal",
+   "kind": "bl_block",
+   "tag": "B.L. TEMPERED WATER FROM VACUUM UNIT",
+   "source_regions": ["P45_R6_LOWER_LEFT"],
+   "bbox": [0.14920, 0.90997, 0.18940, 0.93375],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Battery-limit block, LINE 6-TW-7001007-AA21, DWG 01990-70-50-001. Fed from the vertical 6-TW-3203933-AA21 at x about 847, which descends from the TV-242 control loop. Partner sheet 01990-70-50-001 not on this page."
+  }
+ ],
+ "off_page_connectors": [
+  {"id": "P45R6-OPC-019-BFW-FROM", "tag": "32-50-019", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-035-BPA-RETURN", "tag": "32-50-035", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-020-BD-BLOWDOWN", "tag": "32-50-020", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-037-HKGO-DISCH", "tag": "32-50-037", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-037-SIGNAL-LC209", "tag": "32-50-037", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-038-HKGO-FROM-E012", "tag": "32-50-038", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R6-OPC-001-FROM-E001", "tag": "32-50-001", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"}
+ ],
+ "signals_traced": [
+  {"id": "SIG-R6-LC209-LOWLEVEL", "from": "P45R6-OPC-037-SIGNAL-LC209", "to": "UNRESOLVED", "status": "PARTIAL_VISUAL", "note": "Dotted signal line runs east at about y 2145 through LOW LEVEL OVERRIDE (note 4) and crosses the x=1800 edge at the Region 3 handoff HO-R3-L-PY219LOOP. Destination is not confirmed."}
+ ],
+ "routes": [
+  {
+   "id": "RT-R6-TW-VAC-TO",
+   "status": "PARTIAL_VISUAL",
+   "from": "P45R6-OPC-001-FROM-E001",
+   "to": "P45R6-BL-TW-TO-VAC",
+   "note": "Vertical 6-inch TW line at x about 633 from the 2-inch TW-3203948 tee (arrow at about y 2327) to the B.L. block. Upstream feed of the tee is not traced, so the connection from the 32-50-001 flag is not confirmed."
+  },
+  {
+   "id": "RT-R6-TW-VAC-FROM",
+   "status": "PARTIAL_VISUAL",
+   "from": "UNRESOLVED",
+   "to": "P45R6-BL-TW-FROM-VAC",
+   "note": "Vertical 6-inch TW-3203933-AA21 (60 C-NI) at x about 847 from the TV-242 control-loop 4-inch tee down to the B.L. block. Loop internals are not traced in this pass."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "JN-R6-TV242-LOOP", "status": "UNRESOLVED", "note": "TV-242 control valve loop (4-inch/3/4-inch valves, FC/FO, tees at x 880-1070 near y 2200-2300). Internal tees are visible but the branch-to-branch topology is not confirmed."},
+  {"id": "JN-R6-TW-3203934-TEE", "status": "UNRESOLVED", "note": "Tee on the vertical TW line at about (633, 2327) where the 6-TW-3203940 horizontal (arrow at about y 2327) and the 2-TW-3203948 horizontal (arrow at about y 2662) meet. Both arrows point west. Source of each arrow is not confirmed."}
+ ],
+ "orientation_evidence": [
+  {"id": "OR-R6-TW-3203940", "line": "6-TW-3203940-BA21", "evidence": "Arrowhead pointing west at the vertical TW line, drawn on the pipe.", "status": "VISUAL_ONLY"},
+  {"id": "OR-R6-TW-3203948", "line": "2-TW-3203948-AA21", "evidence": "Arrowhead pointing west at the vertical TW line.", "status": "VISUAL_ONLY"},
+  {"id": "OR-R6-BFW-019", "line": "6-HB-3201910-DA22", "evidence": "Arrowhead pointing east at the 2-BD-3203913 vertical (x about 1610), indicating flow from 32-50-019 BFW FROM.", "status": "VISUAL_ONLY"}
+ ],
+ "handoff_records": [
+  {"id": "HO-R6-R-R3-1793", "edge": "right", "native_xy": [1800, 1793], "line": "4-inch PL-3203902-BF51 (label 4-inch) vs Region 3 6PL3902", "region_side": "inside", "partner_region": "Region 3 HO-R3-L-6PL3902-1793", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_SIZE_UNRESOLVED", "note": "Dark pixels at x 1796-1804 confirm the line. Region 6 labels it 4-inch; Region 3 labels it 6-inch. Size is not reconciled."},
+  {"id": "HO-R6-R-R3-1823", "edge": "right", "native_xy": [1800, 1823], "line": "2-inch BD-3203914 / 2-PHASE line", "region_side": "inside", "partner_region": "Region 3 HO-R3-L-2PHASE", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF", "note": "Dark pixels at x 1796-1804. Continues from the 2-inch BD-3203914-AA22 flag (32-50-020) at y 1981 into Region 3."},
+  {"id": "HO-R6-R-R3-2145", "edge": "right", "native_xy": [1800, 2145], "line": "32-50-037 SIGNAL FROM LC-209 dotted line", "region_side": "inside", "partner_region": "Region 3 HO-R3-L-PY219LOOP", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_IDENTITY_UNRESOLVED", "note": "Dark pixels at x 1796-1804. Region 3 called it PY219LOOP; Region 6 identifies the signal flag. Identity not asserted."},
+  {"id": "HO-R6-R-R3-2345", "edge": "right", "native_xy": [1800, 2345], "line": "2-inch CD-3950-AA21", "region_side": "inside", "partner_region": "Region 3 HO-R3-L-2CD3950-2345", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_WEAK", "note": "Only 2 dark px at x 1796-1804 in the +-3 window. Left open for reconciliation."},
+  {"id": "HO-R6-R-R3-2542", "edge": "right", "native_xy": [1800, 2542], "line": "4-inch PL-3203806-BA51 from 32-50-038 HKGO FROM 32-E-012", "region_side": "inside", "partner_region": "Region 3 HO-R3-L-4PL3905-2542", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_NAME_CONFLICT", "note": "Dark pixels confirm the line. Region 6 reads 3203806-BA51, Region 3 reads 4PL3905. Name not reconciled."},
+  {"id": "HO-R6-R-RAW-1800-2600-3427", "edge": "right", "native_xy": [1800, 2600], "line": "Raw dark bands at x 1797-1803, y 2600-3427", "region_side": "inside", "partner_region": "Region 5 HO-R5-L-ROWS-2600-3426", "status": "OPEN_RECONCILIATION", "note": "Window-dependent raw profile with many text and pipe bands. The earlier Region 5 count of 21 bands was not reproduced exactly, so no count is relied upon here. Left open."},
+  {"id": "HO-R6-T-R1-938", "edge": "top", "native_xy": [938, 1400], "line": "10-inch PL-3204103 vertical (359 C-ST)", "region_side": "inside", "partner_region": "Region 1 bottom edge", "status": "OPEN_HANDOFF_NO_REGION1_RECORD", "note": "Dark run x 916-944 at y 1400. Region 1 has no bottom-edge handoff record."},
+  {"id": "HO-R6-T-R1-1373", "edge": "top", "native_xy": [1373, 1400], "line": "Vertical dashed/solid pair near 4-inch header", "region_side": "inside", "partner_region": "Region 1 bottom edge", "status": "OPEN_HANDOFF_NO_REGION1_RECORD", "note": "Dark run x 1359-1395 at y 1400."},
+  {"id": "HO-R6-T-R1-1535", "edge": "top", "native_xy": [1535, 1400], "line": "Unidentified vertical", "region_side": "inside", "partner_region": "Region 1 bottom edge", "status": "OPEN_HANDOFF_NO_REGION1_RECORD", "note": "Dark run x 1518-1541 at y 1400. Identity not traced."},
+  {"id": "HO-R6-T-R1-1741", "edge": "top", "native_xy": [1741, 1400], "line": "Unidentified vertical", "region_side": "inside", "partner_region": "Region 1 bottom edge", "status": "OPEN_HANDOFF_NO_REGION1_RECORD", "note": "Dark run x 1730-1752 at y 1400. Identity not traced."}
+ ],
+ "routes": [],
+ "unresolved_routes": [
+  {"id": "UR-P45-R6-01", "from": "P45R6-OPC-019-BFW-FROM", "to": "UNRESOLVED", "reason": "6-HB-3201910-DA22 is traced visually to the 2-BD-3203913 vertical at x about 1610, which lies outside this region's measured ends. Its upstream and downstream connection is not confirmed."},
+  {"id": "UR-P45-R6-02", "from": "P45R6-OPC-035-BPA-RETURN", "to": "UNRESOLVED", "reason": "10-inch PL-3203903-BF51 runs east from the flag and joins the 15 DIA leg. Junction not traced."},
+  {"id": "UR-P45-R6-03", "from": "P45R6-OPC-020-BD-BLOWDOWN", "to": "UNRESOLVED", "reason": "2-inch BD-3203914 line crosses the x=1800 edge at y 1823 into Region 3. Destination not confirmed."},
+  {"id": "UR-P45-R6-04", "from": "P45R6-OPC-037-HKGO-DISCH", "to": "UNRESOLVED", "reason": "6-inch PL-3203929-BF51 runs east with slope arrow. Destination not confirmed."},
+  {"id": "UR-P45-R6-05", "from": "P45R6-OPC-037-SIGNAL-LC209", "to": "UNRESOLVED", "reason": "Dotted signal line through LOW LEVEL OVERRIDE. Destination crosses x=1800 into Region 3 at y 2145 and is not confirmed."},
+  {"id": "UR-P45-R6-06", "from": "P45R6-OPC-038-HKGO-FROM-E012", "to": "UNRESOLVED", "reason": "4-inch PL-3203806-BA51 crosses x=1800 at y 2542 into Region 3, where the line name differs (4PL3905). Not reconciled."},
+  {"id": "UR-P45-R6-07", "from": "P45R6-OPC-001-FROM-E001", "to": "UNRESOLVED", "reason": "32-50-001 line turns into the vertical TW line at x about 586. Connection not confirmed."},
+  {"id": "UR-P45-R6-08", "from": "JN-R6-TW-3203934-TEE", "to": "UNRESOLVED", "reason": "Tee branch directions on the TW vertical are visual only (arrows west). Not approved."},
+  {"id": "UR-P45-R6-09", "from": "JN-R6-TV242-LOOP", "to": "UNRESOLVED", "reason": "TV-242 loop internal branch topology not traced. The 6-inch TW-3203933 feed to the FROM VAC block depends on it."},
+  {"id": "UR-P45-R6-10", "from": "HO-R6-T-R1-938", "to": "UNRESOLVED", "reason": "Top-edge runs at y 1400 have no Region 1 bottom-edge record. Left open for reconciliation."}
+ ],
+ "semantic_candidates": [],
+ "semantic_candidate_reason": "No complete defensible regional route is established. All routes leave the region or end at unresolved junctions, so no semantic candidates are proposed."
+}

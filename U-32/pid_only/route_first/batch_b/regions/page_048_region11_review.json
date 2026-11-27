@@ -1,0 +1,73 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 11,
+  "region_label": "Lower-centre: IS-201 2oo3 voting block with LI-216A/B/C chain, IS-759/IS-761 signals, 3/4-inch-CD-3204262-AA51 line with valves and flag 59",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [1500, 2891, 2826, 3508],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; TOP_EDGE_MATCHES_REGION_8_BOTTOM_CONTACTS; RIGHT_EDGE_DASHED_RUNS_PARTLY_BELOW_SCAN_THRESHOLD",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "route-first native-raster review: single-column ink scans of page.png on all four region edges (threshold <128), 1:1 crop viewed. Endpoint bboxes are visual estimates. Dashed lines are only partly picked up by the threshold scan; those are recorded as visual candidates. Flow directions and junctions not inferred.",
+  "plan_corrections": [
+    "Left-edge runs at y 2896, 2962, 2977, 2992, 3120 and 3128 match the right-edge runs of Region 10. The Region 10 right-edge run at y 2896 has no Region 10 handoff record; recorded here as an unmatched candidate.",
+    "Top-edge runs 1638, 2497 and 2816 match Region 8 bottom contacts (H_BOTTOM_1638_2891, H_BOTTOM_2497_2891, H_BOTTOM_2815_2891). Top run 2506 has no Region 8 counterpart and is recorded as unmatched."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R11-E01", "kind": "instrument_IS", "label": "IS-201 (2oo3)", "bbox_px": [1508, 2949, 1568, 3009], "binding": "IS-201 (voting block)", "note": "Three LSHH dashed signals from the left edge (Region 10) appear to enter here. Visual only."},
+    {"endpoint_id": "P48-R11-E02", "kind": "signal_route_dashed", "label": "IS-201 dashed signal bend to right edge", "bbox_px": [1808, 2970, 1822, 3335], "binding": "IS-201 signal", "note": "Dashed signal turns down at x~1812 and runs right to the right edge at y~3332."},
+    {"endpoint_id": "P48-R11-E03", "kind": "instrument_LI", "label": "LI-216A (HH/H/L)", "bbox_px": [1635, 3151, 1695, 3211], "binding": "LI-216A", "note": "Instrument bubble; chain from IS-201 vertical tap."},
+    {"endpoint_id": "P48-R11-E04", "kind": "instrument_LI", "label": "LI-216B (HH/H/L)", "bbox_px": [1635, 3256, 1695, 3316], "binding": "LI-216B", "note": "Instrument bubble; chain from IS-201 vertical tap."},
+    {"endpoint_id": "P48-R11-E05", "kind": "instrument_LI", "label": "LI-216C (HH/H/L)", "bbox_px": [1635, 3378, 1695, 3438], "binding": "LI-216C", "note": "Instrument bubble; chain from IS-201 vertical tap."},
+    {"endpoint_id": "P48-R11-E06", "kind": "instrument_tap_chain", "label": "LI-216 tap chain (vertical with o-marks)", "bbox_px": [1530, 2980, 1550, 3400], "binding": "LI-216 tap chain", "note": "Vertical instrument tap with o-marks. Connectivity to the bubbles is visual only."},
+    {"endpoint_id": "P48-R11-E07", "kind": "instrument_IS", "label": "IS-759", "bbox_px": [2168, 3111, 2228, 3171], "binding": "IS-759", "note": "Dashed signal lines up (to top edge) and right (to right edge at y~3141, visual candidate)."},
+    {"endpoint_id": "P48-R11-E08", "kind": "instrument_IS", "label": "IS-761", "bbox_px": [2587, 3219, 2647, 3279], "binding": "IS-761", "note": "Dashed signal up (to top edge) and right (to right edge at y~3248, visual candidate)."},
+    {"endpoint_id": "P48-R11-E09", "kind": "line_3_4_CD", "label": "3/4\"-CD-3204262-AA51 (43C-NI) vertical with valves", "bbox_px": [2495, 2891, 2505, 3221], "binding": "3/4\"-CD-3204262-AA51", "note": "Vertical from the top edge down to a flag 59 leader. Region 8 bottom contact at 2497 matches."},
+    {"endpoint_id": "P48-R11-E10", "kind": "flag", "label": "flag 59 (page 48 local)", "bbox_px": [2481, 3191, 2515, 3224], "binding": "page-48 flag 59 (local)", "note": "Page-local flag number. Not equated with Page 47 Flag 59 (1-CD-3204142 vs 2-CD-3204117 conflict stays open)."},
+    {"endpoint_id": "P48-R11-E11", "kind": "valve_3_4_branch", "label": "3/4-inch branch valve (upper)", "bbox_px": [2520, 3001, 2560, 3021], "binding": "3/4 inch branch", "note": "Valve symbol; no destination tag."},
+    {"endpoint_id": "P48-R11-E12", "kind": "valve_3_4_branch", "label": "3/4-inch branch valve (lower)", "bbox_px": [2520, 3046, 2560, 3066], "binding": "3/4 inch branch", "note": "Valve symbol; no destination tag."},
+    {"endpoint_id": "P48-R11-E13", "kind": "label_AA52_AA51", "label": "AA52 / AA51 tags", "bbox_px": [2515, 3091, 2585, 3136], "binding": "AA52/AA51 (text)", "note": "Tag text; identity not assigned."},
+    {"endpoint_id": "P48-R11-E14", "kind": "annotation_frame", "label": "drawing frame / grid", "bbox_px": [1500, 3480, 2826, 3508], "binding": "frame (annotation only)", "note": "Zone grid at the bottom edge."}
+  ],
+  "routes": [
+    {"route_id": "P48-R11-R01", "lines": ["LSHHC/LSHHA/LSHHB dashed signals"], "from": "H_LEFT_1500_2962/2977/2992 (Region 10)", "to": "P48-R11-E01 IS-201", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Dashed signals enter IS-201 from the left (visual)."},
+    {"route_id": "P48-R11-R02", "lines": ["IS-201 dashed signal to right"], "from": "P48-R11-E01", "to": "H_RIGHT_2826_3332", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Dashed run from IS-201 right edge of block, bend at x~1812, runs right to the right edge at y~3332."},
+    {"route_id": "P48-R11-R03", "lines": ["LI-216 tap chain"], "from": "P48-R11-E06", "to": "P48-R11-E03/E04/E05 LI-216A/B/C", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Vertical with o-marks from the IS-201 area to the bubble taps; connectivity is visual only."},
+    {"route_id": "P48-R11-R04", "lines": ["3/4\"-CD-3204262-AA51 (43C-NI)"], "from": "H_TOP_2497_2891 (Region 8 H_BOTTOM_2497_2891)", "to": "P48-R11-E10 flag 59 leader", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Vertical with valves and an arrow to the flag 59 leader. Arrow not used to infer orientation."},
+    {"route_id": "P48-R11-R05", "lines": ["IS-759 dashed signals"], "from": "P48-R11-E07", "to": "top edge (up) and right edge (candidate y~3141)", "status": "VISIBLE_CANDIDATE_CONTINUATION", "flow_evidence": "Dashed lines leave IS-759 to the top and right."},
+    {"route_id": "P48-R11-R06", "lines": ["IS-761 dashed signals"], "from": "P48-R11-E08", "to": "top edge (up) and right edge (candidate y~3248)", "status": "VISIBLE_CANDIDATE_CONTINUATION", "flow_evidence": "Dashed lines leave IS-761 to the top and right."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_1638_2891", "line": "Region 8 bottom contact at 1638", "boundary": "top", "boundary_px": [1638, 2891], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_BOTTOM_1638_2891. Line identity from the Region 8 record."},
+    {"handoff_id": "H_TOP_2497_2891", "line": "3/4\"-CD-3204262-AA51 vertical", "boundary": "top", "boundary_px": [2497, 2891], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_BOTTOM_2497_2891."},
+    {"handoff_id": "H_TOP_2506_2891", "line": "top-edge run (unassigned)", "boundary": "top", "boundary_px": [2506, 2891], "to_region": 8, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Scan run 9 px east of 2497; no Region 8 counterpart. Not treated as a handoff."},
+    {"handoff_id": "H_TOP_2816_2891", "line": "Region 8 bottom contact at 2815", "boundary": "top", "boundary_px": [2816, 2891], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_BOTTOM_2815_2891 (1 px scan difference)."},
+    {"handoff_id": "H_LEFT_1500_2896", "line": "left-edge run (unmatched)", "boundary": "left", "boundary_px": [1500, 2896], "to_region": 10, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Region 10 right-edge scan has a run at 2896 with no Region 10 handoff record. Recorded here, not added to Region 10 (frozen review)."},
+    {"handoff_id": "H_LEFT_1500_2962", "line": "LSHHC dashed signal", "boundary": "left", "boundary_px": [1500, 2962], "to_region": 10, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 10 H_RIGHT_1500_2962."},
+    {"handoff_id": "H_LEFT_1500_2977", "line": "LSHHA dashed signal", "boundary": "left", "boundary_px": [1500, 2977], "to_region": 10, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 10 H_RIGHT_1500_2977."},
+    {"handoff_id": "H_LEFT_1500_2992", "line": "LSHHB dashed signal", "boundary": "left", "boundary_px": [1500, 2992], "to_region": 10, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 10 H_RIGHT_1500_2992."},
+    {"handoff_id": "H_LEFT_1500_3124", "line": "LAHH 216 sight line", "boundary": "left", "boundary_px": [1500, 3124], "to_region": 10, "status": "CANDIDATE_UNVERIFIED", "evidence": "Scan runs at 3120 and 3128 (one line); matches Region 10 H_RIGHT_1500_3124 candidate. Identity not confirmed in this region."},
+    {"handoff_id": "H_RIGHT_2826_2892", "line": "right-edge run (unassigned)", "boundary": "right", "boundary_px": [2826, 2892], "to_region": 9, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Scan run at y 2892 at the top-right corner. Possible Region 9 bottom-left contact; not assigned."},
+    {"handoff_id": "H_RIGHT_2826_3141", "line": "IS-759 dashed signal to right", "boundary": "right", "boundary_px": [2826, 3141], "to_region": 9, "status": "CANDIDATE_UNVERIFIED", "evidence": "Visual candidate; the right-edge threshold scan missed the dashed run. Dashed horizontal at crop y~250."},
+    {"handoff_id": "H_RIGHT_2826_3248", "line": "IS-761 dashed signal to right", "boundary": "right", "boundary_px": [2826, 3248], "to_region": 9, "status": "CANDIDATE_UNVERIFIED", "evidence": "Visual candidate; the right-edge threshold scan missed the dashed run at crop y~357."},
+    {"handoff_id": "H_RIGHT_2826_3332", "line": "IS-201 dashed signal", "boundary": "right", "boundary_px": [2826, 3332], "to_region": 9, "status": "CONFIRMED_CONTINUATION", "evidence": "Right-edge scan run at y 3332; dashed signal from IS-201."}
+  ],
+  "not_handoffs": [
+    "Right-edge runs at y 3482 and 3506: zone grid.",
+    "Bottom edge y 3508: frame/grid (scan run at x 1500 is the corner).",
+    "Top-edge 2506 run: unassigned (see H_TOP_2506_2891)."
+  ],
+  "unresolved_routes": [
+    "Flag 59 (page-local) at the 3/4-inch CD-3204262-AA51 line: not equated with Page 47 Flag 59. Page 47 conflict (1-CD-3204142 vs 2-CD-3204117) remains open.",
+    "IS-759 and IS-761 dashed signals to the right edge: visual candidates; threshold scan missed them.",
+    "LI-216 tap chain connectivity: visual only.",
+    "Arrow on the 3/4-inch CD line: not used to infer orientation.",
+    "Top run 2506: unassigned."
+  ],
+  "annotations_not_routes": [
+    "Zone grid lines at the bottom and right edges."
+  ],
+  "restart_point": "Region 11 persisted and validated. Next: Region 12 [2826,2891,4175,3508] (confirm bounds first). Region 12 must match the six Region 9 bottom contacts (3129, 3263, 3331, 3582, 3798, 4030)."
+}

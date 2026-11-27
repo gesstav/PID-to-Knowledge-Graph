@@ -1,0 +1,1621 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 44,
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-038.pdf",
+    "title_block_drawing_number": "222-32-50-038",
+    "title_block_evidence": "Drawing number from the Region 1-5 review artifacts; PDF path verified present at assembly.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3538,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]",
+    "path": "work/U-32/rebuild/pages/page_44/page.png"
+  },
+  "measurement_method": "Manual native-pixel placement on a 1:1 crop of page.png, each box checked against a rendered overlay of the candidate boxes. This is NOT an automated tight-bbox pixel fit and no ring-fit or edge detection was run. Boxes are accurate to roughly 5-10 native px. Values are normalized to 5000 x 3538 for the review artifact.",
+  "endpoints": [
+    {
+      "id": "32-E-013#2",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        1208,
+        952,
+        1362,
+        982
+      ],
+      "note": "Vessel body. The extraction bbox covers only the tag text and is not used as the object.",
+      "object_bbox": [
+        928,
+        897,
+        1664,
+        1038
+      ]
+    },
+    {
+      "id": "P44R1-PSE-203A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        1650,
+        1174,
+        1765,
+        1259
+      ],
+      "note": "Relief valve X-symbol. Tag box is separate.",
+      "object_bbox": [
+        1775,
+        1272,
+        1805,
+        1302
+      ]
+    },
+    {
+      "id": "P44R1-PSE-203B",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        1922,
+        1154,
+        2037,
+        1239
+      ],
+      "note": "Relief valve X-symbol. Tag box is separate.",
+      "object_bbox": [
+        2072,
+        1272,
+        2102,
+        1302
+      ]
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Junction under PSE-203A.",
+      "object_bbox": [
+        1775,
+        1421,
+        1805,
+        1451
+      ]
+    },
+    {
+      "id": "P44R1-JCT-6in-3803-B",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Junction under PSE-203B.",
+      "object_bbox": [
+        2073,
+        1421,
+        2103,
+        1451
+      ]
+    },
+    {
+      "id": "P44R1-TAP-TT221",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Tap from top header to TT 221.",
+      "object_bbox": [
+        1775,
+        541,
+        1795,
+        561
+      ]
+    },
+    {
+      "id": "P44R1-TT-221",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Bubble with tag inside. Object and tag are the same box.",
+      "object_bbox": [
+        1755,
+        454,
+        1813,
+        512
+      ]
+    },
+    {
+      "id": "P44R1-TAP-PT212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Short stub to PT 212.",
+      "object_bbox": [
+        953,
+        696,
+        963,
+        706
+      ]
+    },
+    {
+      "id": "P44R1-PT-212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Bubble with tag inside.",
+      "object_bbox": [
+        930,
+        612,
+        986,
+        668
+      ]
+    },
+    {
+      "id": "P44R1-PI-212",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Square-in-circle indicator.",
+      "object_bbox": [
+        930,
+        514,
+        986,
+        570
+      ]
+    },
+    {
+      "id": "P44R1-TAP-TT220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Short stub to TT 220.",
+      "object_bbox": [
+        1070,
+        696,
+        1080,
+        706
+      ]
+    },
+    {
+      "id": "P44R1-TT-220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Bubble with tag inside.",
+      "object_bbox": [
+        1046,
+        612,
+        1102,
+        668
+      ]
+    },
+    {
+      "id": "P44R1-TI-220",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Square-in-circle indicator.",
+      "object_bbox": [
+        1046,
+        514,
+        1102,
+        570
+      ]
+    },
+    {
+      "id": "P44R1-TW-655",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Thermowell bubble. Process attachment is UNRESOLVED (UR-09).",
+      "object_bbox": [
+        1153,
+        612,
+        1209,
+        668
+      ]
+    },
+    {
+      "id": "P44R1-PG-256",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Gauge bubble.",
+      "object_bbox": [
+        1536,
+        748,
+        1592,
+        804
+      ]
+    },
+    {
+      "id": "P44R1-TAP-PG256",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Stub on dashed loop to PG 256.",
+      "object_bbox": [
+        1623,
+        771,
+        1633,
+        781
+      ]
+    },
+    {
+      "id": "P44R1-PG-257",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Gauge bubble.",
+      "object_bbox": [
+        1536,
+        1244,
+        1592,
+        1300
+      ]
+    },
+    {
+      "id": "P44R1-TAP-PG257",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Stub on dashed loop to PG 257.",
+      "object_bbox": [
+        1623,
+        1267,
+        1633,
+        1277
+      ]
+    },
+    {
+      "id": "P44R1-VE-03801",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        1425,
+        598,
+        1525,
+        628
+      ],
+      "note": "Valve group. Tag box is separate.",
+      "object_bbox": [
+        1575,
+        584,
+        1690,
+        669
+      ]
+    },
+    {
+      "id": "P44R1-TOP-JCT-3827",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Top 4-inch junction at x about 2157.",
+      "object_bbox": [
+        2147,
+        541,
+        2167,
+        561
+      ]
+    },
+    {
+      "id": "P44R1-BOT-JCT-3827",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Bottom 4-inch junction.",
+      "object_bbox": [
+        2147,
+        1589,
+        2167,
+        1609
+      ]
+    },
+    {
+      "id": "P44R1-TW-611",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Thermowell bubble. Tap line not confirmed (UR-10).",
+      "object_bbox": [
+        958,
+        1568,
+        1014,
+        1624
+      ]
+    },
+    {
+      "id": "P44R1-PG-682",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "note": "Gauge bubble. Tap line not confirmed (UR-10).",
+      "object_bbox": [
+        1072,
+        1568,
+        1128,
+        1624
+      ]
+    },
+    {
+      "id": "32-E-012#2",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        3270,
+        1108,
+        3370,
+        1136
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "note": "Horizontal vessel body. Native contour fit. The extraction bbox covers only the tag text and is not used as the object.",
+      "object_bbox": [
+        3117,
+        1059,
+        3581,
+        1188
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-NOZ-TOP8IN",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Top 8-inch nozzle feeding 8-LS-3203822-BA22 upward. Did not separate from pipe ink.",
+      "object_bbox": [
+        3208,
+        1043,
+        3225,
+        1050
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate",
+      "previous_approximate_object_bbox": [
+        3206,
+        1000,
+        3226,
+        1055
+      ],
+      "measurement_method": "dark-pixel extent (gray<200) of the two flange bars inside a tight native window; bars symmetric about the pipe centreline; verified by overlay"
+    },
+    {
+      "id": "P44R2-NOZ-TOP6IN",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Top 6-inch nozzle feeding junction J6. Did not separate from pipe ink.",
+      "object_bbox": [
+        3272,
+        1000,
+        3292,
+        1055
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-NOZ-MB4IN",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "4-inch nozzle entering from the west MB line. Did not separate from pipe ink.",
+      "object_bbox": [
+        3446,
+        1015,
+        3466,
+        1035
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-NOZ-RT4IN-TOP",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Right-end top 4-inch nozzle, arrow down into the vessel, fed by the MIN. line.",
+      "object_bbox": [
+        3538,
+        1100,
+        3556,
+        1107
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate",
+      "previous_approximate_object_bbox": [
+        3537,
+        1090,
+        3557,
+        1110
+      ],
+      "measurement_method": "dark-pixel extent (gray<200) of the two flange bars inside a tight native window; bars symmetric about the pipe centreline; verified by overlay"
+    },
+    {
+      "id": "P44R2-NOZ-RT4IN-BOT",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Right-end bottom 4-inch nozzle, continues down through the CSO valve.",
+      "object_bbox": [
+        3539,
+        1197,
+        3556,
+        1204
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate",
+      "previous_approximate_object_bbox": [
+        3537,
+        1190,
+        3557,
+        1210
+      ],
+      "measurement_method": "dark-pixel extent (gray<200) of the two flange bars inside a tight native window; bars symmetric about the pipe centreline; verified by overlay"
+    },
+    {
+      "id": "P44R2-BR2IN-DEAD",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Capped bottom-right 2-inch stub. No route.",
+      "object_bbox": [
+        3449,
+        1188,
+        3465,
+        1199
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-JCT-J6",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Junction J6 on the 6-inch top nozzle, branches to PSV-202A and to the east 6-inch branch for PSV-202B.",
+      "object_bbox": [
+        3272,
+        992,
+        3292,
+        1012
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-PSE-202A",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        3050,
+        430,
+        3166,
+        570
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "note": "PSV-202A relief valve inlet symbol. Native fit gave a box spanning the ink of the relief body, which did not separate from the riser, so the manual box is kept. Tag text: PSV-202A, 7.3 kg/cm2g, IN 4 inch CL300, ORIFICE L, OUT 6 inch CL150.",
+      "object_bbox": [
+        3268,
+        388,
+        3294,
+        410
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-PSE-202B",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        3314,
+        300,
+        3430,
+        443
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "note": "PSV-202B relief valve inlet symbol. Native fit did not separate from the riser, so the manual box is kept. Tag box is partly above the region top (y 424). Tag text: IN 4 inch CL300, OUT 6 inch CL150.",
+      "object_bbox": [
+        3338,
+        502,
+        3366,
+        526
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-TAP-PG258",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Tap stub from the right-end top nozzle to PG 258.",
+      "object_bbox": [
+        3537,
+        1067,
+        3557,
+        1087
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-PG-258",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "PG 258 gauge bubble. Native Hough circle and contour fit.",
+      "object_bbox": [
+        3576,
+        1045,
+        3636,
+        1105
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-TAP-PG259",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Tap stub from the right-end bottom nozzle to PG 259.",
+      "object_bbox": [
+        3537,
+        1235,
+        3557,
+        1255
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-PG-259",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "PG 259 gauge bubble. Native Hough circle and contour fit.",
+      "object_bbox": [
+        3577,
+        1214,
+        3637,
+        1274
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-VLV-CSO-FP-3824",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "CSO FP valve on the 6-inch line to PSV-202A. Free-draining arrow points down. Native contour fit.",
+      "object_bbox": [
+        3275,
+        944,
+        3291,
+        1000
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-VLV-CSC-FP-3842",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "CSC FP valve on the east 6-inch branch to PSV-202B. Native contour fit.",
+      "object_bbox": [
+        3344,
+        959,
+        3360,
+        1003
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-BLEED-34-PSE202A",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "3/4-inch bleed valve on the PSV-202A inlet line. Termination is unresolved (UR-R2-08).",
+      "object_bbox": [
+        3224,
+        489,
+        3282,
+        506
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-CV-1IN-STEAMOUT",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "1-inch STEAM OUT check valve. Header-side source is UR-R2-03.",
+      "object_bbox": [
+        3654,
+        1106,
+        3670,
+        1140
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-VLV-1IN-STEAMOUT",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "1-inch STEAM OUT valve below the check valve. Split from the former combined CV record.",
+      "object_bbox": [
+        3653,
+        1150,
+        3670,
+        1194
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-LT-212",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "LT 212 level transmitter bubble, native Hough circle fit. Dashed signal topology is unresolved (UR-R2-06).",
+      "object_bbox": [
+        3022,
+        1093,
+        3082,
+        1153
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-LG-212",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "LG 212 level gauge bubble, native Hough circle fit. Relation to LC 212 is unresolved (UR-R2-06).",
+      "object_bbox": [
+        2917,
+        1095,
+        2971,
+        1149
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "32-P-015A#R3",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        2245,
+        2965,
+        2415,
+        3005
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "note": "Pump casing circle, Hough fit. Base triangle and motor excluded.",
+      "object_bbox": [
+        2159,
+        2962,
+        2219,
+        3022
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "32-P-015B#R3",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": [
+        3218,
+        2965,
+        3388,
+        3005
+      ],
+      "tag_bbox_provenance": "tag_or_label",
+      "note": "Pump casing circle, Hough fit. Base triangle and motor excluded.",
+      "object_bbox": [
+        3112,
+        2958,
+        3178,
+        3024
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "PG-642A#R3",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Gauge circle, contour fit 58 x 58 px. Tag text is inside the circle.",
+      "object_bbox": [
+        2025,
+        2860,
+        2083,
+        2918
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "PG-643A#R3",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Gauge circle, contour fit 58 x 58 px. Tag text is inside the circle.",
+      "object_bbox": [
+        2965,
+        2889,
+        3023,
+        2947
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R3-M-015A",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Motor box, contour fit 34 x 34 px.",
+      "object_bbox": [
+        2172,
+        3064,
+        2206,
+        3098
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R3-M-015B",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "note": "Motor box, contour fit 34 x 34 px.",
+      "object_bbox": [
+        3128,
+        3064,
+        3162,
+        3098
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R3-V-015A",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Vent valve. Only a 15 x 16 px contour fragment was found. The 20 px box is a manual seed and is not admissible for semantic use. Retained as unresolved.",
+      "object_bbox": [
+        2112,
+        3047,
+        2132,
+        3067
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R3-V-015B",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "Vent valve. Manual seed box, not a native object measurement.",
+      "object_bbox": [
+        3068,
+        3047,
+        3088,
+        3067
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R3-NOZ-015A-SUC4",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "4-inch CL300 suction flange. Manual seed box, not native-measured.",
+      "object_bbox": [
+        2130,
+        2980,
+        2150,
+        3000
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R3-NOZ-015A-DIS2",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "2-inch CL300 discharge flange. Manual seed box, not native-measured.",
+      "object_bbox": [
+        2210,
+        2895,
+        2230,
+        2915
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R3-NOZ-015B-SUC4",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "4-inch CL300 suction flange. Manual seed box, not native-measured.",
+      "object_bbox": [
+        3095,
+        2980,
+        3115,
+        3000
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R3-NOZ-015B-DIS2",
+      "bbox_provenance": "review_approximate",
+      "binding": "UNIQUE",
+      "note": "2-inch CL300 discharge flange. Manual seed box, not native-measured.",
+      "object_bbox": [
+        3165,
+        2935,
+        3185,
+        2955
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R4-OPC-C007",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Inbound connector label FROM 32-C-007. Native ink fit within the narrow window. Right edge clipped at x 399.",
+      "object_bbox": [
+        190,
+        1158,
+        399,
+        1199
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Connector 32-50-020 HKGO HP blowdown TO 32-V-004. Native ink fit within the narrow window. Right edge clipped at x 399.",
+      "object_bbox": [
+        190,
+        2138,
+        399,
+        2174
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Connector 32-50-020 HKGO LP blowdown TO 32-V-004. Native ink fit within the narrow window. Right edge clipped at x 399.",
+      "object_bbox": [
+        190,
+        2976,
+        399,
+        2999
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-BA51-VERT",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+      "object_bbox": [
+        3855,
+        1180,
+        3868,
+        1472
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-BA51-BASE",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Bottom of the BA51 vertical where the header turns west toward the x 3547 run.",
+      "object_bbox": [
+        3850,
+        1455,
+        3880,
+        1485
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-3547-UP",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Junction on the 4-inch vertical at x 3547. The run continues north into Region 2 and is not connected here.",
+      "object_bbox": [
+        3546,
+        1455,
+        3560,
+        1485
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-3547-LO",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Lower turn where the 4-inch run turns east as 4-PL-3203806-BA51 toward connector 32-50-039.",
+      "object_bbox": [
+        3543,
+        2540,
+        3560,
+        2567
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-BF51-SPINE",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Elbow where the BF51 spine meets the west horizontal at y 2350. The spine is a dashed double line and its vertical extent was not ink-measured.",
+      "object_bbox": [
+        3780,
+        2335,
+        3801,
+        2361
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-VLV-2350",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Bowtie valve on the west horizontal. The check valve between the spine and the PG tap is visual only.",
+      "object_bbox": [
+        3655,
+        2342,
+        3695,
+        2361
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-PG-REUSED",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Circle PG bubble tapped below the BF51 horizontal at x about 3720.",
+      "object_bbox": [
+        3696,
+        2262,
+        3746,
+        2312
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-TI-224",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Bubble with function letters TI over 224. Connected to TT-224 by a dashed instrument link.",
+      "object_bbox": [
+        3592,
+        2372,
+        3651,
+        2434
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-TT-224",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Circle bubble with TT over 224. Its tap to the 4-inch 3806 line at x about 3621 is not separately measured.",
+      "object_bbox": [
+        3592,
+        2466,
+        3650,
+        2532
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-01",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Tap valve sits on the vertical at its top.",
+      "object_bbox": [
+        3862,
+        1170,
+        3893,
+        1201
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-02",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1338,
+        3858,
+        1374
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-03",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1477,
+        3858,
+        1500
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-04",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1588,
+        3858,
+        1605
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-05",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1676,
+        3858,
+        1694
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-06",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1751,
+        3858,
+        1768
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-EP-V-07",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px.",
+      "object_bbox": [
+        3815,
+        1825,
+        3858,
+        1843
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P44R1-OPC-34-L",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox": [
+        1772,
+        820,
+        1804,
+        852
+      ]
+    },
+    {
+      "id": "P44R1-OPC-34-R",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox": [
+        2072,
+        820,
+        2104,
+        852
+      ]
+    },
+    {
+      "id": "P44R1-OPC-54",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox": [
+        2072,
+        695,
+        2104,
+        727
+      ]
+    },
+    {
+      "id": "P44R1-OPC-59",
+      "measurement_status": "NATIVE_MEASURED",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "object_bbox": [
+        1308,
+        1440,
+        1340,
+        1472
+      ]
+    },
+    {
+      "id": "P44R2-OPC-46-MB",
+      "bbox_provenance": "native_object",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "note": "Boxed connector 46 at the west end of the MB 2-inch line, reached through bleeds and a check valve. Native contour fit. Partner sheet not stated.",
+      "object_bbox": [
+        2301,
+        1275,
+        2335,
+        1309
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R2-OPC-5-LS8IN",
+      "bbox_provenance": "review_approximate",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "note": "Boxed connector at the west end of 8-LS-3203823-AA22. Box is a manual placement around the raster label '15', not the ID '5'. Not native object provenance. UNRESOLVED until the ID and bounds are confirmed.",
+      "object_bbox": [
+        2279,
+        718,
+        2313,
+        752
+      ],
+      "measurement_status": "NOT_NATIVE_MEASURED",
+      "source_bbox_provenance": "review_approximate"
+    },
+    {
+      "id": "P44R2-OPC-54-HDO3852",
+      "bbox_provenance": "native_object",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "note": "Boxed connector 54 on 2-HDO-3203852-AA21. Native contour fit. This is a different instance from Region 1 OPC-54 on 2-HDO-3203821 at x about 2072. Do not conflate.",
+      "object_bbox": [
+        4040,
+        958,
+        4074,
+        992
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R4-OPC-C007",
+      "direction": "in",
+      "other_drawing": "32-C-007 (label text names the source)",
+      "note": "Native ink fit. Direction from explicit label text FROM 32-C-007.",
+      "bbox_provenance": "native_object",
+      "object_bbox": [
+        190,
+        1158,
+        399,
+        1199
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "note": "Native ink fit. Label reads TO 32-V-004. Direction relative to this sheet not shown.",
+      "bbox_provenance": "native_object",
+      "object_bbox": [
+        190,
+        2138,
+        399,
+        2174
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "note": "Native ink fit. Label reads TO 32-V-004. Direction not shown.",
+      "bbox_provenance": "native_object",
+      "object_bbox": [
+        190,
+        2976,
+        399,
+        2999
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-01",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3940,
+        1120,
+        4100,
+        1159
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1172,
+        4109,
+        1204
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-02",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3925,
+        1303,
+        4080,
+        1336
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1340,
+        4110,
+        1375
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-03",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3920,
+        1432,
+        4051,
+        1465
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1477,
+        4111,
+        1507
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-04",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3900,
+        1533,
+        4059,
+        1567
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1582,
+        4111,
+        1612
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-05",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3895,
+        1704,
+        4054,
+        1738
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1671,
+        4111,
+        1700
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-06",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3895,
+        1779,
+        4054,
+        1812
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1745,
+        4111,
+        1780
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-07",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3895,
+        1853,
+        4054,
+        1887
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+      "object_bbox": [
+        3900,
+        1821,
+        4111,
+        1856
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-08",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        3951,
+        1946,
+        4118,
+        1978
+      ],
+      "note": "Text reads PHOSPHATE FROM 32-PK-013, which is explicit inbound direction. The 1-inch line enters from the west and crosses the 4-inch x 3547 run without a measured junction.",
+      "line_tag_bbox_px": [
+        3640,
+        1898,
+        3860,
+        1938
+      ],
+      "object_bbox": [
+        3915,
+        1911,
+        4118,
+        1941
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    },
+    {
+      "id": "P44R5-OPC-09",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "label_bbox_px": [
+        4026,
+        2580,
+        4118,
+        2615
+      ],
+      "note": "Text reads HKGO TO 32-E-037, which is explicit outbound direction. The 4-inch line tag and the TO text are measured separately from the flag geometry.",
+      "line_tag_bbox_px": [
+        3660,
+        2538,
+        3885,
+        2590
+      ],
+      "object_bbox": [
+        3908,
+        2545,
+        4117,
+        2580
+      ],
+      "measurement_status": "NATIVE_MEASURED",
+      "source_bbox_provenance": "native_object"
+    }
+  ],
+  "route_geometry": [
+    {
+      "id": "P44R1-RT-01-BD-3203810",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [
+        1780,
+        820,
+        1800,
+        1302
+      ],
+      "note": "Vertical 6-inch BD-3203810 from PSE-203A junction to boxed 34 connector.",
+      "route_id": "P44R1-RT-01-BD-3203810",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R1-RT-02-BD-3203811",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [
+        2078,
+        820,
+        2098,
+        1302
+      ],
+      "note": "Vertical 6-inch BD-3203811 from PSE-203B junction to boxed 34 connector.",
+      "route_id": "P44R1-RT-02-BD-3203811",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R1-RT-05-4in-3827",
+      "measurement_status": "NATIVE_MEASURED_SEGMENT",
+      "segment_bbox_px": [
+        2152,
+        541,
+        2162,
+        1609
+      ],
+      "note": "Vertical 4-inch 3827 between top and bottom junctions.",
+      "route_id": "P44R1-RT-05-4in-3827",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-MB-2IN-3825",
+      "review_ref": "P44R2-RT-MB-2IN-3825",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        2317,
+        1020,
+        3466,
+        1030
+      ],
+      "note": "Horizontal 2-inch MB line at y about 1025, from connector 46 at x about 2317 east to the vessel 4-inch nozzle. Arrow points east, into the vessel. Line-ink extent, not a native object.",
+      "route_id": "P44R2-RT-MB-2IN-3825",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-LS8IN-3822",
+      "review_ref": "P44R2-RT-LS8IN-3822-3823",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3212,
+        734,
+        3220,
+        1000
+      ],
+      "note": "Vertical 8-inch LS-3203822-BA22 from the vessel top nozzle up to y about 737. Arrow points up. Crosses the MB line with no junction.",
+      "route_id": "P44R2-RT-LS8IN-3822-3823",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-LS8IN-3823",
+      "review_ref": "P44R2-RT-LS8IN-3822-3823",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        2300,
+        730,
+        3220,
+        740
+      ],
+      "note": "Horizontal 8-inch LS-3203823-AA22 running west at y about 734 with FC 211 loop, CL300 6-inch bypass, and FE 212 tap. Arrow points west toward boundary connector 5. Connector-5 position is not native-measured.",
+      "route_id": "P44R2-RT-LS8IN-3822-3823",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-LS6IN-3824",
+      "review_ref": "P44R2-RT-LS6IN-3824-PSV202A",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3278,
+        400,
+        3286,
+        1000
+      ],
+      "note": "Vertical 6-inch LS-3203824-BA22 from J6 up through CSO FP valve to PSV-202A inlet. Arrow up on the riser. Free-drain arrow down on the CSO FP valve.",
+      "route_id": "P44R2-RT-LS6IN-3824-PSV202A",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-LS6IN-3842",
+      "review_ref": "P44R2-RT-LS6IN-3842-PSV202B",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3282,
+        510,
+        3356,
+        1002
+      ],
+      "note": "6-inch LS-3203842-BA22 from J6 east to x about 3352, then up through CSC FP valve to PSV-202B inlet. Riser position approximate.",
+      "route_id": "P44R2-RT-LS6IN-3842-PSV202B",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-MIN4IN",
+      "review_ref": "UR-R2-02-MIN-source",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3547,
+        1040,
+        3660,
+        1046
+      ],
+      "note": "MIN. horizontal at y about 1040 running west, arrow points west, feeding the right-end top 4-inch nozzle. Crosses the STEAM OUT 1-inch vertical with no junction. Source is the NC valve on a vertical at about x 3800 that is not traced. Unresolved.",
+      "route_id": "UR-R2-02-MIN-source",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-STEAMOUT1IN",
+      "review_ref": "UR-R2-03-STEAMOUT-branch",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3655,
+        1040,
+        3665,
+        1260
+      ],
+      "note": "Vertical 1-inch STEAM OUT branch with check valve, valve, and STEAM OUT atmosphere terminal. Header-side source is not traced. Unresolved.",
+      "route_id": "UR-R2-03-STEAMOUT-branch",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    },
+    {
+      "id": "P44R2-RT-4IN-BR-3845",
+      "review_ref": "UR-R2-04-4IN-junction-3845",
+      "segment_provenance": "review_approximate",
+      "segment_bbox_px": [
+        3537,
+        1210,
+        3557,
+        1480
+      ],
+      "note": "Right-end bottom 4-inch line down through CSO valve at y about 1400. Meets the 4-PL-3203845-BA51 horizontal arrow at y about 1469. Continuation below y about 1469 is not traced. Unresolved.",
+      "route_id": "UR-R2-04-4IN-junction-3845",
+      "continuity": "UNCONFIRMED_SEGMENT_ONLY",
+      "crossings": []
+    }
+  ],
+  "off_sheet_partners": [],
+  "endpoints_v2_note": "Scratch v2: flange-pair native measurements applied; all other objects unchanged."
+}

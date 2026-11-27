@@ -1,0 +1,34 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 48,
+ "region": 10,
+ "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+ "native_region_px": [104, 2891, 1500, 3508],
+ "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; LEFT_AND_BOTTOM_EDGES_ARE_DRAWING_FRAME; RIGHT_EDGE_AT_X1500_IS_REGION_11_CUT",
+ "measurement_basis": "Bounds confirmed by single-column ink scans of page.png on all four region edges (threshold <128) and a 1:1 crop. Endpoint bboxes are visual estimates from the 1:1 crop (page coordinates). Estimate only; not pixel-measured per endpoint.",
+ "endpoints": [
+  {"endpoint_id": "P48-R10-E01", "measurement_status": "ESTIMATE", "bbox_px": [292, 2891, 304, 2990], "binding": "3-PL-3204253 BA21 down leg"},
+  {"endpoint_id": "P48-R10-E02", "measurement_status": "ESTIMATE", "bbox_px": [290, 3108, 312, 3152], "binding": "EBV(B)"},
+  {"endpoint_id": "P48-R10-E03", "measurement_status": "ESTIMATE", "bbox_px": [194, 3257, 404, 3341], "binding": "off-sheet reference (B.L. box)"},
+  {"endpoint_id": "P48-R10-E04", "measurement_status": "ESTIMATE", "bbox_px": [319, 2961, 404, 2981], "binding": "3/4 inch branch (upper)"},
+  {"endpoint_id": "P48-R10-E05", "measurement_status": "ESTIMATE", "bbox_px": [319, 3016, 404, 3036], "binding": "3/4 inch branch (lower)"},
+  {"endpoint_id": "P48-R10-E06", "measurement_status": "ESTIMATE", "bbox_px": [634, 2891, 994, 3128], "binding": "32-V-008 drum lower shell"},
+  {"endpoint_id": "P48-R10-E07", "measurement_status": "ESTIMATE", "bbox_px": [1004, 2896, 1034, 2916], "binding": "2-inch valve (top nozzle)"},
+  {"endpoint_id": "P48-R10-E08", "measurement_status": "ESTIMATE", "bbox_px": [1004, 3021, 1034, 3039], "binding": "2-inch valve (middle nozzle)"},
+  {"endpoint_id": "P48-R10-E09", "measurement_status": "ESTIMATE", "bbox_px": [1004, 3069, 1034, 3086], "binding": "2-inch valve (lower nozzle)"},
+  {"endpoint_id": "P48-R10-E10", "measurement_status": "ESTIMATE", "bbox_px": [1004, 3104, 1034, 3123], "binding": "2-inch valve (bottom nozzle)"},
+  {"endpoint_id": "P48-R10-E11", "measurement_status": "ESTIMATE", "bbox_px": [1039, 2941, 1114, 3016], "binding": "LT-216A"},
+  {"endpoint_id": "P48-R10-E12", "measurement_status": "ESTIMATE", "bbox_px": [1124, 2991, 1199, 3066], "binding": "LT-216B"},
+  {"endpoint_id": "P48-R10-E13", "measurement_status": "ESTIMATE", "bbox_px": [1219, 2891, 1294, 2966], "binding": "LT-216C"},
+  {"endpoint_id": "P48-R10-E14", "measurement_status": "ESTIMATE", "bbox_px": [1359, 3091, 1449, 3156], "binding": "LAHH 216 (CRIT)"},
+  {"endpoint_id": "P48-R10-E15", "measurement_status": "ESTIMATE", "bbox_px": [1440, 2955, 1500, 3000], "binding": "LSHHC, LSHHA, LSHHB dashed signal lines"},
+  {"endpoint_id": "P48-R10-E16", "measurement_status": "ESTIMATE", "bbox_px": [104, 3480, 1500, 3508], "binding": "frame (annotation only)"}
+ ],
+ "edge_checks": {
+  "left_x104_ink_runs_y": [2891],
+  "right_x1500_ink_runs_y": [2896, 2962, 2977, 2992, 3120, 3128, 3482, 3506],
+  "top_y2891_ink_x": [104, 298, 641, 929, 971, 1015, 1241, 1259, 1382, 1392, 1398, 1401, 1411, 1417, 1421, 1436],
+  "bottom_y3507_ink_x": [104],
+  "note": "Left, bottom and right-grid runs are frame or zone-grid lines. Top-edge runs at 1392-1436 are top-right label text (page-edge text, not handoffs)."
+ }
+}

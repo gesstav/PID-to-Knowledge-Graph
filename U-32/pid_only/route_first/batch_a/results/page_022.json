@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 22,
+  "drawing_number": "222-32-50-018",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_022.json",
+  "candidate_extraction_sha256": "ffc384993d2622ddddb5eebe3f8e2b23a1322afb70c2d3c8bc052245c8642b45",
+  "native_image_sha256": "1302281f341c0bd7747164e9571bdacf8d9d1304f5340be214ed3b334d2b50ff",
+  "summary": {
+    "page": 22,
+    "drawing_number": "222-32-50-018",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 1,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 3,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 3,
+      "topology_total": 3
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P22_MS_3200645",
+      "purpose": "2in_MS-3200645_line_label",
+      "bbox": [
+        0.9437,
+        0.4934,
+        0.9842,
+        0.4981
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_22/01_P22_MS_3200645.jpg",
+      "sha256": "2dcdae776a7767cb7df229627452ad06ecf9a28139dc1155cb1efd3454cae574"
+    },
+    {
+      "id": "P22_DETAIL_A",
+      "purpose": "DETAIL_flag_upper_right",
+      "bbox": [
+        0.7023,
+        0.0833,
+        0.7226,
+        0.0891
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_22/02_P22_DETAIL_A.jpg",
+      "sha256": "89710de3b552a464e25f95571834d9d5a737b68ef6b87670251614c2b3ced7ac"
+    },
+    {
+      "id": "P22_DETAIL_B",
+      "purpose": "DETAILS_flag_centre_right",
+      "bbox": [
+        0.7379,
+        0.0988,
+        0.7539,
+        0.1034
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_22/03_P22_DETAIL_B.jpg",
+      "sha256": "c87aaeb429b4449e97d473bd5d4613d43c2a7ffb581e7d0db1adee23fbe61d94"
+    },
+    {
+      "id": "P22_DETAIL_C",
+      "purpose": "DETAIL_flag_lower_right",
+      "bbox": [
+        0.7874,
+        0.1868,
+        0.8008,
+        0.1914
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_22/04_P22_DETAIL_C.jpg",
+      "sha256": "c0ffaeff770bb3fab292c87000206a6c7c4f09e72ad1688e57f1f651574cc520"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P22-C-DETAIL-A",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAIL flag (upper right)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P22_DETAIL_A"
+      ],
+      "bbox": [
+        0.7023,
+        0.0833,
+        0.7226,
+        0.0891
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAIL OCR box [13185,1103,13567,1180] native px. The referenced detail and line are not identified."
+    },
+    {
+      "id": "P22-C-DETAIL-B",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAILS flag (centre right)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P22_DETAIL_B"
+      ],
+      "bbox": [
+        0.7379,
+        0.0988,
+        0.7539,
+        0.1034
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAILS OCR box [13855,1308,14155,1369] native px. The referenced detail and line are not identified."
+    },
+    {
+      "id": "P22-C-DETAIL-C",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAIL flag (lower right)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P22_DETAIL_C"
+      ],
+      "bbox": [
+        0.7874,
+        0.1868,
+        0.8008,
+        0.1914
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAIL OCR box [14784,2474,15035,2535] native px. The referenced detail and line are not identified."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P22-E-LN-MS-3200645",
+      "category": "component",
+      "kind": "line_number",
+      "tag": "2in-MS-3200645-BD",
+      "source_regions": [
+        "P22_MS_3200645"
+      ],
+      "bbox": [
+        0.9437,
+        0.4934,
+        0.9842,
+        0.4981
+      ],
+      "confidence": 0.3,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "2in-MS-3200645 OCR box [17718,6535,18478,6597] native px, very low OCR confidence (33). The BD suffix is garbled and the line is not traced. Needs coordinate review before any reliance."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P22-U001-MFZ-3200616-BRANCH",
+      "kind": "utility",
+      "visible_path_evidence": "The overview shows a 2in MFZ-3200616-BD22 line on the sheet; this label was not OCR-confirmed.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: no bbox is measured for the MFZ line, and its route, service and direction are not established."
+    },
+    {
+      "id": "P22-U002-SCRUBBER-PUMPAROUND-AND-ATTRITION-STEAM",
+      "kind": "process",
+      "visible_path_evidence": "Overview-read content (not OCR-confirmed): scrubber pumparound and attrition steam piping, with the 2in MS-3200645-BD line label at the right edge.",
+      "source_regions": [
+        "P22_MS_3200645"
+      ],
+      "blocking_reason": "needs-coordinate-review: the line-label OCR confidence is 33 and its suffix is garbled; the pumparound and attrition-steam routes are not traced, and shared manifold versus serial flow is not decided."
+    },
+    {
+      "id": "P22-U003-DETAIL-REFERENCES",
+      "kind": "process",
+      "visible_path_evidence": "Three DETAIL flags point to other views.",
+      "source_regions": [
+        "P22_DETAIL_A",
+        "P22_DETAIL_B",
+        "P22_DETAIL_C"
+      ],
+      "blocking_reason": "needs-coordinate-review: the referenced detail and line for each flag are unresolved; no continuity is inferred."
+    },
+    {
+      "id": "P22-U004-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument or control signal tag was OCR-confirmed on this sheet.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."
+    }
+  ]
+}

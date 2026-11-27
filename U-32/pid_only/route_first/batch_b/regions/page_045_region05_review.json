@@ -1,0 +1,140 @@
+{
+ "page": 45,
+ "drawing_number": "222-32-50-039",
+ "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 5: bottom process band (native raster x 1800-5000, y 2600-3532): FC-219 bypass U-loop bottom, 4-PL-3203905 east drop, 4-PL-3203911 vertical pair to the intermediate-tankage B.L. block, 32-50-076 flushing-oil flag, 32-50-216 tempered-water flags (tag only), and the B.L. blocks to fuel-oil/resid, HKGO hydrocracker and HKGO tankage",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Region 5 bounds follow the engineering continuity of the bottom process band: the FC-219 bypass and 4-PL-3203905 drops from Region 3, and the 4-PL-3203911 vertical pair from Region 4, all terminate at the B.L. blocks and flags in this band. Top-edge matches to Region 3 bottom handoffs (x 2844, 2852, 3158, 3166, 3360) and to the Region 4 bottom handoff (x 3818-3827) were pixel-confirmed at y=2600. Top-edge columns at x 1800-1934, 3298, 3368, 3607 and 3614 are dark at y=2600 but are not in the Region 3 handoff list; they are recorded as UNMATCHED for reconciliation, not matched. The left edge at x=1800 has 21 dark row bands in y 2600-3532 that continue into Region 6 (lower-left); none is matched yet. Region 6 has not been processed. The 32-50-216 tempered-water flags have no closed outline in the native raster, so their bboxes are unmeasured and they are not endpoints. The 32-50-076 flag here is a second flag with the same tag as the Region 4 signal flag at y 2395-2427; identity is not asserted. topology_approved and graph_approved remain false.",
+ "targeted_regions": [
+  {
+   "id": "P45_R5_BOTTOM_PROCESS_BAND",
+   "purpose": "Bottom process band: FC-219 bypass U-loop bottom, 4-PL-3203905 east drop, 4-PL-3203911 vertical pair to the intermediate-tankage B.L. block, flushing-oil flag 32-50-076, tempered-water flags 32-50-216 (tag only), and B.L. blocks to fuel-oil/resid, HKGO hydrocracker and HKGO tankage",
+   "bbox": [0.36, 0.73612, 1.0, 1.0],
+   "native_bounds_px": [1800, 2600, 5000, 3532]
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "P45R5-OPC-076-FLUSH",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-076",
+   "source_regions": ["P45_R5_BOTTOM_PROCESS_BAND"],
+   "bbox": [0.7738, 0.77803, 0.8142, 0.78706],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Off-page flag labelled FLUSHING OIL TO 32-V-020, tag 32-50-076. The 2-PL-3203907-AA51 line at row about 2763 runs into it. Native-measured flag bbox (32 px high, matching the flag outline). Same tag as the Region 4 signal flag; identity not asserted. Partner 32-V-020 not on this page."
+  },
+  {
+   "id": "P45R5-BL-RESID",
+   "category": "block_connector",
+   "kind": "bl_block",
+   "tag": "B.L. DWG 01990-70-50-002-2/2 LINE 4-PL-7002018-BA51",
+   "source_regions": ["P45_R5_BOTTOM_PROCESS_BAND"],
+   "bbox": [0.5926, 0.90990, 0.633, 0.93373],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "B.L. block labelled TO FUEL OIL/ATMOSPHERIC RESID TANK (START-UP/SHUTDOWN). Native-measured. The partner is drawing 01990-70-50-002-2/2 (other sheet); its far end is not on this page."
+  },
+  {
+   "id": "P45R5-BL-INTERM",
+   "category": "block_connector",
+   "kind": "bl_block",
+   "tag": "B.L. DWG 01990-70-50-002-2/2 LINE 4-PL-7002047-BA21",
+   "source_regions": ["P45_R5_BOTTOM_PROCESS_BAND"],
+   "bbox": [0.7436, 0.90990, 0.784, 0.93373],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "B.L. block labelled TO INTERMEDIATE TANKAGE (START-UP/SHUTDOWN), fed by the 4-PL-3203911 vertical pair (x 3818-3827) from the Region 4 bottom handoff. Native-measured. The partner is drawing 01990-70-50-002-2/2 (other sheet)."
+  },
+  {
+   "id": "P45R5-BL-TANKAGE",
+   "category": "block_connector",
+   "kind": "bl_block",
+   "tag": "B.L. DWG 01990-70-50-002-2/2 LINE 4-PL-7002021-BA21",
+   "source_regions": ["P45_R5_BOTTOM_PROCESS_BAND"],
+   "bbox": [0.7012, 0.90990, 0.7416, 0.93373],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "B.L. block labelled HKGO TO TANKAGE (START-UP/SHUTDOWN). Native-measured. Its feeding vertical at x about 3607 is in the unmatched top-edge list; it is not matched to any Region 3 handoff."
+  },
+  {
+   "id": "P45R5-BL-HKGO",
+   "category": "block_connector",
+   "kind": "bl_block",
+   "tag": "B.L. DWG 01990-70-50-001 LINE 4-PL-7001002-BA51",
+   "source_regions": ["P45_R5_BOTTOM_PROCESS_BAND"],
+   "bbox": [0.652, 0.90990, 0.6924, 0.93373],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "B.L. block labelled HKGO TO HYDROCRACKER. Native-measured. The partner is drawing 01990-70-50-001 (other sheet)."
+  }
+ ],
+ "off_page_connectors": [
+  {"id": "P45R5-OPC-076-FLUSH", "tag": "32-50-076", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED", "evidence_note": "Flag reads FLUSHING OIL TO 32-V-020. Partner sheet not identified."},
+  {"id": "P45R5-OPC-216-FROM", "tag": "32-50-216", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED_BBOX_UNMEASURED", "evidence_note": "Flag reads TEMPERED WATER FROM 32-E-069 at about native (3870-4065, 2870-2897). No closed outline in the raster, so its bbox is not measured and it is not an endpoint."},
+  {"id": "P45R5-OPC-216-TO", "tag": "32-50-216", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED_BBOX_UNMEASURED", "evidence_note": "Flag reads TEMPERED WATER TO 32-E-069 at about native (3870-4065, 2952-2980). No closed outline in the raster, so its bbox is not measured. Same tag as the FROM flag; identity not asserted."}
+ ],
+ "signals_traced": [],
+ "routes": [
+  {
+   "id": "RT-R5-FC219-UBOTTOM",
+   "line": "FC-219 bypass U-loop bottom (solid, 4-PL-3203905 header)",
+   "status": "CLOSED_WITHIN_REGION_5",
+   "handoffs": ["top edge native (2844,2600) matches Region 3 HO-R3-B-FC219BYPASS-2844", "top edge native (3158,2600) matches Region 3 HO-R3-B-FC219BYPASS-3158"],
+   "note": "Horizontal run at row 2614 from x 2844 to x 3159 (pixel-confirmed). A gap at x 3005-3032 is the 3-inch valve symbol. The valve tag is not resolved. The loop is closed within this region; the header and the 4-PL-3203905 source are in Region 3."
+  },
+  {
+   "id": "RT-R5-4PL3911-VERT",
+   "line": "4-PL-3203911 vertical pair continuing from Region 4",
+   "status": "ENDS_AT_OFF_SHEET_BLOCK",
+   "handoffs": ["top edge native (3818-3827,2600) matches Region 4 HO-R4-B-4PL3911"],
+   "end": "P45R5-BL-INTERM",
+   "note": "Solid wall x 3818-3819 (431 dark px) and dashed wall x 3826-3827 (353 dark px) run continuously from y 2600 to the B.L. block top at y 3214. A NC valve sits on the column near (3820,2830), and 3/4-inch valves plus an EBV(B) valve sit on it near y 2930-3080. Valve tags and which wall is the process pipe are not resolved."
+  },
+  {
+   "id": "RT-R5-FLUSH076",
+   "line": "2-PL-3203907-AA51 flushing-oil line to flag 32-50-076",
+   "status": "ENDS_AT_OFF_PAGE_CONNECTOR",
+   "handoffs": [],
+   "end": "P45R5-OPC-076-FLUSH",
+   "note": "Horizontal line at about row 2763 runs into the flag at x 3869. Its west continuation beyond x 3300 is not traced in this pass."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "JM-R5-01", "location": "native (3818-3827, 2600-3214) vertical pair", "type": "process_column", "status": "UNRESOLVED", "evidence": "NC, 3/4-inch and EBV(B) valves sit on the column. Which pipe carries flow is not resolved."},
+  {"id": "JM-R5-02", "location": "native (3005-3032, 2614) FC-219 U-loop bottom", "type": "valve_on_loop", "status": "UNRESOLVED", "evidence": "3-inch valve symbol breaks the closed loop. Its tag is not resolved."}
+ ],
+ "orientation_evidence": [
+  {"id": "OR-R5-01", "element": "Flag 32-50-076 (FLUSHING OIL TO 32-V-020)", "status": "VISUAL_ONLY_UNMEASURED", "note": "Arrow point at right end. Not pixel-measured."},
+  {"id": "OR-R5-02", "element": "B.L. blocks", "status": "NOT_APPLICABLE", "note": "Off-sheet blocks; no direction asserted."}
+ ],
+ "handoff_records": [
+  {"id": "HO-R5-T-FC219-2844", "edge": "top", "native_xy": [2844, 2600], "line": "FC-219 bypass U-loop left leg", "region_side": "inside", "partner_region": "Region 3 HO-R3-B-FC219BYPASS-2844", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R5-T-DASHED-2852", "edge": "top", "native_xy": [2852, 2600], "line": "dashed vertical, identity not determined", "region_side": "inside", "partner_region": "Region 3 HO-R3-B-DASHED-2852", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_IDENTITY_UNRESOLVED"},
+  {"id": "HO-R5-T-FC219-3158", "edge": "top", "native_xy": [3158, 2600], "line": "FC-219 bypass U-loop right leg", "region_side": "inside", "partner_region": "Region 3 HO-R3-B-FC219BYPASS-3158", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R5-T-DASHED-3166", "edge": "top", "native_xy": [3166, 2600], "line": "dashed vertical, identity not determined", "region_side": "inside", "partner_region": "Region 3 HO-R3-B-DASHED-3166", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF_IDENTITY_UNRESOLVED"},
+  {"id": "HO-R5-T-4PL3905-3360", "edge": "top", "native_xy": [3360, 2600], "line": "4-PL-3203905 east drop", "region_side": "inside", "partner_region": "Region 3 HO-R3-B-4PL3905-3360", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R5-T-4PL3911", "edge": "top", "native_xy": [3818, 2600], "line": "4-PL-3203911 vertical pair (solid 3818-3819, dashed 3826-3827)", "region_side": "inside", "partner_region": "Region 4 HO-R4-B-4PL3911", "status": "MATCHED_TO_PRIOR_REGION_HANDOFF"},
+  {"id": "HO-R5-T-UNMATCHED-1800-1934", "edge": "top", "native_xy": [1800, 2600], "line": "dark columns at x 1800-1934 at y 2600 (left-of-Region-3 continuation)", "region_side": "inside", "partner_region": "UNMATCHED: not in Region 3 handoff list", "status": "UNMATCHED_OPEN_RECONCILIATION"},
+  {"id": "HO-R5-T-UNMATCHED-3298", "edge": "top", "native_xy": [3298, 2600], "line": "dark column at x 3298 at y 2600", "region_side": "inside", "partner_region": "UNMATCHED: not in Region 3 handoff list", "status": "UNMATCHED_OPEN_RECONCILIATION"},
+  {"id": "HO-R5-T-UNMATCHED-3368", "edge": "top", "native_xy": [3368, 2600], "line": "dark column at x 3368 at y 2600 (near 3360 drop)", "region_side": "inside", "partner_region": "UNMATCHED: not in Region 3 handoff list", "status": "UNMATCHED_OPEN_RECONCILIATION"},
+  {"id": "HO-R5-T-UNMATCHED-3607", "edge": "top", "native_xy": [3607, 2600], "line": "dark column at x 3607-3614 at y 2600 (feeds HKGO TO TANKAGE block)", "region_side": "inside", "partner_region": "UNMATCHED: not in Region 3 handoff list", "status": "UNMATCHED_OPEN_RECONCILIATION"},
+  {"id": "HO-R5-L-ROWS-2600-3426", "edge": "left", "native_xy": [1800, 2600], "line": "21 dark row bands at x=1800 (rows 2600-2601, 2607-2609, 2687, 2751, 2771, 2841-2842, 2849, 2883, 2931, 2936, 2952, 2966, 3044, 3052, 3088-3089, 3214, 3222, 3369, 3375-3376, 3399-3400, 3426-3427)", "region_side": "inside", "partner_region": "Region 6 (lower-left), NOT YET PROCESSED", "status": "OPEN_HANDOFF"}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-R5-01", "from": "P45R5-OPC-216-FROM", "to": "UNRESOLVED", "reason": "TEMPERED WATER FROM 32-E-069. Bbox not measured; partner not identified."},
+  {"id": "UR-R5-02", "from": "P45R5-OPC-216-TO", "to": "UNRESOLVED", "reason": "TEMPERED WATER TO 32-E-069. Bbox not measured; partner not identified."},
+  {"id": "UR-R5-03", "from": "P45R5-BL-RESID", "to": "UNRESOLVED (drawing 01990-70-50-002-2/2)", "reason": "B.L. far end is off-sheet. Upstream feed not traced in this pass."},
+  {"id": "UR-R5-04", "from": "P45R5-BL-INTERM", "to": "UNRESOLVED (drawing 01990-70-50-002-2/2)", "reason": "B.L. far end is off-sheet. Which vertical wall is the process pipe is not resolved."},
+  {"id": "UR-R5-05", "from": "P45R5-BL-TANKAGE", "to": "UNRESOLVED (drawing 01990-70-50-002-2/2)", "reason": "B.L. far end is off-sheet. Feeding vertical at x 3607 is unmatched."},
+  {"id": "UR-R5-06", "from": "P45R5-BL-HKGO", "to": "UNRESOLVED (drawing 01990-70-50-001)", "reason": "B.L. far end is off-sheet. Upstream feed not traced in this pass."},
+  {"id": "UR-R5-07", "from": "UNMATCHED top-edge columns x 1800-1934, 3298, 3368, 3607/3614", "to": "UNRESOLVED", "reason": "Dark at y=2600 but not in Region 3 handoff list. Not matched; reconciliation must resolve or reject."},
+  {"id": "UR-R5-08", "from": "left-edge rows at x=1800 (21 bands)", "to": "Region 6 NOT YET PROCESSED", "reason": "Open handoffs into the lower-left region."},
+  {"id": "UR-R5-09", "from": "RT-R5-FLUSH076 west continuation", "to": "UNRESOLVED", "reason": "Flushing-oil line continuation west of x 3300 not traced in this pass."}
+ ],
+ "semantic_candidates": []
+}

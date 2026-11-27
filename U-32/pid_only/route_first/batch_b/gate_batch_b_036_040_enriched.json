@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 36,
+      "drawing_number": "222-32-50-030",
+      "canonical_drawing": "222-32-50-030",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": true,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": true,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 4,
+        "signals": 1,
+        "connectors": 0,
+        "endpoints": 2,
+        "endpoints_complete_provenance": 2,
+        "unresolved_routes": 5,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [],
+        "spatial_unmeasured_connectors": [],
+        "identifier": [],
+        "connectors_unpaired": []
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    },
+    {
+      "page": 37,
+      "drawing_number": "222-32-50-031",
+      "canonical_drawing": "222-32-50-031",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 4,
+        "signals": 1,
+        "connectors": 3,
+        "endpoints": 5,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 5,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P37-E-E-030",
+          "P37-E-ST-008",
+          "P37-E-V-015",
+          "P37-PSV-418",
+          "P37-PSV-442"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P37-C-50-BL-SET"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P37-C-50-030-LEFT",
+          "P37-C-50-070-BR",
+          "P37-C-50-BL-SET"
+        ]
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    },
+    {
+      "page": 38,
+      "drawing_number": "222-32-50-032",
+      "canonical_drawing": "222-32-50-032",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 4,
+        "signals": 1,
+        "connectors": 2,
+        "endpoints": 9,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 5,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P38-E-F-002A",
+          "P38-E-F-002B",
+          "P38-E-F-002C",
+          "P38-E-F-002D",
+          "P38-E-TK-015",
+          "P38-E-VR-004A",
+          "P38-E-VR-004B",
+          "P38-E-VR-004C",
+          "P38-E-VR-004D"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P38-C-50-033-RIGHT"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P38-C-50-030-LEFT",
+          "P38-C-50-033-RIGHT"
+        ]
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    },
+    {
+      "page": 39,
+      "drawing_number": "222-32-50-033",
+      "canonical_drawing": "222-32-50-033",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 5,
+        "signals": 1,
+        "connectors": 4,
+        "endpoints": 9,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 6,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P39-E-K-003A",
+          "P39-E-K-003B",
+          "P39-E-P-034",
+          "P39-E-PK-010",
+          "P39-E-SL-002",
+          "P39-E-TK-007",
+          "P39-E-VR-005",
+          "P39-E-VR-005-PSV-411A",
+          "P39-E-VR-005-PSV-411B"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P39-C-50-058-RIGHT"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P39-C-50-032-A",
+          "P39-C-50-032-B",
+          "P39-C-50-032-C",
+          "P39-C-50-058-RIGHT"
+        ]
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    },
+    {
+      "page": 40,
+      "drawing_number": "222-32-50-034",
+      "canonical_drawing": "222-32-50-034",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 5,
+        "signals": 1,
+        "connectors": 2,
+        "endpoints": 16,
+        "endpoints_complete_provenance": 0,
+        "unresolved_routes": 6,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P40-E-F-009",
+          "P40-E-F-014",
+          "P40-E-K-005",
+          "P40-E-PK-007",
+          "P40-E-PSV-417",
+          "P40-E-PSV-443",
+          "P40-E-PSV-543",
+          "P40-E-PSV-560",
+          "P40-E-SL-003",
+          "P40-E-V-039",
+          "P40-E-VR-009",
+          "P40-E-VR-010",
+          "P40-E-VR-011",
+          "P40-E-VR-012",
+          "P40-E-VR-013",
+          "P40-E-VR-014"
+        ],
+        "spatial_unmeasured_connectors": [],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P40-C-50-029-COKE-FINES",
+          "P40-C-50-029-RED-COKE"
+        ]
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    }
+  ]
+}

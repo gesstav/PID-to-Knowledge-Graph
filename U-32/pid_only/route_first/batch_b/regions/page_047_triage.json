@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_size_px": [
+    9927,
+    7016
+  ],
+  "scope": "P&ID only; no PFD evidence used",
+  "artifact_scope": "TRIAGE_PROVISIONAL",
+  "page_state": "IN_PROGRESS",
+  "graph_approved": false,
+  "topology_approved": false,
+  "triage_basis": "Full-page overview with a 1000-px labelled grid and native crops inspected. Page is DENSE: BPA pump 32-P-014A/B with steam turbine 32-PT-014B, BPA strainer 32-F-013A/B with PSV-563A/B, MPA pump 32-P-016A/B, FC/FT/FE/FV-230 loop, lower pump loops and a header network. Regions are split by engineering continuity, not fixed tiling. Bounds below are estimated from the grid overlay and are NOT native-measured yet.",
+  "planned_regions": [
+    {
+      "region": 1,
+      "name": "BPA supply, 32-50-039 bypass and 32-50-036 wash-oil connection (upper-left)",
+      "provisional_bounds_px": [500, 1600, 3950, 3350],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "region": 2,
+      "name": "BPA pump 32-P-014A/B, 32-F-013A/B strainer, PSV-563A/B and top header",
+      "provisional_bounds_px": [3950, 350, 6950, 3350],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "region": 3,
+      "name": "Top-right MPA header, 32-P-016A/B suction and FC/FT/FE/FV-230 loop",
+      "provisional_bounds_px": [6950, 1500, 8100, 3350],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "region": 4,
+      "name": "Lower-left 32-P-014A pump loops, 32-F-014A and 6-PL/10-PL header network",
+      "provisional_bounds_px": [500, 3350, 3950, 6000],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "region": 5,
+      "name": "Lower-middle 32-P-014B, PSV-207 and steam turbine 32-PT-014B loops",
+      "provisional_bounds_px": [3950, 4700, 5900, 6900],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "region": 6,
+      "name": "Lower-right 32-P-016A/B loops and battery-limit band",
+      "provisional_bounds_px": [5900, 3350, 8150, 6900],
+      "measured_bounds_px": null,
+      "status": "NOT_STARTED"
+    }
+  ],
+  "off_sheet_connectors_noted_for_queue": "32-50-039 (BPA BYPASS AROUND 32-E-009; BPA TO 32-E-009), 32-50-036 (START-UP WASH OIL FROM 32-P-013A/B), 32-50-001 (BPA TO 32-E-001), 32-50-035 (BPA TO 32-C-005, MPA FROM 32-C-005, SIGNAL FROM EBV-221), 32-50-037 (BPA TO 32-C-007), 32-50-053 and 32-50-001 (START-UP VGD/LGD FROM START-UP HEADER). Bboxes are not measured and no connector is queued yet.",
+  "cross_sheet_candidates_from_prior_queues": [],
+  "regions_persisted": [],
+  "restart_point": "Page 47 triage persisted. Next: measure region bounds on the native raster, then review regions 1-6 in order, each persisted with a sidecar before the next starts."
+}

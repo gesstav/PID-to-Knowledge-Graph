@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 9,
+  "region_label": "Row 3 col 3 (east-middle): 6-in/3-in PW headers, TYPE B NOTE 4 line, 1-1/2-in PW and WS branches",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [5420, 3697, 8097, 5291],
+  "bounds_status": "EDGE_CONTENT_CONFIRMED_BY_NATIVE_INK_SCAN_AND_NATIVE_CROPS; region bounds VISUAL_GRID_ESTIMATE",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Full-region display crop, four native quadrant crops and native 1:1 crops of the top band (x 5420-6700, 6700-8097; y 3697-4300) and bottom band (y 4300-5291). Numpy ink scan (threshold <128) on rows 3690, 3697, 3699, 3703, 5286 and 5289 and on the x=5420 column. Handoff x-positions are native-measured to +/- 3 px. Endpoint bboxes are VISUAL_ESTIMATE from 1:1 crops unless stated.",
+  "plan_corrections": [
+    "No subdivision needed. The region is dense but each sub-run is traceable at native scale and the edge content is clean.",
+    "Region 6 straddling wavy horizontal (native x 6543-7150, y 3697-3712) is owned by Region 6. Only its sliver touches this region's top band. It is recorded in not_handoffs, not as a Region 9 route."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "No process-area title printed inside this region. START-UP text is printed along the 3-in PW-3204308-AA52 vertical near x 7660, y 4950-5130 (candidate only; meaning not established). PW/WS/CD/AA tags are printed without process-area text.",
+    "service_codes_printed": [
+      "6\"-PW-3204207-AA52 (43C-NI) on the vertical at x about 5490 from the top edge to y about 4245",
+      "3\"-PW-3204306-AA52 (43C-NI) on the wavy header at y about 4147 from x 6035 to 7420 (label printed above the header near x 6700-7000)",
+      "1-1/2\"-PW-3204320-AA91 (43C-NI) on the horizontal at y about 4625 from x about 6060 to 7430, flag 61 leader at about (6700,4640)",
+      "1-1/2\"-WS-3204316-AA58 (AMB-W) on the vertical at x about 5685 with flag 38 at about (5693,4317)",
+      "1-1/2\"-WS-3204317-AA58 (AMB-W) on the vertical at x about 6800 with flag 38 at about (6805,4822)",
+      "3\"-PW-3204308-AA52 (43C-NI) on the wavy vertical at x about 7625, label rotated, START-UP printed below it"
+    ],
+    "service_text_printed": [
+      "PW, WS, AA52, AA58, AA91 printed as tag prefixes/suffixes only",
+      "(43C-NI), (AMB-W) printed on tags; meanings UNKNOWN",
+      "NI and W notations printed with the arrow near (5560,5240) and the valve near (5685,5230); meanings UNKNOWN",
+      "AA52/AA58 and AA52/AA91 underlined tag-cross notations printed near the 1-1/2-in lines; meanings UNKNOWN"
+    ],
+    "medium_service_classification": "UNKNOWN for all lines in this region. Printed suffixes (43C-NI, AMB-W) are not used to set a medium class.",
+    "package_system_membership": "NOT_ESTABLISHED. No package or system title is printed in this region. PG 885 and PG 887 are gauge circles and are not package memberships.",
+    "utility_offsite_battery_limit_evidence": "None established. AMB-W and NI/W notations are printed only and are not treated as utility or battery-limit evidence.",
+    "instrument_control_signal_classes": [
+      "PG 885 gauge circle at about (6205,5210) connected by a tap line to the 3-in south branch at x about 6050",
+      "PG 887 gauge circle at about (7275,5205) connected by a tap line to the 3-in south leg at x about 7430",
+      "Small instrument/tap symbols (circle with stub) on the 6-in line near (5440,4430) and on the 1-1/2-in line near (7190,4565); class not printed, UNKNOWN"
+    ],
+    "apc_evidence": "None in this region.",
+    "interlock_c_and_e_evidence": "None in this region. TYPE B S/008 NOTE 4 circle on the solid horizontal at y about 3967 is printed as a symbol only; it is not interpreted as an interlock or C&E.",
+    "off_page_cross_pid_evidence": [
+      "Flag 15 box straddles the left edge near (5420,4809) and continues to Region 8 (Region 8 U05).",
+      "Flag 38 box straddles the left edge near (5420,5280) and continues to Region 8 (Region 8 U05).",
+      "Flag 61 box at about (6650,4630), leader to the 1-1/2-in PW-3204320 line; target not printed in this region.",
+      "Flag 38 box at about (5693,4317) on the 1-1/2-in WS-3204316 line; target not printed in this region.",
+      "Flag 38 box at about (6805,4822) on the 1-1/2-in WS-3204317 line; target not printed in this region.",
+      "Flag 59 is not present in this region (Region 6 and Region 8 carry flag 59 occurrences)."
+    ],
+    "direction_evidence": [
+      "Arrowhead pointing down onto the horizontal at about (5490,4245) on the 6-in vertical",
+      "Arrowhead pointing east at about (6575,4247) at the end of the 6-in horizontal",
+      "Arrowhead pointing north at about (6035,4137) on the 3-in leg just south of the 3-in header start",
+      "Arrowhead pointing north at about (7615,3712) on the top of the 3-in PW-3204308 vertical",
+      "Arrowhead near (6060,4545) on the 1-1/2-in PW-3204320 line; orientation not established (see U07)",
+      "No direction evidence on the 6-in south branch at x about 5500, the 3-in south branch at x about 6050, or the WS lines"
+    ]
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R09-E01", "kind": "CONTACT_UNRESOLVED", "label": "Tee/contact of the solid horizontal at y about 3967 with the 6-in vertical at x about 5490", "bbox_px": [5480, 3955, 5500, 3980], "binding": "UNIQUE", "note": "Horizontal ends on the 6-in vertical. No junction dot is printed. Connection is not inferred as a junction."},
+    {"endpoint_id": "P49-R09-E02", "kind": "SYMBOL", "label": "TYPE B S/008 (NOTE 4) circle on the solid horizontal", "bbox_px": [5808, 3935, 5870, 4000], "binding": "UNIQUE", "note": "Symbol only; not interpreted."},
+    {"endpoint_id": "P49-R09-E03", "kind": "CROSSING", "label": "Crossing of the 3-in leg at x about 6035 with the solid horizontal at y about 3967", "bbox_px": [6020, 3955, 6050, 3980], "binding": "UNIQUE", "note": "Vertical has a gap at the horizontal; horizontal is continuous. Crossing only, no junction."},
+    {"endpoint_id": "P49-R09-E04", "kind": "CORNER", "label": "Corner of the solid horizontal turning north to the top edge at x about 6453", "bbox_px": [6440, 3955, 6465, 3980], "binding": "UNIQUE", "note": "Matches Region 6 H_BOTTOM_6450_3697 physically."},
+    {"endpoint_id": "P49-R09-E05", "kind": "ARROWHEAD", "label": "North arrow on the 3-in leg at x about 6035", "bbox_px": [6022, 4120, 6048, 4145], "binding": "UNIQUE", "note": "Direction evidence on the 3-in leg only."},
+    {"endpoint_id": "P49-R09-E06", "kind": "CORNER", "label": "Corner of the 3-in PW-3204306 header turning south at x about 7420", "bbox_px": [7405, 4100, 7435, 4135], "binding": "UNIQUE", "note": "Wavy header turns south to the bottom edge."},
+    {"endpoint_id": "P49-R09-E07", "kind": "ARROWHEAD", "label": "Down arrow at the 6-in vertical turning east at about (5490,4245)", "bbox_px": [5480, 4232, 5500, 4256], "binding": "UNIQUE", "note": "Direction evidence on the 6-in vertical only."},
+    {"endpoint_id": "P49-R09-E08", "kind": "CORNER", "label": "Corner of the 6-in horizontal at about (6580,4247) with the arrow pointing east and the line turning south", "bbox_px": [6560, 4235, 6590, 4260], "binding": "UNIQUE", "note": "Arrow and corner are in the same bbox."},
+    {"endpoint_id": "P49-R09-E09", "kind": "VALVE", "label": "Gate valve on the 6-in south branch at about (5495,4400)", "bbox_px": [5480, 4385, 5510, 4415], "binding": "UNIQUE", "note": "Valve symbol on the 6-in insulated south branch."},
+    {"endpoint_id": "P49-R09-E10", "kind": "PG_TAP", "label": "Tap/gauge stub on the 6-in south branch at about (5440,4430)", "bbox_px": [5428, 4418, 5458, 4442], "binding": "UNIQUE", "note": "Circle with stub; instrument class not printed."},
+    {"endpoint_id": "P49-R09-E11", "kind": "VALVE", "label": "Gate valve on the 6-in east run at about (6578,4340)", "bbox_px": [6565, 4325, 6595, 4355], "binding": "UNIQUE", "note": "Valve on the 6-in south leg at x about 6580."},
+    {"endpoint_id": "P49-R09-E12", "kind": "FLAG", "label": "Flag 38 box on the 1-1/2-in WS-3204316 line at about (5693,4317)", "bbox_px": [5640, 4300, 5705, 4345], "binding": "UNIQUE", "note": "Flag box printed as 38. Target not printed in this region."},
+    {"endpoint_id": "P49-R09-E13", "kind": "VALVE", "label": "Valve on the 1-1/2-in WS-3204316 line at about (5680,4890)", "bbox_px": [5668, 4875, 5695, 4905], "binding": "UNIQUE", "note": "Valve symbol."},
+    {"endpoint_id": "P49-R09-E14", "kind": "TAP", "label": "3/4-in valve tap on the 1-1/2-in WS-3204316 line at about (5740,5045)", "bbox_px": [5725, 5030, 5785, 5060], "binding": "UNIQUE", "note": "Drain/tap valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E15", "kind": "TAP", "label": "3/4-in valve tap on the 1-1/2-in WS-3204316 line at about (5740,5150)", "bbox_px": [5725, 5135, 5785, 5165], "binding": "UNIQUE", "note": "Drain/tap valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E16", "kind": "VALVE", "label": "Valve on the WS-3204316 line near (5685,5230) with NI/W notation", "bbox_px": [5672, 5215, 5700, 5245], "binding": "UNIQUE", "note": "NI/W notation at about (5560,5240) is printed only."},
+    {"endpoint_id": "P49-R09-E17", "kind": "FLAG", "label": "Flag 61 box at about (6650,4630) with leader to the 1-1/2-in PW-3204320 line", "bbox_px": [6620, 4600, 6685, 4660], "binding": "UNIQUE", "note": "Target not printed in this region."},
+    {"endpoint_id": "P49-R09-E18", "kind": "VALVE", "label": "Valve on the 1-1/2-in PW-3204320 line at about (6450,4545)", "bbox_px": [6435, 4530, 6470, 4560], "binding": "UNIQUE", "note": "Valve symbol on the 1-1/2-in horizontal."},
+    {"endpoint_id": "P49-R09-E19", "kind": "TAP", "label": "3/4-in drain valve below the 1-1/2-in PW-3204320 line at about (6260,4620)", "bbox_px": [6245, 4600, 6275, 4650], "binding": "UNIQUE", "note": "Drain valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E20", "kind": "TAP", "label": "3/4-in drain valve below the 1-1/2-in PW-3204320 line at about (6360,4620)", "bbox_px": [6345, 4600, 6375, 4650], "binding": "UNIQUE", "note": "Drain valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E21", "kind": "VALVE", "label": "Valve on the 6-in/3-in south branch at about (6110,4783) with 3/4-in tap", "bbox_px": [6095, 4770, 6130, 4800], "binding": "UNIQUE", "note": "3/4-in tap valve printed."},
+    {"endpoint_id": "P49-R09-E22", "kind": "VALVE", "label": "Check/gate valve on the 3-in south branch at about (6045,4990)", "bbox_px": [6032, 4975, 6062, 5005], "binding": "UNIQUE", "note": "Valve symbol on the 3-in south branch at x about 6050."},
+    {"endpoint_id": "P49-R09-E23", "kind": "PG_GAUGE", "label": "PG 885 gauge circle at about (6205,5210)", "bbox_px": [6170, 5170, 6240, 5250], "binding": "UNIQUE", "note": "Gauge symbol with tap line to the 3-in south branch."},
+    {"endpoint_id": "P49-R09-E24", "kind": "FLAG", "label": "Flag 38 box on the 1-1/2-in WS-3204317 line at about (6805,4822)", "bbox_px": [6755, 4790, 6820, 4855], "binding": "UNIQUE", "note": "Flag box printed as 38. Target not printed in this region."},
+    {"endpoint_id": "P49-R09-E25", "kind": "VALVE", "label": "Valve on the WS-3204317 line at about (6790,4955)", "bbox_px": [6775, 4940, 6805, 4970], "binding": "UNIQUE", "note": "Valve symbol."},
+    {"endpoint_id": "P49-R09-E26", "kind": "TAP", "label": "3/4-in drain valve on the WS-3204317 line at about (6860,5130)", "bbox_px": [6845, 5115, 6880, 5145], "binding": "UNIQUE", "note": "Drain valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E27", "kind": "TAP", "label": "3/4-in drain valve on the WS-3204317 line at about (6860,5245)", "bbox_px": [6845, 5230, 6880, 5260], "binding": "UNIQUE", "note": "Drain valve, 3/4-in printed."},
+    {"endpoint_id": "P49-R09-E28", "kind": "PG_GAUGE", "label": "PG 887 gauge circle at about (7275,5205)", "bbox_px": [7240, 5170, 7310, 5240], "binding": "UNIQUE", "note": "Gauge symbol with tap line to the 3-in leg at x about 7430."},
+    {"endpoint_id": "P49-R09-E29", "kind": "VALVE", "label": "Valve/tap on the 3-in PW-3204306 south leg at about (7430,4890)", "bbox_px": [7415, 4875, 7445, 4905], "binding": "UNIQUE", "note": "Valve symbol on the 3-in south leg."},
+    {"endpoint_id": "P49-R09-E30", "kind": "TAP", "label": "3/4-in tap valve on the 3-in south leg at about (7500,4890)", "bbox_px": [7480, 4875, 7520, 4905], "binding": "UNIQUE", "note": "3/4-in tap valve printed."},
+    {"endpoint_id": "P49-R09-E31", "kind": "CHECK_VALVE", "label": "Check/arrow-type valve on the 3-in south leg at about (7420,5060)", "bbox_px": [7408, 5045, 7435, 5075], "binding": "UNIQUE", "note": "Triangle symbol; direction not used."},
+    {"endpoint_id": "P49-R09-E32", "kind": "TAP", "label": "3/4-in drain valves on the 1-1/2-in PW-3204320 line at about (7150,4680) and (7230,4680)", "bbox_px": [7135, 4660, 7165, 4700], "binding": "UNIQUE", "note": "Two drain valves at x about 7150 and 7230; second bbox not separately listed."},
+    {"endpoint_id": "P49-R09-E33", "kind": "VALVE", "label": "Valve pair on the 1-1/2-in PW-3204320 line at about (7280,4620) and (7360,4620)", "bbox_px": [7265, 4605, 7300, 4635], "binding": "UNIQUE", "note": "Two valves; second valve bbox at [7335,4605,7375,4635]."},
+    {"endpoint_id": "P49-R09-E34", "kind": "FLAG", "label": "Flag 15 box straddling the left edge near (5420,4809)", "bbox_px": [5421, 4775, 5450, 4845], "binding": "UNIQUE", "note": "Left-edge portion inside this region. Continuation to Region 8 U05 unresolved."},
+    {"endpoint_id": "P49-R09-E35", "kind": "FLAG", "label": "Flag 38 box straddling the left edge near (5420,5280)", "bbox_px": [5421, 5262, 5450, 5290], "binding": "UNIQUE", "note": "Left-edge portion inside this region. Continuation to Region 8 U05 unresolved."}
+  ],
+  "routes": [
+    {
+      "route_id": "R9-01",
+      "lines": ["6\"-PW-3204207-AA52 (43C-NI)"],
+      "from": "H_TOP_5487_3697 (vertical from the top edge at x about 5487; no matching Region 6 bottom record)",
+      "to": "Corner at (5490,4245) where the line turns east (R9-02) and continues south (R9-03)",
+      "status": "DRAWN_IN_REGION_CONTACT_AT_3967_UNRESOLVED",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION along a vertical. Horizontal at y about 3967 (R9-06) contacts it at P49-R09-E01. Junction vs. contact not established.",
+      "flow_evidence": "Down arrow at (5490,4245) (P49-R09-E07) points into the corner. No direction propagated beyond this point.",
+      "passes": [
+        "Tee/contact with R9-06 at P49-R09-E01 (about (5490,3967)); no junction dot printed",
+        "Tap/gauge stub at P49-R09-E10 (about (5440,4430)) on the south branch (R9-03)"
+      ],
+      "service_metadata": {
+        "service_name_printed": "6\"-PW-3204207-AA52 (43C-NI)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-02",
+      "lines": ["6\"-PW-3204207-AA52 (43C-NI) east run and south leg (insulated)"],
+      "from": "Corner at (5490,4245) (R9-01)",
+      "to": "H_BOTTOM_6600_5291 (south leg at x about 6580-6600 after the east run)",
+      "status": "DRAWN_IN_REGION_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (corner, east then south). Single continuous insulated route.",
+      "flow_evidence": "East arrow at (6575,4247) (P49-R09-E08) points east along the horizontal. Explicit direction on the east run.",
+      "passes": ["Gate valve at P49-R09-E11 (about (6578,4340)) on the south leg"],
+      "service_metadata": {
+        "service_name_printed": "6\"-PW-3204207-AA52 (43C-NI)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-03",
+      "lines": ["6\"-PW-3204207-AA52 (43C-NI) south branch (insulated; 6-in label printed only on R9-01)"],
+      "from": "Corner at (5490,4245) (R9-01)",
+      "to": "H_BOTTOM_5510_5291",
+      "status": "DRAWN_IN_REGION_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (south branch of the corner). Branch versus corner not established. The 6-in label is printed only above the vertical.",
+      "flow_evidence": "No arrow on this south branch. Orientation UNKNOWN.",
+      "passes": ["Gate valve P49-R09-E09 (about (5495,4400))", "Tap/gauge stub P49-R09-E10 (about (5440,4430))"],
+      "service_metadata": {
+        "service_name_printed": "6\"-PW-3204207-AA52 (43C-NI) (inferred continuation of the same tag; not printed on this branch)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-04",
+      "lines": ["3\"-PW-3204306-AA52 (43C-NI) header"],
+      "from": "H_TOP_6031_3697 (north-pointing arrow at (6035,4137) on the leg)",
+      "to": "H_BOTTOM_7435_5291 via corner at (7420,4117) and the south leg at x about 7430",
+      "status": "DRAWN_IN_REGION_CORNER_AND_BRANCH_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (corner-to-corner header). A south branch at x about 6040 (R9-05) leaves the header near (6040,4150); branch versus corner not established.",
+      "flow_evidence": "North arrow at P49-R09-E05 (about (6035,4137)) on the leg to the top edge. No arrow on the header itself. Orientation of the header east of 6035 UNKNOWN.",
+      "passes": [
+        "Corner at P49-R09-E06 (about (7420,4117))",
+        "Valve/tap at P49-R09-E29 (about (7430,4890)) on the south leg",
+        "Tap valve at P49-R09-E30 (about (7500,4890))",
+        "Check/arrow-type valve at P49-R09-E31 (about (7420,5060))",
+        "PG 887 tap (P49-R09-E28) at about (7275,5205)"
+      ],
+      "service_metadata": {
+        "service_name_printed": "3\"-PW-3204306-AA52 (43C-NI)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-05",
+      "lines": ["3\"-PW-3204306-AA52 (43C-NI) south branch at x about 6040 (wavy, unlabelled in this region)"],
+      "from": "Header near (6040,4150) (R9-04)",
+      "to": "H_BOTTOM_6062_5291",
+      "status": "DRAWN_IN_REGION_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (branch off the header). The 1-1/2-in PW-3204320 line (R9-07) contacts this branch at about (6060,4545).",
+      "flow_evidence": "No arrow on this branch. Orientation UNKNOWN.",
+      "passes": [
+        "1-1/2-in PW-3204320 contact at about (6060,4545) (R9-07)",
+        "Valve at P49-R09-E21 (about (6110,4783)) on the 3/4-in tap side",
+        "Check/gate valve P49-R09-E22 (about (6045,4990))",
+        "PG 885 tap (P49-R09-E23) at about (6205,5210)"
+      ],
+      "service_metadata": {
+        "service_name_printed": "3\"-PW-3204306-AA52 (43C-NI) (inferred continuation of the same header; no tag printed on this branch)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-06",
+      "lines": ["Solid horizontal at y about 3967 with TYPE B S/008 (NOTE 4) symbol (line service not printed in Region 9)"],
+      "from": "H_TOP_6453_3697 (north-going corner at P49-R09-E04)",
+      "to": "P49-R09-E01 contact with the 6-in vertical (R9-01) at x about 5490",
+      "status": "DRAWN_IN_REGION_CONTACT_UNRESOLVED",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (horizontal). Crosses the 3-in leg at P49-R09-E03 (crossing only). Contact with R9-01 at P49-R09-E01 is not a junction.",
+      "flow_evidence": "No arrow on this line. Orientation UNKNOWN.",
+      "passes": ["TYPE B S/008 (NOTE 4) symbol at P49-R09-E02 (about (5840,3967))", "Crossing at P49-R09-E03 (about (6035,3967))"],
+      "service_metadata": {
+        "service_name_printed": "NOT PRINTED IN REGION 9 (Region 6 H_BOTTOM_6450 names the leg 3-in PW-3204306; not reconciled here)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-07",
+      "lines": ["1-1/2\"-PW-3204320-AA91 (43C-NI)"],
+      "from": "Contact at about (6060,4545) with the 3-in south branch R9-05 (left end; arrowhead near this contact)",
+      "to": "Contact at about (7430,4625) with the 3-in south leg of R9-04",
+      "status": "DRAWN_IN_REGION_BOTH_ENDS_CONTACT_UNRESOLVED",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (horizontal with valves and taps). Flag 61 leader points to the line at about (6700,4640). Both ends are contacts with no junction evidence.",
+      "flow_evidence": "Arrowhead near (6060,4545) and arrow near the flag 61 leader. Orientation NOT ESTABLISHED (see U07). No direction propagated.",
+      "passes": [
+        "Valve P49-R09-E18 (about (6450,4545))",
+        "3/4-in drains P49-R09-E19 and P49-R09-E20 (about (6260,4620), (6360,4620))",
+        "Valve pair P49-R09-E33 (about (7280,4620), (7360,4620))",
+        "3/4-in drains P49-R09-E32 (about (7150,4680), (7230,4680))",
+        "Flag 61 P49-R09-E17 leader at about (6700,4640)"
+      ],
+      "service_metadata": {
+        "service_name_printed": "1-1/2\"-PW-3204320-AA91 (43C-NI)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    },
+    {
+      "route_id": "R9-08",
+      "lines": ["1-1/2\"-WS-3204316-AA58 (AMB-W)"],
+      "from": "Flag 38 box P49-R09-E12 at about (5693,4317) (continuation above not printed in this region)",
+      "to": "H_BOTTOM_5684_5291",
+      "status": "DRAWN_IN_REGION_FLAG_CONTINUATION_UNRESOLVED_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (vertical with valves, taps and a dashed segment). The dashed run beside the solid run is printed as a line style, meaning not established.",
+      "flow_evidence": "No arrow on this line in Region 9. Orientation UNKNOWN.",
+      "passes": [
+        "Valve P49-R09-E13 (about (5680,4890))",
+        "3/4-in taps P49-R09-E14 (about (5740,5045)) and P49-R09-E15 (about (5740,5150))",
+        "Valve P49-R09-E16 (about (5685,5230)) with NI/W notation"
+      ],
+      "service_metadata": {
+        "service_name_printed": "1-1/2\"-WS-3204316-AA58 (AMB-W)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "UNKNOWN (AMB-W printed only)"
+      }
+    },
+    {
+      "route_id": "R9-09",
+      "lines": ["1-1/2\"-WS-3204317-AA58 (AMB-W)"],
+      "from": "Flag 38 box P49-R09-E24 at about (6805,4822) (continuation above not printed in this region)",
+      "to": "H_BOTTOM_6800_5291",
+      "status": "DRAWN_IN_REGION_FLAG_CONTINUATION_UNRESOLVED_OPEN_TO_REGION_10",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (vertical with valves and taps).",
+      "flow_evidence": "No arrow on this line in Region 9. Orientation UNKNOWN.",
+      "passes": [
+        "Valve P49-R09-E25 (about (6790,4955))",
+        "3/4-in drains P49-R09-E26 (about (6860,5130)) and P49-R09-E27 (about (6860,5245))"
+      ],
+      "service_metadata": {
+        "service_name_printed": "1-1/2\"-WS-3204317-AA58 (AMB-W)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "UNKNOWN (AMB-W printed only)"
+      }
+    },
+    {
+      "route_id": "R9-10",
+      "lines": ["3\"-PW-3204308-AA52 (43C-NI), START-UP text printed along the vertical"],
+      "from": "H_TOP_7612_3697 (north-pointing arrowhead at about (7615,3712))",
+      "to": "H_BOTTOM_7638_5291",
+      "status": "DRAWN_IN_REGION_OPEN_TO_REGION_10_TOP_MISMATCH_UNRESOLVED",
+      "semantic_relationship": "PIPE_ROUTE_CONTINUATION (straight vertical). No valves or taps on this vertical within Region 9.",
+      "flow_evidence": "North arrowhead at about (7615,3712) at the top. The arrow direction is explicit, but Region 6 has no matching bottom record at x 7612 (U04).",
+      "passes": [],
+      "service_metadata": {
+        "service_name_printed": "3\"-PW-3204308-AA52 (43C-NI)",
+        "medium_class": "UNKNOWN",
+        "equipment_train": "NOT_ESTABLISHED",
+        "package_system": "NOT_ESTABLISHED",
+        "utility_offsite": "NOT_ESTABLISHED"
+      }
+    }
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_5487_3697", "line": "6\"-PW-3204207-AA52 vertical (R9-01)", "boundary": "top", "boundary_px": [5487, 3697], "to_region": "6", "status": "UNMATCHED_IN_REGION_6_BOTTOM_PAGE_LEVEL", "evidence": "Native ink 5484-5488 at row 3697 and row 3690. Region 6 records no bottom handoff at this x. Ink 5446-5477 is label glyph cluster for the printed 6-in tag. Region 6 is NOT modified."},
+    {"handoff_id": "H_TOP_6031_3697", "line": "3\"-PW-3204306 leg (R9-04)", "boundary": "top", "boundary_px": [6031, 3697], "to_region": "6", "status": "MATCHES_REGION_6_H_BOTTOM_6030_3697", "evidence": "Native ink 6030-6033 at rows 3697/3699/3703 and Region 6 row 3690. Vertical continuous through the boundary."},
+    {"handoff_id": "H_TOP_6453_3697", "line": "solid horizontal to TYPE B (R9-06)", "boundary": "top", "boundary_px": [6453, 3697], "to_region": "6", "status": "MATCHES_REGION_6_H_BOTTOM_6450_3697_PHYSICAL_SERVICE_LABEL_CONFLICT", "evidence": "Native ink 6451-6455 at rows 3697/3699/3703 and 6450-6454 at row 3690. Region 6 names the leg 3\"-PW-3204306; Region 9 shows no printed service on the line (U05)."},
+    {"handoff_id": "H_TOP_7612_3697", "line": "3\"-PW-3204308 vertical (R9-10)", "boundary": "top", "boundary_px": [7612, 3697], "to_region": "6", "status": "UNMATCHED_IN_REGION_6_BOTTOM_PAGE_LEVEL", "evidence": "Native ink 7611-7614 at row 3697, 7607-7619 at row 3690 (Region 6). Region 6 records no bottom handoff at this x (U04)."},
+    {"handoff_id": "H_BOTTOM_5510_5291", "line": "6\"-PW-3204207 south branch (R9-03)", "boundary": "bottom", "boundary_px": [5510, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 5505-5533 at row 5289 (wavy insulated branch)."},
+    {"handoff_id": "H_BOTTOM_5684_5291", "line": "1-1/2\"-WS-3204316 (R9-08)", "boundary": "bottom", "boundary_px": [5684, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 5682-5686 and dashed 5699-5701 at row 5289."},
+    {"handoff_id": "H_BOTTOM_6062_5291", "line": "3\"-PW-3204306 south branch (R9-05)", "boundary": "bottom", "boundary_px": [6062, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 6049-6062 and 6081-6083 at row 5289 (wavy)."},
+    {"handoff_id": "H_BOTTOM_6600_5291", "line": "6\"-PW-3204207 south leg after the east run (R9-02)", "boundary": "bottom", "boundary_px": [6600, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 6591-6621 at row 5289 (wavy)."},
+    {"handoff_id": "H_BOTTOM_6800_5291", "line": "1-1/2\"-WS-3204317 (R9-09)", "boundary": "bottom", "boundary_px": [6800, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 6791-6809 at row 5289."},
+    {"handoff_id": "H_BOTTOM_7435_5291", "line": "3\"-PW-3204306 south leg (R9-04)", "boundary": "bottom", "boundary_px": [7435, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 7430-7442 at row 5289 (wavy)."},
+    {"handoff_id": "H_BOTTOM_7638_5291", "line": "3\"-PW-3204308 vertical (R9-10)", "boundary": "bottom", "boundary_px": [7638, 5291], "to_region": "10", "status": "OPEN_TO_REGION_10", "evidence": "Native ink 7631-7645 at row 5289 (wavy)."},
+    {"handoff_id": "H_LEFT_5420_4809", "line": "Flag 15 straddling the left edge (not a route handoff)", "boundary": "left", "boundary_px": [5420, 4809], "to_region": "8", "status": "FLAG_15_CONTINUATION_UNRESOLVED", "evidence": "Native ink 4778-4800 on the x=5420 column. Region 8 flag 15 record (U05). No route ink inside Region 9 at this edge point."},
+    {"handoff_id": "H_LEFT_5420_5276", "line": "Flag 38 straddling the left edge (not a route handoff)", "boundary": "left", "boundary_px": [5420, 5276], "to_region": "8", "status": "FLAG_38_CONTINUATION_UNRESOLVED", "evidence": "Native ink 5273-5283 on the x=5420 column. Region 8 flag 38 record (U05)."}
+  ],
+  "not_handoffs": [
+    "Region 6 straddling wavy horizontal at y about 3697-3712 from x 6543 to 7150. Owned by Region 6. Only its top sliver is inside this region; it is not a Region 9 route and no handoff is recorded.",
+    "Right edge x=8097: no route ink. Scan found no handoff.",
+    "Label glyph clusters at the top edge at x 5446-5477 (6-in tag text) and 7611-7625 are not handoffs.",
+    "Ink at the bottom edge at x 7662-7664 (START-UP/(43C-NI) label glyphs and page ruler) is not a route handoff.",
+    "PG 885 and PG 887 tap lines end at gauge circles inside the region. They are not handoffs."
+  ],
+  "unresolved_routes": [
+    {"id": "U01", "item": "Solid horizontal at y about 3967 (R9-06) contacts the 6-in vertical at x about 5490 (P49-R09-E01). No junction dot printed. Contact vs. junction vs. corner not established. No junction is inferred.", "severity": "HIGH"},
+    {"id": "U02", "item": "Crossing of the 3-in leg at x about 6035 with the horizontal at y about 3967 (P49-R09-E03). Gap in vertical, continuous horizontal. Recorded as crossing only; no junction inferred.", "severity": "MEDIUM"},
+    {"id": "U03", "item": "Top-edge handoff H_TOP_5487_3697 (6-in PW-3204207 vertical) has no matching bottom handoff in Region 6. Native ink exists on both sides at x 5484-5488. Page-level reconciliation required. Region 6 NOT modified.", "severity": "HIGH"},
+    {"id": "U04", "item": "Top-edge handoff H_TOP_7612_3697 (3-in PW-3204308 vertical with north arrowhead at about (7615,3712)) has no matching bottom handoff in Region 6. Page-level reconciliation required. Region 6 NOT modified.", "severity": "HIGH"},
+    {"id": "U05", "item": "Region 6 H_BOTTOM_6450_3697 names the leg 3\"-PW-3204306. In Region 9, the physical line at x 6453 turns west along y 3967 through a TYPE B S/008 (NOTE 4) symbol and carries no printed service. Service label is NOT reconciled; the physical continuity is recorded as matched.", "severity": "MEDIUM"},
+    {"id": "U06", "item": "6-in PW-3204207 corner at (5490,4245): east run (R9-02), south branch (R9-03) and the printed vertical form a corner/tee. Branch vs. corner not established; the south branch has no arrow and orientation is UNKNOWN.", "severity": "MEDIUM"},
+    {"id": "U07", "item": "1-1/2\"-PW-3204320-AA91 (R9-07): both ends are contacts (6060 and 7430), arrowheads are ambiguous, and flag 61 target is not printed. Orientation and contact type NOT ESTABLISHED. No direction or junction is inferred.", "severity": "HIGH"},
+    {"id": "U08", "item": "Flag 38 on 1-1/2-in WS-3204316-AA58 at (5693,4317) (R9-08). Upstream continuation (above the flag, through the 6-in insulated run) is not printed in Region 9.", "severity": "MEDIUM"},
+    {"id": "U09", "item": "Flag 38 on 1-1/2-in WS-3204317-AA58 at (6805,4822) (R9-09). Upstream continuation is not printed in Region 9.", "severity": "MEDIUM"},
+    {"id": "U10", "item": "Flags 15 (y about 4809) and 38 (y about 5280) straddle the left edge into Region 8 (Region 8 U05). Continuation target unresolved; no matching Region 9 route at the edge.", "severity": "MEDIUM"},
+    {"id": "U11", "item": "Gauge circles PG 885 (about (6205,5210)) and PG 887 (about (7275,5205)) and small tap/instrument symbols at (5440,4430) and (7190,4565) are printed without signal class or interlock class. Classes UNKNOWN.", "severity": "LOW"},
+    {"id": "U12", "item": "Straddling wavy horizontal at y about 3697-3712 (x 6543-7150) belongs to Region 6; only its sliver is in this region. No Region 9 route is recorded from it.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "START-UP text along the 3-in PW-3204308 vertical (x about 7660, y 4950-5130)",
+    "NI / W notations at about (5560,5240) and AA52/AA58, AA52/AA91 underlined tag-cross notations",
+    "Printed suffixes (43C-NI, AMB-W) on tags; meanings UNKNOWN",
+    "3/4-in printed on valve taps; no meaning inferred"
+  ],
+  "restart_point": {
+    "next_region": 10,
+    "bounds": [2806, 5291, 5420, 7012],
+    "note": "Region 10 must confirm the bottom handoffs at x 5510, 5684, 6062, 6600, 6800, 7435 and 7638 on its top edge, and the Region 8 bottom handoffs at x 2977, 3992 and 4376 (Region 8 open handoffs)."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "048_complete",
+  "assigned_range": "Pages 47 to 69 (topology review, P&ID only, route-first)",
+  "supersedes": "checkpoint_048_in_progress.json",
+  "completed_pages": {
+    "47": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-15 persisted and validated, reconciliation, queue, evidence, gate persisted",
+    "48": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-12 persisted and validated (Regions 4 and 7 frozen), region 13 annotation only, reconciliation (54 pairs, 1 ambiguous, 19 unpaired, 128 handoff records), queue (31 items, all deferred), unresolved evidence (16 items), and gate persisted and read back"
+  },
+  "current_page": {
+    "page": 48,
+    "state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+    "drawing_number": "01990-32-50-042",
+    "persisted_artifacts": [
+      "regions/page_048_region_plan.json",
+      "regions/page_048_region01..12_review.json and _measurements.json",
+      "regions/page_048_reconciliation.json",
+      "regions/page_048_cross_sheet_resolution_queue.json",
+      "regions/page_048_unresolved_evidence.json",
+      "gate_batch_b_048_route_first.json"
+    ],
+    "carry_forward": {
+      "region4_x1500_mismatch": "PRESERVED (Region 4 frozen)",
+      "flag_59_and_flag_26": "PAGE_LOCAL, not cross-sheet",
+      "b_l_3in_box_vs_on_sheet_3_PL": "UNRESOLVED (I03)"
+    },
+    "next_step": "Delete disposable /tmp/p48 scratch only. Keep the native raster and all persisted artifacts. Then begin Page 49 triage."
+  },
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 49 triage. Resume from checkpoint_048_complete.json."
+}

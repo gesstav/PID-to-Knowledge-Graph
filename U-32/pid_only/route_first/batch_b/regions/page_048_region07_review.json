@@ -1,0 +1,67 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 7,
+  "region_label": "Lower-left: 3-PL-3204253 BA21 and 24-PZ/6-3204216 lines, FREE DRAINING, 32-TC-202 signal",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [104, 2176, 1500, 2891],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP_LEFT_FRAME_AT_104; OTHER_EDGES_ESTIMATE_UNTIL_MEASURED",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "route-first native-raster review: edge ink scans on page.png at region edges, 1:1 crop viewed, endpoints listed with visual-estimate bboxes; flow directions not inferred.",
+  "plan_corrections": [
+    "Left bound x=104 confirmed by continuous frame ink (0-714 in region-relative y). Right, top and bottom bounds accepted as provisional; bottom cut y=2891 passes through the top of the Detail B fractionator drum shell (crossing recorded as H_BOTTOM_1243_2891 and H_BOTTOM_1382_2891, not resolved here).",
+    "Region-4 candidate H_BOTTOM_1366_2176 has no ink continuity at y 2176 (column x=1366 is ink only at y 2150-2157). Region 4 is frozen and is not modified; recorded as NOT_HANDOFF_IN_THIS_REGION for page reconciliation."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R07-E01", "kind": "connector_box", "label": "15", "bbox_px": [1050, 2566, 1085, 2587], "binding": "15", "note": "Boxed connector number at the upstream end of 3-LS-3204228-AA22. Connector identity not merged with other connector 15 instances."},
+    {"endpoint_id": "P48-R07-E02", "kind": "line_label", "label": "3\"-LS-3204228-AA22 (240C-HC)", "bbox_px": [1099, 2556, 1319, 2576], "binding": "3-LS-3204228-AA22", "note": "Line label read visually."},
+    {"endpoint_id": "P48-R07-E03", "kind": "line_crossref", "label": "AA22 / AA52", "bbox_px": [1264, 2611, 1394, 2636], "binding": "AA22/AA52 cross-reference", "note": "Double-arrow sheet cross-reference annotation. Not a route, not an orientation mark."},
+    {"endpoint_id": "P48-R07-E04", "kind": "valve", "label": "gate valve (LS line)", "bbox_px": [1329, 2568, 1361, 2584], "binding": "", "note": "Gate valve on the 3-LS-3204228-AA22 line."},
+    {"endpoint_id": "P48-R07-E05", "kind": "valve", "label": "check valve (LS line)", "bbox_px": [1384, 2569, 1416, 2586], "binding": "", "note": "Check valve on the 3-LS line."},
+    {"endpoint_id": "P48-R07-E06", "kind": "valve", "label": "3/4\" drain valve", "bbox_px": [1434, 2596, 1451, 2628], "binding": "", "note": "Drain valve on a branch from the LS line; size text below it."},
+    {"endpoint_id": "P48-R07-E07", "kind": "vent_tag", "label": "vent/bleed (small circle tag)", "bbox_px": [1466, 2538, 1480, 2562], "binding": "", "note": "Small vent/bleed symbol adjacent to the LS line; not a junction."},
+    {"endpoint_id": "P48-R07-E08", "kind": "valve", "label": "CS valve", "bbox_px": [1459, 2236, 1482, 2266], "binding": "CS", "note": "Valve on the top-right FP riser; tag text read visually."},
+    {"endpoint_id": "P48-R07-E09", "kind": "line_label_clipped", "label": "FP... (clipped at right edge)", "bbox_px": [1487, 2236, 1500, 2266], "binding": "", "note": "Tag truncated by the region edge; not equated to any identity."},
+    {"endpoint_id": "P48-R07-E10", "kind": "title", "label": "DETAIL \"B\" FRACTIONATOR DIST. DRUM", "bbox_px": [724, 2776, 839, 2798], "binding": "DETAIL B", "note": "Title annotation for the drum in Region 10. Annotation, not a route."},
+    {"endpoint_id": "P48-R07-E11", "kind": "valve", "label": "2in valve (Detail B line)", "bbox_px": [1001, 2856, 1036, 2874], "binding": "", "note": "2-inch valve on a horizontal line at the top of the drum."},
+    {"endpoint_id": "P48-R07-E12", "kind": "line_label", "label": "2\" dashed line", "bbox_px": [1014, 2848, 1039, 2860], "binding": "", "note": "Size text beside the 2-inch dashed line; read visually."},
+    {"endpoint_id": "P48-R07-E13", "kind": "instrument_bubble", "label": "LI 216", "bbox_px": [1404, 2776, 1468, 2838], "binding": "LI-216", "note": "Level indicator bubble. DH at right edge is not equated to a tag."},
+    {"endpoint_id": "P48-R07-E14", "kind": "instrument_text", "label": "MID VALUE (clipped at bottom)", "bbox_px": [1374, 2866, 1444, 2891], "binding": "", "note": "Clipped at the bottom edge; continues in Region 10."}
+  ],
+  "routes": [
+    {"route_id": "P48-R07-R01", "lines": ["3\"-LS-3204228-AA22 (240C-HC)"], "from": "P48-R07-E01 (connector 15 box)", "to": "H_RIGHT_1500_2576 (continues in Region 8)", "status": "VISUAL_CONTINUITY", "flow_evidence": "Gate valve E04 and check valve E05 are on the line. AA22/AA52 cross-reference E03 is annotation only. Direction not inferred."},
+    {"route_id": "P48-R07-R02", "lines": ["3/4\" drain branch from LS line"], "from": "LS line near x 1439", "to": "drain valve E06 then down to bottom edge (no continuation confirmed)", "status": "UNRESOLVED_CONTINUITY", "flow_evidence": "Size and tag read visually. The drain end below y 2628 is not traced in this region."},
+    {"route_id": "P48-R07-R03", "lines": ["3-PL-3204253 BA21 (tag not read in region)"], "from": "H_TOP_298_2176", "to": "H_BOTTOM_298_2891 (continues to Region 10)", "status": "CONFIRMED_LINE_THROUGH_REGION", "flow_evidence": "Continuous vertical ink at x 298 through the full region height. Tag and service are not read in this region; not equated to Region 4 label 3-PL-3204203-BA21."},
+    {"route_id": "P48-R07-R04", "lines": ["FP riser with CS valve (top-right)"], "from": "H_TOP_1470_2176", "to": "CS valve E08 then clipped FP tag E09 at right edge", "status": "UNRESOLVED_CONTINUITY", "flow_evidence": "Riser at x 1470 is continuous from the top edge down to the CS valve. Right-edge contacts at y 2247-2288 are not resolved to a line."},
+    {"route_id": "P48-R07-R05", "lines": ["2in line with valve E11 and dashed 2in segment"], "from": "E11 2in valve", "to": "H_BOTTOM_1243_2891 (Detail B drum crossing, unresolved)", "status": "UNRESOLVED_CONTINUITY", "flow_evidence": "Line and valve read visually. The drum outline crossing at y 2891 is not traced into Region 10."},
+    {"route_id": "P48-R07-R06", "lines": ["LI 216 leader to MID VALUE"], "from": "E13 LI-216 bubble", "to": "E14 MID VALUE (clipped, continues in Region 10)", "status": "VISUAL_CONTINUITY", "flow_evidence": "Vertical leader only; no junction or connection to other lines is inferred."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_RIGHT_1500_2576", "line": "3\"-LS-3204228-AA22", "boundary": "right", "boundary_px": [1500, 2576], "to_region": 8, "status": "CONFIRMED_LINE_CROSSING", "evidence": "Right-edge ink run at y 2576 (region-relative 400). The LS line leaves the crop at the right edge."},
+    {"handoff_id": "H_TOP_298_2176", "line": "3-PL-3204253 BA21 (tag not read)", "boundary": "top", "boundary_px": [298, 2176], "to_region": 4, "status": "CONTINUATION_BY_GEOMETRY", "evidence": "Continuous ink at x 298 through y 2150-2200. Matches Region 4 H_BOTTOM_298_2176 (frozen)."},
+    {"handoff_id": "H_TOP_1470_2176", "line": "FP riser (no Region 4 bottom handoff)", "boundary": "top", "boundary_px": [1470, 2176], "to_region": 4, "status": "UNRESOLVED_BOUNDARY_RECONCILE", "evidence": "Continuous ink at x 1470-1471 across y 2150-2200. Region 4 frozen and has no bottom handoff at x 1470. Preserved for page reconciliation. Region 4 is not modified."},
+    {"handoff_id": "H_TOP_1482_2176", "line": "short contact at x 1482", "boundary": "top", "boundary_px": [1482, 2176], "to_region": 4, "status": "UNRESOLVED_BOUNDARY_RECONCILE", "evidence": "Ink starts at the boundary (y 2176) with no upward continuation at y 2170-2175. Not matched to any Region 4 handoff."},
+    {"handoff_id": "H_BOTTOM_298_2891", "line": "3-PL-3204253 BA21 down leg", "boundary": "bottom", "boundary_px": [298, 2891], "to_region": 10, "status": "CONTINUATION_BY_GEOMETRY", "evidence": "Continuous vertical ink at x 298 through y 2880-2891."},
+    {"handoff_id": "H_BOTTOM_1243_2891", "line": "Detail B drum outline (crossing)", "boundary": "bottom", "boundary_px": [1243, 2891], "to_region": 10, "status": "UNRESOLVED_BOUNDARY_RECONCILE", "evidence": "Drum shell ink crossing the cut at x 1243. Not traced into Region 10."},
+    {"handoff_id": "H_BOTTOM_1382_2891", "line": "MID VALUE leader (candidate)", "boundary": "bottom", "boundary_px": [1382, 2891], "to_region": 10, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 1382 at the bottom edge. Not verified as the same leader as E14."}
+  ],
+  "not_handoffs": [
+    {"candidate": "Region 4 H_BOTTOM_1366_2176 (FREE DRAINING 3/4 candidate)", "evidence": "Column x=1366 is ink only at y 2150-2157 and has no ink at y 2176. No Region 7 top-edge contact at x 1366. Region 4 frozen; recorded as not supported by raster at the boundary."},
+    {"candidate": "right-edge contacts at y 2179-2288 and 2597-2648", "evidence": "Edge ink runs present but not resolved to a line or tag inside this region. Not recorded as handoffs."}
+  ],
+  "unresolved_routes": [
+    "P48-R07-R02 drain branch end below y 2628 not traced",
+    "P48-R07-R04 FP riser right-edge continuation not resolved; FP tag clipped",
+    "P48-R07-R05 Detail B 2in line crossing into Region 10 not traced",
+    "H_TOP_1470 and H_TOP_1482 have no Region 4 match (page reconciliation)"
+  ],
+  "annotations_not_routes": [
+    "DETAIL B title (E10)",
+    "AA22/AA52 sheet cross-reference (E03)",
+    "boxed connector 15 at the upstream LS line end (E01); not merged with other connector 15 instances"
+  ],
+  "restart_point": "Page 48 Region 7 persisted and validated; next Region 8 (confirm bounds, then review). Region 7 bottom contacts H_BOTTOM_1243_2891 and H_BOTTOM_1382_2891 and LS line handoff H_RIGHT_1500_2576 carry forward to Region 8 and Region 10."
+}

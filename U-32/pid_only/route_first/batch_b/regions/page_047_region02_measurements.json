@@ -1,0 +1,23 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 47,
+  "region": 2,
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [500, 1363, 3829, 3311],
+  "measurement_basis": "VISUAL_GRID_ESTIMATE from labelled native crop (scale 0.4806). Not pixel-measured by script; bbox values are for locating each endpoint, not for pixel-exact geometry.",
+  "endpoints": [
+    {"endpoint_id": "P47-R02-E01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 1692, 947, 1748], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-E02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 1990, 947, 2056], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-E03", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 2200, 947, 2254], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-E04", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 2657, 947, 2710], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-E05", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 3039, 947, 3095], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-E06", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [558, 3159, 947, 3212], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2340, 1860, 2410, 1940], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2170, 1990, 2240, 2060], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N03", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1610, 1985, 1690, 2060], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N04", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1400, 2190, 1465, 2250], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N05", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1520, 2080, 1585, 2170], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-N06", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2170, 3085, 2245, 3180], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R02-X01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1980, 2000, 2040, 2060], "binding": "CROSSING"}
+  ]
+}

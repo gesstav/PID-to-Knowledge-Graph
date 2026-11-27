@@ -1,0 +1,96 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 45,
+ "region": 5,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 45 Region 5 (bottom process band): flushing-oil flag 32-50-076, the four B.L. blocks, and the bottom-edge routes. Provisional evidence for later page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-039",
+  "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+  "extraction": "title block identifies 222-32-50-039 as P&ID (BPA steam generator piping & instrument diagram)"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [1800, 2600, 5000, 3532],
+ "region_selection_basis": "Engineering continuity: the FC-219 bypass U-loop bottom and 4-PL-3203905 east drop from Region 3, and the 4-PL-3203911 vertical pair from Region 4, all terminate in this bottom band at the B.L. blocks and the flushing-oil and tempered-water flags. Bounds share the y=2600 edge with Region 3 (x 1800-3800) and Region 4 (x 3800-5000). The title block at x>4080 is non-process and not measured.",
+ "measurement_method": "Interior-hole contour detection on the native raster (stroke threshold <110, 2 px expansion), applied to the B.L. blocks and the 32-50-076 flag. The 32-50-216 flags have no closed outline and are not measured. Pipe rows and columns were located by native dark-run profiling at y=2600, y 2600-2620 and x 1800-1806. Bounds are native-measured.",
+ "endpoints": [
+  {
+   "id": "P45R5-OPC-076-FLUSH",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3869, 2748, 4071, 2780],
+   "note": "Off-page flag, FLUSHING OIL TO 32-V-020, tag 32-50-076. Bbox is 32 px high, matching the flag outline."
+  },
+  {
+   "id": "P45R5-BL-RESID",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [2963, 3214, 3165, 3298],
+   "note": "B.L. block, TO FUEL OIL/ATMOSPHERIC RESID TANK, LINE 4-PL-7002018-BA51."
+  },
+  {
+   "id": "P45R5-BL-INTERM",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3718, 3214, 3920, 3298],
+   "note": "B.L. block, TO INTERMEDIATE TANKAGE, LINE 4-PL-7002047-BA21."
+  },
+  {
+   "id": "P45R5-BL-TANKAGE",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3506, 3214, 3708, 3298],
+   "note": "B.L. block, HKGO TO TANKAGE, LINE 4-PL-7002021-BA21."
+  },
+  {
+   "id": "P45R5-BL-HKGO",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3260, 3214, 3462, 3298],
+   "note": "B.L. block, HKGO TO HYDROCRACKER, LINE 4-PL-7001002-BA51."
+  }
+ ],
+ "connector_measurements": [],
+ "route_geometry": [
+  {
+   "id": "RG-R5-FC219-UBOTTOM",
+   "rows_px": [2614, 2614],
+   "x_span_px": [2844, 3159],
+   "status": "NATIVE_MEASURED",
+   "note": "Horizontal run at row 2614 from x 2844 to 3159. A gap at x 3005-3032 is the 3-inch valve symbol."
+  },
+  {
+   "id": "RG-R5-4PL3911-VERT",
+   "x_px": [[3818, 3819], [3826, 3827]],
+   "y_span_px": [2600, 3214],
+   "status": "NATIVE_MEASURED",
+   "note": "Solid wall x 3818-3819 (431 dark px in y 2650-3200) and dashed wall x 3826-3827 (353 dark px). Both run to the top of the B.L. block at y 3214. Which wall is the process pipe is not asserted."
+  },
+  {
+   "id": "RG-R5-FLUSH076",
+   "rows_px": [2763, 2763],
+   "x_span_px": [3300, 3869],
+   "status": "PARTIAL_VISUAL",
+   "note": "Flushing-oil line at about row 2763 runs into the flag at x 3869. Its exact row is not dark-run confirmed; the west continuation is not measured."
+  }
+ ],
+ "off_sheet_partners": [
+  {"endpoint_id": "P45R5-OPC-076-FLUSH", "partner": "UNRESOLVED", "note": "32-V-020 not on this page."},
+  {"endpoint_id": "P45R5-BL-RESID", "partner": "UNRESOLVED", "note": "Drawing 01990-70-50-002-2/2 (other sheet)."},
+  {"endpoint_id": "P45R5-BL-INTERM", "partner": "UNRESOLVED", "note": "Drawing 01990-70-50-002-2/2 (other sheet)."},
+  {"endpoint_id": "P45R5-BL-TANKAGE", "partner": "UNRESOLVED", "note": "Drawing 01990-70-50-002-2/2 (other sheet)."},
+  {"endpoint_id": "P45R5-BL-HKGO", "partner": "UNRESOLVED", "note": "Drawing 01990-70-50-001 (other sheet)."}
+ ],
+ "unresolved_in_region": [
+  "32-50-216 tempered-water flags (FROM and TO 32-E-069): no closed outline, so not measured and not endpoints.",
+  "Valve tags on the 3/4-inch, EBV(B), NC and 3-inch valves are not resolved.",
+  "Top-edge columns at x 1800-1934, 3298, 3368, 3607 and 3614 are not in the Region 3 handoff list; they are unmatched.",
+  "Left-edge rows at x=1800 (21 bands) continue into Region 6, which is not yet processed.",
+  "Title block and revision block (x>4080) are non-process and excluded."
+ ]
+}

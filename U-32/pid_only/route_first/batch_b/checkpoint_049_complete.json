@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "049_complete",
+  "assigned_range": "Pages 47 to 69 (topology review, P&ID only, route-first)",
+  "supersedes": "checkpoint_049_in_progress.json",
+  "completed_pages": {
+    "47": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-15 persisted and validated, reconciliation, queue, evidence, gate persisted",
+    "48": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-12 persisted and validated (Regions 4 and 7 frozen), region 13 annotation only, reconciliation, queue (31 items), unresolved evidence (16 items), and gate persisted",
+    "49": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-13 persisted and validated (region 13 annotation only), reconciliation (47 matched pairs, 10 unpaired or mismatched sides), queue (20 items, all DEFERRED), unresolved evidence (18 items), and gate persisted and read back"
+  },
+  "current_page": {
+    "page": 49,
+    "state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+    "drawing_number": "01990-32-50-043",
+    "persisted_artifacts": [
+      "regions/page_049_region_plan.json",
+      "regions/page_049_region01..13_review.json and _measurements.json",
+      "regions/page_049_reconciliation.json",
+      "regions/page_049_cross_sheet_resolution_queue.json",
+      "regions/page_049_unresolved_evidence.json",
+      "gate_batch_b_049_route_first.json"
+    ],
+    "carry_forward": {
+      "flag_59_conflict_from_page_47": "OPEN; Page 49 flag 59 occurrences not linked to either identity",
+      "region5_j01_j04": "UNRESOLVED; no independent evidence on Page 49",
+      "region4_region5_boundary_mismatch_1cd3204142": "PRESERVED; Region 4 not modified",
+      "candidate_page48_32_50_043_links": "NOT ADMITTED; no Page 49 connector tagged back to Page 48 identified"
+    },
+    "next_step": "Delete disposable /tmp/p49 scratch only. Keep the native raster and all persisted artifacts. Then begin Page 50 triage."
+  },
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 50 triage. Resume from checkpoint_049_complete.json."
+}

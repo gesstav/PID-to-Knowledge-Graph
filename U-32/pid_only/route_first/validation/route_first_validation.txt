@@ -1,0 +1,91 @@
+U-32 ROUTE-FIRST THREE-PAGE VALIDATION
+
+Plain Text: route-first P&ID source review only; PFD inputs used: false
+Validation result: PASS
+Pages: 7, 30, 33
+
+PAGE 7 — 222-32-50-005
+targeted source regions created: 3
+process/utility routes traced: 1
+junctions/branches reviewed: 3
+new source-reviewed endpoints discovered: 3
+lines populated: 1
+signals populated: 2
+off-page connectors populated: 3
+unresolved routes: 2
+semantic edge candidates: 3
+candidate-first baseline: 0 topology records
+route-first result: 6 topology records
+material recovery: true
+
+  P7-R001-C001-BOTTOMS-TO-32-50-003: 32-C-001 -> OPC_P7_32-50-003_SCRUBBER_BOTTOMS (process; direction=shown)
+    evidence: Continuous native line follows from the 32-C-001 bottoms nozzle through the inline valve to the printed off-page flag; the remote A/B filter arrangement is not modeled as a serial path.
+  P7-S001-IS001-TO-XV001: IS-001 -> OPC_P7_32-50-006_XV001 (signal; direction=unknown)
+    evidence: A dashed signal path is followed independently from the process piping to the printed XV-001 continuation.
+  P7-S002-IS001-TO-XV002: IS-001 -> OPC_P7_32-50-006_XV002 (signal; direction=unknown)
+    evidence: A second independent dashed signal continuation is explicitly labeled for XV-002.
+  UNRESOLVED P7-U001-SLURRY-PUMP-AROUND: Multiple crossings and A/B destinations do not establish an unambiguous complete nozzle-to-remote-endpoint route from this focused review.
+  UNRESOLVED P7-U002-UTILITY-RETURN-NETWORK: Several local terminations and small branch junctions are not readable enough to assign exact endpoints without inference.
+
+PAGE 30 — 222-32-50-024
+targeted source regions created: 4
+process/utility routes traced: 3
+junctions/branches reviewed: 5
+new source-reviewed endpoints discovered: 4
+lines populated: 3
+signals populated: 2
+off-page connectors populated: 1
+unresolved routes: 3
+semantic edge candidates: 5
+candidate-first baseline: 0 topology records
+route-first result: 6 topology records
+material recovery: true
+
+  P30-R001-E006A-TO-E006B: 32-E-006A -> 32-E-006B (process; direction=unknown)
+    evidence: A continuous local line joins the two visible exchanger nozzles. This is physical connectivity only and is not extended into a serial six-exchanger train.
+  P30-R002-E006D-TO-E006E: 32-E-006D -> 32-E-006E (process; direction=unknown)
+    evidence: The lower exchanger pair is joined by a visible continuous CS line; separate service circuits are excluded.
+  P30-R003-32-50-022-TO-E006A: OPC_P30_32-50-022_PW -> 32-E-006A (process; direction=shown)
+    evidence: A printed 32-50-022 continuation is followed into the E-006A circuit; the far-side equipment description and line number are not asserted.
+  P30-S001-LT341-TO-IS612: LT-341 -> IS-612 (signal; direction=unknown)
+    evidence: The LT-341 dashed route terminates at the IS-612 interlock/auto-start logic independently of the process piping.
+  P30-S002-LT310-TO-IS715: LT-310 -> IS-715 (signal; direction=unknown)
+    evidence: A second independent level-signal path terminates at IS-715.
+  UNRESOLVED P30-U001-EXCHANGER-SHARED-HEADERS: Several close parallel lines cross and join; without a fully resolved nozzle-level branch map, they cannot be promoted as a serial six-exchanger flow train.
+  UNRESOLVED P30-U002-DRAINS-RELIEF-SMALL-BORES: Some local destinations and line ownership remain ambiguous, so these branches are retained only as unresolved evidence.
+  UNRESOLVED P30-U003-PUMP-STEAM-AND-TURBINE: A complete line-to-nozzle/valve sequence and the remote continuations require additional focused tracing; no complete relationship is inferred here.
+
+PAGE 33 — 222-32-50-027
+targeted source regions created: 4
+process/utility routes traced: 4
+junctions/branches reviewed: 5
+new source-reviewed endpoints discovered: 6
+lines populated: 4
+signals populated: 1
+off-page connectors populated: 1
+unresolved routes: 3
+semantic edge candidates: 5
+candidate-first baseline: 0 topology records
+route-first result: 6 topology records
+material recovery: true
+
+  P33-R001-C002-TO-P009-SUCTION: 32-C-002 -> P33_P009_SUCTION_MANIFOLD (process; direction=shown)
+    evidence: The route terminates on the shared suction manifold rather than being serialized through both pumps.
+  P33-R002-MANIFOLD-TO-P009A: P33_P009_SUCTION_MANIFOLD -> 32-P-009A (process; direction=shown)
+    evidence: This is one branch of a shared manifold, not a serial connection from another pump.
+  P33-R003-MANIFOLD-TO-P009B: P33_P009_SUCTION_MANIFOLD -> 32-P-009B (process; direction=shown)
+    evidence: The pump B branch is separate from the A branch and shares the upstream manifold.
+  P33-R004-BYPASS-TO-32-50-028: P33_P009_SUCTION_MANIFOLD -> OPC_P33_32-50-028_E008B_BYPASS (process; direction=unknown)
+    evidence: The route is retained as a bypass continuation with explicit endpoint semantics; no serial exchanger path is asserted.
+  P33-S001-FC324-TO-FV324: FC-324 -> FV-324 (signal; direction=shown)
+    evidence: The control path is recorded separately from the process route through FV-324.
+  UNRESOLVED P33-U001-EXCHANGER-SERIES-PATHS: The full nozzle-by-nozzle exchanger sequence and several crossings require further inspection; the bypass is retained without inventing series flow.
+  UNRESOLVED P33-U002-VENTURI-SEPARATOR-TO-EXCHANGER: The exact far-side source and local exchanger nozzle are not both unambiguous enough to retain a complete relationship.
+  UNRESOLVED P33-U003-STEAM-TURBINE-CONTROL: The complete utility line and remote control endpoints require tighter endpoint review; no relationship is inferred.
+
+PAGE 30 VS U-34 PAGE 9 METHODOLOGY
+U-34 page 9 starts from visible routes, follows local valve and exchanger nozzles through junctions, records named off-page destinations, and separates parallel exchanger circuits. This validation applies the same evidence model to U-32 page 30: it discovers missing visible exchanger endpoints and records only continuous local route segments, while leaving ambiguous headers, crossings, drains, and remote partners unresolved.
+
+OUTPUT GATE
+No Batch A production extraction changed; Batch B not started.
+No graph.json, DuckDB, or explorer.html generated.

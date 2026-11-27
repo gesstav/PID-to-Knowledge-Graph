@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "drawing_number": "01990-32-50-043",
+  "status": "SUPERSEDED_BY_checkpoint_049_complete.json",
+  "resume_from": "checkpoint_049_in_progress.json",
+  "completed_regions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "pending_regions": [],
+  "region_plan": "U-32/pid_only/route_first/batch_b/regions/page_049_region_plan.json",
+  "region_bounds_status": "VISUAL_GRID_ESTIMATE for regions 2-13; region 1 edges confirmed by ink scan; regions 4 and 5 edges confirmed by ink scan on handoff edges only",
+  "persisted_pairs": {
+    "12": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region12_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region12_measurements.json",
+      "validated": true
+    },
+    "13": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region13_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region13_measurements.json",
+      "validated": true
+    },
+    "11": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region11_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region11_measurements.json",
+      "validated": true
+    },
+    "10": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region10_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region10_measurements.json",
+      "validated": true
+    },
+    "1": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region01_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region01_measurements.json",
+      "validated": true
+    },
+    "2": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region02_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region02_measurements.json",
+      "validated": true
+    },
+    "3": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region03_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region03_measurements.json",
+      "validated": true
+    },
+    "4": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region04_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region04_measurements.json",
+      "validated": true
+    },
+    "5": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region05_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region05_measurements.json",
+      "validated": true
+    },
+    "6": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region06_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region06_measurements.json",
+      "validated": true
+    },
+    "7": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region07_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region07_measurements.json",
+      "validated": true
+    },
+    "8": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region08_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region08_measurements.json",
+      "validated": true
+    },
+    "9": {
+      "review": "U-32/pid_only/route_first/batch_b/regions/page_049_region09_review.json",
+      "sidecar": "U-32/pid_only/route_first/batch_b/regions/page_049_region09_measurements.json",
+      "validated": true
+    }
+  },
+  "open_handoffs_from_region_10": [
+    "H_TOP_1463_5291, H_TOP_1702_5291, H_TOP_2121_5291 match region 7 bottom handoffs",
+    "H_TOP_2503_5291 native-continuous, unmatched in region 7 (U09); region 7 not modified",
+    "H_RIGHT_2806_5831 (3/4-in PL-3204323-AA52) to region 11; identity differs from region 11 PL-3204324-AA52, not merged",
+    "H_RIGHT_2806_6265 (dashed EBV-202, faint at boundary) to region 11",
+    "H_RIGHT_2806_6461 (dashed EBV-203) to region 11"
+  ],
+  "open_handoffs_from_region_9": [
+    "H_BOTTOM_5510_5291, H_BOTTOM_5684_5291, H_BOTTOM_6062_5291, H_BOTTOM_6600_5291, H_BOTTOM_6800_5291, H_BOTTOM_7435_5291, H_BOTTOM_7638_5291 (to region 10; unverified on region 10 side)",
+    "H_TOP_6031_3697 matches region 6 H_BOTTOM_6030_3697; H_TOP_6453_3697 matches region 6 H_BOTTOM_6450_3697 (service label conflict U05)",
+    "H_TOP_5487_3697 and H_TOP_7612_3697 have no region 6 bottom record (page-level mismatch; region 6 not modified)",
+    "H_LEFT_5420_4809 (flag 15) and H_LEFT_5420_5276 (flag 38) continuation to region 8, unresolved"
+  ],
+  "open_handoffs_from_region_8": [
+    "H_LEFT_2806_3858, H_LEFT_2806_4117, H_LEFT_2806_4350, H_LEFT_2806_5122 (matched to region 7 right handoffs)",
+    "H_TOP_3772_3697 (matched to region 5 H_BOTTOM_3772_3697)",
+    "H_BOTTOM_2977_5291, H_BOTTOM_3992_5291, H_BOTTOM_4376_5291 (to region 10; unresolved mapping)",
+    "Flags 15 and 38 straddle the right/bottom edges (continuation to region 9 unresolved)",
+    "Dashed WS line near y 5288 x 5189-5384 at bottom edge (not a clean handoff; region 9/10 to resolve)"
+  ],
+  "open_handoffs_from_region_7": [
+    "H_TOP_1230_3697 (dotted LEVEL SIGNAL, matches region 4 H_BOTTOM_1233)",
+    "H_TOP_1682_3697 (6-in PW 3204207, matches region 4 H_BOTTOM_1682)",
+    "H_TOP_1963_3697 (solid, matches region 4 H_BOTTOM_1963)",
+    "H_RIGHT_2806_3858 (6-in PL 3204302 corner, to region 8)",
+    "H_RIGHT_2806_4117 (1-in CD branch, to region 8)",
+    "H_RIGHT_2806_4350 (8-in PL 3204204, to region 8)",
+    "H_RIGHT_2806_5122 (1-1/2-in PL 3204335, to region 8)",
+    "H_BOTTOM_1463_5291 (8-in PL 3204204, to region 10)",
+    "H_BOTTOM_1702_5291 (6-in PW 3204207, to region 10)",
+    "H_BOTTOM_2121_5291 (6-in PL 3204302, to region 10)"
+  ],
+  "open_handoffs_from_region_1": [
+    "H_RIGHT_2806_1433 (3-in PW to region 2)",
+    "H_RIGHT_2806_1694 (dashed FC 234 signal to region 2)",
+    "H_RIGHT_2806_2009 (6-in PL to region 2)",
+    "H_BOTTOM_2145_2103 (unlabelled drop to region 4; matched by region 4 H_TOP_2146)"
+  ],
+  "open_handoffs_from_region_4": [
+    "H_TOP_2539_2103 (3/4-in 3204309 vertical; no region 1 bottom record)",
+    "H_TOP_2768_2103 (4-in U-line right leg; no region 1 bottom record)",
+    "H_BOTTOM_1233 (dotted, to region 7)",
+    "H_BOTTOM_1682 and H_BOTTOM_1963 (solid, to region 7)",
+    "H_RIGHT_2806_3258 (dotted, matched by region 5 H_LEFT_2806_3258)",
+    "H_RIGHT_2806_3616 (solid, matched by region 5 H_LEFT_2806_3616)",
+    "H_RIGHT_2806_2505 (dotted terminus in region 4 P49-R04-E02 vs region 5 H_LEFT_2806_2505; mismatch for page reconciliation, region 4 not modified)"
+  ],
+  "open_handoffs_from_region_5": [
+    "H_TOP_3038_2103 (matches region 2 H_BOTTOM_3038_2103)",
+    "H_LEFT_2806_2990 (bubble straddle; region 4 P49-R04-E16)",
+    "H_RIGHT_5420_2477, H_RIGHT_5420_2759, H_RIGHT_5420_2977, H_RIGHT_5420_3229, H_RIGHT_5420_3586 (to region 6)",
+    "H_RIGHT_5420_2580 and H_RIGHT_5420_3127 (unattached partials to region 6)",
+    "H_BOTTOM_3772_3697 (6-in 3204302 to region 8)"
+  ],
+  "reconciliation_status": "NOT_STARTED",
+  "graph_approved": false,
+  "topology_approved": false,
+  "handoff_label_correction": "Region 8 bottom handoffs H_BOTTOM_2977_5291, H_BOTTOM_3992_5291, H_BOTTOM_4376_5291 are recorded with to_region '10' but their x positions fall in column 2 (2806-5420) and feed Region 11. Region 9 bottom handoffs H_BOTTOM_5510/5684/6062/6600/6800/7435/7638_5291 are recorded with to_region '10' but fall in column 3 (5420-8097) and feed Region 12. Validated Region 8/9 files are not rewritten; this note is the correction, to be applied in page reconciliation.",
+  "restart_point": "All 13 Page 49 regions are persisted and validated. Next: page-level reconciliation (artifact to be persisted separately), cross-sheet queue, unresolved evidence, gate, then checkpoint_049_complete.json. Region 13 is complete (annotation only). Previous note: Region 13: right margin, planned bounds [8097,0,9996,7016], annotation only. Regions 1-12 are complete, validated, and persisted. Region 13 must confirm the 32-50-046 box crossings at right-edge y 6081 and y 6172 from Region 12 (H_RIGHT_8097_6081, H_RIGHT_8097_6172). Trace or annotate, persist as a .tmp pair, validate, rename, read back. Regions 1-12 are not to be modified.",
+  "open_handoffs_from_region_6": [
+    "H_TOP_5466_2103 (matches region 3)",
+    "H_TOP_6071_2103 (matches region 3 H_BOTTOM_6070_2103)",
+    "H_LEFT_5420_2477/2580/2759/2977/3127/3229/3586 (match region 5 right-edge handoffs)",
+    "H_BOTTOM_6030_3697 and H_BOTTOM_6450_3697 (3-in PW-3204306 legs to region 9, target unresolved)"
+  ]
+}

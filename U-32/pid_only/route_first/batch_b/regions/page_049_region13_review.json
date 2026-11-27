@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 13,
+  "region_label": "Region 13 (right margin): title block, revision table and zone rulers; annotation only, no process routes or equipment",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [8097, 0, 9996, 7016],
+  "bounds_status": "REGION_BOUNDS_VISUAL_GRID_ESTIMATE; left edge x 8097 confirmed by native crop (right margin title block column begins after the drawing frame line); handoffs at y 6081 and 6172 confirmed by native crop of the 32-50-046 arrow",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Native crop 8000-9996 x 5900-6400 at native scale for the 32-50-046 connector arrow and its continuation; full-region native ink scan (threshold <128) for any process line ink. The region contains only title block, revision table and zone ruler content.",
+  "plan_corrections": ["Region 13 bounds per plan are [8097,0,9996,7016] (right margin). Retained unchanged."],
+  "process_metadata": {
+    "printed_connector_labels": ["32-50-046 arrowhead at the left edge of this region (continuation of the Region 12 box at y 6081 and 6172)"],
+    "printed_title_block": ["HELLENIC PETROLEUM S.A.", "ELEFSIS REFINERY UPGRADE PROJECT", "UNIT 32-FLEXICOKING UNIT", "FRACTIONATOR SECTION", "FRACTIONATOR DISTILLATE & SOUR WATER PUMP"],
+    "printed_revisions": ["Rev 0 30/06/08 ISSUE FOR APPROVAL", "Rev 1 20/11/08 ISSUE FOR DESIGN", "Rev 2 23/06/09 ISSUE FOR CONSTRUCTION", "DWG REV 3 DATE 22/02/10"],
+    "process_area_text_candidate": ["FLEXICOKING UNIT / FRACTIONATOR SECTION (title block text; candidate classification only, not a section assignment)"]
+  },
+  "discovered_endpoints": [],
+  "routes": [],
+  "handoff_records": [
+    {
+      "handoff_id": "H_LEFT_8097_6081",
+      "line": "32-50-046 connector arrowhead (upper) continuing from Region 12 right-edge box crossing",
+      "boundary": "left",
+      "boundary_px": [8097, 6081],
+      "to_region": "12",
+      "status": "CONNECTOR_CONTINUATION_TO_REGION_12",
+      "evidence": "Native crop shows the connector arrowhead with 'TO HEADER' text at the frame edge near y 6081. Identity of the box is 32-50-046 as printed. No process line in this region is attached. Destination text is candidate only and is not a FLOWS_TO relationship."
+    },
+    {
+      "handoff_id": "H_LEFT_8097_6172",
+      "line": "second ink run in the same 32-50-046 box, continuation of the Region 12 right-edge crossing at y 6172",
+      "boundary": "left",
+      "boundary_px": [8097, 6172],
+      "to_region": "12",
+      "status": "CONNECTOR_BOX_SECOND_CROSSING_UNRESOLVED",
+      "evidence": "Recorded in Region 12 as a second crossing in the same box. Not separately identified in this region because no process line ink is attached. Preserved as a continuation candidate only."
+    }
+  ],
+  "not_handoffs": [
+    "Drawing frame vertical rule at x approximately 8097-8130 and the revision table are frame and title block geometry, not process boundary crossings.",
+    "Zone ruler numbers 12-24 along the left edge of the title block are drawing zone labels, not handoffs."
+  ],
+  "unresolved_routes": [
+    {
+      "id": "U13-01",
+      "item": "Connector 32-50-046 box has two right-edge ink runs (y 6081 and 6172) in Region 12. Only the arrowhead text is visible in this region. Whether they are one connector or two is unresolved; the destination SOUR WATER HEADER is printed text only.",
+      "severity": "MEDIUM"
+    }
+  ],
+  "annotations_not_routes": [
+    "Title block, revision table, approval block and zone rulers (native x 8097-9996). Process content not present.",
+    "'SOUR WATER TO SOUR WATER HEADER' printed inside the 32-50-046 box is a candidate destination label only."
+  ],
+  "restart_point": "Page 49 reconciliation. All 13 regions are complete. Region 13 has no endpoints or routes; its two left-edge handoffs continue 32-50-046 from Region 12."
+}

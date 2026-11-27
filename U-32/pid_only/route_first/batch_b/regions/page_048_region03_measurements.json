@@ -1,0 +1,35 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 3,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [2826, 28, 4175, 1170],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "measurement_basis": "Region edges measured by scripted ink-run scan of the native raster at x=2826, x=4175, y=28, y=1170; endpoint bboxes are visual estimates from 1:1 crop coordinates plus origin offset.",
+  "endpoints": [
+    {"endpoint_id": "P48-R03-E01", "measurement_status": "ESTIMATE", "bbox_px": [3956, 311, 4166, 340], "binding": "32-50-053"},
+    {"endpoint_id": "P48-R03-E02", "measurement_status": "ESTIMATE", "bbox_px": [3636, 298, 3846, 348], "binding": "3in-PL-3205306-BA51"},
+    {"endpoint_id": "P48-R03-E03", "measurement_status": "ESTIMATE", "bbox_px": [3116, 313, 3148, 333], "binding": "check valve"},
+    {"endpoint_id": "P48-R03-E04", "measurement_status": "ESTIMATE", "bbox_px": [2861, 316, 2896, 333], "binding": "gate valve"},
+    {"endpoint_id": "P48-R03-E05", "measurement_status": "ESTIMATE", "bbox_px": [3041, 343, 3058, 383], "binding": "3/4in drain"},
+    {"endpoint_id": "P48-R03-E06", "measurement_status": "ESTIMATE", "bbox_px": [3576, 528, 3801, 573], "binding": "3in-PW-3204305-AA52"},
+    {"endpoint_id": "P48-R03-E07", "measurement_status": "ESTIMATE", "bbox_px": [3956, 536, 4166, 568], "binding": "32-50-043"},
+    {"endpoint_id": "P48-R03-E08", "measurement_status": "ESTIMATE", "bbox_px": [3266, 743, 3486, 788], "binding": "1in-WS-3204206-AA58"},
+    {"endpoint_id": "P48-R03-E09", "measurement_status": "ESTIMATE", "bbox_px": [3626, 773, 3656, 823], "binding": "3/4in"},
+    {"endpoint_id": "P48-R03-E10", "measurement_status": "ESTIMATE", "bbox_px": [3696, 768, 3726, 818], "binding": "3/4in"},
+    {"endpoint_id": "P48-R03-E11", "measurement_status": "ESTIMATE", "bbox_px": [3898, 748, 3932, 783], "binding": "38"},
+    {"endpoint_id": "P48-R03-E12", "measurement_status": "ESTIMATE", "bbox_px": [3083, 566, 3384, 748], "binding": "FT-612, FE-612, FI-612A, FI-612"},
+    {"endpoint_id": "P48-R03-E13", "measurement_status": "ESTIMATE", "bbox_px": [3616, 913, 3836, 943], "binding": "12in-PG-3204401-AA52"},
+    {"endpoint_id": "P48-R03-E14", "measurement_status": "ESTIMATE", "bbox_px": [3956, 918, 4166, 953], "binding": "32-50-044"},
+    {"endpoint_id": "P48-R03-E15", "measurement_status": "ESTIMATE", "bbox_px": [3006, 988, 3158, 1048], "binding": "TT-634B, TI-634B"},
+    {"endpoint_id": "P48-R03-E16", "measurement_status": "ESTIMATE", "bbox_px": [3956, 1003, 4171, 1038], "binding": "32-50-035"},
+    {"endpoint_id": "P48-R03-E17", "measurement_status": "ESTIMATE", "bbox_px": [3956, 1108, 4166, 1143], "binding": "32-50-043"},
+    {"endpoint_id": "P48-R03-E18", "measurement_status": "ESTIMATE", "bbox_px": [2884, 980, 2892, 1170], "binding": "24in-PG-3203501-AA52 continuation (candidate)"}
+  ],
+  "edge_checks": {
+    "left_x2826_ink_runs_used": [[260, 260], [323, 324], [552, 552], [936, 936], [944, 944], [980, 981], [1093, 1093]],
+    "right_x4175_ink_runs": "frame lines only at y 28-30 and 54",
+    "bottom_y1170_ink_runs_used": [[2888, 2889]],
+    "top_y28": "frame border only"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 2,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [1500, 28, 2826, 1170],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "measurement_basis": "Region edges measured by scripted ink-run scan of the native raster at x=1500, x=2826, y=28, y=1170; endpoint bboxes are visual estimates from 1:1 crop coordinates plus origin offset.",
+  "endpoints": [
+    {"endpoint_id": "P48-R02-E01", "measurement_status": "ESTIMATE", "bbox_px": [1748, 573, 1867, 718], "binding": "PSV-208E"},
+    {"endpoint_id": "P48-R02-E02", "measurement_status": "ESTIMATE", "bbox_px": [1662, 493, 1680, 628], "binding": "unlabelled 16in riser"},
+    {"endpoint_id": "P48-R02-E03", "measurement_status": "ESTIMATE", "bbox_px": [1610, 711, 1650, 723], "binding": "3/4in valve glyph"},
+    {"endpoint_id": "P48-R02-E04", "measurement_status": "ESTIMATE", "bbox_px": [1678, 803, 1715, 820], "binding": "3/4in valve glyph"},
+    {"endpoint_id": "P48-R02-E05", "measurement_status": "ESTIMATE", "bbox_px": [1725, 860, 1745, 978], "binding": "12in riser"},
+    {"endpoint_id": "P48-R02-E06", "measurement_status": "ESTIMATE", "bbox_px": [2020, 600, 2125, 720], "binding": "FE-610, FT-610"},
+    {"endpoint_id": "P48-R02-E07", "measurement_status": "ESTIMATE", "bbox_px": [2130, 608, 2190, 663], "binding": "FI-610A"},
+    {"endpoint_id": "P48-R02-E08", "measurement_status": "ESTIMATE", "bbox_px": [2195, 668, 2252, 728], "binding": "FI-610"},
+    {"endpoint_id": "P48-R02-E09", "measurement_status": "ESTIMATE", "bbox_px": [1990, 818, 2005, 843], "binding": "1-1/2in valve"},
+    {"endpoint_id": "P48-R02-E10", "measurement_status": "ESTIMATE", "bbox_px": [1988, 968, 2005, 998], "binding": "2in valve"},
+    {"endpoint_id": "P48-R02-E11", "measurement_status": "ESTIMATE", "bbox_px": [2020, 898, 2055, 918], "binding": "3/4in valve"},
+    {"endpoint_id": "P48-R02-E12", "measurement_status": "ESTIMATE", "bbox_px": [2056, 976, 2826, 990], "binding": "24in-PG-3203501-AA52"},
+    {"endpoint_id": "P48-R02-E13", "measurement_status": "ESTIMATE", "bbox_px": [2385, 933, 2475, 983], "binding": "36X24"},
+    {"endpoint_id": "P48-R02-E14", "measurement_status": "ESTIMATE", "bbox_px": [1568, 1128, 1600, 1153], "binding": "connector 12"},
+    {"endpoint_id": "P48-R02-E15", "measurement_status": "ESTIMATE", "bbox_px": [1945, 1138, 1970, 1153], "binding": "18in x 14in"},
+    {"endpoint_id": "P48-R02-E16", "measurement_status": "ESTIMATE", "bbox_px": [2425, 1123, 2826, 1138], "binding": "14in-CR-3204219-AA58"},
+    {"endpoint_id": "P48-R02-E17", "measurement_status": "ESTIMATE", "bbox_px": [1730, 1148, 1745, 1170], "binding": "58 rotated tag"},
+    {"endpoint_id": "P48-R02-E18", "measurement_status": "ESTIMATE", "bbox_px": [1500, 1065, 1530, 1080], "binding": "unresolved"}
+  ],
+  "edge_checks": {
+    "left_x1500_ink_runs": [[181, 191], [371, 372], [492, 493], [572, 721], [1070, 1076]],
+    "right_x2826_ink_runs_used": [[259, 260], [323, 324], [552, 552], [936, 936], [980, 981], [1093, 1093]],
+    "bottom_y1170_ink_runs_used": [[1737, 1737], [2056, 2057], [2423, 2424], [2721, 2722]],
+    "top_y28": "frame border only; no handoffs"
+  }
+}

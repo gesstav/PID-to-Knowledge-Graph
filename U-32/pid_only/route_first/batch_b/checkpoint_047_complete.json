@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "047_complete",
+  "assigned_range": "Pages 47 to 69 (topology review, P&ID only, route-first)",
+  "supersedes": "checkpoint_047_in_progress.json",
+  "completed_pages": {
+    "36-40": "route completion checkpoint",
+    "41-43": "route-first gates only",
+    "44": "PARTIAL_ADMISSION",
+    "45": "PARTIAL_ADMISSION, NOT_FINAL, reconciliation package persisted",
+    "46": "PARTIAL_ADMISSION, NOT_FINAL, regions 1-5 persisted and validated, reconciliation, cross-sheet queue, and gate persisted and read back",
+    "47": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, NOT_FINAL, regions 1-15 persisted and validated (Regions 1-5 and 9 frozen), reconciliation, cross-sheet queue (24 items, all DEFERRED), unresolved evidence (16 items), and gate persisted and read back"
+  },
+  "current_page": {
+    "page": 47,
+    "state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+    "drawing_number": "01990-32-50-041",
+    "regions_reviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    "persisted_artifacts": [
+      "regions/page_047_region02..15_review.json and _measurements.json",
+      "regions/page_047_reconciliation.json",
+      "regions/page_047_cross_sheet_resolution_queue.json",
+      "regions/page_047_unresolved_evidence.json",
+      "gate_batch_b_047_route_first.json"
+    ],
+    "carry_forward": {
+      "flag_59_identity": "CONFLICT_NOT_RESOLVED (Region 4 2-CD-3204117 vs Region 5 1-CD-3204142)",
+      "x2165_boundary": "PRESERVED_MISMATCH (Region 4 not modified)",
+      "region5_J01_J04": "UNRESOLVED",
+      "orientation_4_inch_mark": "UNRESOLVED"
+    },
+    "next_step": "Clean up /tmp/p47 disposable scratch only. Keep the native raster and all persisted artifacts. Then begin Page 48 triage."
+  },
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "restart_point": "Page 48 triage. Resume from checkpoint_047_complete.json."
+}

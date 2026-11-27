@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    42
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 42,
+      "drawing_number": "222-32-50-036",
+      "canonical_drawing": "222-32-50-036",
+      "page_state": "PARTIAL_ADMISSION",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": true,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": true,
+        "semantic_validation_complete": true
+      },
+      "metrics": {
+        "admitted_edges": 1,
+        "candidate_edges": 1,
+        "connectors": 0,
+        "endpoints": 2,
+        "endpoints_complete_provenance": 2,
+        "lines": 2,
+        "rejected_edges": 0,
+        "signals": 2,
+        "unresolved_edges": 0,
+        "unresolved_routes": 3
+      },
+      "admitted_edges": [
+        {
+          "route_id": "P42-R001-ST201-SI201-LINK",
+          "type": "CONNECTED_TO",
+          "from": "P42-E-ST201",
+          "to": "P42-E-SI201",
+          "status": "ADMITTED",
+          "orientation": "UNKNOWN",
+          "semantic_status": "VALID"
+        }
+      ],
+      "graph_approval_eligible": false,
+      "graph_approved": false
+    }
+  ]
+}

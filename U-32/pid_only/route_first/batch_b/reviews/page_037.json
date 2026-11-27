@@ -1,0 +1,70 @@
+{
+  "page": 37,
+  "drawing_number": "222-32-50-031",
+  "native_image": "work/U-32/rebuild/pages/page_37/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-031 (TR DWG N° and CAD FILE NAME 01990-32-50-031.dwg, confirmed on a native crop of the title block)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-031",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-031. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-031."
+  },
+  "targeted_regions": [
+    {"id": "P37_E030_COOLER", "purpose": "equipment_32-E-030_transport_air_cooler_centre", "bbox": [0.5150, 0.3650, 0.5690, 0.4130]},
+    {"id": "P37_V015_KO_DRUM", "purpose": "equipment_tag_32-V-015_KO_drum_centre_left", "bbox": [0.3048, 0.5957, 0.3680, 0.7401]},
+    {"id": "P37_PG630", "purpose": "pressure_gauge_PG-630_top_left_tap", "bbox": [0.3090, 0.5400, 0.3300, 0.5650]},
+    {"id": "P37_ST008", "purpose": "equipment_tag_32-ST-008_steam_trap_lower_centre", "bbox": [0.4337, 0.7384, 0.4527, 0.7455]},
+    {"id": "P37_PSV442", "purpose": "relief_valve_PSV-442_centre", "bbox": [0.4175, 0.4874, 0.4400, 0.5235]},
+    {"id": "P37_PSV418", "purpose": "relief_valve_PSV-418_upper_right", "bbox": [0.6378, 0.2211, 0.6568, 0.2572]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P37-E-PG-630", "category": "instrument", "kind": "pressure_gauge", "tag": "PG 630", "source_regions": ["P37_PG630"], "bbox": [0.3145, 0.5449, 0.3254, 0.5603], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pressure gauge PG 630 (circle with label). The bbox is the native object ring measured by circle fit (centre 3176, 3877; r 54; ring ink 1.0), normalised by the raster size. The tag text is not used as the object."},
+    {"id": "P37-E-E-030", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-030", "source_regions": ["P37_E030_COOLER"], "bbox": [0.5440, 0.3650, 0.5690, 0.4130], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Transport air cooler 32-E-030 (service: transport air cooler, type ACS). The bbox was read at overview scale and needs-coordinate-review=true. It is not native-measured."},
+    {"id": "P37-E-V-015", "category": "equipment", "kind": "equipment_tag", "tag": "32-V-015", "source_regions": ["P37_V015_KO_DRUM"], "bbox": [0.3398, 0.5986, 0.3674, 0.7382], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Air KO drum 32-V-015 (900 x 2450). The bbox is the native vessel outline (dome top to bottom head; walls at native x 3373 and 3647), normalised by the raster size. Its side nozzles are not traced."},
+    {"id": "P37-E-ST-008", "category": "equipment", "kind": "equipment_tag", "tag": "32-ST-008", "source_regions": ["P37_ST008"], "bbox": [0.4337, 0.7384, 0.4527, 0.7455], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Steam trap 32-ST-008 on a 2 inch drain, with air trap callout 26 downstream. The bbox was read at overview scale and needs-coordinate-review=true."},
+    {"id": "P37-PSV-442", "category": "component", "kind": "relief_valve_tag", "tag": "PSV-442", "source_regions": ["P37_PSV442"], "bbox": [0.4175, 0.4874, 0.4400, 0.5235], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-442 on the 4 inch vessel nozzle, with orifice J. The bbox was read at overview scale and needs-coordinate-review=true."},
+    {"id": "P37-PSV-418", "category": "component", "kind": "relief_valve_tag", "tag": "PSV-418", "source_regions": ["P37_PSV418"], "bbox": [0.6378, 0.2211, 0.6568, 0.2572], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-418 on the 4 inch line, with orifice D. The bbox was read at overview scale and needs-coordinate-review=true."}
+  ],
+  "routes": [
+    {
+      "id": "P37-R001-KO-DRUM-TOP-TO-PG630",
+      "kind": "process",
+      "source_endpoint": "P37-E-V-015",
+      "target_endpoint": "P37-E-PG-630",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The 6 inch line leaves the top head of 32-V-015 and runs up to a horizontal header near the top of the sheet.",
+        "The header runs left, and the PG 630 stem drops from the header into the PG 630 circle (native x about 3176)."
+      ],
+      "branch_decisions": [
+        {"location": "PG 630 tap on the header", "decision": "PG 630 is a tap on the header. The header continues left past the tap, which is not traced further, so the route ends at PG 630 and does not extend past it.", "evidence_note": "Native crop: PG 630 stem drops from the header at native x about 3176; header continues left beyond the tap."},
+        {"location": "vertical 6 inch run", "decision": "An unlabelled in-line fitting sits on the run. It is not treated as a separate endpoint.", "evidence_note": "Native crop of the vertical run above the vessel top."}
+      ],
+      "source_regions": ["P37_V015_KO_DRUM", "P37_PG630"],
+      "line_identifier": "6 inch line from the 32-V-015 top nozzle (line tag not read at native scale)",
+      "service": "not stated on this sheet",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead on this connection; direction is not shown.",
+      "off_page_flag": false,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous drawn tap from the top of the KO drum to the pressure gauge PG 630. Recorded as non-directional CONNECTED_TO; no direction is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P37-E-V-015",
+        "to": "P37-E-PG-630",
+        "confidence": 0.8
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {"id": "P37-C-50-030-LEFT", "direction": "out", "other_drawing": "unresolved", "other_item": "32-50-030", "line_identifier": "12\"-PG-3203106-AA21 pressurizing air to 32-V-007", "source_regions": [], "bbox": [0.0580, 0.4580, 0.0960, 0.4700], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout with an arrowhead pointing off-sheet. Read at overview scale and needs-coordinate-review=true. The partner drawing is not confirmed, so the pairing is not established."},
+    {"id": "P37-C-50-070-BR", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-070", "line_identifier": "16\"-PG-3207006-AA21 transport air from air blower", "source_regions": [], "bbox": [0.7420, 0.9400, 0.8110, 0.9530], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bottom-right callout 32-50-070 on the 16 inch line from the air blower. Read at overview scale and needs-coordinate-review=true. The partner is not paired."},
+    {"id": "P37-C-50-BL-SET", "direction": "unknown", "other_drawing": "unresolved", "other_item": "multiple callouts at lower left (coke purge, transfer and fines lines)", "line_identifier": "4\"-PG-3203103-AA21, 3\"-PG-3203104-AA21, 3\"-PG-3203105-AA21, 8\"-PG-3203107-AA21", "source_regions": [], "bbox": [0.0560, 0.7880, 0.1820, 0.9490], "confidence": 0.5, "review_status": "UNRESOLVED", "evidence_note": "Several lower-left callouts (32-50-001, 32-50-030, 32-50-021, 32-50-030) were read at overview scale. They are not individually verified, so the repeated 32-50-030 reading and the 32-50-001 and 32-50-021 readings are not confirmed. They are not paired."}
+  ],
+  "unresolved_routes": [
+    {"id": "P37-U001-PRESSURIZING-AIR-HEADER", "kind": "process", "visible_path_evidence": "A 12 inch line from the 32-50-030 callout on the left runs right along the sheet to the 8 inch vertical run at the right edge, which connects to 16 inch 32-50-070 at the bottom right. A 6 inch branch leaves the header to the 32-E-030 cooler inlet.", "source_regions": ["P37_E030_COOLER"], "blocking_reason": "unresolved: the header to 32-50-030 and 32-50-070 crosses the cooler branch and the vertical run, and whether these junctions are a manifold or serial flow is not established. The direction shown by the arrows is not paired with an off-sheet partner."},
+    {"id": "P37-U002-COOLER-OUTLET-NOZZLES", "kind": "process", "visible_path_evidence": "The cooler 32-E-030 has top and bottom branch lines and side lines leading to callouts 11 and 12 at the lower right. The 3 inch CR and CS lines and the 1 inch drain are visible.", "source_regions": ["P37_E030_COOLER"], "blocking_reason": "unresolved: the nozzle-to-line attachments are not measured as native objects and the 11 and 12 partners are not mapped, so no connectivity is admitted."},
+    {"id": "P37-U003-KO-DRUM-INLET-OUTLET", "kind": "process", "visible_path_evidence": "A 6 inch line runs down the left side of 32-V-015 toward the lower-left callouts, and a 4 inch line leaves the top toward the cooler branch.", "source_regions": ["P37_V015_KO_DRUM"], "blocking_reason": "unresolved: the nozzle-to-run attachments of 32-V-015 are not established, and the lower-left coke-line callouts are not paired."},
+    {"id": "P37-U004-LEVEL-PRESSURE-INSTRUMENTS", "kind": "signal", "visible_path_evidence": "Level and pressure instrument circles around 32-V-015 (level and pressure indicators at the vessel, read at overview scale) connect to the vessel by signal lines.", "source_regions": ["P37_V015_KO_DRUM"], "blocking_reason": "unresolved: the tags were read at overview scale and are below the endpoint threshold for measured bboxes. Signal direction is not shown, so no CONTROLS or MEASURES relation is admitted."},
+    {"id": "P37-U005-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-031 at overview scale. The canonical source identity is 222-32-50-031.", "source_regions": [], "blocking_reason": "identifier: recorded as a conflicting identifier only. 01990-32-50-031 and 222-32-50-031 are not treated as equivalent."}
+  ]
+}

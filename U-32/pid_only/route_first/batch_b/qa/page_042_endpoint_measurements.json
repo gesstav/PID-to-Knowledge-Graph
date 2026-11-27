@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "page": 42,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 42 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-036.pdf",
+    "title_block_drawing_number": "222-32-50-036",
+    "title_block_evidence": "Read visually from the native title block. No equivalence is asserted to any other number.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_42/page.png",
+    "width_px": 5000,
+    "height_px": 3532,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "outline": "Ring fit for the circle (ST 201). Box-edge snap on dark pixels (<128) for the SI 201 square; each edge fraction is checked against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance."
+  },
+  "endpoints": [
+    {
+      "id": "P42-E-ST201",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3021, 2660, 3071, 2710],
+      "tag_bbox": null,
+      "note": "ST 201 circle. Ring fit centre (3046, 2685), radius 25 px; ring-ink fraction 1.0."
+    },
+    {
+      "id": "P42-E-SI201",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3131, 2656, 3180, 2705],
+      "tag_bbox": null,
+      "note": "SI 201 outer square. Edge ink fraction 1.0 on top, bottom, left and right. The inner circle is not used as the object."
+    }
+  ],
+  "route_geometry": [
+    {
+      "route_id": "P42-R001-ST201-SI201-LINK",
+      "continuity": "CONFIRMED",
+      "continuity_evidence": "The dashed link runs between the ST 201 circle edge and the SI 201 square edge at native y about 2684. Dashes are visible along the link; ink is present in 40 of 57 columns across the gap band x 3072-3128, y 2680-2688. The link is continuous as a drawn dashed instrument loop."
+    }
+  ],
+  "connector_measurements": [],
+  "off_sheet_partners": []
+}

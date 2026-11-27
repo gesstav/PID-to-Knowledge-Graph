@@ -1,0 +1,881 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 47,
+ "region": 15,
+ "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+ "native_region_px": [
+  5253,
+  6043,
+  8074,
+  6915
+ ],
+ "bounds_status": "CONFIRMED_ON_NATIVE_RASTER",
+ "measurement_basis": "Region bounds confirmed by scripted edge-ink scan (threshold <128) and 1:1 crop; endpoint bboxes are VISUAL_GRID_ESTIMATE (display coordinates converted with scale 0.7055 and origin (5253,6043); estimated from the native raster, not pixel-measured).",
+ "edge_checks": {
+  "top": [
+   [
+    5460,
+    5462
+   ],
+   [
+    5571,
+    5573
+   ],
+   [
+    5906,
+    5909
+   ],
+   [
+    5922,
+    5924
+   ],
+   [
+    5971,
+    5972
+   ],
+   [
+    5998,
+    6000
+   ],
+   [
+    6025,
+    6027
+   ],
+   [
+    6874,
+    6876
+   ],
+   [
+    6986,
+    6988
+   ],
+   [
+    7281,
+    7284
+   ],
+   [
+    7297,
+    7299
+   ],
+   [
+    7321,
+    7323
+   ],
+   [
+    7349,
+    7351
+   ],
+   [
+    7376,
+    7378
+   ]
+  ],
+  "left": [
+   [
+    6187,
+    6187
+   ],
+   [
+    6197,
+    6201
+   ],
+   [
+    6215,
+    6218
+   ],
+   [
+    6243,
+    6245
+   ],
+   [
+    6293,
+    6301
+   ],
+   [
+    6320,
+    6323
+   ],
+   [
+    6860,
+    6862
+   ],
+   [
+    6904,
+    6906
+   ],
+   [
+    6908,
+    6908
+   ],
+   [
+    6910,
+    6912
+   ]
+  ],
+  "bottom": [],
+  "right": [
+   [
+    6860,
+    6862
+   ],
+   [
+    6905,
+    6907
+   ],
+   [
+    6909,
+    6912
+   ]
+  ]
+ },
+ "endpoints": [
+  {
+   "endpoint_id": "P47-R15-L01",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5451,
+    6043,
+    5579,
+    6086
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-L02",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5484,
+    6162,
+    5553,
+    6230
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L03",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5253,
+    6145,
+    5468,
+    6205
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L04",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5253,
+    6207,
+    5430,
+    6253
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L05",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5253,
+    6270,
+    5633,
+    6363
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L06",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5568,
+    6043,
+    5724,
+    6454
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L07",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5697,
+    6179,
+    5735,
+    6244
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L08",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5735,
+    6190,
+    5797,
+    6236
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L09",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5697,
+    6389,
+    5735,
+    6457
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L10",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5742,
+    6446,
+    5789,
+    6477
+   ],
+   "binding": "UNBOUND_GLYPH"
+  },
+  {
+   "endpoint_id": "P47-R15-L11",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5534,
+    6434,
+    5593,
+    6511
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L12",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5629,
+    6419,
+    5667,
+    6525
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L13",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5678,
+    6570,
+    5752,
+    6638
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-L14",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5681,
+    6650,
+    5749,
+    6715
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-L15",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5715,
+    6284,
+    5916,
+    6324
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-L16",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5797,
+    6335,
+    5828,
+    6397
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L17",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5766,
+    6406,
+    5854,
+    6446
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L18",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5797,
+    6494,
+    5877,
+    6533
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L19",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5797,
+    6565,
+    5877,
+    6607
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L20",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5803,
+    6463,
+    5894,
+    6499
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L21",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5786,
+    6607,
+    5860,
+    6641
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L22",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5931,
+    6539,
+    5982,
+    6567
+   ],
+   "binding": "UNBOUND_GLYPH"
+  },
+  {
+   "endpoint_id": "P47-R15-L23",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5894,
+    6043,
+    5928,
+    6667
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L24",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5894,
+    6121,
+    5925,
+    6171
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L25",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5894,
+    6319,
+    5925,
+    6372
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L26",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5894,
+    6617,
+    5925,
+    6674
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L27",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5899,
+    6678,
+    5919,
+    6752
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-L28",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5877,
+    6746,
+    5942,
+    6817
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-L29",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5990,
+    6730,
+    6429,
+    6816
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L30",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5912,
+    6698,
+    5990,
+    6752
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L31",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5983,
+    6638,
+    6068,
+    6716
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L32",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5940,
+    6624,
+    5962,
+    6723
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L33",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6160,
+    6043,
+    6366,
+    6080
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L34",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5253,
+    6857,
+    8074,
+    6871
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-L35",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    5253,
+    6874,
+    8074,
+    6910
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R01",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6869,
+    6043,
+    6994,
+    6086
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-R02",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6897,
+    6162,
+    6965,
+    6227
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R03",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6536,
+    6145,
+    6883,
+    6207
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R04",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6607,
+    6216,
+    6848,
+    6256
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R05",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6536,
+    6267,
+    6979,
+    6361
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R06",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6985,
+    6043,
+    7081,
+    6426
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R07",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7056,
+    6156,
+    7090,
+    6224
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R08",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7090,
+    6171,
+    7152,
+    6210
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R09",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7053,
+    6366,
+    7090,
+    6423
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R10",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7096,
+    6414,
+    7144,
+    6446
+   ],
+   "binding": "UNBOUND_GLYPH"
+  },
+  {
+   "endpoint_id": "P47-R15-R11",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6880,
+    6404,
+    6940,
+    6475
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R12",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    6988,
+    6383,
+    7022,
+    6457
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R13",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7042,
+    6519,
+    7104,
+    6582
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-R14",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7042,
+    6624,
+    7104,
+    6689
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-R15",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7074,
+    6256,
+    7288,
+    6287
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-R16",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7175,
+    6298,
+    7212,
+    6361
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R17",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7096,
+    6307,
+    7189,
+    6346
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R18",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7175,
+    6448,
+    7237,
+    6494
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R19",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7175,
+    6533,
+    7237,
+    6579
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R20",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7184,
+    6414,
+    7271,
+    6454
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R21",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7184,
+    6511,
+    7271,
+    6548
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R22",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7317,
+    6511,
+    7356,
+    6545
+   ],
+   "binding": "UNBOUND_GLYPH"
+  },
+  {
+   "endpoint_id": "P47-R15-R23",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7266,
+    6043,
+    7303,
+    6667
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R24",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7266,
+    6049,
+    7303,
+    6114
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R25",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7266,
+    6284,
+    7303,
+    6343
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R26",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7266,
+    6584,
+    7303,
+    6647
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R27",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7274,
+    6652,
+    7297,
+    6752
+   ],
+   "binding": "UNIQUE"
+  },
+  {
+   "endpoint_id": "P47-R15-R28",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7252,
+    6746,
+    7317,
+    6817
+   ],
+   "binding": "CANDIDATE_UNRESOLVED"
+  },
+  {
+   "endpoint_id": "P47-R15-R29",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7342,
+    6721,
+    7790,
+    6808
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R30",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7283,
+    6684,
+    7345,
+    6760
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R31",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7365,
+    6607,
+    7459,
+    6689
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R32",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7328,
+    6621,
+    7354,
+    6692
+   ],
+   "binding": "ANNOTATION_ONLY"
+  },
+  {
+   "endpoint_id": "P47-R15-R33",
+   "measurement_status": "VISUAL_GRID_ESTIMATE",
+   "bbox_px": [
+    7507,
+    6043,
+    7722,
+    6080
+   ],
+   "binding": "ANNOTATION_ONLY"
+  }
+ ]
+}

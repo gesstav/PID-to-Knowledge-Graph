@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 21,
+  "drawing_number": "222-32-50-017",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_021.json",
+  "candidate_extraction_sha256": "0036eaaa76eef3eaa205235881f83c5732bafe537a1b243cd14331291dad4c23",
+  "native_image_sha256": "c90611c718582eebd4578db7afdc9b574b9b6af2a8f1ce6f115c63c57707a3f0",
+  "summary": {
+    "page": 21,
+    "drawing_number": "222-32-50-017",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 0,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 3,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 3,
+      "topology_total": 3
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P21_PURGE_NOZZLE",
+      "purpose": "PURGE_NOZZLE_label",
+      "bbox": [
+        0.1618,
+        0.1368,
+        0.173,
+        0.1415
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_21/01_P21_PURGE_NOZZLE.jpg",
+      "sha256": "8092516b67f5b5f23cb8075c148080f26e772d62288e5b1ae9672dcbae6430eb"
+    },
+    {
+      "id": "P21_DETAIL_A",
+      "purpose": "DETAIL_flag_upper_right",
+      "bbox": [
+        0.3964,
+        0.0831,
+        0.4155,
+        0.0889
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_21/02_P21_DETAIL_A.jpg",
+      "sha256": "6f7dca0fd419d72586e150f2f614a2ffd771d57b047a39a498d7b5d2adc3cc7c"
+    },
+    {
+      "id": "P21_DETAIL_B",
+      "purpose": "DETAIL_flag_centre",
+      "bbox": [
+        0.4293,
+        0.0959,
+        0.4419,
+        0.1005
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_21/03_P21_DETAIL_B.jpg",
+      "sha256": "c7ceca2397f269c2ce758c789d2b399c79007a7fe68480435ce9493e6c79ab42"
+    },
+    {
+      "id": "P21_DETAIL_C",
+      "purpose": "DETAIL_flag_left",
+      "bbox": [
+        0.158,
+        0.1213,
+        0.1771,
+        0.1271
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_21/04_P21_DETAIL_C.jpg",
+      "sha256": "eeff379b8fcb85aaa1a303d711a3f4c1ff8afd3e14ededf97a8b9aa81348c61a"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P21-C-DETAIL-A",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAIL flag (upper right)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P21_DETAIL_A"
+      ],
+      "bbox": [
+        0.3964,
+        0.0831,
+        0.4155,
+        0.0889
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAIL OCR box [3935,583,4125,624] native px. The referenced detail and line are not identified."
+    },
+    {
+      "id": "P21-C-DETAIL-B",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAIL flag (centre)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P21_DETAIL_B"
+      ],
+      "bbox": [
+        0.4293,
+        0.0959,
+        0.4419,
+        0.1005
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAIL OCR box [4262,673,4387,705] native px. The referenced detail and line are not identified."
+    },
+    {
+      "id": "P21-C-DETAIL-C",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "DETAIL flag (left)",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P21_DETAIL_C"
+      ],
+      "bbox": [
+        0.158,
+        0.1213,
+        0.1771,
+        0.1271
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "DETAIL OCR box [1568,851,1758,892] native px. The referenced detail and line are not identified."
+    }
+  ],
+  "discovered_endpoints": [],
+  "unresolved": [
+    {
+      "id": "P21-U001-PURGE-NOZZLE-PIPING",
+      "kind": "utility",
+      "visible_path_evidence": "A PURGE NOZZLE label is visible on the left of the sheet, with NITROGEN and TEMPERED labels further right.",
+      "source_regions": [
+        "P21_PURGE_NOZZLE"
+      ],
+      "blocking_reason": "needs-coordinate-review: the purge nozzle's line and its endpoint are not traced at native resolution; no route is inferred."
+    },
+    {
+      "id": "P21-U002-LINE-LABELS-NOT-OCR-CONFIRMED",
+      "kind": "utility",
+      "visible_path_evidence": "The detail sheet shows steam and attrition piping, but the line labels (for example 3in and 4in PL-3200204-BG51) were not OCR-confirmed on this page.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: no line-number bbox is established; the piping cannot be traced or classified as manifold or serial flow."
+    },
+    {
+      "id": "P21-U003-DETAIL-REFERENCES",
+      "kind": "process",
+      "visible_path_evidence": "Three DETAIL flags point to other views.",
+      "source_regions": [
+        "P21_DETAIL_A",
+        "P21_DETAIL_B",
+        "P21_DETAIL_C"
+      ],
+      "blocking_reason": "needs-coordinate-review: the referenced detail and line for each flag are unresolved; no continuity is inferred."
+    },
+    {
+      "id": "P21-U004-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument or control signal tag was OCR-confirmed on this sheet.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."
+    }
+  ]
+}

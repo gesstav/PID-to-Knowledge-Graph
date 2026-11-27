@@ -1,0 +1,421 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 44,
+  "region": "Region 5: right-hand process/utility header and off-page network",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "purpose": "Native-pixel object measurements for Region 5 endpoints and connectors. Companion to page_044_region05_review.json.",
+  "source_identity": "work/U-32/rebuild/pages/page_44/page.png",
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3538,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "region_crop_px": [
+    3300,
+    850,
+    4150,
+    2650
+  ],
+  "measurement_method": "Native-pixel ink threshold (<128) inside a narrow window around each object on work/U-32/rebuild/pages/page_44/page.png (5000 x 3538). Connector object boxes and label/line-tag boxes are kept separate. Valve windows are approximate to about 4 px. Dashed lines and the BF51 spine vertical extent are not ink-measured.",
+  "endpoints": [
+    {
+      "id": "P44R5-EP-BA51-VERT",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3855,
+        1180,
+        3868,
+        1472
+      ],
+      "tag_bbox_px": null,
+      "note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff)."
+    },
+    {
+      "id": "P44R5-EP-BA51-BASE",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3850,
+        1455,
+        3880,
+        1485
+      ],
+      "tag_bbox_px": null,
+      "note": "Bottom of the BA51 vertical where the header turns west toward the x 3547 run."
+    },
+    {
+      "id": "P44R5-EP-3547-UP",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3546,
+        1455,
+        3560,
+        1485
+      ],
+      "tag_bbox_px": null,
+      "note": "Junction on the 4-inch vertical at x 3547. The run continues north into Region 2 and is not connected here."
+    },
+    {
+      "id": "P44R5-EP-3547-LO",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3543,
+        2540,
+        3560,
+        2567
+      ],
+      "tag_bbox_px": null,
+      "note": "Lower turn where the 4-inch run turns east as 4-PL-3203806-BA51 toward connector 32-50-039."
+    },
+    {
+      "id": "P44R5-EP-BF51-SPINE",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3780,
+        2335,
+        3801,
+        2361
+      ],
+      "tag_bbox_px": null,
+      "note": "Elbow where the BF51 spine meets the west horizontal at y 2350. The spine is a dashed double line and its vertical extent was not ink-measured."
+    },
+    {
+      "id": "P44R5-EP-VLV-2350",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3655,
+        2342,
+        3695,
+        2361
+      ],
+      "tag_bbox_px": null,
+      "note": "Bowtie valve on the west horizontal. The check valve between the spine and the PG tap is visual only."
+    },
+    {
+      "id": "P44R5-EP-PG-REUSED",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3696,
+        2262,
+        3746,
+        2312
+      ],
+      "tag_bbox_px": null,
+      "note": "Circle PG bubble tapped below the BF51 horizontal at x about 3720."
+    },
+    {
+      "id": "P44R5-EP-TI-224",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3592,
+        2372,
+        3651,
+        2434
+      ],
+      "tag_bbox_px": null,
+      "note": "Bubble with function letters TI over 224. Connected to TT-224 by a dashed instrument link."
+    },
+    {
+      "id": "P44R5-EP-TT-224",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3592,
+        2466,
+        3650,
+        2532
+      ],
+      "tag_bbox_px": null,
+      "note": "Circle bubble with TT over 224. Its tap to the 4-inch 3806 line at x about 3621 is not separately measured."
+    },
+    {
+      "id": "P44R5-EP-V-01",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3862,
+        1170,
+        3893,
+        1201
+      ],
+      "tag_bbox_px": null,
+      "note": "Tap valve sits on the vertical at its top."
+    },
+    {
+      "id": "P44R5-EP-V-02",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1338,
+        3858,
+        1374
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-03",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1477,
+        3858,
+        1500
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-04",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1588,
+        3858,
+        1605
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-05",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1676,
+        3858,
+        1694
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-06",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1751,
+        3858,
+        1768
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    },
+    {
+      "id": "P44R5-EP-V-07",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3815,
+        1825,
+        3858,
+        1843
+      ],
+      "tag_bbox_px": null,
+      "note": "Native ink window around the bowtie. Window can include adjacent pipe, so box is approximate to about 4 px."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P44R5-OPC-01",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1172,
+        4109,
+        1204
+      ],
+      "label_bbox_px": [
+        3940,
+        1120,
+        4100,
+        1159
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-02",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1340,
+        4110,
+        1375
+      ],
+      "label_bbox_px": [
+        3925,
+        1303,
+        4080,
+        1336
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-03",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1477,
+        4111,
+        1507
+      ],
+      "label_bbox_px": [
+        3920,
+        1432,
+        4051,
+        1465
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-04",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1582,
+        4111,
+        1612
+      ],
+      "label_bbox_px": [
+        3900,
+        1533,
+        4059,
+        1567
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-05",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1671,
+        4111,
+        1700
+      ],
+      "label_bbox_px": [
+        3895,
+        1704,
+        4054,
+        1738
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-06",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1745,
+        4111,
+        1780
+      ],
+      "label_bbox_px": [
+        3895,
+        1779,
+        4054,
+        1812
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-07",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3900,
+        1821,
+        4111,
+        1856
+      ],
+      "label_bbox_px": [
+        3895,
+        1853,
+        4054,
+        1887
+      ],
+      "note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry."
+    },
+    {
+      "id": "P44R5-OPC-08",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3915,
+        1911,
+        4118,
+        1941
+      ],
+      "label_bbox_px": [
+        3951,
+        1946,
+        4118,
+        1978
+      ],
+      "note": "Text reads PHOSPHATE FROM 32-PK-013, which is explicit inbound direction. The 1-inch line enters from the west and crosses the 4-inch x 3547 run without a measured junction.",
+      "line_tag_bbox_px": [
+        3640,
+        1898,
+        3860,
+        1938
+      ]
+    },
+    {
+      "id": "P44R5-OPC-09",
+      "bbox_provenance": "native_object",
+      "binding": "UNIQUE",
+      "object_bbox_px": [
+        3908,
+        2545,
+        4117,
+        2580
+      ],
+      "label_bbox_px": [
+        4026,
+        2580,
+        4118,
+        2615
+      ],
+      "note": "Text reads HKGO TO 32-E-037, which is explicit outbound direction. The 4-inch line tag and the TO text are measured separately from the flag geometry.",
+      "line_tag_bbox_px": [
+        3660,
+        2538,
+        3885,
+        2590
+      ]
+    }
+  ],
+  "demoted_records": [
+    {
+      "id": "32 / 038-07 diamond (native 3349-3405 x 2373-2423)",
+      "reason": "Drawing-reference marker inside the Region 3 bbox, not a connector or endpoint."
+    }
+  ],
+  "unresolved_in_region": [
+    "UR-R5-01",
+    "UR-R5-02",
+    "UR-R5-03",
+    "UR-R5-04",
+    "UR-R5-05",
+    "UR-R5-06"
+  ]
+}

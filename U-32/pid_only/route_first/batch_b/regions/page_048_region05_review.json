@@ -1,0 +1,88 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 5,
+  "region_label": "Upper-centre: condenser pair 32-E-011A/B with 12/16/24-in CL300 nozzles, PSV-238B relief data box, TG 117/118/119, TT/TI 248, TI 251, 2-in PL-3204579-BA21, 1-in LS-3204225-AA22 and 14-in CS lines",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [1500, 1170, 2826, 2176],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "native-pixel route-first: 1:1 crop of native bounds (1326x1006), right and bottom edge strip crops, and scripted single-column ink-run scans at x=1500, x=2825 and y=1170/2176 edges. Top-edge contacts compared against Region 2 bottom handoff records. Left-edge runs compared against Region 4 right handoff records (frozen, not modified).",
+  "plan_corrections": [
+    "Bounds [1500,1170,2826,2176] confirmed by 1:1 crop; dense but engineering-continuous (two condenser exchangers and their nozzle pairs), so kept as a single region rather than subdivided."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R05-E01", "kind": "instrument_tag", "label": "TG 117", "bbox_px": [1762, 1412, 1822, 1472], "binding": "TG-117", "note": "Circle tag above 16x14 reducer line; connected to 1/2-CR-3204236-AA58 tap at crop (292,330) by a short vertical; attachment visual only."},
+    {"endpoint_id": "P48-R05-E02", "kind": "equipment", "label": "32-E-011A (NOTE 9)", "bbox_px": [2012, 1455, 2102, 1545], "binding": "32-E-011A", "note": "Upper condenser exchanger symbol; nozzle tags 16-CL300 (left/right), 12-CL300 (lower pair), 24-CL300 (bottom drain)."},
+    {"endpoint_id": "P48-R05-E03", "kind": "equipment", "label": "32-E-011B", "bbox_px": [2012, 1605, 2102, 1695], "binding": "32-E-011B", "note": "Lower condenser exchanger symbol; nozzle tags 16-CL300 (left/right), 12-CL300 (upper pair), 24-CL300 (bottom drain)."},
+    {"endpoint_id": "P48-R05-E04", "kind": "equipment", "label": "32-E-011D", "bbox_px": [2558, 1595, 2732, 1625], "binding": "32-E-011D", "note": "Equipment label at the right of the region; the equipment symbol lies in Region 6."},
+    {"endpoint_id": "P48-R05-E05", "kind": "relief_data_box", "label": "PSV-238B data box", "bbox_px": [2575, 1235, 2695, 1382], "binding": "PSV-238B", "note": "Data box text read visually: 12 kg/cm2g, IN 1in CL150, ORIFICE D, OUT 2in CL150. Not a line; the valve symbol sits beside it."},
+    {"endpoint_id": "P48-R05-E06", "kind": "connector_box", "label": "34", "bbox_px": [2525, 1283, 2557, 1315], "binding": "34", "note": "Off-sheet connector box fed by 1-BD-3204211-AA52 (91C-PP). Box tag only; not matched to any other connector instance."},
+    {"endpoint_id": "P48-R05-E07", "kind": "connector_box", "label": "26", "bbox_px": [2205, 1458, 2235, 1490], "binding": "26", "note": "Connector box fed from 2-in-D-3204233-AA51 (AMB-NI) vent/drain branch."},
+    {"endpoint_id": "P48-R05-E08", "kind": "instrument_tag", "label": "TG 118", "bbox_px": [2747, 1390, 2807, 1450], "binding": "TG-118", "note": "Circle tag on the horizontal line continuing to the right edge at y~1501."},
+    {"endpoint_id": "P48-R05-E09", "kind": "instrument_tag", "label": "TG 119", "bbox_px": [2712, 1790, 2772, 1850], "binding": "TG-119", "note": "Circle tag on 18in line at 32-E-011D side."},
+    {"endpoint_id": "P48-R05-E10", "kind": "instrument_tag", "label": "TT 248", "bbox_px": [2120, 1940, 2180, 2000], "binding": "TT-248", "note": "Transmitter tag on the 24-in PG line."},
+    {"endpoint_id": "P48-R05-E11", "kind": "instrument_tag", "label": "TI 248", "bbox_px": [2224, 1940, 2284, 2000], "binding": "TI-248", "note": "Indicator tag on the TT-248 branch; visual attachment only."},
+    {"endpoint_id": "P48-R05-E12", "kind": "instrument_tag", "label": "TI 251 / TT", "bbox_px": [2642, 2032, 2700, 2090], "binding": "TI-251", "note": "TI 251 tag and TT below it at the bottom of the region; the TT circle is cut at the bottom edge."},
+    {"endpoint_id": "P48-R05-E13", "kind": "connector_box", "label": "15", "bbox_px": [2633, 1745, 2666, 1777], "binding": "15", "note": "Off-sheet connector box fed by 1-LS-3204225-AA22 (240C-HC)."},
+    {"endpoint_id": "P48-R05-E14", "kind": "connector_box", "label": "11", "bbox_px": [2805, 1875, 2826, 1910], "binding": "11", "note": "Connector box cut by the right edge; 18-in line from 14-CS area enters at y~1895 (see H_RIGHT_2826_1895)."},
+    {"endpoint_id": "P48-R05-E15", "kind": "connector_box", "label": "34 (right edge)", "bbox_px": [2805, 1952, 2826, 1975], "binding": "34", "note": "Second connector box '34' at the right edge; not the same connector instance as P48-R05-E06 (identity not established)."},
+    {"endpoint_id": "P48-R05-E16", "kind": "line_label", "label": "2-in-PL-3204579-BA21 (40C-NI)", "bbox_px": [2120, 1180, 2270, 1225], "binding": "2-PL-3204579-BA21", "note": "Line label beneath the horizontal 2-in PL line that enters from the right edge at y~1202."},
+    {"endpoint_id": "P48-R05-E17", "kind": "line_label", "label": "1-LS-3204225-AA22 (240C-HC)", "bbox_px": [2300, 1740, 2630, 1785], "binding": "1-LS-3204225-AA22", "note": "Label for the 1-in LS line to connector 15."},
+    {"endpoint_id": "P48-R05-E18", "kind": "line_label", "label": "14-CS-3204221-AA58 / 14-CS-3204222-AA58", "bbox_px": [2200, 1860, 2800, 1905], "binding": "14-CS-3204221-AA58; 14-CS-3204222-AA58", "note": "Two 14-in CS labels on the lower horizontal lines; they are different tags (3204221 and 3204222) and are kept separate."}
+  ],
+  "routes": [
+    {"route_id": "P48-R05-R01", "lines": ["1/2-CR-3204236-AA58 (42C-NI)"], "from": "H_LEFT_1500_1504", "to": "P48-R05-E02 nozzle 16x14 reducer then 16-CL300 nozzle of 32-E-011A", "status": "PARTIAL_VISIBLE_TO_EQUIPMENT_NOZZLE", "flow_evidence": "No arrow-based direction inferred. Line runs from left edge along y~1504 to the 16x14 reducer at (1836,1500) and the 16-CL300 nozzle at (2000,1504)."},
+    {"route_id": "P48-R05-R02", "lines": ["14-CR-3204220-AA58 (42C-NI)"], "from": "H_TOP_1737_1170", "to": "unresolved: line turns west at y~1500 into the 1/2-CR run", "status": "UNRESOLVED_CONTINUATION", "flow_evidence": "Vertical line from region top at x 1737; label reads 14-CR-3204220-AA58 here. Region 2 described this riser as 18in/58; conflict kept open. No junction inferred at the crossing with the 1/2-CR run."},
+    {"route_id": "P48-R05-R03", "lines": ["24-in PG main vertical (x 2056)"], "from": "H_TOP_2056_1170", "to": "H_BOTTOM_2057_2176", "status": "THROUGH_ROUTE_VISIBLE_SEGMENT", "flow_evidence": "Vertical through-line from region top to bottom at x~2056-2057. It crosses the 24-in CL300 drains of 32-E-011A/B; crossings are not treated as junctions."},
+    {"route_id": "P48-R05-R04", "lines": ["2-in-PL-3204579-BA21 (40C-NI)"], "from": "H_RIGHT_2826_1202", "to": "unresolved: leftward segment ends at x~2056 PG vertical with a gap", "status": "UNRESOLVED_CONTINUATION", "flow_evidence": "Horizontal line from right edge at y~1202 runs west to x~2056-2057 with a visible gap at the vertical PG line. Gap not bridged; no connectivity inferred."},
+    {"route_id": "P48-R05-R05", "lines": ["3/4-in vent/drain branches (valve symbols)"], "from": "24-in PG main", "to": "unresolved drain/vent terminations", "status": "VISIBLE_UNRESOLVED_END", "flow_evidence": "Small valve symbols with 3/4-in tags below the TT-248 line and the LS line; their open ends are left unresolved."},
+    {"route_id": "P48-R05-R06", "lines": ["1-BD-3204211-AA52 (91C-PP)"], "from": "P48-R05-E05 PSV-238B inlet side", "to": "P48-R05-E06 connector 34", "status": "VISIBLE_TO_OFF_SHEET_CONNECTOR", "flow_evidence": "Line runs from the relief/drain branch through a valve to connector box 34. Arrow at the box points into the connector; flow direction not inferred beyond that."},
+    {"route_id": "P48-R05-R07", "lines": ["2-in-D-3204233-AA51 (AMB-NI)"], "from": "PSV-238B side valve", "to": "P48-R05-E07 connector 26", "status": "VISIBLE_TO_OFF_SHEET_CONNECTOR", "flow_evidence": "Line with arrow pointing down into connector 26; no further inference."},
+    {"route_id": "P48-R05-R08", "lines": ["1-LS-3204225-AA22 (240C-HC)"], "from": "P48-R05-E13 connector 15 side", "to": "24-in PG main at x~2056", "status": "VISIBLE_TO_PG_MAIN_UNRESOLVED_JOIN", "flow_evidence": "Horizontal line west to the vertical PG line at x~2056 with arrow pointing west at x~1960. The tie to the PG main is not a junction without evidence."},
+    {"route_id": "P48-R05-R09", "lines": ["14-CS-3204222-AA58 (32C-NI)"], "from": "H_RIGHT_2826_1895 side", "to": "vertical at x~2721 riser", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Horizontal 14-in CS line with arrow at x~2180 pointing east; not connected to the x 2721 riser by any visible junction."},
+    {"route_id": "P48-R05-R10", "lines": ["14-CS-3204221-AA58 (32C-NI) / 18x14 reducer"], "from": "H_RIGHT_2826_1895", "to": "H_BOTTOM_2057_2176 side", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Lower horizontal 14-in CS line with an 18x14 reducer at x~2100 and an 18-in tail to connector 11 at the right edge. Tag 3204221 and 3204222 are different lines, not merged."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_LEFT_1500_1504", "line": "1/2-CR-3204236-AA58 (42C-NI) entering from the left", "boundary": "left", "boundary_px": [1500, 1504], "to_region": 4, "status": "UNRESOLVED_BOUNDARY_RECONCILE", "evidence": "Single-px ink at x 1500 y 1504 (also 1486, 1510, 1522-1523 nearby). Label visible in crop left of x 237. Region 4 recorded H_RIGHT_1500_1487 with its ink-run start at 1486-1487; the two points differ. Region 4 is frozen; the difference is left for page-level reconciliation."},
+    {"handoff_id": "H_LEFT_1500_1694", "line": "3-in-PL-3204203-BA21 (Region 4 tag)", "boundary": "left", "boundary_px": [1500, 1694], "to_region": 4, "status": "POSITION_MATCH_R4", "evidence": "2-px ink run at x 1500 y 1694-1695 matches Region 4 H_RIGHT_1500_1694. Line runs east to the vertical at x~1804 (crop x 304) with arrow pointing down; the tag itself is not re-read in this region."},
+    {"handoff_id": "H_LEFT_1500_1783", "line": "14-in-BD-3204217-AA52 (Region 4 tag)", "boundary": "left", "boundary_px": [1500, 1783], "to_region": 4, "status": "POSITION_MATCH_R4_CANDIDATE", "evidence": "Single-px ink at x 1500 y 1783 matches Region 4 H_RIGHT_1500_1783 by position only. Line shape at crop y 613 near the left edge is not confirmed in this crop; left for Region 4 reconciliation."},
+    {"handoff_id": "H_TOP_1737_1170", "line": "14-CR-3204220-AA58 (42C-NI) vertical", "boundary": "top", "boundary_px": [1737, 1170], "to_region": 2, "status": "UNRESOLVED_IDENTITY", "evidence": "Ink at x 1737 at top edge matches Region 2 H_BOTTOM_1737_1170. Region 2 described it as 18in/58 riser; this crop reads 14-CR-3204220-AA58. Conflict kept for reconciliation; neither identity chosen."},
+    {"handoff_id": "H_TOP_2056_1170", "line": "24-in PG main vertical", "boundary": "top", "boundary_px": [2056, 1170], "to_region": 2, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2056-2057 at top edge matches Region 2 H_BOTTOM_2056_1170 (24in-PG down leg). Continues to bottom handoff H_BOTTOM_2057_2176."},
+    {"handoff_id": "H_TOP_2423_1170", "line": "signal circle chain (dashed drop from 14-CR chain)", "boundary": "top", "boundary_px": [2423, 1170], "to_region": 2, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2423-2424 matches Region 2 H_BOTTOM_2423_1170. Circle chain runs down to bottom handoff H_BOTTOM_2423_2176."},
+    {"handoff_id": "H_TOP_2721_1170", "line": "vertical riser with valve to TG 118 horizontal", "boundary": "top", "boundary_px": [2721, 1170], "to_region": 2, "status": "UNRESOLVED_IDENTITY", "evidence": "Ink at x 2721-2722 at top edge matches Region 2 H_BOTTOM_2721_1170. Riser joins the horizontal to TG 118 at y~1501; no junction inferred at that meeting."},
+    {"handoff_id": "H_RIGHT_2826_1202", "line": "2-in-PL-3204579-BA21 (40C-NI)", "boundary": "right", "boundary_px": [2826, 1202], "to_region": 6, "status": "CONFIRMED_LINE_TO_RIGHT", "evidence": "Single-px ink at x 2825 y 1202 and horizontal line to the edge. Label visible in crop."},
+    {"handoff_id": "H_RIGHT_2826_1501", "line": "horizontal line to TG 118", "boundary": "right", "boundary_px": [2826, 1501], "to_region": 6, "status": "CONFIRMED_LINE_TO_RIGHT", "evidence": "Single-px ink at x 2825 y 1501 continuing the TG 118 horizontal line. Tag TG 118 is inside this region."},
+    {"handoff_id": "H_RIGHT_2826_1895", "line": "18-in tail to connector 11", "boundary": "right", "boundary_px": [2826, 1895], "to_region": 6, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink in the connector-11 box band at y 1887-1900 at x 2825 with an 18-in tag to the left of the box. Box crossing at the edge; identity of the box strokes versus line not separated."},
+    {"handoff_id": "H_RIGHT_2826_1960", "line": "connector-box 34 at right edge", "boundary": "right", "boundary_px": [2826, 1960], "to_region": 6, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink run at x 2825 y 1954-1966 is the cut '34' connector box; no line stub is confirmed."},
+    {"handoff_id": "H_BOTTOM_2057_2176", "line": "24-in PG main continuation (vertical)", "boundary": "bottom", "boundary_px": [2057, 2176], "to_region": 8, "status": "UNRESOLVED_CONTINUATION", "evidence": "Vertical ink at x 2057 at the bottom edge continues the PG main and the 204208-AA52 label to the lower region."},
+    {"handoff_id": "H_BOTTOM_2423_2176", "line": "signal circle chain continuation", "boundary": "bottom", "boundary_px": [2423, 2176], "to_region": 8, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2423 at the bottom edge continues the circle chain from H_TOP_2423_1170."},
+    {"handoff_id": "H_BOTTOM_2721_2176", "line": "vertical line to lower region", "boundary": "bottom", "boundary_px": [2721, 2176], "to_region": 8, "status": "CANDIDATE_UNVERIFIED", "evidence": "Ink run at x 2721 at the bottom edge recorded by the scan; the line is not traced to the bottom edge in this crop. Verify in Region 8."}
+  ],
+  "not_handoffs": [
+    "Region 2 H_BOTTOM_2721_1170 is not treated as a process route to the TG 118 horizontal without junction evidence.",
+    "Right-edge ink at y 1543-1544, 1555, 1588 and 1600-1601 is text (12in CL300 and 16in CL300 nozzle tags) and is not a line handoff.",
+    "Right-edge ink run at x 2825 y 1625-1634 is the '16CL30' tag text.",
+    "Right-edge runs at y 2007-2174 are the rotated 'BD-3204253-AA52 (43C-W)' label text in Region 6/8, not handoffs here.",
+    "Bottom-edge runs at x 2641 and 2700 are the TT/TI 251 tag and lower text, not line handoffs.",
+    "Top-edge ink at x 1737 is recorded as H_TOP_1737_1170 only because it matches the Region 2 handoff; no separate handoff added."
+  ],
+  "unresolved_routes": [
+    "H_TOP_1737_1170 identity conflict: Region 2 says 18in/58 riser; Region 5 reads 14-CR-3204220-AA58 at the same point. Not chosen.",
+    "Left-edge boundary: Region 4 H_RIGHT_1500_1487 and Region 5 H_LEFT_1500_1504 differ by ~17 px at x=1500; the 1486 ink is possibly the truncated 1... tag. Left for reconciliation; Region 4 not modified.",
+    "H_RIGHT_2826_1895 and H_RIGHT_2826_1960 at the right-edge connector boxes: line stubs vs box strokes not separated.",
+    "R04 P48-R05-R04 2-in-PL-3204579-BA21 gap at x~2056: no bridge inferred.",
+    "H_BOTTOM_2721_2176 candidate: not traced in this crop."
+  ],
+  "annotations_not_routes": [
+    "PSV-238B data box text: 12 kg/cm2g, IN 1in CL150, ORIFICE D, OUT 2in CL150 (visual read).",
+    "FREE DRAINING annotation under the PSV-238B area.",
+    "32-E-011A (NOTE 9) and EL.13125 mm FROM GRADE annotations.",
+    "MIN. label beside the lower-left valve group (left of this region).",
+    "Connector-box tags 34, 26, 15, 11 and 34 (right edge) are annotations, not routes."
+  ],
+  "restart_point": "validated"
+}

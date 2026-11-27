@@ -1,0 +1,468 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 15,
+  "drawing_number": "222-32-50-012-02",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_015.json",
+  "candidate_extraction_sha256": "7401fc47b12c06d170ca91790c500c62ad131498c776184a7f3c2aa6a54fce0f",
+  "native_image_sha256": "d12417193bfc2e7cac457c9509fc50c5061144b30068a83d51e76f704bba32b1",
+  "summary": {
+    "page": 15,
+    "drawing_number": "222-32-50-012-02",
+    "targeted_source_regions_created": 11,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 4,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 8,
+    "unresolved_routes": 7,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 8,
+      "topology_total": 8
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P15_HEADING",
+      "purpose": "auxiliary_burner_32-H-002_heading",
+      "bbox": [
+        0.4128,
+        0.0354,
+        0.4436,
+        0.0419
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/01_P15_HEADING.jpg",
+      "sha256": "e70fa67f833099943a96d0d948f01859133156d32b783d9b33768815dd6ece3d"
+    },
+    {
+      "id": "P15_TSH",
+      "purpose": "trip_switch_tags_TSHHA_TSHHB_TSHHC",
+      "bbox": [
+        0.0798,
+        0.4111,
+        0.133,
+        0.4162
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/02_P15_TSH.jpg",
+      "sha256": "e24e1022210b45a503c49c214b97c4269492745d68af34e34e5c2fef923d2d44"
+    },
+    {
+      "id": "P15_HOTAIR",
+      "purpose": "hot_air_to_32-R-002_flag",
+      "bbox": [
+        0.0292,
+        0.107,
+        0.0602,
+        0.1251
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/03_P15_HOTAIR.jpg",
+      "sha256": "e22b29c2142c12821b076ce01acd652b5eb10d4407b80316bd683c86b8fd5746"
+    },
+    {
+      "id": "P15_TC055",
+      "purpose": "from_TC-055_flag",
+      "bbox": [
+        0.0226,
+        0.6393,
+        0.0602,
+        0.6518
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/04_P15_TC055.jpg",
+      "sha256": "2823ba407951d82e228b6263deb0ecce2f8f5cdd03450aa74fa1d36266a31bc9"
+    },
+    {
+      "id": "P15_LOCAL",
+      "purpose": "to_local_panel_flag_word",
+      "bbox": [
+        0.8008,
+        0.2514,
+        0.8126,
+        0.2557
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/05_P15_LOCAL.jpg",
+      "sha256": "fac38cb1d3ced4f1e764d92f71a59b3681a5fec9f1c3510e0edac6d906664755"
+    },
+    {
+      "id": "P15_SHT2",
+      "purpose": "32-50-012_SHT_2_signals_to_DCE_flag",
+      "bbox": [
+        0.812,
+        0.2684,
+        0.8278,
+        0.2865
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/06_P15_SHT2.jpg",
+      "sha256": "65912c1f499d12c54f89b2fb04b1e41a9c68a894061f3998fb54cf25ecbb7f0c"
+    },
+    {
+      "id": "P15_PILOT",
+      "purpose": "pilot_gas_from_32-F-005A_B_flag",
+      "bbox": [
+        0.7906,
+        0.3884,
+        0.8296,
+        0.4069
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/07_P15_PILOT.jpg",
+      "sha256": "610764aad79bbaff6ccbb4425cc7679edecd8e452cada5399870435bf0742156"
+    },
+    {
+      "id": "P15_FUEL",
+      "purpose": "fuel_gas_from_32-V-019_flag",
+      "bbox": [
+        0.798,
+        0.4734,
+        0.8296,
+        0.4839
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/08_P15_FUEL.jpg",
+      "sha256": "286a610ef886b14becd1d812aea2c6ed7fd1dc53be9ee6b466b8a0dc40776ee5"
+    },
+    {
+      "id": "P15_AIR_K001",
+      "purpose": "air_from_32-K-001_flag",
+      "bbox": [
+        0.8112,
+        0.8072,
+        0.8296,
+        0.8177
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/09_P15_AIR_K001.jpg",
+      "sha256": "3a614e73a681b7c90134e15678b51ab4f9e98c7bbe3bd6dbea7b38d071823e28"
+    },
+    {
+      "id": "P15_FV078",
+      "purpose": "to_FV-034_and_FV-078_flag",
+      "bbox": [
+        0.0478,
+        0.9657,
+        0.07,
+        0.9759
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/10_P15_FV078.jpg",
+      "sha256": "acf9f67e78b59da66ef11d2e36eeabbeb6729b3720bffd724f5e6e73183d37f8"
+    },
+    {
+      "id": "P15_TITLE",
+      "purpose": "title_block_drawing_number",
+      "bbox": [
+        0.8658,
+        0.9663,
+        0.981,
+        0.985
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_15/11_P15_TITLE.jpg",
+      "sha256": "799617c7e7990bb8c94235f52b85009d8e5b521f188b2aa88b5da44680c0ab61"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P15-C-HOTAIR-R002",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "HOT AIR TO 32-R-002",
+      "line_identifier": "hot air",
+      "source_regions": [
+        "P15_HOTAIR"
+      ],
+      "bbox": [
+        0.0292,
+        0.107,
+        0.0602,
+        0.1251
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "HOT AIR TO 32-R-002 flag, union of OCR boxes [146,378,301,442] native px. The flag number 32-50-009 is OCR-read. 32-R-002 is shown on page 14, but the page link is not stored because the drawing mapping is not confirmed."
+    },
+    {
+      "id": "P15-C-FROM-TC055",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FROM TC-055",
+      "line_identifier": "32-50-009 (OCR)",
+      "source_regions": [
+        "P15_TC055"
+      ],
+      "bbox": [
+        0.0226,
+        0.6393,
+        0.0602,
+        0.6518
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FROM TC-055 flag, union of OCR boxes [113,2258,301,2302] native px. The 32-50-009 number is OCR-read."
+    },
+    {
+      "id": "P15-C-TO-LOCAL-PANEL",
+      "direction": "out",
+      "other_drawing": "222-32-50-012-01",
+      "other_item": "TO LOCAL PANEL (32-LP-H-002)",
+      "line_identifier": "32-50-012 SHT 1",
+      "source_regions": [
+        "P15_LOCAL"
+      ],
+      "bbox": [
+        0.8008,
+        0.2514,
+        0.8126,
+        0.2557
+      ],
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Only the LOCAL word is OCR-measured, at [4004,888,4063,903] native px. The SHT 1 sheet reference is the source-map stem for page 14, 222-32-50-012-01. The local panel tag is on page 14, and the connection is not confirmed."
+    },
+    {
+      "id": "P15-C-SIGNALS-TO-DCE",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "32-50-012 SHT 2 SIGNALS TO DCE",
+      "line_identifier": "signal",
+      "source_regions": [
+        "P15_SHT2"
+      ],
+      "bbox": [
+        0.812,
+        0.2684,
+        0.8278,
+        0.2865
+      ],
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "SHT / SIGNALS / TO text, union of OCR boxes [4060,948,4139,1012] native px. The 32-50-012 number on this flag is visually read and not OCR-confirmed. The DCE destination is not located."
+    },
+    {
+      "id": "P15-C-PILOT-GAS-IN",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "PILOT GAS FROM 32-F-005A/B",
+      "line_identifier": "32-50-074 SHT 1",
+      "source_regions": [
+        "P15_PILOT"
+      ],
+      "bbox": [
+        0.7906,
+        0.3884,
+        0.8296,
+        0.4069
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PILOT GAS FROM flag, union of OCR boxes [3953,1372,4148,1437] native px. The 32-50-074 SHT 1 reference and the 32-F-005A/B tag are OCR-read."
+    },
+    {
+      "id": "P15-C-FUEL-GAS-IN",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FUEL GAS FROM 32-V-019",
+      "line_identifier": "32-50-074 SHT 1",
+      "source_regions": [
+        "P15_FUEL"
+      ],
+      "bbox": [
+        0.798,
+        0.4734,
+        0.8296,
+        0.4839
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FUEL GAS FROM 32-V-019 flag, union of OCR boxes [3990,1672,4148,1709] native px."
+    },
+    {
+      "id": "P15-C-AIR-FROM-K001",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "AIR FROM 32-K-001",
+      "line_identifier": "air",
+      "source_regions": [
+        "P15_AIR_K001"
+      ],
+      "bbox": [
+        0.8112,
+        0.8072,
+        0.8296,
+        0.8177
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "AIR FROM 32-K-001 flag, union of OCR boxes [4056,2851,4148,2888] native px. The 32-50-070 flag number is visually read and not OCR-confirmed."
+    },
+    {
+      "id": "P15-C-TO-FV034-FV078",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "TO FV-034 & FV-078",
+      "line_identifier": "32-50-009 (visual)",
+      "source_regions": [
+        "P15_FV078"
+      ],
+      "bbox": [
+        0.0478,
+        0.9657,
+        0.07,
+        0.9759
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TO / FV-034 / FV-078 flag, union of OCR boxes [239,3411,350,3447] native px. The flag number is visually read and not OCR-confirmed."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P15-E-H002",
+      "category": "equipment",
+      "kind": "auxiliary_burner",
+      "tag": "32-H-002",
+      "source_regions": [
+        "P15_HEADING"
+      ],
+      "bbox": [
+        0.4128,
+        0.0354,
+        0.4436,
+        0.0419
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-H-002 AUXILIARY BURNER sheet heading; OCR box [2064,125,2218,148] native px. Its burner nozzle and connected lines are not traced."
+    },
+    {
+      "id": "P15-E-TSHHC",
+      "category": "instrument",
+      "kind": "temperature_switch_high_high",
+      "tag": "TSHHC",
+      "source_regions": [
+        "P15_TSH"
+      ],
+      "bbox": [
+        0.0798,
+        0.4111,
+        0.0914,
+        0.4156
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TSHHC tag; OCR box [399,1452,457,1468] native px. Its signal link is not traced."
+    },
+    {
+      "id": "P15-E-TSHHB",
+      "category": "instrument",
+      "kind": "temperature_switch_high_high",
+      "tag": "TSHHB",
+      "source_regions": [
+        "P15_TSH"
+      ],
+      "bbox": [
+        0.0992,
+        0.4111,
+        0.1108,
+        0.4156
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TSHHB tag; OCR box [496,1452,554,1468] native px. Its signal link is not traced."
+    },
+    {
+      "id": "P15-E-TSHHA",
+      "category": "instrument",
+      "kind": "temperature_switch_high_high",
+      "tag": "TSHHA",
+      "source_regions": [
+        "P15_TSH"
+      ],
+      "bbox": [
+        0.1212,
+        0.4119,
+        0.133,
+        0.4162
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TSHHA tag; OCR box [606,1455,665,1470] native px. Its signal link is not traced."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P15-U001-HOT-AIR-LINE-PATH",
+      "kind": "process",
+      "visible_path_evidence": "The HOT AIR line runs from the upper left toward 32-R-002 across the left margin.",
+      "source_regions": [
+        "P15_HOTAIR"
+      ],
+      "blocking_reason": "needs-coordinate-review: the line's upstream source and its path across the sheet are not traced, so direction and termination remain unresolved."
+    },
+    {
+      "id": "P15-U002-24IN-PG-3206-HC-LEFT",
+      "kind": "process",
+      "visible_path_evidence": "A 24-inch PG-3201206-B-J1 line runs vertically on the left side near the 32-H-002 casing.",
+      "source_regions": [
+        "P15_TSH"
+      ],
+      "blocking_reason": "needs-coordinate-review: the line endpoints and branch points are not OCR-located. Shared-manifold versus serial-flow status cannot be decided."
+    },
+    {
+      "id": "P15-U003-TSHH-SIGNAL-LINKS",
+      "kind": "signal",
+      "visible_path_evidence": "TSHHA, TSHHB and TSHHC trip switches sit above the burner casing, with signal lines leaving them.",
+      "source_regions": [
+        "P15_TSH"
+      ],
+      "blocking_reason": "needs-coordinate-review: the destinations of the TSHH signal lines are not located, so no link is stored."
+    },
+    {
+      "id": "P15-U004-FROM-TC055-LINE",
+      "kind": "process",
+      "visible_path_evidence": "The FROM TC-055 line enters at the lower left and continues up the left margin.",
+      "source_regions": [
+        "P15_TC055"
+      ],
+      "blocking_reason": "needs-coordinate-review: the path from the flag to its termination on this sheet is not established."
+    },
+    {
+      "id": "P15-U005-FAL036-SIGNAL",
+      "kind": "signal",
+      "visible_path_evidence": "FAL-036 and the FT-006A area are visible at mid-right, with dashed signal lines.",
+      "source_regions": [
+        "P15_PILOT"
+      ],
+      "blocking_reason": "needs-coordinate-review: FAL-036 is OCR-measured at [4239,1650,4321,1666] native px, but the signal path is not traced, so no link is stored."
+    },
+    {
+      "id": "P15-U006-AIR-K001-MANIFOLD",
+      "kind": "process",
+      "visible_path_evidence": "The AIR FROM 32-K-001 line runs along the bottom of the sheet to the burner area.",
+      "source_regions": [
+        "P15_AIR_K001"
+      ],
+      "blocking_reason": "needs-coordinate-review: the branch points along the 18-inch line are not located, so shared-manifold versus serial-flow status is unresolved."
+    },
+    {
+      "id": "P15-U007-FUEL-PILOT-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "Fuel and pilot gas lines run through the right-hand valve and instrument groups, with several branch points.",
+      "source_regions": [
+        "P15_PILOT",
+        "P15_FUEL"
+      ],
+      "blocking_reason": "needs-coordinate-review: the branch points and valve linkages are not located at reliable coordinates, so no route is stored."
+    }
+  ]
+}

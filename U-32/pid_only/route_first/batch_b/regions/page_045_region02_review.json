@@ -1,0 +1,195 @@
+{
+ "page": 45,
+ "drawing_number": "222-32-50-039",
+ "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 2: top-centre FC/FV 225 valve station, FE/FT/FI 292, LT/LI 202A/B and PSE-202 area (native raster x 2400-3800, y 0-1400)",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Region 2 objects are native-measured from the page raster. Only the 6-inch and 4-inch pipe walls and the 2-inch line are confirmed to cross this region's edges. Connectivity between measured objects, valve-body attachments, leader lines and the continuation of all lines beyond the region are unresolved. Connectors 34, 54 and 59 have unresolved partner sheets. Routes that leave the region must be reconciled with Regions 1, 3 and 4 before any page-level gate.",
+ "targeted_regions": [
+  {
+   "id": "P45_R2_FC_FV_225_FE_FT_292",
+   "purpose": "Flow control valve station FC/FV 225 on the 6-inch PL-3204103 line, FE/FT/FI 292 flow loop, LT/LI 202A/B level tags, and connectors 34, 54, 59 on the x 2400-3800 native tile",
+   "bbox": [0.48, 0.0, 0.76, 0.39638]
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "P45R2-FC-225",
+   "category": "instrument",
+   "kind": "flow_controller",
+   "tag": "FC 225",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6354, 0.09202, 0.6468, 0.10815],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Two-half bubble with horizontal divider, native-measured. Dashed signal at native x 3205 is visible below the bubble but its attachment to the valve body is not confirmed as a traced connection."
+  },
+  {
+   "id": "P45R2-FV-225",
+   "category": "instrument",
+   "kind": "control_valve",
+   "tag": "FV 225",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6446, 0.10815, 0.656, 0.12429],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Bubble native-measured. Its leader to the valve body is diagonal and was not separately measured; the leader is not treated as a traced connection."
+  },
+  {
+   "id": "P45R2-FE-292",
+   "category": "instrument",
+   "kind": "flow_element",
+   "tag": "FE 292",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.7166, 0.21801, 0.728, 0.23414],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Bubble native-measured. Its diagonal leader was not separately measured; no attachment to the line is asserted."
+  },
+  {
+   "id": "P45R2-FT-292",
+   "category": "instrument",
+   "kind": "flow_transmitter",
+   "tag": "FT 292",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.7078, 0.22961, 0.7192, 0.24575],
+   "confidence": 0.75,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Bubble native-measured (dashed outer ring not separately measured). Vertical signal at native x 3567 links FT 292 toward FI 292."
+  },
+  {
+   "id": "P45R2-FI-292",
+   "category": "instrument",
+   "kind": "indicator",
+   "tag": "FI 292",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.7078, 0.25821, 0.7192, 0.27435],
+   "confidence": 0.75,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square box native-measured. Vertical signal at native x 3567 continues below y 1400, beyond this region; downstream is unresolved."
+  },
+  {
+   "id": "P45R2-LT-202A",
+   "category": "instrument",
+   "kind": "level_transmitter",
+   "tag": "LT 202A",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.5882, 0.33522, 0.5994, 0.35136],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Circle native-measured. Link from LT 202A to LI 202A is not asserted, because the connecting row profile has a gap at native x 3008-3015."
+  },
+  {
+   "id": "P45R2-LI-202A",
+   "category": "instrument",
+   "kind": "level_indicator",
+   "tag": "LI 202A",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6052, 0.33522, 0.6166, 0.35136],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square native-measured. Connection to LT 202A is not asserted."
+  },
+  {
+   "id": "P45R2-LT-202B",
+   "category": "instrument",
+   "kind": "level_transmitter",
+   "tag": "LT 202B",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6308, 0.33522, 0.6422, 0.35136],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Circle native-measured. Connection to LI 202B is not asserted."
+  },
+  {
+   "id": "P45R2-LI-202B",
+   "category": "instrument",
+   "kind": "level_indicator",
+   "tag": "LI 202B",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6182, 0.3171, 0.6296, 0.33324],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Square native-measured. A short vertical stub at native x 3119 (rows 1177-1189) is visible; its downstream is unresolved."
+  },
+  {
+   "id": "P45R2-OPC-34",
+   "category": "connector",
+   "kind": "off_page_connector",
+   "tag": "34",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.5714, 0.22961, 0.5782, 0.23924],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Boxed connector 34, native-measured. Riser at native x 2873 runs below it. Partner sheet not identified."
+  },
+  {
+   "id": "P45R2-OPC-54",
+   "category": "connector",
+   "kind": "off_page_connector",
+   "tag": "54",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.5334, 0.30493, 0.54, 0.31427],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Boxed connector 54, native-measured. The 2-inch HD-3203927 line enters it from the left at rows 1092-1094. Partner sheet not identified."
+  },
+  {
+   "id": "P45R2-OPC-59",
+   "category": "connector",
+   "kind": "off_page_connector",
+   "tag": "59",
+   "source_regions": ["P45_R2_FC_FV_225_FE_FT_292"],
+   "bbox": [0.6, 0.19677, 0.6066, 0.20612],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Boxed connector 59, native-measured. The 3/4-inch CD-3203917 run along row 711 starts near it. Partner sheet not identified."
+  }
+ ],
+ "off_page_connectors": [
+  {"id": "P45R2-OPC-34", "tag": "34", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED", "evidence_note": "Connector 34 partner is not identified in this region. Not inferred."},
+  {"id": "P45R2-OPC-54", "tag": "54", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED", "evidence_note": "Connector 54 partner is not identified in this region. Not inferred."},
+  {"id": "P45R2-OPC-59", "tag": "59", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED", "evidence_note": "Connector 59 partner is not identified in this region. Not inferred."}
+ ],
+ "signals_traced": [
+  {
+   "id": "SIG-P45R2-FT292-FI292",
+   "from": "P45R2-FT-292",
+   "to": "P45R2-FI-292",
+   "status": "PIXEL_CONFIRMED_SEGMENTS",
+   "evidence": "Vertical signal at native x 3567: runs at rows 870-887 and 896-913 between the FT and FI bubbles."
+  },
+  {
+   "id": "SIG-P45R2-FC225-VALVE",
+   "from": "P45R2-FC-225",
+   "to": "UNRESOLVED",
+   "status": "PARTIAL",
+   "evidence": "Dashed signal at native x 3205 (rows 381-394 and 404-418) runs toward the 6-inch line valve body at rows 427-463. Attachment to the valve body is not asserted."
+  }
+ ],
+ "routes": [],
+ "unresolved_routes": [
+  {"id": "UR-P45-R2-01", "from": "PL-3204103 6-inch walls", "to": "UNRESOLVED", "reason": "6-inch walls at rows 462-463 and 470-471 cross both region edges (x 2402 and x 3797). The in-region valve-body connection and downstream endpoints are not traced here."},
+  {"id": "UR-P45-R2-02", "from": "PL-3204102 4-inch walls", "to": "UNRESOLVED", "reason": "4-inch walls at rows 747-748 and 755-757 cross the left edge (x 2402) and the right edge (x 3797). Their routing and endpoints are not traced here."},
+  {"id": "UR-P45-R2-03", "from": "HD-3203927 2-inch", "to": "P45R2-OPC-54", "reason": "2-inch line at rows 1092-1094 enters from the left and runs to connector 54. Upstream beyond the left edge is unresolved."},
+  {"id": "UR-P45-R2-04", "from": "circle-chain line row 799-800", "to": "UNRESOLVED", "reason": "Line runs from the left edge to native x 3487, then down past y 1400. Its endpoints are unresolved."},
+  {"id": "UR-P45-R2-05", "from": "P45R2-FI-292", "to": "UNRESOLVED", "reason": "Vertical signal at x 3567 continues below y 1400. Downstream is unresolved."},
+  {"id": "UR-P45-R2-06", "from": "P45R2-LI-202B", "to": "UNRESOLVED", "reason": "Short vertical stub at x 3119 (rows 1177-1189) is visible. Downstream is unresolved."},
+  {"id": "UR-P45-R2-07", "from": "P45R2-FV-225", "to": "UNRESOLVED", "reason": "Diagonal leader was not separately measured. Its target is unresolved."},
+  {"id": "UR-P45-R2-08", "from": "P45R2-FE-292", "to": "UNRESOLVED", "reason": "Diagonal leader was not separately measured. Its target is unresolved."},
+  {"id": "UR-P45-R2-09", "from": "P45R2-OPC-59", "to": "UNRESOLVED", "reason": "3/4-inch CD-3203917 run along row 711 to the valve stack at x 3313 (rows 470-711). Valve-to-line attachments and endpoints are unresolved."},
+  {"id": "UR-P45-R2-10", "from": "P45R2-OPC-34", "to": "UNRESOLVED", "reason": "Riser at x 2873 runs down from the box. The arrowhead was not pixel-measured and the riser's continuation is unresolved."},
+  {"id": "UR-P45-R2-11", "from": "LT 202A", "to": "LI 202A", "reason": "Link is not asserted. Gap in the row 1212 profile at native x 3008-3015."}
+ ],
+ "orientation_evidence": [
+  {"id": "OE-P45R2-01", "subject": "P45R2-OPC-34 riser", "status": "VISUAL_ONLY_UNMEASURED", "evidence": "Arrowhead near the box bottom is visible. Not pixel-measured. No direction is asserted."}
+ ],
+ "semantic_candidates": [
+  {"id": "SC-P45R2-01", "candidate": "FC 225 / FV 225 flow control loop on the 6-inch line", "status": "CANDIDATE_ONLY", "approved": false},
+  {"id": "SC-P45R2-02", "candidate": "FE 292 / FT 292 / FI 292 flow measurement loop", "status": "CANDIDATE_ONLY", "approved": false},
+  {"id": "SC-P45R2-03", "candidate": "LT/LI 202A and LT/LI 202B level tags for the BPA steam generator", "status": "CANDIDATE_ONLY", "approved": false}
+ ]
+}

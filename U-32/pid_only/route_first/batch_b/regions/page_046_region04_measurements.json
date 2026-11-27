@@ -1,0 +1,80 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 46,
+ "region": 4,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 46 Region 4. Provisional source evidence for page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [2613, 1350, 4200, 2790],
+ "measurement_method": "Solid horizontal runs (gray<110, length>=150 px) and vertical runs (length>=120 px) scanned in the region. Instrument bubble bboxes from HoughCircles in a 60 px window around each estimated centre, accepted when within 25 px of the estimate and confirmed by overlay on the raster for all 14 bubbles. Off-sheet flag and box bboxes from box-edge runs. Dotted lines, arrowheads and attachments are visual only and are not measured.",
+ "endpoints": [
+  {"id": "P46R4-TI-235", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2852, 1679, 2909, 1736], "overlay_confirmed": true},
+  {"id": "P46R4-TT-235", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2952, 1678, 3008, 1734], "overlay_confirmed": true},
+  {"id": "P46R4-FT-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3032, 1660, 3088, 1716], "overlay_confirmed": true},
+  {"id": "P46R4-FE-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3086, 1697, 3147, 1758], "overlay_confirmed": true},
+  {"id": "P46R4-FC-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3154, 1661, 3211, 1718], "overlay_confirmed": true},
+  {"id": "P46R4-FV-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3278, 1694, 3339, 1755], "overlay_confirmed": true},
+  {"id": "P46R4-S-006", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3206, 1924, 3261, 1979], "overlay_confirmed": true},
+  {"id": "P46R4-FE-213", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3727, 1829, 3788, 1890], "overlay_confirmed": true},
+  {"id": "P46R4-FT-213", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3696, 1904, 3752, 1960], "overlay_confirmed": true},
+  {"id": "P46R4-FC-213", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3697, 2035, 3752, 2090], "overlay_confirmed": true},
+  {"id": "P46R4-FV-213", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3732, 2144, 3793, 2205], "overlay_confirmed": true},
+  {"id": "P46R4-HS-241", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3058, 2102, 3115, 2159], "overlay_confirmed": true},
+  {"id": "P46R4-PI-214", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3595, 2444, 3652, 2501], "overlay_confirmed": true},
+  {"id": "P46R4-PT-214", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3715, 2444, 3772, 2501], "overlay_confirmed": true},
+  {"id": "P46R4-BOX-34", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3125, 1502, 3159, 1535], "overlay_confirmed": false, "note": "Edges measured from box-edge runs."},
+  {"id": "P46R4-FLAG-32-50-049-SPONGE", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3952, 1769, 4147, 1798]},
+  {"id": "P46R4-FLAG-32-50-053", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3964, 2684, 4160, 2713]},
+  {"id": "P46R4-FLAG-32-50-049-LC254", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3966, 2747, 4161, 2776], "label_extent_px": null, "note": "Box-edge runs only. Text below the box not measured."}
+ ],
+ "connector_measurements": [
+  {"id": "P46R4-BOX-34", "tag_bbox_px": [3125, 1502, 3159, 1535], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "P46R4-FLAG-32-50-049-SPONGE", "tag_bbox_px": [3952, 1769, 4147, 1798], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "P46R4-FLAG-32-50-053", "tag_bbox_px": [3964, 2684, 4160, 2713], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "P46R4-FLAG-32-50-049-LC254", "tag_bbox_px": [3966, 2747, 4161, 2776], "measurement_status": "NATIVE_MEASURED"}
+ ],
+ "route_geometry": [
+  {"id": "R4-LINE-6PL3204002-MAIN", "row_y_px": 2455, "x_span_px": [2613, 3075], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-3075-6PL3204002", "col_x_px": 3075, "y_span_px": [2523, 2756], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-2670-4PL3204005", "col_x_px": 2670, "y_span_px": [2523, 2756], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-LINE-4PL3204003-ROW1784", "row_y_px": 1784, "x_span_px": [2726, 3952], "gap_px": [[3055, 3390]], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-LINE-10BD3204006-AA52", "row_y_px": 1519, "x_span_px": [2715, 3125], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-3818-6PL3204001", "col_x_px": 3818, "y_span_px": [1350, 2789], "gap_px": [[1776, 1791], [1927, 2270], [2540, 2619]], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-3940-3IN-BYPASS", "col_x_px": 3940, "y_span_px": [1961, 2283], "gap_px": [[2107, 2137]], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-3077-COOLER-LEG-W", "col_x_px": 3077, "y_span_px": [1784, 1954], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-VERT-3431-COOLER-LEG-E", "col_x_px": 3431, "y_span_px": [1784, 1954], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R4-COOLER-BOTTOM-LEG", "row_y_px": 1954, "x_span_px": [3260, 3431], "measurement_status": "NATIVE_MEASURED", "note": "Span 3077-3206 interrupted by S-006."},
+  {"id": "R4-LINE-4PL3204026", "row_y_px": 2699, "x_span_px": [3109, 3810], "gap_px": [[3431, 3511], [3035, 3108]], "measurement_status": "NATIVE_MEASURED", "note": "Gap 3035-3108 is a visual break-glyph pair. Start of span is 3109."},
+  {"id": "R4-ANNOT-6PL3204001-LEADER", "row_y_px": 2376, "x_span_px": [3849, 4091], "measurement_status": "NATIVE_MEASURED_ANNOTATION"},
+  {"id": "R4-LINE-32-50-049-LC254-EDGE", "row_y_px": 2776, "x_span_px": [3966, 4161], "measurement_status": "NATIVE_MEASURED_FLAG_EDGE"}
+ ],
+ "off_sheet_partners": [
+  {"id": "P46R4-FLAG-32-50-049-SPONGE", "tag": "32-50-049", "text": "SPONGE OIL TO 32-C-012", "expected_destination": "32-C-012 (equipment reference, drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as Region 2 LKGD flag and Region 4 LC-254 flag; not merged"},
+  {"id": "P46R4-FLAG-32-50-053", "tag": "32-50-053", "text": "32-50-053 (no further text)", "expected_destination": "not identified", "status": "DEFERRED_CROSS_SHEET"},
+  {"id": "P46R4-FLAG-32-50-049-LC254", "tag": "32-50-049", "text": "LEVEL SIGNAL FROM LC-254", "expected_destination": "LC-254 loop (drawing not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as SPONGE OIL and LKGD flags; not merged"},
+  {"id": "P46R4-BOX-34", "tag": "34", "expected_destination": "not identified", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Numeral 34 also appears on page 45 (XS-002); different sheet object, not merged"}
+ ],
+ "unresolved_in_region": [
+  "Row y=1784 gap x 2613-2725 at the Region 3 boundary is not classified.",
+  "Row y=1784 valve and cooler-loop cluster x 3055-3390: attachments not measured.",
+  "Row y=2455 east end x=3075 and vertical x=3075 top y=2523: no solid joining run.",
+  "Verticals x=2670 and x=3075 end at y=2756, 34 px above the y=2790 boundary.",
+  "x=3818 crossing at y 1776-1791; gap y 1927-2270 and gate/check valve gap y 2540-2619 unclassified.",
+  "4-PL-3204026 break-glyph pairs and dotted verticals x=3269, 3443, 3496: visual only.",
+  "Stub x=2910 from y~2698: visual only.",
+  "Cooler bottom leg 3077-3206 interrupted by S-006. Valve attachments and leg tops not measured.",
+  "10-inch 3204006 west gap x 2613-2714 and box 34 destination not measured.",
+  "3-inch bypass x=3940 gap y 2107-2137 and service tag not read.",
+  "Dotted rows y~2062 and y~2130: visual only. Identity of the y~2130 row unresolved.",
+  "Dashed and dotted links among the 213/215 bubbles not traced at pixel level."
+ ]
+}

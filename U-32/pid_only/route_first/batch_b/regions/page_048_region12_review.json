@@ -1,0 +1,77 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 12,
+  "region_label": "Lower-right: 2-inch CD-3204265-AA51 and CD-3204261-AA51 lines with valves, flags 59 and 26, free-draining note, NOTE 6 dashed signals to off-sheet connectors 32-50-043 and 32-50-044",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [2826, 2891, 4175, 3508],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP_AND_3X_TOP_ZOOM; TOP_CONTACTS_MATCH_REGION_9_BOTTOM; LEFT_CONTACTS_MATCH_REGION_11_RIGHT_CANDIDATES; ENDPOINT_BBOXES_ARE_VISUAL_ESTIMATES",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "route-first native-raster review: single-column ink scans of page.png on the four region edges (threshold <128), 1:1 crop, 3x zoom of the top band (x 3100-3650, y 2885-2935). Scan runs that are valve-body or text strokes are recorded as not_handoffs. Endpoint bboxes are visual estimates. Dashed lines are only partly picked up by the threshold scan; those are visual candidates. Flow directions and junctions not inferred.",
+  "plan_corrections": [
+    "Top-edge contacts 3129, 3263, 3332, 3582, 3798 and 4031 match Region 9 bottom contacts (Region 9 values 3129, 3263, 3331, 3582, 3798, 4030). Region 9 is frozen and was not edited.",
+    "Top-edge runs 3347, 3420-3512 cluster, 3590 and 4044 are valve-body or text strokes at the 3/4-inch valve and the zone grid, not separate process contacts."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R12-E01", "kind": "flag_26_page_local", "label": "flag 26 (below funnel on the 3263 line)", "bbox_px": [3246, 3066, 3281, 3101], "binding": "page-48 flag 26 (local)", "note": "Page-local flag number. Funnel symbol above it at about x 3263. Not equated with any other flag 26."},
+    {"endpoint_id": "P48-R12-E02", "kind": "flag_59_page_local", "label": "flag 59 (2-inch CD-3204265-AA51 leg)", "bbox_px": [3571, 3106, 3604, 3131], "binding": "page-48 flag 59 (local)", "note": "Page-local flag. Not equated with Page 47 Flag 59 (1-CD-3204142 vs 2-CD-3204117 conflict stays open) or with the flag 59 in Region 11."},
+    {"endpoint_id": "P48-R12-E03", "kind": "line_2in_CD_3204265", "label": "2\"-CD-3204265-AA51 (43 C-NI) leader and line", "bbox_px": [3326, 3081, 3586, 3113], "binding": "2\"-CD-3204265-AA51", "note": "Leader from the label to the vertical at about x 3582-3590. Top contact 3582 matches Region 9."},
+    {"endpoint_id": "P48-R12-E04", "kind": "valve_3_4_branch_pair", "label": "3/4-inch branch valve pair with AA52/AA51 tags (CD-3204265 leg)", "bbox_px": [3586, 2931, 3656, 3026], "binding": "3/4 inch branch (CD-3204265 leg)", "note": "Two 3/4-inch valves on the branch. No destination tag; the free-draining note sits beside them."},
+    {"endpoint_id": "P48-R12-E05", "kind": "note_free_draining_vertical", "label": "FREE DRAINING (vertical note, CD-3204265 leg)", "bbox_px": [3616, 3001, 3656, 3091], "binding": "free-draining note (text)", "note": "Annotation text only; not a route."},
+    {"endpoint_id": "P48-R12-E06", "kind": "flag_59_page_local", "label": "flag 59 (2-inch CD-3204261-AA51 leg)", "bbox_px": [3781, 3096, 3816, 3131], "binding": "page-48 flag 59 (local)", "note": "Second page-local flag 59 in this region; identity not assigned."},
+    {"endpoint_id": "P48-R12-E07", "kind": "line_2in_CD_3204261", "label": "2\"-CD-3204261-AA51 (43 C-NI) leader and line", "bbox_px": [3851, 3071, 4071, 3113], "binding": "2\"-CD-3204261-AA51", "note": "Leader to the vertical at about x 3796-3800. Top contact 3798 matches Region 9."},
+    {"endpoint_id": "P48-R12-E08", "kind": "valve_3_4_branch_pair", "label": "3/4-inch branch valves (CD-3204261 leg, upper)", "bbox_px": [3816, 2936, 3856, 2996], "binding": "3/4 inch branch (CD-3204261 leg)", "note": "3/4-inch valves on the CD-3204261 leg. No destination tag."},
+    {"endpoint_id": "P48-R12-E09", "kind": "flag_26_page_local", "label": "flag 26 (right, below funnel at about x 4031-4044)", "bbox_px": [4021, 3006, 4056, 3036], "binding": "page-48 flag 26 (local)", "note": "Second page-local flag 26. Identity not assigned."},
+    {"endpoint_id": "P48-R12-E10", "kind": "offsheet_connector", "label": "32-50-043 (PUMP SHUTDOWN TO 32-P-018A/B), upper connector", "bbox_px": [3956, 3122, 4175, 3157], "binding": "off-sheet connector 32-50-043 (cross-sheet reference)", "note": "Off-sheet connector arrow. Destination sheet not on this page. Cross-sheet queue item, not a topology edge."},
+    {"endpoint_id": "P48-R12-E11", "kind": "offsheet_connector", "label": "32-50-043 (PUMP SHUTDOWN TO 32-P-019A/B), lower connector", "bbox_px": [3956, 3231, 4175, 3266], "binding": "off-sheet connector 32-50-043 (cross-sheet reference)", "note": "Second off-sheet connector with the same tag. Equal labels do not establish identity; kept separate."},
+    {"endpoint_id": "P48-R12-E12", "kind": "offsheet_connector", "label": "32-50-044 (TO STOP LIGHT ENDS COMPRESSOR MOTOR)", "bbox_px": [3956, 3316, 4175, 3351], "binding": "off-sheet connector 32-50-044 (cross-sheet reference)", "note": "Off-sheet connector arrow. Cross-sheet queue item, not a topology edge."},
+    {"endpoint_id": "P48-R12-E13", "kind": "note_NOTE6_dashed_upper", "label": "(NOTE 6) on upper dashed signal", "bbox_px": [3096, 3116, 3196, 3136], "binding": "NOTE 6 (annotation)", "note": "Annotation text on a dashed run."},
+    {"endpoint_id": "P48-R12-E14", "kind": "note_NOTE6_dashed_lower", "label": "(NOTE 6) on lower dashed signal", "bbox_px": [3116, 3226, 3226, 3246], "binding": "NOTE 6 (annotation)", "note": "Annotation text on a dashed run."},
+    {"endpoint_id": "P48-R12-E15", "kind": "dashed_corner_top_left", "label": "dashed corner at top-left (3129 top contact)", "bbox_px": [3120, 2891, 3145, 2910], "binding": "dashed corner (unassigned)", "note": "Dashed bracket at the top contact 3129 that runs to the left edge near y 2904. Identity not assigned."},
+    {"endpoint_id": "P48-R12-E16", "kind": "annotation_frame", "label": "zone grid / frame", "bbox_px": [2826, 3480, 4175, 3508], "binding": "frame (annotation only)", "note": "Zone grid at the bottom edge."}
+  ],
+  "routes": [
+    {"route_id": "P48-R12-R01", "lines": ["dashed corner (3129 top contact) to left-edge run near 2904"], "from": "H_TOP_3129_2891 (Region 9)", "to": "H_LEFT_2826_2904 (Region 11, unmatched)", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Dashed bracket at the top-left corner. Its connection to the left-edge run is visual only; no route identity assigned."},
+    {"route_id": "P48-R12-R02", "lines": ["flag 26 funnel line (3263 top contact)"], "from": "H_TOP_3263_2891 (Region 9)", "to": "P48-R12-E01 flag 26", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Vertical from the top edge through a funnel to flag 26."},
+    {"route_id": "P48-R12-R03", "lines": ["3/4-inch valve column (3332 top arm)"], "from": "H_TOP_3332_2891 (Region 9)", "to": "unresolved valve column below top edge", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Valve X with 3/4-inch tag; the 3332 scan run is one of the valve top arms. Continuation not traced beyond the valve."},
+    {"route_id": "P48-R12-R04", "lines": ["2\"-CD-3204265-AA51 (3582 top contact)"], "from": "H_TOP_3582_2891 (Region 9)", "to": "P48-R12-E02 flag 59", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Vertical from top through valves and AA52/AA51 tags to flag 59. Arrow near the flag not used to infer orientation."},
+    {"route_id": "P48-R12-R05", "lines": ["2\"-CD-3204261-AA51 (3798 top contact)"], "from": "H_TOP_3798_2891 (Region 9)", "to": "P48-R12-E06 flag 59", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Vertical from top through valves and AA52/AA51 tags to flag 59. Arrow near the flag not used to infer orientation."},
+    {"route_id": "P48-R12-R06", "lines": ["valve column (4031 top arm)"], "from": "H_TOP_4031_2891 (Region 9)", "to": "P48-R12-E09 flag 26", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Valve X top arm with flag 26 below. Centreline at about x 4037 vs Region 9 value 4030; candidate match only."},
+    {"route_id": "P48-R12-R07", "lines": ["NOTE 6 upper dashed signal (left-edge 3141)"], "from": "H_LEFT_2826_3141 (Region 11 candidate H_RIGHT_2826_3141)", "to": "P48-R12-E10 off-sheet connector 32-50-043 (upper)", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Dashed run from the left edge to the connector arrow. Connector identity is a cross-sheet reference only."},
+    {"route_id": "P48-R12-R08", "lines": ["NOTE 6 lower dashed signal (left-edge 3248)"], "from": "H_LEFT_2826_3248 (Region 11 candidate H_RIGHT_2826_3248)", "to": "P48-R12-E11 off-sheet connector 32-50-043 (lower)", "status": "VISIBLE_CANDIDATE_CONTINUATION", "flow_evidence": "Dashed run visible at about y 3246; the threshold scan missed it at the left edge."},
+    {"route_id": "P48-R12-R09", "lines": ["dashed signal (left-edge 3332)"], "from": "H_LEFT_2826_3332 (Region 11 H_RIGHT_2826_3332, IS-201 signal)", "to": "P48-R12-E12 off-sheet connector 32-50-044", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Dashed run from the left edge to the 32-50-044 connector."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_3129_2891", "line": "dashed corner / signal", "boundary": "top", "boundary_px": [3129, 2891], "to_region": 9, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 9 H_BOTTOM_3129 (1 px scan difference recorded in the sidecar)."},
+    {"handoff_id": "H_TOP_3263_2891", "line": "flag 26 funnel line", "boundary": "top", "boundary_px": [3263, 2891], "to_region": 9, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 9 H_BOTTOM_3263."},
+    {"handoff_id": "H_TOP_3332_2891", "line": "3/4-inch valve column (top arm)", "boundary": "top", "boundary_px": [3332, 2891], "to_region": 9, "status": "CANDIDATE_MATCHED", "evidence": "Scan run 3332 vs Region 9 H_BOTTOM_3331 (1 px). Run is a valve top arm; line identity not confirmed."},
+    {"handoff_id": "H_TOP_3582_2891", "line": "2\"-CD-3204265-AA51", "boundary": "top", "boundary_px": [3582, 2891], "to_region": 9, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 9 H_BOTTOM_3582 (candidate in Region 9)."},
+    {"handoff_id": "H_TOP_3798_2891", "line": "2\"-CD-3204261-AA51", "boundary": "top", "boundary_px": [3798, 2891], "to_region": 9, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 9 H_BOTTOM_3798."},
+    {"handoff_id": "H_TOP_4031_2891", "line": "valve column (top arm)", "boundary": "top", "boundary_px": [4031, 2891], "to_region": 9, "status": "CANDIDATE_MATCHED", "evidence": "Scan run 4031 vs Region 9 H_BOTTOM_4030 (1 px). Other valve arm at 4044 is not a separate contact."},
+    {"handoff_id": "H_LEFT_2826_2895", "line": "left-edge run near corner", "boundary": "left", "boundary_px": [2826, 2895], "to_region": 11, "status": "CANDIDATE_MATCHED", "evidence": "Scan run 2895 vs Region 11 right-edge run 2892 (3 px). Not confirmed as the same line."},
+    {"handoff_id": "H_LEFT_2826_2904", "line": "dashed corner run", "boundary": "left", "boundary_px": [2826, 2904], "to_region": 11, "status": "UNMATCHED_BOUNDARY_RUN", "evidence": "Scan run at 2904 with no Region 11 counterpart. Connects visually to the top-left dashed corner (R01)."},
+    {"handoff_id": "H_LEFT_2826_3141", "line": "NOTE 6 upper dashed signal", "boundary": "left", "boundary_px": [2826, 3141], "to_region": 11, "status": "CANDIDATE_MATCHED", "evidence": "Matches Region 11 H_RIGHT_2826_3141 candidate (visual, scan missed in Region 11)."},
+    {"handoff_id": "H_LEFT_2826_3248", "line": "NOTE 6 lower dashed signal", "boundary": "left", "boundary_px": [2826, 3248], "to_region": 11, "status": "CANDIDATE_UNVERIFIED", "evidence": "Visual dashed run; threshold scan missed it at the left edge. Matches Region 11 H_RIGHT_2826_3248 candidate."},
+    {"handoff_id": "H_LEFT_2826_3332", "line": "IS-201 dashed signal to 32-50-044", "boundary": "left", "boundary_px": [2826, 3332], "to_region": 11, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 11 H_RIGHT_2826_3332 (confirmed scan run)."}
+  ],
+  "not_handoffs": [
+    "Top-edge runs 3347, 3420, 3429, 3435, 3448, 3462, 3487, 3491, 3495, 3501, 3512, 3590 and 4044: valve-body strokes, text and zone grid, not separate contacts.",
+    "Left-edge runs 3482 and 3506: zone grid lines.",
+    "Right edge x 4174: frame only. The off-sheet connectors end at x about 4175 and are cross-sheet references, not handoffs to Region 13 (annotation only)."
+  ],
+  "unresolved_routes": [
+    "Flag 59 (two page-local instances in this region, plus one in Region 11): identities not assigned and not equated with Page 47 Flag 59.",
+    "Flag 26 (two page-local instances): identities not assigned.",
+    "3/4-inch valve column at the 3332 top arm (R03): continuation beyond the valve not traced.",
+    "Dashed corner at 3129 (R01) and left run 2904: visual connection only.",
+    "Off-sheet connectors 32-50-043 (two instances) and 32-50-044: cross-sheet queue items; equal labels do not establish identity.",
+    "Arrows at the flags: not used to infer orientation."
+  ],
+  "annotations_not_routes": [
+    "FREE DRAINING note, (NOTE 6) annotations, AA52/AA51 tags, 3/4-inch labels, zone grid."
+  ],
+  "restart_point": "Region 12 persisted and validated. Next: full-page reconciliation for Page 48 (Regions 1-12 persisted; Region 13 annotation only). Persist reconciliation separately; do not edit Regions 4, 7 or 9."
+}

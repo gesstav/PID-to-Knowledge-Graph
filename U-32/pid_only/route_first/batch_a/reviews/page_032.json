@@ -1,0 +1,56 @@
+{
+  "page": 32,
+  "drawing_number": "222-32-50-026",
+  "native_image": "work/U-32/rebuild/pages/page_32/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-026 (visual reading; not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-026",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-026. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-026."
+  },
+  "targeted_regions": [
+    {"id": "P32_P_008AB_TOP", "purpose": "equipment_tag_32-P-008A/B_top_centre", "bbox": [0.4172, 0.0401, 0.4596, 0.0466]},
+    {"id": "P32_P_030AB", "purpose": "equipment_tag_32-P-030A/B_upper_left", "bbox": [0.0588, 0.1552, 0.0840, 0.1594]},
+    {"id": "P32_C_004", "purpose": "equipment_tag_32-C-004_left_centre", "bbox": [0.1750, 0.2482, 0.2010, 0.2544]},
+    {"id": "P32_MX_O11", "purpose": "equipment_tag_32-MX-O11_centre", "bbox": [0.3518, 0.2533, 0.3840, 0.2598]},
+    {"id": "P32_E_007AB", "purpose": "equipment_tag_32-E-007A/B_right", "bbox": [0.8354, 0.3522, 0.8558, 0.3559]},
+    {"id": "P32_F_024AB", "purpose": "equipment_tag_32-F-024A/B_right", "bbox": [0.8354, 0.4129, 0.8562, 0.4166]},
+    {"id": "P32_R_004AB", "purpose": "equipment_tag_32-R-004A/B_left", "bbox": [0.0370, 0.4107, 0.0622, 0.4152]},
+    {"id": "P32_E_007", "purpose": "equipment_tag_32-E-007_centre", "bbox": [0.5500, 0.4878, 0.5802, 0.4943]},
+    {"id": "P32_P_008AB_RIGHT", "purpose": "equipment_tag_32-P-008A/B_right", "bbox": [0.8354, 0.3810, 0.8558, 0.3847]},
+    {"id": "P32_CALL_50_023_A", "purpose": "callout_32-50-023_upper_left", "bbox": [0.0472, 0.0865, 0.0676, 0.0910]},
+    {"id": "P32_CALL_50_023_B", "purpose": "callout_32-50-023_left", "bbox": [0.0472, 0.1153, 0.0676, 0.1198]},
+    {"id": "P32_CALL_50_023_C", "purpose": "callout_32-50-023_left_lower", "bbox": [0.0472, 0.1473, 0.0676, 0.1518]},
+    {"id": "P32_CALL_50_025", "purpose": "callout_32-50-025_left", "bbox": [0.0472, 0.3974, 0.0676, 0.4016]},
+    {"id": "P32_CALL_50_067", "purpose": "callout_32-50-067_right_upper", "bbox": [0.7922, 0.1054, 0.8126, 0.1099]},
+    {"id": "P32_CALL_50_046", "purpose": "callout_32-50-046_right", "bbox": [0.7938, 0.1441, 0.8142, 0.1484]},
+    {"id": "P32_CALL_50_062", "purpose": "callout_32-50-062_right_lower", "bbox": [0.7922, 0.1764, 0.8126, 0.1809]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P32-E-P-008AB-TOP", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-008A/B", "source_regions": ["P32_P_008AB_TOP"], "bbox": [0.4172, 0.0401, 0.4596, 0.0466], "confidence": 0.70, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pump label '32-P-008A/B' (OCR conf 70, at the endpoint threshold) at the top centre. The A/B routes are not traced."},
+    {"id": "P32-E-P-008AB-RIGHT", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-008A/B", "source_regions": ["P32_P_008AB_RIGHT"], "bbox": [0.8354, 0.3810, 0.8558, 0.3847], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pump label '32-P-008A/B' (OCR conf 85) at the right. This is a second, separately positioned reading of the same tag family. Its connection to the top-centre instance is not established."},
+    {"id": "P32-E-P-030AB", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-030A/B", "source_regions": ["P32_P_030AB"], "bbox": [0.0588, 0.1552, 0.0840, 0.1594], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pump label '32-P-030A/B' (OCR conf 89) at the upper left. Its routes are not traced."},
+    {"id": "P32-E-C-004", "category": "equipment", "kind": "equipment_tag", "tag": "32-C-004", "source_regions": ["P32_C_004"], "bbox": [0.1750, 0.2482, 0.2010, 0.2544], "confidence": 0.72, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-C-004' (OCR conf 72) at the left centre. Its process lines are not traced."},
+    {"id": "P32-E-MX-O11", "category": "equipment", "kind": "equipment_tag", "tag": "32-MX-O11", "source_regions": ["P32_MX_O11"], "bbox": [0.3518, 0.2533, 0.3840, 0.2598], "confidence": 0.73, "review_status": "SOURCE_REVIEWED", "evidence_note": "Mixer label read as '32-MX-O11' (OCR conf 73). The 'O' is a probable OCR error for a digit, and the tag is recorded as read without correction."},
+    {"id": "P32-E-E-007AB", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-007A/B", "source_regions": ["P32_E_007AB"], "bbox": [0.8354, 0.3522, 0.8558, 0.3559], "confidence": 0.83, "review_status": "SOURCE_REVIEWED", "evidence_note": "Exchanger label '32-E-007A/B' (OCR conf 83) at the right. Its routes are not traced."},
+    {"id": "P32-E-F-024AB", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-024A/B", "source_regions": ["P32_F_024AB"], "bbox": [0.8354, 0.4129, 0.8562, 0.4166], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Filter label '32-F-024A/B' (OCR conf 89) at the right. Its routes are not traced."},
+    {"id": "P32-E-R-004AB", "category": "equipment", "kind": "equipment_tag", "tag": "32-R-004A/B", "source_regions": ["P32_R_004AB"], "bbox": [0.0370, 0.4107, 0.0622, 0.4152], "confidence": 0.77, "review_status": "SOURCE_REVIEWED", "evidence_note": "Reactor label '32-R-004A/B' (OCR conf 77) at the left. Its routes are not traced."},
+    {"id": "P32-E-E-007", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-007", "source_regions": ["P32_E_007"], "bbox": [0.5500, 0.4878, 0.5802, 0.4943], "confidence": 0.70, "review_status": "SOURCE_REVIEWED", "evidence_note": "Exchanger label '32-E-007' (OCR conf 70, at the endpoint threshold) at the centre. Its routes are not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P32-C-50-023-A", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-023", "line_identifier": "callout upper left", "source_regions": ["P32_CALL_50_023_A"], "bbox": [0.0472, 0.0865, 0.0676, 0.0910], "confidence": 0.82, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-023' (OCR conf 82). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-023-B", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-023", "line_identifier": "callout left", "source_regions": ["P32_CALL_50_023_B"], "bbox": [0.0472, 0.1153, 0.0676, 0.1198], "confidence": 0.79, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-023' (OCR conf 79). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-023-C", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-023", "line_identifier": "callout left lower", "source_regions": ["P32_CALL_50_023_C"], "bbox": [0.0472, 0.1473, 0.0676, 0.1518], "confidence": 0.83, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-023' (OCR conf 83). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-025", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-025", "line_identifier": "callout left", "source_regions": ["P32_CALL_50_025"], "bbox": [0.0472, 0.3974, 0.0676, 0.4016], "confidence": 0.80, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-025' (OCR conf 80). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-067", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-067", "line_identifier": "callout right upper", "source_regions": ["P32_CALL_50_067"], "bbox": [0.7922, 0.1054, 0.8126, 0.1099], "confidence": 0.90, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-067' (OCR conf 90). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-046", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-046", "line_identifier": "callout right", "source_regions": ["P32_CALL_50_046"], "bbox": [0.7938, 0.1441, 0.8142, 0.1484], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-046' (OCR conf 89). Its drawing is not mapped in source_map, and direction is unknown."},
+    {"id": "P32-C-50-062", "direction": "unknown", "other_drawing": "unresolved", "other_item": "32-50-062", "line_identifier": "callout right lower", "source_regions": ["P32_CALL_50_062"], "bbox": [0.7922, 0.1764, 0.8126, 0.1809], "confidence": 0.79, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout '32-50-062' (OCR conf 79). Its drawing is not mapped in source_map, and direction is unknown."}
+  ],
+  "unresolved_routes": [
+    {"id": "P32-U001-P008AB-PUMP-ROUTES", "kind": "process", "visible_path_evidence": "Pump pair 32-P-008A/B is labelled at two positions (top centre, conf 70; right, conf 85). The routes from both are visibly drawn but not traced.", "source_regions": ["P32_P_008AB_TOP", "P32_P_008AB_RIGHT"], "blocking_reason": "needs-coordinate-review: the two readings may or may not be the same pump. Continuity, manifold versus serial flow, and direction are not established."},
+    {"id": "P32-U002-E007-E007AB-PROCESS", "kind": "process", "visible_path_evidence": "Exchanger tags 32-E-007 (centre, conf 70) and 32-E-007A/B (right, conf 83) are visibly drawn with process lines between them.", "source_regions": ["P32_E_007", "P32_E_007AB"], "blocking_reason": "needs-coordinate-review: continuity between the two exchanger groups and their shared or serial arrangement are not established."},
+    {"id": "P32-U003-R004AB-F024AB-PROCESS", "kind": "process", "visible_path_evidence": "Reactor 32-R-004A/B (left) and filter 32-F-024A/B (right) have visible process routes across the sheet.", "source_regions": ["P32_R_004AB", "P32_F_024AB"], "blocking_reason": "needs-coordinate-review: the routes are long and cross other equipment. Continuity, serial flow and direction are not established."},
+    {"id": "P32-U004-SIGNALS", "kind": "signal", "visible_path_evidence": "Instrument and control signal lines are visible across the upper half of the sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal endpoints are not measured at the endpoint threshold. Signal tracing is not performed on this page."},
+    {"id": "P32-U005-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-026. It is not OCR-confirmed, and the canonical source identity is 222-32-50-026.", "source_regions": [], "blocking_reason": "Identifier conflict recorded only. 01990-32-50-026 and 222-32-50-026 are not treated as equivalent."}
+  ]
+}

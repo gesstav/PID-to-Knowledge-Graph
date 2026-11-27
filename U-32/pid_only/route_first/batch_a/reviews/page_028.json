@@ -1,0 +1,34 @@
+{
+  "page": 28,
+  "drawing_number": "222-32-50-023",
+  "native_image": "work/U-32/rebuild/pages/page_28/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-023 (OCR conf 62, bottom right)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-023",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-023 (source_page 2). The title block OCR reads 01990-32-50-023 at conf 62, so it is recorded as a conflicting identifier and not as confirmed evidence."
+  },
+  "targeted_regions": [
+    {"id": "P28_TK_017", "purpose": "equipment_tag_32-TK-017_upper_left_conf64_evidence_only", "bbox": [0.1431, 0.1176, 0.1757, 0.1240]},
+    {"id": "P28_PK_002", "purpose": "equipment_tag_32-PK-002_centre_top", "bbox": [0.4377, 0.2701, 0.4709, 0.2768]},
+    {"id": "P28_P_051B", "purpose": "equipment_tag_32-P-051B_conf63_evidence_only", "bbox": [0.5620, 0.4741, 0.5880, 0.4789]},
+    {"id": "P28_LP_PK_002", "purpose": "label_32-LP-PK-002_lower_centre", "bbox": [0.4823, 0.6736, 0.5273, 0.6813]},
+    {"id": "P28_TB_DWG", "purpose": "title_block_drawing_number_conf62", "bbox": [0.8464, 0.9644, 0.8762, 0.9685]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P28-E-PK-002", "category": "equipment", "kind": "equipment_tag", "tag": "32-PK-002", "source_regions": ["P28_PK_002"], "bbox": [0.4377, 0.2701, 0.4709, 0.2768], "confidence": 0.82, "review_status": "SOURCE_REVIEWED", "evidence_note": "Caustic injection package label '32-PK-002' (OCR conf 82) at the top of the enclosure. The package is a route endpoint only in the sense that the caustic line is visibly drawn to it; the line itself is not traced here."},
+    {"id": "P28-C-LP-PK-002", "category": "component", "kind": "package_label", "tag": "32-LP-PK-002", "source_regions": ["P28_LP_PK_002"], "bbox": [0.4823, 0.6736, 0.5273, 0.6813], "confidence": 0.77, "review_status": "SOURCE_REVIEWED", "evidence_note": "Package label OCR reads '3e-LP-PK-002' at conf 77. The leading characters are corrupted, so the tag is recorded as 32-LP-PK-002 only as a visible package label. Its instrument and signal connections are not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [],
+  "unresolved_routes": [
+    {"id": "P28-U001-CAUSTIC-SUPPLY-TOP", "kind": "process", "visible_path_evidence": "A 2-inch line tagged 2\"-CU-3221402-AA57 runs from the upper left to the 32-TK-017 tank top area and carries callout 32-50-214 'CAUSTIC FROM CAUSTIC SYSTEM' at the upper right. The line and callout are visible in the native drawing. The OCR boxes for the callout and the line tag are not conf 70 or higher, so no bbox was measured.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the route is visible but its continuity through valves and the tank nozzle is not measured. No bbox was estimated."},
+    {"id": "P28-U002-CAUSTIC-TO-C-002", "kind": "process", "visible_path_evidence": "Callout 32-50-027 'CAUSTIC TO 32-C-002' is visible on the right-hand side, and a 1-inch line 1\"-CU-3202302-AA57 runs from it to the left toward the injection area. The route is visible, but the OCR boxes for the callout and line tag were not measured.", "source_regions": [], "blocking_reason": "needs-coordinate-review: continuity and the far-end connection to 32-C-002 are not established. No bbox was estimated."},
+    {"id": "P28-U003-CAUSTIC-TO-V-006", "kind": "process", "visible_path_evidence": "Callout 32-50-022 'CAUSTIC TO 32-V-006' is visible at the left edge, with a line running from it to the right toward the tank drain area. The OCR boxes were not measured.", "source_regions": [], "blocking_reason": "needs-coordinate-review: continuity from the callout to the tank and the far-end connection are not established. No bbox was estimated."},
+    {"id": "P28-U004-TK017-TO-PUMPS", "kind": "process", "visible_path_evidence": "Two 1-inch and 2-inch lines leave the bottom of tank 32-TK-017 toward the 32-P-051A/B pump suctions (tag 32-P-051B visible at conf 63), with branches to the injection package. Whether the lines form a shared manifold or serial flow is not established, and the flow direction is unknown.", "source_regions": ["P28_TK_017", "P28_P_051B"], "blocking_reason": "needs-coordinate-review: manifold versus serial flow and direction are not established. Pump tag 32-P-051B is below the endpoint threshold (conf 63)."},
+    {"id": "P28-U005-PK-002-INJECTION", "kind": "process", "visible_path_evidence": "Injection package 32-PK-002 has visible caustic injection and dosing lines and visible drawn connections to the 32-P-051A and 32-P-051B pump discharges and to the 32-LP-PK-002 package area. The route geometry is visible, but the connections were not traced to defensible endpoints.", "source_regions": ["P28_PK_002", "P28_LP_PK_002"], "blocking_reason": "needs-coordinate-review: route continuity inside the package boundary is not established."},
+    {"id": "P28-U006-SIGNAL-PSV-AND-LEVEL", "kind": "signal", "visible_path_evidence": "Instrument bubbles are visible for PSV-305A and PSV-305B relief valves, plus level, pressure and temperature instruments (PSH, PI, LG, LI, TI) near the tank and pumps. Their tags are below the OCR endpoint threshold, and their signal lines were not traced.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal connectivity and tag readings are not confirmed by OCR at the endpoint threshold."},
+    {"id": "P28-U007-LP-PK-002-SIGNALS", "kind": "signal", "visible_path_evidence": "The 32-LP-PK-002 enclosure shows start/stop, fail, running and common-fail indications for pumps and fans. Its signal wiring is dashed and was not traced.", "source_regions": ["P28_LP_PK_002"], "blocking_reason": "needs-coordinate-review: the dashed signal routes and endpoints are not established."},
+    {"id": "P28-U008-DRAIN-AND-TRIP", "kind": "utility", "visible_path_evidence": "'FREE DRAINING' and 'TRIP' callouts are visible near the relief valves and pump suctions. The drain and trip routes are not traced.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the drain and trip routes are not traced, and their termination is unresolved."},
+    {"id": "P28-U009-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block OCR reads 01990-32-50-023 at conf 62, while the canonical source identity is 222-32-50-023.", "source_regions": ["P28_TB_DWG"], "blocking_reason": "Identifier conflict recorded only. 01990-32-50-023 and 222-32-50-023 are not treated as equivalent."}
+  ]
+}

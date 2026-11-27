@@ -1,0 +1,1251 @@
+{
+ "schema_version": "1.0",
+ "page": 47,
+ "region": 15,
+ "region_label": "Lower right column: 32-P-016A and 32-P-016B pump units, 3/4-in PL-3204111/3204141 discharges, 10-in mains, ST/NI taps, box 26 terminals, 3/4-CD-3204144/3204145 lines to box 59",
+ "drawing_number": "01990-32-50-041",
+ "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+ "native_region_px": [
+  5253,
+  6043,
+  8074,
+  6915
+ ],
+ "bounds_status": "CONFIRMED_ON_NATIVE_RASTER (scripted edge-ink scan, threshold <128, and 1:1 crop r15_full.png). Top ink matches Region 14 bottom handoffs at x 5461, 5972, 6875, 6987. Left ink is tag text clipped at x 5253 (Region 10). Bottom edge at y 6915 has no ink. Zone/frame line at y 6860-6862 is annotation inside the region.",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "graph_approved": false,
+ "topology_approved": false,
+ "review_method": "Route-first native review at 1:1 crop (r15_full.png) with scripted edge-ink checks. Endpoint bboxes are VISUAL_GRID_ESTIMATE from display coordinates (scale 0.7055, origin (5253,6043)); the sidecar page_047_region15_measurements.json carries the same bboxes. Bboxes are clamped to the region.",
+ "plan_corrections": [
+  "Bounds [5253,6043,8074,6915] confirmed on native raster. Two units with pump bells at the top boundary. Not subdivided: each unit is a single pump, its discharge, its box 26 and box 59 stub, so a cut would split each unit from its box 59 and its tags.",
+  "Pump bells touching the top boundary are recorded as touching geometry only. Pump-to-main connectivity is not inferred.",
+  "Box 26 and box 59 items are kept as unmerged candidates. Box 26 is not classified as an off-sheet connector."
+ ],
+ "discovered_endpoints": [
+  {
+   "endpoint_id": "P47-R15-L01",
+   "kind": "PUMP",
+   "label": "P-016A pump casing (bell) at top boundary, left unit",
+   "bbox_px": [
+    5451,
+    6043,
+    5579,
+    6086
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Bell tangent to top boundary at x 5460-5462 and 5571-5573. Touching geometry only; connection to the Region 14 main is not inferred."
+  },
+  {
+   "endpoint_id": "P47-R15-L02",
+   "kind": "EQUIPMENT_TAG",
+   "label": "M motor box, P-016A",
+   "bbox_px": [
+    5484,
+    6162,
+    5553,
+    6230
+   ],
+   "binding": "UNIQUE",
+   "note": "M motor box, P-016A"
+  },
+  {
+   "endpoint_id": "P47-R15-L03",
+   "kind": "TAG_TEXT",
+   "label": "32-P-016A pump tag (clipped at left boundary)",
+   "bbox_px": [
+    5253,
+    6145,
+    5468,
+    6205
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "Clipped at left boundary; continues in Region 10 (H_LEFT_6187)."
+  },
+  {
+   "endpoint_id": "P47-R15-L04",
+   "kind": "TAG_TEXT",
+   "label": "(NOTES 7,9) under P-016A (clipped at left boundary)",
+   "bbox_px": [
+    5253,
+    6207,
+    5430,
+    6253
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "Clipped at left boundary (H_LEFT_6243)."
+  },
+  {
+   "endpoint_id": "P47-R15-L05",
+   "kind": "TAG_TEXT",
+   "label": "3/4-PL-3204111-BA51 (281C-ST) line tag (clipped)",
+   "bbox_px": [
+    5253,
+    6270,
+    5633,
+    6363
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "Clipped at left boundary (H_LEFT_6293). Leader points to the PL line."
+  },
+  {
+   "endpoint_id": "P47-R15-L06",
+   "kind": "PIPE_TURN",
+   "label": "3/4-in PL discharge (solid plus dashed) from pump bell to vertical",
+   "bbox_px": [
+    5568,
+    6043,
+    5724,
+    6454
+   ],
+   "binding": "UNIQUE",
+   "note": "Diagonal from bell edge to the vertical at display x 325."
+  },
+  {
+   "endpoint_id": "P47-R15-L07",
+   "kind": "VALVE",
+   "label": "valve on PL-3204111 line, upper",
+   "bbox_px": [
+    5697,
+    6179,
+    5735,
+    6244
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on PL-3204111 line, upper"
+  },
+  {
+   "endpoint_id": "P47-R15-L08",
+   "kind": "TAG_TEXT",
+   "label": "(V) label",
+   "bbox_px": [
+    5735,
+    6190,
+    5797,
+    6236
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "(V) label"
+  },
+  {
+   "endpoint_id": "P47-R15-L09",
+   "kind": "VALVE",
+   "label": "valve on PL-3204111 line, lower",
+   "bbox_px": [
+    5697,
+    6389,
+    5735,
+    6457
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on PL-3204111 line, lower"
+  },
+  {
+   "endpoint_id": "P47-R15-L10",
+   "kind": "UNBOUND_GLYPH",
+   "label": "ST/NI tap glyph on PL line",
+   "bbox_px": [
+    5742,
+    6446,
+    5789,
+    6477
+   ],
+   "binding": "UNBOUND_GLYPH",
+   "note": "ST/NI tap glyph on PL line"
+  },
+  {
+   "endpoint_id": "P47-R15-L11",
+   "kind": "TAG_TEXT",
+   "label": "ST/NI label",
+   "bbox_px": [
+    5534,
+    6434,
+    5593,
+    6511
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "ST/NI label"
+  },
+  {
+   "endpoint_id": "P47-R15-L12",
+   "kind": "DIMENSION",
+   "label": "ST/NI dimension arrow",
+   "bbox_px": [
+    5629,
+    6419,
+    5667,
+    6525
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "ST/NI dimension arrow"
+  },
+  {
+   "endpoint_id": "P47-R15-L13",
+   "kind": "TERMINAL_SYMBOL",
+   "label": "triangle with box 26, left unit",
+   "bbox_px": [
+    5678,
+    6570,
+    5752,
+    6638
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Terminal type not confirmed."
+  },
+  {
+   "endpoint_id": "P47-R15-L14",
+   "kind": "TERMINAL_ID",
+   "label": "box 26, left unit",
+   "bbox_px": [
+    5681,
+    6650,
+    5749,
+    6715
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Box 26 identity not confirmed. Not classified as an off-sheet connector."
+  },
+  {
+   "endpoint_id": "P47-R15-L15",
+   "kind": "PIPE_TURN",
+   "label": "3/4-in horizontal branch (solid plus dashed) from PL line toward 10-in main",
+   "bbox_px": [
+    5715,
+    6284,
+    5916,
+    6324
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Junction with the 10-in main is not confirmed."
+  },
+  {
+   "endpoint_id": "P47-R15-L16",
+   "kind": "VALVE",
+   "label": "3/4-in branch valve, upper left",
+   "bbox_px": [
+    5797,
+    6335,
+    5828,
+    6397
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in branch valve, upper left"
+  },
+  {
+   "endpoint_id": "P47-R15-L17",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label above branch",
+   "bbox_px": [
+    5766,
+    6406,
+    5854,
+    6446
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label above branch"
+  },
+  {
+   "endpoint_id": "P47-R15-L18",
+   "kind": "VALVE",
+   "label": "3/4-in valve pair, upper branch",
+   "bbox_px": [
+    5797,
+    6494,
+    5877,
+    6533
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in valve pair, upper branch"
+  },
+  {
+   "endpoint_id": "P47-R15-L19",
+   "kind": "VALVE",
+   "label": "3/4-in valve pair, lower branch",
+   "bbox_px": [
+    5797,
+    6565,
+    5877,
+    6607
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in valve pair, lower branch"
+  },
+  {
+   "endpoint_id": "P47-R15-L20",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label, upper pair",
+   "bbox_px": [
+    5803,
+    6463,
+    5894,
+    6499
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label, upper pair"
+  },
+  {
+   "endpoint_id": "P47-R15-L21",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label, lower pair",
+   "bbox_px": [
+    5786,
+    6607,
+    5860,
+    6641
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label, lower pair"
+  },
+  {
+   "endpoint_id": "P47-R15-L22",
+   "kind": "UNBOUND_GLYPH",
+   "label": "tap glyph on 10-in main, lower",
+   "bbox_px": [
+    5931,
+    6539,
+    5982,
+    6567
+   ],
+   "binding": "UNBOUND_GLYPH",
+   "note": "tap glyph on 10-in main, lower"
+  },
+  {
+   "endpoint_id": "P47-R15-L23",
+   "kind": "PIPE_TURN",
+   "label": "10-in main, left unit, vertical at x 5906-5924",
+   "bbox_px": [
+    5894,
+    6043,
+    5928,
+    6667
+   ],
+   "binding": "UNIQUE",
+   "note": "Identity with the Region 14 left-unit main is not decided. Not connected by geometry alone."
+  },
+  {
+   "endpoint_id": "P47-R15-L24",
+   "kind": "VALVE",
+   "label": "valve on 10-in main, upper",
+   "bbox_px": [
+    5894,
+    6121,
+    5925,
+    6171
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on 10-in main, upper"
+  },
+  {
+   "endpoint_id": "P47-R15-L25",
+   "kind": "VALVE",
+   "label": "valve on 10-in main, middle",
+   "bbox_px": [
+    5894,
+    6319,
+    5925,
+    6372
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on 10-in main, middle"
+  },
+  {
+   "endpoint_id": "P47-R15-L26",
+   "kind": "VALVE",
+   "label": "valve on 10-in main, lower",
+   "bbox_px": [
+    5894,
+    6617,
+    5925,
+    6674
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on 10-in main, lower"
+  },
+  {
+   "endpoint_id": "P47-R15-L27",
+   "kind": "PIPE_TURN",
+   "label": "3/4-CD-3204144-AA51 line from main to box 59",
+   "bbox_px": [
+    5899,
+    6678,
+    5919,
+    6752
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-CD-3204144-AA51 line from main to box 59"
+  },
+  {
+   "endpoint_id": "P47-R15-L28",
+   "kind": "OFF_SHEET_CONNECTOR",
+   "label": "box 59, left unit (end of 3/4-CD-3204144-AA51)",
+   "bbox_px": [
+    5877,
+    6746,
+    5942,
+    6817
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Box 59 identity is not chosen. Not merged with any other box 59 candidate."
+  },
+  {
+   "endpoint_id": "P47-R15-L29",
+   "kind": "TAG_TEXT",
+   "label": "3/4-CD-3204144-AA51 (210C-PP) tag",
+   "bbox_px": [
+    5990,
+    6730,
+    6429,
+    6816
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-CD-3204144-AA51 (210C-PP) tag"
+  },
+  {
+   "endpoint_id": "P47-R15-L30",
+   "kind": "LEADER",
+   "label": "leader arrow from tag to CD line",
+   "bbox_px": [
+    5912,
+    6698,
+    5990,
+    6752
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "leader arrow from tag to CD line"
+  },
+  {
+   "endpoint_id": "P47-R15-L31",
+   "kind": "TAG_TEXT",
+   "label": "BA51/AA51 service tags, left unit",
+   "bbox_px": [
+    5983,
+    6638,
+    6068,
+    6716
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "BA51/AA51 service tags, left unit"
+  },
+  {
+   "endpoint_id": "P47-R15-L32",
+   "kind": "DIMENSION",
+   "label": "BA51/AA51 dimension arrow",
+   "bbox_px": [
+    5940,
+    6624,
+    5962,
+    6723
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "BA51/AA51 dimension arrow"
+  },
+  {
+   "endpoint_id": "P47-R15-L33",
+   "kind": "TAG_TEXT",
+   "label": "(281C-ST) label, left unit top",
+   "bbox_px": [
+    6160,
+    6043,
+    6366,
+    6080
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "Tangent tag text from the Region 14 line tag area."
+  },
+  {
+   "endpoint_id": "P47-R15-L34",
+   "kind": "FRAME_LINE",
+   "label": "drawing frame / zone line",
+   "bbox_px": [
+    5253,
+    6857,
+    8074,
+    6871
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "Frame line, not a pipe."
+  },
+  {
+   "endpoint_id": "P47-R15-L35",
+   "kind": "TAG_TEXT",
+   "label": "zone letters M-T",
+   "bbox_px": [
+    5253,
+    6874,
+    8074,
+    6910
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "zone letters M-T"
+  },
+  {
+   "endpoint_id": "P47-R15-R01",
+   "kind": "PUMP",
+   "label": "32-P-016B pump casing (bell) at top boundary, right unit",
+   "bbox_px": [
+    6869,
+    6043,
+    6994,
+    6086
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Bell tangent to top boundary at x 6874-6876 and 6986-6988. Touching geometry only."
+  },
+  {
+   "endpoint_id": "P47-R15-R02",
+   "kind": "EQUIPMENT_TAG",
+   "label": "M motor box, 32-P-016B",
+   "bbox_px": [
+    6897,
+    6162,
+    6965,
+    6227
+   ],
+   "binding": "UNIQUE",
+   "note": "M motor box, 32-P-016B"
+  },
+  {
+   "endpoint_id": "P47-R15-R03",
+   "kind": "TAG_TEXT",
+   "label": "32-P-016B pump tag",
+   "bbox_px": [
+    6536,
+    6145,
+    6883,
+    6207
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "32-P-016B pump tag"
+  },
+  {
+   "endpoint_id": "P47-R15-R04",
+   "kind": "TAG_TEXT",
+   "label": "(NOTES 7,9) under 32-P-016B",
+   "bbox_px": [
+    6607,
+    6216,
+    6848,
+    6256
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "(NOTES 7,9) under 32-P-016B"
+  },
+  {
+   "endpoint_id": "P47-R15-R05",
+   "kind": "TAG_TEXT",
+   "label": "3/4-PL-3204141-BA51 (281C-ST) line tag",
+   "bbox_px": [
+    6536,
+    6267,
+    6979,
+    6361
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-PL-3204141-BA51 (281C-ST) line tag"
+  },
+  {
+   "endpoint_id": "P47-R15-R06",
+   "kind": "PIPE_TURN",
+   "label": "3/4-in PL discharge (solid plus dashed) from pump bell to vertical",
+   "bbox_px": [
+    6985,
+    6043,
+    7081,
+    6426
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in PL discharge (solid plus dashed) from pump bell to vertical"
+  },
+  {
+   "endpoint_id": "P47-R15-R07",
+   "kind": "VALVE",
+   "label": "valve on PL-3204141 line, upper",
+   "bbox_px": [
+    7056,
+    6156,
+    7090,
+    6224
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on PL-3204141 line, upper"
+  },
+  {
+   "endpoint_id": "P47-R15-R08",
+   "kind": "TAG_TEXT",
+   "label": "(V) label",
+   "bbox_px": [
+    7090,
+    6171,
+    7152,
+    6210
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "(V) label"
+  },
+  {
+   "endpoint_id": "P47-R15-R09",
+   "kind": "VALVE",
+   "label": "valve on PL-3204141 line, lower",
+   "bbox_px": [
+    7053,
+    6366,
+    7090,
+    6423
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on PL-3204141 line, lower"
+  },
+  {
+   "endpoint_id": "P47-R15-R10",
+   "kind": "UNBOUND_GLYPH",
+   "label": "ST/NI tap glyph on PL line",
+   "bbox_px": [
+    7096,
+    6414,
+    7144,
+    6446
+   ],
+   "binding": "UNBOUND_GLYPH",
+   "note": "ST/NI tap glyph on PL line"
+  },
+  {
+   "endpoint_id": "P47-R15-R11",
+   "kind": "TAG_TEXT",
+   "label": "ST/NI label, right unit",
+   "bbox_px": [
+    6880,
+    6404,
+    6940,
+    6475
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "ST/NI label, right unit"
+  },
+  {
+   "endpoint_id": "P47-R15-R12",
+   "kind": "DIMENSION",
+   "label": "ST/NI dimension arrow, right unit",
+   "bbox_px": [
+    6988,
+    6383,
+    7022,
+    6457
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "ST/NI dimension arrow, right unit"
+  },
+  {
+   "endpoint_id": "P47-R15-R13",
+   "kind": "TERMINAL_SYMBOL",
+   "label": "triangle with box 26, right unit",
+   "bbox_px": [
+    7042,
+    6519,
+    7104,
+    6582
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Terminal type not confirmed."
+  },
+  {
+   "endpoint_id": "P47-R15-R14",
+   "kind": "TERMINAL_ID",
+   "label": "box 26, right unit",
+   "bbox_px": [
+    7042,
+    6624,
+    7104,
+    6689
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Box 26 identity not confirmed. Not merged with box 26 left (L14)."
+  },
+  {
+   "endpoint_id": "P47-R15-R15",
+   "kind": "PIPE_TURN",
+   "label": "3/4-in horizontal branch from PL line toward 10-in main, right unit",
+   "bbox_px": [
+    7074,
+    6256,
+    7288,
+    6287
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Junction with the 10-in main is not confirmed."
+  },
+  {
+   "endpoint_id": "P47-R15-R16",
+   "kind": "VALVE",
+   "label": "3/4-in branch valve, upper right",
+   "bbox_px": [
+    7175,
+    6298,
+    7212,
+    6361
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in branch valve, upper right"
+  },
+  {
+   "endpoint_id": "P47-R15-R17",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label, upper right",
+   "bbox_px": [
+    7096,
+    6307,
+    7189,
+    6346
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label, upper right"
+  },
+  {
+   "endpoint_id": "P47-R15-R18",
+   "kind": "VALVE",
+   "label": "3/4-in valve pair, upper right branch",
+   "bbox_px": [
+    7175,
+    6448,
+    7237,
+    6494
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in valve pair, upper right branch"
+  },
+  {
+   "endpoint_id": "P47-R15-R19",
+   "kind": "VALVE",
+   "label": "3/4-in valve pair, lower right branch",
+   "bbox_px": [
+    7175,
+    6533,
+    7237,
+    6579
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-in valve pair, lower right branch"
+  },
+  {
+   "endpoint_id": "P47-R15-R20",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label, upper right pair",
+   "bbox_px": [
+    7184,
+    6414,
+    7271,
+    6454
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label, upper right pair"
+  },
+  {
+   "endpoint_id": "P47-R15-R21",
+   "kind": "TAG_TEXT",
+   "label": "3/4-in label, lower right pair",
+   "bbox_px": [
+    7184,
+    6511,
+    7271,
+    6548
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-in label, lower right pair"
+  },
+  {
+   "endpoint_id": "P47-R15-R22",
+   "kind": "UNBOUND_GLYPH",
+   "label": "tap glyph on right branch",
+   "bbox_px": [
+    7317,
+    6511,
+    7356,
+    6545
+   ],
+   "binding": "UNBOUND_GLYPH",
+   "note": "tap glyph on right branch"
+  },
+  {
+   "endpoint_id": "P47-R15-R23",
+   "kind": "PIPE_TURN",
+   "label": "10-in main, right unit, vertical at x 7281-7284",
+   "bbox_px": [
+    7266,
+    6043,
+    7303,
+    6667
+   ],
+   "binding": "UNIQUE",
+   "note": "Identity with the Region 14 right-unit main (x about 6884) is not decided."
+  },
+  {
+   "endpoint_id": "P47-R15-R24",
+   "kind": "VALVE",
+   "label": "valve on right 10-in main, top",
+   "bbox_px": [
+    7266,
+    6049,
+    7303,
+    6114
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on right 10-in main, top"
+  },
+  {
+   "endpoint_id": "P47-R15-R25",
+   "kind": "VALVE",
+   "label": "valve on right 10-in main, middle",
+   "bbox_px": [
+    7266,
+    6284,
+    7303,
+    6343
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on right 10-in main, middle"
+  },
+  {
+   "endpoint_id": "P47-R15-R26",
+   "kind": "VALVE",
+   "label": "valve on right 10-in main, lower",
+   "bbox_px": [
+    7266,
+    6584,
+    7303,
+    6647
+   ],
+   "binding": "UNIQUE",
+   "note": "valve on right 10-in main, lower"
+  },
+  {
+   "endpoint_id": "P47-R15-R27",
+   "kind": "PIPE_TURN",
+   "label": "3/4-CD-3204145-AA51 line from main to box 59",
+   "bbox_px": [
+    7274,
+    6652,
+    7297,
+    6752
+   ],
+   "binding": "UNIQUE",
+   "note": "3/4-CD-3204145-AA51 line from main to box 59"
+  },
+  {
+   "endpoint_id": "P47-R15-R28",
+   "kind": "OFF_SHEET_CONNECTOR",
+   "label": "box 59, right unit (end of 3/4-CD-3204145-AA51)",
+   "bbox_px": [
+    7252,
+    6746,
+    7317,
+    6817
+   ],
+   "binding": "CANDIDATE_UNRESOLVED",
+   "note": "Box 59 identity is not chosen. Not merged with the left box 59 (L28) or any other candidate."
+  },
+  {
+   "endpoint_id": "P47-R15-R29",
+   "kind": "TAG_TEXT",
+   "label": "3/4-CD-3204145-AA51 (210C-PP) tag",
+   "bbox_px": [
+    7342,
+    6721,
+    7790,
+    6808
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "3/4-CD-3204145-AA51 (210C-PP) tag"
+  },
+  {
+   "endpoint_id": "P47-R15-R30",
+   "kind": "LEADER",
+   "label": "leader arrow from tag to CD line, right",
+   "bbox_px": [
+    7283,
+    6684,
+    7345,
+    6760
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "leader arrow from tag to CD line, right"
+  },
+  {
+   "endpoint_id": "P47-R15-R31",
+   "kind": "TAG_TEXT",
+   "label": "BA51/AA51 service tags, right unit",
+   "bbox_px": [
+    7365,
+    6607,
+    7459,
+    6689
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "BA51/AA51 service tags, right unit"
+  },
+  {
+   "endpoint_id": "P47-R15-R32",
+   "kind": "DIMENSION",
+   "label": "BA51/AA51 dimension arrow, right unit",
+   "bbox_px": [
+    7328,
+    6621,
+    7354,
+    6692
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "BA51/AA51 dimension arrow, right unit"
+  },
+  {
+   "endpoint_id": "P47-R15-R33",
+   "kind": "TAG_TEXT",
+   "label": "(281C-ST) label, right unit top",
+   "bbox_px": [
+    7507,
+    6043,
+    7722,
+    6080
+   ],
+   "binding": "ANNOTATION_ONLY",
+   "note": "(281C-ST) label, right unit top"
+  }
+ ],
+ "routes": [
+  {
+   "route_id": "R15-01",
+   "lines": "3/4-in PL-3204111 discharge, left unit",
+   "endpoints": [
+    "P47-R15-L06",
+    "P47-R15-L07",
+    "P47-R15-L09",
+    "P47-R15-L08"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Discharge from the P-016A bell to the valve chain. Connection of the bell to H_TOP_5461 is not inferred."
+  },
+  {
+   "route_id": "R15-02",
+   "lines": "ST/NI branch and arrow to box 26, left unit",
+   "endpoints": [
+    "P47-R15-L11",
+    "P47-R15-L10",
+    "P47-R15-L12",
+    "P47-R15-L13",
+    "P47-R15-L14"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Vertical arrow to box 26 terminal. Terminal type and identity not confirmed."
+  },
+  {
+   "route_id": "R15-03",
+   "lines": "3/4-in horizontal branch, left unit",
+   "endpoints": [
+    "P47-R15-L15",
+    "P47-R15-L16",
+    "P47-R15-L17",
+    "P47-R15-L18",
+    "P47-R15-L19",
+    "P47-R15-L22"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Junction with the 10-in main is not confirmed. Tap L22 is drawn on the main stub only."
+  },
+  {
+   "route_id": "R15-04",
+   "lines": "10-in main, left unit, with valves",
+   "endpoints": [
+    "P47-R15-L23",
+    "P47-R15-L24",
+    "P47-R15-L25",
+    "P47-R15-L26",
+    "P47-R15-L27"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Vertical from top handoff to the box 59 stub. Identity with the Region 14 left main is not decided."
+  },
+  {
+   "route_id": "R15-05",
+   "lines": "3/4-CD-3204144-AA51 line to box 59, left",
+   "endpoints": [
+    "P47-R15-L27",
+    "P47-R15-L28",
+    "P47-R15-L29",
+    "P47-R15-L30"
+   ],
+   "status": "UNIQUE",
+   "note": "Ends at box 59 candidate L28. Box 59 identity is not chosen."
+  },
+  {
+   "route_id": "R15-06",
+   "lines": "PIPE pump discharge, right unit",
+   "endpoints": [
+    "P47-R15-R06",
+    "P47-R15-R07",
+    "P47-R15-R09",
+    "P47-R15-R08"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Discharge from the 32-P-016B bell to the valve chain. Connection of the bell to H_TOP_6875 is not inferred."
+  },
+  {
+   "route_id": "R15-07",
+   "lines": "ST/NI branch and arrow to box 26, right unit",
+   "endpoints": [
+    "P47-R15-R11",
+    "P47-R15-R10",
+    "P47-R15-R12",
+    "P47-R15-R13",
+    "P47-R15-R14"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Vertical arrow to box 26 terminal. Terminal type and identity not confirmed."
+  },
+  {
+   "route_id": "R15-08",
+   "lines": "3/4-in horizontal branch, right unit",
+   "endpoints": [
+    "P47-R15-R15",
+    "P47-R15-R16",
+    "P47-R15-R17",
+    "P47-R15-R18",
+    "P47-R15-R19",
+    "P47-R15-R22"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Junction with the 10-in main is not confirmed."
+  },
+  {
+   "route_id": "R15-09",
+   "lines": "10-in main, right unit, with valves",
+   "endpoints": [
+    "P47-R15-R23",
+    "P47-R15-R24",
+    "P47-R15-R25",
+    "P47-R15-R26",
+    "P47-R15-R27"
+   ],
+   "status": "CANDIDATE_UNRESOLVED",
+   "note": "Identity with the Region 14 right-unit main is not decided."
+  },
+  {
+   "route_id": "R15-10",
+   "lines": "3/4-CD-3204145-AA51 line to box 59, right",
+   "endpoints": [
+    "P47-R15-R27",
+    "P47-R15-R28",
+    "P47-R15-R29",
+    "P47-R15-R30"
+   ],
+   "status": "UNIQUE",
+   "note": "Ends at box 59 candidate R28. Not merged with L28."
+  }
+ ],
+ "handoff_records": [
+  {
+   "handoff_id": "H_TOP_5461",
+   "line": "TOP 5461",
+   "boundary": "top",
+   "boundary_px": [
+    5461,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_HANDOFF_UNVERIFIED",
+   "note": "Matches Region 14 H_BOT_5461 (left 10-PL main meeting the P-016A bell). Touching geometry only."
+  },
+  {
+   "handoff_id": "H_TOP_5572",
+   "line": "TOP 5572",
+   "boundary": "top",
+   "boundary_px": [
+    5572,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_UNVERIFIED",
+   "note": "P-016A bell right tangent. Region 14 recorded bottom ink at x 5571-5573 as not_handoff. Reconciliation item."
+  },
+  {
+   "handoff_id": "H_TOP_5908",
+   "line": "TOP 5908",
+   "boundary": "top",
+   "boundary_px": [
+    5908,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_UNVERIFIED",
+   "note": "10-in vertical at x 5906-5909 with dashed partner 5922-5924. Region 14 recorded this bottom ink within the 12-in header run H_BOT_5972. Reconciliation item."
+  },
+  {
+   "handoff_id": "H_TOP_5972",
+   "line": "TOP 5972",
+   "boundary": "top",
+   "boundary_px": [
+    5972,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_UNVERIFIED",
+   "note": "Matches Region 14 H_BOT_5972 (12-PL header bottom ink, x 5906-6027). Small glyph at x 5971-5972 not decided."
+  },
+  {
+   "handoff_id": "H_TOP_6875",
+   "line": "TOP 6875",
+   "boundary": "top",
+   "boundary_px": [
+    6875,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_HANDOFF_UNVERIFIED",
+   "note": "Matches Region 14 H_BOT_6875 (right-unit main meeting the 32-P-016B bell). Touching geometry only."
+  },
+  {
+   "handoff_id": "H_TOP_6987",
+   "line": "TOP 6987",
+   "boundary": "top",
+   "boundary_px": [
+    6987,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_HANDOFF_UNVERIFIED",
+   "note": "Matches Region 14 H_BOT_6987 (12-PL-3204113 header bottom ink, x 6986-6988) and the 32-P-016B bell right tangent."
+  },
+  {
+   "handoff_id": "H_TOP_7283",
+   "line": "TOP 7283",
+   "boundary": "top",
+   "boundary_px": [
+    7283,
+    6043
+   ],
+   "to_region": 14,
+   "status": "CANDIDATE_UNVERIFIED",
+   "note": "Right 10-in main vertical at x 7281-7284, not in Region 14 handoffs. Region 14 recorded 7281-7378 as tag text tangent. Reconciliation item."
+  },
+  {
+   "handoff_id": "H_LEFT_6187",
+   "line": "LEFT 6187",
+   "boundary": "left",
+   "boundary_px": [
+    5253,
+    6187
+   ],
+   "to_region": 10,
+   "status": "ANNOTATION_SPLIT_UNVERIFIED",
+   "note": "32-P-016A tag text clipped at the left boundary. Annotation only, not a route."
+  },
+  {
+   "handoff_id": "H_LEFT_6243",
+   "line": "LEFT 6243",
+   "boundary": "left",
+   "boundary_px": [
+    5253,
+    6243
+   ],
+   "to_region": 10,
+   "status": "ANNOTATION_SPLIT_UNVERIFIED",
+   "note": "(NOTES 7,9) text clipped at the left boundary. Annotation only."
+  },
+  {
+   "handoff_id": "H_LEFT_6293",
+   "line": "LEFT 6293",
+   "boundary": "left",
+   "boundary_px": [
+    5253,
+    6293
+   ],
+   "to_region": 10,
+   "status": "ANNOTATION_SPLIT_UNVERIFIED",
+   "note": "3/4-PL-3204111-BA51 tag text clipped at the left boundary. Annotation only, not a route."
+  }
+ ],
+ "not_handoffs": [
+  {
+   "px_x": 5253,
+   "edge": "left",
+   "px_y": 6860,
+   "note": "Left ink at y 6860-6862 is the frame/zone line (L34), not a pipe."
+  },
+  {
+   "px_x": 8074,
+   "edge": "right",
+   "px_y": 6860,
+   "note": "Right ink at y 6860-6862 is the frame/zone line (L34), not a pipe."
+  },
+  {
+   "px_x": 8074,
+   "edge": "right",
+   "px_y": 6905,
+   "note": "Right ink at y 6905-6912 is zone label text at the bottom-right corner (L35)."
+  },
+  {
+   "px_x": 7297,
+   "edge": "top",
+   "note": "Top ink at x 7297-7378 is valve and tag tangent ink of the right 10-in main area (R23-R33). Not a separate boundary crossing; recorded as tangent."
+  }
+ ],
+ "unresolved_routes": [
+  {
+   "item": "P-016A and 32-P-016B bell tangents to Region 14 mains (H_TOP_5461, H_TOP_6875)",
+   "endpoints": [
+    "P47-R15-L01",
+    "P47-R15-R01"
+   ],
+   "note": "Touching geometry only. Connection of the pump casing to the main is not inferred."
+  },
+  {
+   "item": "Box 59 candidates L28 and R28",
+   "endpoints": [
+    "P47-R15-L28",
+    "P47-R15-R28"
+   ],
+   "note": "Not merged with each other or with Region 14 E35/E64 or Region 10/9 box 59 candidates. Flag 59 is not chosen."
+  },
+  {
+   "item": "Box 26 terminals L14 and R14",
+   "endpoints": [
+    "P47-R15-L14",
+    "P47-R15-R14",
+    "P47-R15-L13",
+    "P47-R15-R13"
+   ],
+   "note": "Terminal type and identity not confirmed. Not classified as off-sheet connectors. Not merged."
+  },
+  {
+   "item": "Left-unit and right-unit 10-in main identities (R15-04, R15-09)",
+   "endpoints": [
+    "P47-R15-L23",
+    "P47-R15-R23"
+   ],
+   "note": "Identity with the Region 14 mains is not decided. Right main x 7283 vs Region 14 right main x 6884 remains unlinked."
+  },
+  {
+   "item": "Horizontal 3/4-in branches R15-03 and R15-08",
+   "endpoints": [
+    "P47-R15-L15",
+    "P47-R15-R15"
+   ],
+   "note": "Junctions with the 10-in mains are not confirmed."
+  },
+  {
+   "item": "Left-edge tag splits H_LEFT_6187, H_LEFT_6243, H_LEFT_6293",
+   "endpoints": [
+    "P47-R15-L03",
+    "P47-R15-L04",
+    "P47-R15-L05"
+   ],
+   "note": "Continue in Region 10. Recorded as annotation split, not as routes."
+  },
+  {
+   "item": "Top glyph at x 5971-5972 and 5998-6027",
+   "endpoints": [
+    "P47-R15-L23"
+   ],
+   "note": "Small glyph and tag tangent ink at the top boundary. Not decided."
+  }
+ ],
+ "annotations_not_routes": [
+  "Pump and motor tags 32-P-016A/B, (NOTES 7,9), 3/4-PL-3204111/3204141-BA51 (281C-ST), ST/NI labels, BA51/AA51 tags, 3/4-CD-3204144/3204145-AA51 (210C-PP) tags, (V) labels, zone letters M-T."
+ ],
+ "restart_point": "Page 47 Region 15 persisted candidate. Next is the Page 47 full-page reconciliation across Regions 1-15 as a separate artifact. Regions 1-15 are frozen and not modified."
+}

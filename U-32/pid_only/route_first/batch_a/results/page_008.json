@@ -1,0 +1,510 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 8,
+  "drawing_number": "222-32-50-006",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_008.json",
+  "candidate_extraction_sha256": "7edb6efe5b8f3dd8d0fa6746fb83006c74363a0754e11e4a7cb1f07f74067ab5",
+  "native_image_sha256": "697d65bea35c9e7afb21a46b77cf7e1c25327487edb63f1c8a9b2857983b3d89",
+  "summary": {
+    "page": 8,
+    "drawing_number": "222-32-50-006",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 1,
+    "junctions_branches_reviewed": 2,
+    "new_source_reviewed_endpoints_discovered": 6,
+    "lines_populated": 1,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 10,
+    "unresolved_routes": 7,
+    "semantic_edge_candidates": 1,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 1,
+      "signals": 0,
+      "off_page_connectors": 10,
+      "topology_total": 11
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P8_TL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_08/01_P8_TL.jpg",
+      "sha256": "552beba2f77d1df6281991079676a8f438186118b0e96792aa3c1938833b165b"
+    },
+    {
+      "id": "P8_TR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_08/02_P8_TR.jpg",
+      "sha256": "13bcf8c54738ccad7f9d226d2213ee5238c2534511994c3567c264d9a684e2ac"
+    },
+    {
+      "id": "P8_BL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_08/03_P8_BL.jpg",
+      "sha256": "29e74b876fe70a7525f302a1bd69c703c7d672cc5db964ae2d2db31370a5c30e"
+    },
+    {
+      "id": "P8_BR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_08/04_P8_BR.jpg",
+      "sha256": "85b9e817908fb0ab419c0eeb3fddead15a9690addb52a9abe65b9ec125774f0d"
+    }
+  ],
+  "lines": [
+    {
+      "id": "P8-R001-14-TO-RD005B-MANIFOLD",
+      "kind": "process",
+      "source_endpoint": "P8-C009-14-FLAG",
+      "target_endpoint": "RD-005B",
+      "intermediate_components": [
+        "RD-005A"
+      ],
+      "ordered_path_evidence": [
+        "off-page flag 14 at the right end of the 4-inch MS line",
+        "two valves on the 4-inch 320C-HC blast-steam line",
+        "shared manifold carrying RD 005A and RD 005B on the same horizontal run",
+        "4-inch blast-steam bypass branch below the manifold"
+      ],
+      "branch_decisions": [
+        {
+          "location": "orifice manifold",
+          "decision": "treat RD-005A and RD-005B as shared-manifold restrictions on one run, not as serial flow",
+          "evidence_note": "Both orifices hang off the same horizontal 4-inch line between the two valve groups."
+        },
+        {
+          "location": "bypass tee below manifold",
+          "decision": "do not follow the 4-inch BLAST STEAM BYPASS leg as part of this route",
+          "evidence_note": "The bypass is labelled separately and is not traced to a defensible termination here."
+        }
+      ],
+      "source_regions": [
+        "P8_TR"
+      ],
+      "line_identifier": "4\"-MS-3200618-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No unambiguous arrowhead on the 4-inch run; the flow sense is retained as unknown.",
+      "off_page_flag": {
+        "drawing": "14",
+        "description": "continuation to sheet 14"
+      },
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous 4-inch line from the flag 14 connector to the RD 005B orifice; RD 005A is on the same shared manifold.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P8-C009-14-FLAG",
+        "to": "RD-005B",
+        "confidence": 0.7
+      },
+      "page": 8,
+      "drawing_number": "222-32-50-006"
+    }
+  ],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P8-C001-32-50-005-FROM-IS-001",
+      "direction": "in",
+      "other_drawing": "32-50-005",
+      "other_item": "IS-001",
+      "line_identifier": "32-50-005 FROM IS-001",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.244,
+        0.068,
+        0.256
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Left-edge flag labelled 32-50-005 FROM IS-001 with a pentagon pointing into the drawing."
+    },
+    {
+      "id": "P8-C002-32-50-003-REACTOR-FEED",
+      "direction": "in",
+      "other_drawing": "32-50-003",
+      "other_item": "32-P-002A/B",
+      "line_identifier": "8\"-PL-3200302-BG51",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.265,
+        0.092,
+        0.279
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-003 labelled REACTOR FEED FROM 32-P-002A/B feeding the 8-inch PL line."
+    },
+    {
+      "id": "P8-C003-32-50-005-UNCAPTIONED",
+      "direction": "unknown",
+      "other_drawing": "32-50-005",
+      "other_item": "not captioned",
+      "line_identifier": "32-50-005",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.3,
+        0.068,
+        0.312
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-005 with a long horizontal line; the item at the far end is not captioned at this crop, so direction is unknown."
+    },
+    {
+      "id": "P8-C004-32-50-005-FROM-PS-001",
+      "direction": "in",
+      "other_drawing": "32-50-005",
+      "other_item": "PS-001",
+      "line_identifier": "32-50-005 FROM PS-001",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.404,
+        0.068,
+        0.416
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Left flag labelled FROM PS-001 with a pentagon pointing into the drawing."
+    },
+    {
+      "id": "P8-C005-32-50-014-FROM-PS-011",
+      "direction": "in",
+      "other_drawing": "32-50-014",
+      "other_item": "PS-011",
+      "line_identifier": "32-50-014 FROM PS-011",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.446,
+        0.068,
+        0.458
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Left flag labelled FROM PS-011 with a pentagon pointing into the drawing."
+    },
+    {
+      "id": "P8-C006-32-50-003-BOTTOM-LEFT",
+      "direction": "unknown",
+      "other_drawing": "32-50-003",
+      "other_item": "not captioned",
+      "line_identifier": "3\"-PL-3200640-BG51",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.025,
+        0.49,
+        0.068,
+        0.502
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Bottom-left flag 32-50-003 with the 3-inch PL-3200640 line; continuation direction is not resolved within this quadrant."
+    },
+    {
+      "id": "P8-C007-36-FLAG",
+      "direction": "unknown",
+      "other_drawing": "36",
+      "other_item": "not captioned",
+      "line_identifier": "1\"-FH-3200641-BA51",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.0278,
+        0.2,
+        0.0347,
+        0.208
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 36 at the left end of the 1-inch FH line; no arrowhead indicates flow sense."
+    },
+    {
+      "id": "P8-C008-35-PSV-OUTLET",
+      "direction": "out",
+      "other_drawing": "35",
+      "other_item": "TO ATMOSPHERE AT SAFE LOCATION",
+      "line_identifier": "4\"-V-3200634-AA21",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.3333,
+        0.1353,
+        0.3383,
+        0.1432
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 35 at the top of the PSV-011A outlet vent line; nomenclature 35 is TO ATMOSPHERE AT SAFE LOCATION."
+    },
+    {
+      "id": "P8-C009-14-FLAG",
+      "direction": "unknown",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "4\"-MS-3200618-BA22",
+      "source_regions": [
+        "P8_TR"
+      ],
+      "bbox": [
+        0.6847,
+        0.2276,
+        0.6917,
+        0.2355
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the right end of the blast-steam MS line; nomenclature 14 is MEDIUM PRESSURE STEAM."
+    },
+    {
+      "id": "P8-C010-19-INSTRUMENT-AIR",
+      "direction": "in",
+      "other_drawing": "19",
+      "other_item": "INSTRUMENT AIR SUPPLY",
+      "line_identifier": "instrument air",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.0985,
+        0.1315,
+        0.1072,
+        0.1395
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 19 supplying instrument air to the vent valve group; nomenclature 19 is INSTRUMENT AIR SUPPLY."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "XV-001",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "XV-001",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.2611,
+        0.1883,
+        0.275,
+        0.2079
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled XV 001 tag is printed in the upper-middle process area; it was not in the candidate inventory."
+    },
+    {
+      "id": "XV-002",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "XV-002",
+      "source_regions": [
+        "P8_BL"
+      ],
+      "bbox": [
+        0.1194,
+        0.7374,
+        0.1333,
+        0.757
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled XV 002 tag is printed on the left-centre 8-inch CL300 line; it was not in the candidate inventory."
+    },
+    {
+      "id": "RD-005A",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-005A",
+      "source_regions": [
+        "P8_TR"
+      ],
+      "bbox": [
+        0.5806,
+        0.1962,
+        0.5911,
+        0.2139
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled RD 005A tag sits on the 4-inch blast-steam bypass manifold above the PG 175 tapping."
+    },
+    {
+      "id": "RD-005B",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-005B",
+      "source_regions": [
+        "P8_TR"
+      ],
+      "bbox": [
+        0.555,
+        0.2355,
+        0.5661,
+        0.2543
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Circled RD 005B tag is printed on the same blast-steam bypass manifold, below RD 005A."
+    },
+    {
+      "id": "PV-014A",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "PV-014A",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.25,
+        0.1432,
+        0.2625,
+        0.1609
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PV 014A control valve tag is printed in the reactor-stripping-steam control group."
+    },
+    {
+      "id": "PV-014B",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "PV-014B",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "bbox": [
+        0.2069,
+        0.3276,
+        0.2194,
+        0.3446
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PV 014B control valve tag is printed in the lower reactor-steam control group."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P8-U001-1IN-FH-3200641",
+      "kind": "process",
+      "visible_path_evidence": "1-inch FH-3200641 line leaves flag 36 and runs right through valves and a drain toward the 8-inch control valve group",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "blocking_reason": "Termination at the VE-00601/VE-00603 control group is not continuous at this crop scale; no endpoint is recorded."
+    },
+    {
+      "id": "P8-U002-8IN-PL-3200302-REACTOR-FEED",
+      "kind": "process",
+      "visible_path_evidence": "8-inch PL-3200302-BG51 runs from flag 32-50-003 toward vertical piping near FE-017 and the reactor cyclone group",
+      "source_regions": [
+        "P8_TL",
+        "P8_TR"
+      ],
+      "blocking_reason": "Continuation from the vertical piping to the reactor nozzle is not resolvable at this scale; no endpoint is recorded."
+    },
+    {
+      "id": "P8-U003-IS-001-DASHED-SIGNALS",
+      "kind": "signal",
+      "visible_path_evidence": "Dashed signal paths leave the IS-001 flag and the 32-50-005 IS-001 feed toward XV-001/XV-002 and the valve groups",
+      "source_regions": [
+        "P8_TL",
+        "P8_BL"
+      ],
+      "blocking_reason": "Several dashed routes cross one another around the FE-017 and VE-00601 groups; each destination is not uniquely separable here."
+    },
+    {
+      "id": "P8-U004-PS-001-PS-011-FEEDS",
+      "kind": "process",
+      "visible_path_evidence": "Flags 32-50-005 FROM PS-001 and 32-50-014 FROM PS-011 feed the FV-017 / FHS-017 / PS-002..004 area",
+      "source_regions": [
+        "P8_BL"
+      ],
+      "blocking_reason": "Manifold split between FV-017A, FV-017B and the PS-002/003/004 instruments is not resolvable at this scale; no branch is retained."
+    },
+    {
+      "id": "P8-U005-HOT-COKE-DETAIL-LINES",
+      "kind": "process",
+      "visible_path_evidence": "Four 1.5-inch and 2-inch HS-3200608..611 / PL-3200602..605 lines run from the 3-inch HS-3200630 header to SEE DETAIL 1.1/1.3 boxes",
+      "source_regions": [
+        "P8_TR",
+        "P8_BR"
+      ],
+      "blocking_reason": "Each line ends at a detail box on drawing 01990-32-50-015 (off-sheet); the header-to-branch decisions are not confirmed."
+    },
+    {
+      "id": "P8-U006-PSV-OUTLET-VENT-GROUP",
+      "kind": "process",
+      "visible_path_evidence": "PSV-011A/B outlets and the 4-inch V and 3-inch D vent lines rise to flag 35 and to the FREE DRAINING legs",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "blocking_reason": "Only the flag 35 termination is captioned; the FREE DRAINING leg and the 3/4-inch drain valves are not separately traced."
+    },
+    {
+      "id": "P8-U007-VENT-VALVE-GROUP-PY-FY-014",
+      "kind": "process",
+      "visible_path_evidence": "Instrument air flag 19 feeds PY-014A and FY-014B vent valves on the top-left reactor steam group",
+      "source_regions": [
+        "P8_TL"
+      ],
+      "blocking_reason": "The vent valve and selector-switch branches share a dense local cluster; individual tubing paths are not resolvable at this scale."
+    }
+  ]
+}

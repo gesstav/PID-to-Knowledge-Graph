@@ -1,0 +1,1404 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 12,
+  "drawing_number": "222-32-50-010",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_012.json",
+  "candidate_extraction_sha256": "075c6badfa41b7d1ca02f06763bf59fce533dac40f2fe627c5938947a5c81e16",
+  "native_image_sha256": "6663dcabc6c643459ae3f565d690a08826ce13d793d6fba7e9d7285a7c26afe7",
+  "summary": {
+    "page": 12,
+    "drawing_number": "222-32-50-010",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 5,
+    "junctions_branches_reviewed": 4,
+    "new_source_reviewed_endpoints_discovered": 32,
+    "lines_populated": 5,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 24,
+    "unresolved_routes": 8,
+    "semantic_edge_candidates": 5,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 5,
+      "signals": 0,
+      "off_page_connectors": 24,
+      "topology_total": 29
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P12_TL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_12/01_P12_TL.jpg",
+      "sha256": "212990724274cf28aea118aa5eb1d9bb1983a37a9b30c2f19ea2ece1ed38be6f"
+    },
+    {
+      "id": "P12_TR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_12/02_P12_TR.jpg",
+      "sha256": "98be3a52d880f0b1cd0def69a2228efdbad19fde7065d4ace8cb00ee26f05704"
+    },
+    {
+      "id": "P12_BL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_12/03_P12_BL.jpg",
+      "sha256": "04cf0626029cce67e91323223523b06e482d2327288d037797ad0667645a5008"
+    },
+    {
+      "id": "P12_BR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_12/04_P12_BR.jpg",
+      "sha256": "1bb7e1230257f028ec984b7ac59850d081b047cc295c1bb56b8a40bdaee188b9"
+    }
+  ],
+  "lines": [
+    {
+      "id": "P12-R001-14-TL-MID-TO-BLAST-HDR",
+      "kind": "process",
+      "source_endpoint": "P12-C009-14-TL-MID",
+      "target_endpoint": "P12-E-BLAST-HDR-428",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "flag 14 at the left edge, lower-left of the TL quadrant",
+        "2-inch 320C-HC MS run rises from the flag through valve groups to the BLAST BYPASS header"
+      ],
+      "branch_decisions": [
+        {
+          "location": "BLAST BYPASS header",
+          "decision": "terminate at the vertical header; do not trace the bypass further",
+          "evidence_note": "The bypass continues beyond the crop and is not traced to a defensible end in this review."
+        }
+      ],
+      "source_regions": [
+        "P12_TL"
+      ],
+      "line_identifier": "2\"-MS-3201031-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No unambiguous flow arrow on the run; direction retained as unknown.",
+      "off_page_flag": {
+        "drawing": "14",
+        "description": "medium pressure steam supply"
+      },
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous steam run from flag 14 to the BLAST BYPASS header at quadrant scale.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P12-C009-14-TL-MID",
+        "to": "P12-E-BLAST-HDR-428",
+        "confidence": 0.6
+      },
+      "page": 12,
+      "drawing_number": "222-32-50-010"
+    },
+    {
+      "id": "P12-R002-BLAST-HDR-TO-MANIFOLD-530",
+      "kind": "process",
+      "source_endpoint": "P12-E-BLAST-HDR-428",
+      "target_endpoint": "P12-E-MANIFOLD-530",
+      "intermediate_components": [
+        "PG-752"
+      ],
+      "ordered_path_evidence": [
+        "1-inch MS run leaves the BLAST BYPASS header at the 1-inch 3201036 line",
+        "PG 752 is tapped on the feed between the header and the VR-032 manifold"
+      ],
+      "branch_decisions": [
+        {
+          "location": "PG-752 tap",
+          "decision": "treat PG-752 as a tap on the feed, not as a serial element",
+          "evidence_note": "The gauge hangs off the feed line."
+        }
+      ],
+      "source_regions": [
+        "P12_TL"
+      ],
+      "line_identifier": "1\"-MS-3201036-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrow; direction retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Feed from the BLAST BYPASS header to the VR-032 manifold.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P12-E-BLAST-HDR-428",
+        "to": "P12-E-MANIFOLD-530",
+        "confidence": 0.65
+      },
+      "page": 12,
+      "drawing_number": "222-32-50-010"
+    },
+    {
+      "id": "P12-R003-MANIFOLD-530-TO-VR032-BRANCHES",
+      "kind": "process",
+      "source_endpoint": "P12-E-MANIFOLD-530",
+      "target_endpoint": "P12-E-VR032-UNLOAD-LABEL",
+      "intermediate_components": [
+        "RD-026A",
+        "RD-026B",
+        "RD-026C",
+        "RD-026D",
+        "RD-026E",
+        "PG-749",
+        "PG-750",
+        "PG-751",
+        "PG-753"
+      ],
+      "ordered_path_evidence": [
+        "five 1-inch MS branches (3201031 to 3201035) leave the same vertical manifold",
+        "each branch carries an RD 026 orifice and a PG tap",
+        "branches run right toward the VR-032 ROD OUT / FP group"
+      ],
+      "branch_decisions": [
+        {
+          "location": "manifold 530",
+          "decision": "shared manifold; the five branches are parallel, not serial",
+          "evidence_note": "All five branches hang from the same vertical header."
+        },
+        {
+          "location": "ROD OUT / FP group",
+          "decision": "stop at the VR-032 heading; the final termination is not continuous at this scale",
+          "evidence_note": "The ROD OUT and FP valves are not traced to a defensible endpoint."
+        }
+      ],
+      "source_regions": [
+        "P12_TL"
+      ],
+      "line_identifier": "1\"-MS-3201031..3201035-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "Flow sense retained as unknown; no arrows on the branches.",
+      "off_page_flag": null,
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Shared manifold feeding five parallel 1-inch branches to the VR-032 heater bed unloading group.",
+      "semantic_edge_candidate": {
+        "type": "SHARES_MANIFOLD_WITH",
+        "from": "RD-026A",
+        "to": "RD-026B",
+        "confidence": 0.6
+      },
+      "page": 12,
+      "drawing_number": "222-32-50-010"
+    },
+    {
+      "id": "P12-R004-14-BL-TO-HDR-565",
+      "kind": "process",
+      "source_endpoint": "P12-C009-14-BL-3",
+      "target_endpoint": "P12-E-HDR-565",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "flag 14 at the left edge at the 1.5-inch 3201017 run",
+        "the run continues right to the vertical header at the 1-inch reducers"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P12_BL"
+      ],
+      "line_identifier": "1.5-inch MS-3201017-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrow; direction retained as unknown.",
+      "off_page_flag": {
+        "drawing": "14",
+        "description": "medium pressure steam supply"
+      },
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous 1.5-inch run from flag 14 to the header at quadrant scale.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P12-C009-14-BL-3",
+        "to": "P12-E-HDR-565",
+        "confidence": 0.6
+      },
+      "page": 12,
+      "drawing_number": "222-32-50-010"
+    },
+    {
+      "id": "P12-R005-14-TR-ATOM-TO-FV-052A",
+      "kind": "process",
+      "source_endpoint": "P12-C009-14-TR-ATOM",
+      "target_endpoint": "FV-052A",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "flag 14 ATOMIZATION STEAM at the right edge of the TR/BR band",
+        "6-inch 320C-HC atomizing steam run goes left through valves to the FV 052A group"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P12_TR"
+      ],
+      "line_identifier": "6\"-MS-3201008-BA22",
+      "service": "MS",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrow; direction retained as unknown.",
+      "off_page_flag": {
+        "drawing": "14",
+        "description": "atomization steam supply"
+      },
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous 6-inch run from flag 14 toward the FV 052A group at quadrant scale.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P12-C009-14-TR-ATOM",
+        "to": "FV-052A",
+        "confidence": 0.6
+      },
+      "page": 12,
+      "drawing_number": "222-32-50-010"
+    }
+  ],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P12-C009-14-TL-TOP",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "2\"-MS-3201013-BA22",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.017,
+        0.06,
+        0.039,
+        0.084
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 at top-left feeding the 2-inch quench-section MS line."
+    },
+    {
+      "id": "P12-C009-14-TL-MID",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "2\"-MS-3201031-BA22",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.032,
+        0.319,
+        0.054,
+        0.343
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 at the left edge, lower TL quadrant."
+    },
+    {
+      "id": "P12-C009-32-TL-AA21",
+      "direction": "in",
+      "other_drawing": "32",
+      "other_item": "N supply",
+      "line_identifier": "2\"-N-3201037-AA21",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.017,
+        0.144,
+        0.039,
+        0.168
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32 for the nitrogen line on the left edge."
+    },
+    {
+      "id": "P12-C009-32-TL-BOTTOM",
+      "direction": "in",
+      "other_drawing": "32",
+      "other_item": "N supply",
+      "line_identifier": "1.5-inch N-3201038-AA21",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.017,
+        0.467,
+        0.04,
+        0.491
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32 at the bottom-left of the TL quadrant."
+    },
+    {
+      "id": "P12-C009-32-50-030-TO-IS-403",
+      "direction": "out",
+      "other_drawing": "32-50-030",
+      "other_item": "IS-403",
+      "line_identifier": "32-50-030 TO IS-403",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.035,
+        0.412,
+        0.058,
+        0.436
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag pointing to IS-403."
+    },
+    {
+      "id": "P12-C009-14-BL-1",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "1.5-inch MS-3201026-BA22",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.017,
+        0.555,
+        0.04,
+        0.571
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 on the left edge, upper BL band."
+    },
+    {
+      "id": "P12-C009-14-BL-2",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "1.5-inch MS-3201030-BA22",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.017,
+        0.572,
+        0.04,
+        0.588
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Second flag 14 on the left edge, upper BL band."
+    },
+    {
+      "id": "P12-C009-14-BL-3",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "1.5-inch MS-3201017-BA22",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.017,
+        0.808,
+        0.04,
+        0.832
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 at the left edge feeding the 1.5-inch 3201017 run."
+    },
+    {
+      "id": "P12-C009-32-50-009-FROM-IS-006",
+      "direction": "in",
+      "other_drawing": "32-50-009",
+      "other_item": "IS-006",
+      "line_identifier": "32-50-009 FROM IS-006",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.035,
+        0.944,
+        0.058,
+        0.964
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag pointing into the drawing from IS-006."
+    },
+    {
+      "id": "P12-C009-32-50-014-OVERHEAD-IN",
+      "direction": "in",
+      "other_drawing": "32-50-014",
+      "other_item": "32-R-003",
+      "line_identifier": "32-50-014 OVERHEAD LINE FROM 32-R-003",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.801,
+        0.1,
+        0.816,
+        0.12
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Overhead line flag from 32-R-003."
+    },
+    {
+      "id": "P12-C009-32-50-014-IS-011-IN",
+      "direction": "in",
+      "other_drawing": "32-50-014",
+      "other_item": "IS-011",
+      "line_identifier": "32-50-014 FROM IS-011",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.801,
+        0.148,
+        0.816,
+        0.168
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag from IS-011."
+    },
+    {
+      "id": "P12-C009-32-50-020-IS-302-IN",
+      "direction": "in",
+      "other_drawing": "32-50-020",
+      "other_item": "IS-302",
+      "line_identifier": "32-50-020 FROM IS-302",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.801,
+        0.19,
+        0.816,
+        0.21
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag from IS-302."
+    },
+    {
+      "id": "P12-C009-32-50-014-FV-046-OUT",
+      "direction": "out",
+      "other_drawing": "32-50-014",
+      "other_item": "FV-046 and RDV-011",
+      "line_identifier": "32-50-014 TO FV-046 AND RDV-011",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.801,
+        0.237,
+        0.816,
+        0.257
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag to FV-046 and RDV-011."
+    },
+    {
+      "id": "P12-C009-14-TR-2IN",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "2\"-MS-3201011-BA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.818,
+        0.18,
+        0.833,
+        0.2
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 at the right end of the 2-inch 3201011 line."
+    },
+    {
+      "id": "P12-C009-14-TR-3IN",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "3\"-MS-3201006-BA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.818,
+        0.3,
+        0.833,
+        0.321
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 at the right end of the 3-inch 3201006 line."
+    },
+    {
+      "id": "P12-C009-32-TR-BREAKOUT",
+      "direction": "in",
+      "other_drawing": "32",
+      "other_item": "N supply",
+      "line_identifier": "3\"-N-3201042-AA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.819,
+        0.322,
+        0.834,
+        0.343
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32 at the right end of the 3-inch N line, next to the breakout spool."
+    },
+    {
+      "id": "P12-C009-14-TR-SHROUD",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MS supply",
+      "line_identifier": "2\"-MS-3201009-BA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.818,
+        0.342,
+        0.833,
+        0.362
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 for the shroud purge line."
+    },
+    {
+      "id": "P12-C009-14-TR-ATOM",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "ATOMIZATION STEAM",
+      "line_identifier": "6\"-MS-3201008-BA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.818,
+        0.385,
+        0.833,
+        0.405
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 for atomization steam."
+    },
+    {
+      "id": "P12-C009-46-TR",
+      "direction": "in",
+      "other_drawing": "46",
+      "other_item": "MP boiler feed water",
+      "line_identifier": "3\"-MB-3201007-BA22",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.819,
+        0.463,
+        0.834,
+        0.483
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 46 at the right end of the 3-inch MB 3201007 line."
+    },
+    {
+      "id": "P12-C009-14-BR-FLUID",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "FLUIDIZATION STEAM",
+      "line_identifier": "MS fluidization steam",
+      "source_regions": [
+        "P12_BR"
+      ],
+      "bbox": [
+        0.818,
+        0.497,
+        0.833,
+        0.517
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 14 labelled FLUIDIZATION STEAM at the top of the BR band."
+    },
+    {
+      "id": "P12-C009-32-50-030-SIGNAL-IS-403",
+      "direction": "in",
+      "other_drawing": "32-50-030",
+      "other_item": "IS-403",
+      "line_identifier": "32-50-030 SIGNAL FROM IS-403",
+      "source_regions": [
+        "P12_BR"
+      ],
+      "bbox": [
+        0.801,
+        0.843,
+        0.816,
+        0.863
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag from IS-403."
+    },
+    {
+      "id": "P12-C009-32-50-014-SIGNAL-PS-011",
+      "direction": "in",
+      "other_drawing": "32-50-014",
+      "other_item": "PS-011",
+      "line_identifier": "32-50-014 SIGNAL FROM PS-011",
+      "source_regions": [
+        "P12_BR"
+      ],
+      "bbox": [
+        0.801,
+        0.9,
+        0.816,
+        0.92
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Signal flag from PS-011."
+    },
+    {
+      "id": "P12-C009-32-50-070-CARRIER-AIR",
+      "direction": "in",
+      "other_drawing": "32-50-070",
+      "other_item": "AIR BLOWER 32-K-001",
+      "line_identifier": "SHUTDOWN CARRIER AIR",
+      "source_regions": [
+        "P12_BR"
+      ],
+      "bbox": [
+        0.801,
+        0.934,
+        0.816,
+        0.954
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Shutdown carrier air flag from the air blower."
+    },
+    {
+      "id": "P12-C009-32-50-030-COKE-SILO",
+      "direction": "out",
+      "other_drawing": "32-50-030",
+      "other_item": "BED COKE SILO 32-V-007",
+      "line_identifier": "SHUTDOWN COKE",
+      "source_regions": [
+        "P12_BR"
+      ],
+      "bbox": [
+        0.801,
+        0.958,
+        0.816,
+        0.978
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Shutdown coke flag to the bed coke silo."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P12-E-VR032-UNLOAD-LABEL",
+      "category": "equipment",
+      "kind": "heater_bed_unloading_line",
+      "tag": "32-VR-032",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.258,
+        0.022,
+        0.28,
+        0.034
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-VR-032 HEATER BED UNLOADING LINE heading; the 1-inch branch lines terminate at the ROD OUT / FP group under this heading."
+    },
+    {
+      "id": "P12-E-BLAST-HDR-428",
+      "category": "component",
+      "kind": "header_junction",
+      "tag": "BLAST BYPASS",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.112,
+        0.262,
+        0.126,
+        0.29
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical 1-inch BLAST BYPASS header at the left of the VR-032 group; junction with the flag-14 feed run."
+    },
+    {
+      "id": "P12-E-MANIFOLD-530",
+      "category": "component",
+      "kind": "header_junction",
+      "tag": "VR-032 MANIFOLD",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.141,
+        0.262,
+        0.154,
+        0.29
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical header at the left of the 1-inch VR-032 branches; the branches share this manifold."
+    },
+    {
+      "id": "RD-026A",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-026A",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.181,
+        0.094,
+        0.196,
+        0.113
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 026A orifice on the 1-inch 3201035 branch."
+    },
+    {
+      "id": "RD-026B",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-026B",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.181,
+        0.134,
+        0.196,
+        0.154
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 026B orifice on the 1-inch 3201034 branch."
+    },
+    {
+      "id": "RD-026C",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-026C",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.187,
+        0.189,
+        0.202,
+        0.209
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 026C orifice on the 1-inch 3201033 branch."
+    },
+    {
+      "id": "RD-026D",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-026D",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.186,
+        0.259,
+        0.2,
+        0.279
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 026D orifice on the 1-inch 3201032 branch."
+    },
+    {
+      "id": "RD-026E",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-026E",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.186,
+        0.312,
+        0.2,
+        0.332
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 026E orifice on the 1-inch 3201031 branch."
+    },
+    {
+      "id": "PG-749",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG-749",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.211,
+        0.319,
+        0.225,
+        0.339
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PG 749 tap on the 1-inch 3201031 branch."
+    },
+    {
+      "id": "PG-750",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG-750",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.217,
+        0.271,
+        0.231,
+        0.291
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PG 750 tap on the 1-inch 3201032 branch."
+    },
+    {
+      "id": "PG-751",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG-751",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.207,
+        0.198,
+        0.221,
+        0.218
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PG 751 tap on the 1-inch 3201033 branch."
+    },
+    {
+      "id": "PG-752",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG-752",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.123,
+        0.22,
+        0.137,
+        0.24
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PG 752 tap on the manifold feed between the BLAST BYPASS header and the VR-032 manifold."
+    },
+    {
+      "id": "PG-753",
+      "category": "instrument",
+      "kind": "pressure_gauge",
+      "tag": "PG-753",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.211,
+        0.15,
+        0.225,
+        0.17
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PG 753 tap on the 1-inch 3201034 branch."
+    },
+    {
+      "id": "HV-005",
+      "category": "component",
+      "kind": "hand_valve",
+      "tag": "HV-005",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.281,
+        0.292,
+        0.295,
+        0.312
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "HV 005 valve in the 005 level/purge group below the heater."
+    },
+    {
+      "id": "ZLL-005",
+      "category": "instrument",
+      "kind": "level_switch_high_low",
+      "tag": "ZLL-005",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.308,
+        0.263,
+        0.322,
+        0.283
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "ZLL 005 in the 005 level switch group on the N1B side."
+    },
+    {
+      "id": "ZI-005",
+      "category": "instrument",
+      "kind": "position_indicator",
+      "tag": "ZI-005",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.257,
+        0.329,
+        0.271,
+        0.349
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "ZI 005 indicator below the N1B group."
+    },
+    {
+      "id": "HC-005",
+      "category": "instrument",
+      "kind": "hand_controller",
+      "tag": "HC-005",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.308,
+        0.318,
+        0.322,
+        0.338
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "HC 005 in the 005 group."
+    },
+    {
+      "id": "FC-005",
+      "category": "instrument",
+      "kind": "flow_controller",
+      "tag": "FC-005",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.274,
+        0.306,
+        0.288,
+        0.326
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FC 005 at the N1B nozzle group; treated only as a visible instrument, not as a traced signal endpoint."
+    },
+    {
+      "id": "TT-067",
+      "category": "instrument",
+      "kind": "temperature_transmitter",
+      "tag": "TT-067",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.303,
+        0.15,
+        0.317,
+        0.17
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TT 067 skin temperature transmitter with TI 067 indicator."
+    },
+    {
+      "id": "TI-067",
+      "category": "instrument",
+      "kind": "temperature_indicator",
+      "tag": "TI-067",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "bbox": [
+        0.303,
+        0.172,
+        0.317,
+        0.192
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "TI 067 indicator paired with TT 067."
+    },
+    {
+      "id": "FY-052A",
+      "category": "instrument",
+      "kind": "flow_ratio_or_relay",
+      "tag": "FY-052A",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.685,
+        0.355,
+        0.699,
+        0.375
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FY 052A ON/OFF relay above the FV 052A line."
+    },
+    {
+      "id": "FV-052A",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "FV-052A",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.619,
+        0.361,
+        0.633,
+        0.381
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FV 052A ON/OFF control valve on the 6-inch atomizing steam line."
+    },
+    {
+      "id": "FV-052B",
+      "category": "component",
+      "kind": "control_valve",
+      "tag": "FV-052B",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.661,
+        0.448,
+        0.675,
+        0.468
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FV 052B on the 3-inch MB-3201007 line; FL-0 TSO valve group."
+    },
+    {
+      "id": "FY-052B",
+      "category": "instrument",
+      "kind": "flow_ratio_or_relay",
+      "tag": "FY-052B",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.67,
+        0.424,
+        0.684,
+        0.444
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FY 052B time-delay relay above FV 052B, per note 19."
+    },
+    {
+      "id": "FT-052",
+      "category": "instrument",
+      "kind": "flow_transmitter",
+      "tag": "FT-052",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.707,
+        0.44,
+        0.721,
+        0.46
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FT 052 flow transmitter in the 052 group."
+    },
+    {
+      "id": "FE-052",
+      "category": "instrument",
+      "kind": "flow_element",
+      "tag": "FE-052",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.696,
+        0.452,
+        0.71,
+        0.472
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FE 052 flow element on the 3-inch MB-3201007 line."
+    },
+    {
+      "id": "FC-052",
+      "category": "instrument",
+      "kind": "flow_controller",
+      "tag": "FC-052",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "bbox": [
+        0.731,
+        0.44,
+        0.745,
+        0.46
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FC 052 flow controller in the 052 group."
+    },
+    {
+      "id": "P12-E-HDR-565",
+      "category": "component",
+      "kind": "header_junction",
+      "tag": "1-INCH HEADER",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.15,
+        0.82,
+        0.164,
+        0.848
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Vertical header at x of the 1-inch 3201019 and 3201020 reducers, fed from the 1.5-inch 3201017 run."
+    },
+    {
+      "id": "RD-030B",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-030B",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.202,
+        0.812,
+        0.215,
+        0.832
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 030B orifice group beside the 1-inch 3201019 branch."
+    },
+    {
+      "id": "RD-030C",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-030C",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.195,
+        0.834,
+        0.209,
+        0.854
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 030C orifice group beside the 1-inch 3201020 branch."
+    },
+    {
+      "id": "RD-061",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-061",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.15,
+        0.895,
+        0.163,
+        0.915
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 061 orifice on the 1-inch 3201021 branch."
+    },
+    {
+      "id": "RD-064",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-064",
+      "source_regions": [
+        "P12_BL"
+      ],
+      "bbox": [
+        0.1,
+        0.778,
+        0.114,
+        0.798
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 064 orifice on the 1-inch 3201018 branch."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P12-U001-14-TL-TOP-TO-14N",
+      "kind": "process",
+      "visible_path_evidence": "2-inch quench-section MS run from flag 14 at top-left runs right to the 14N boundary through the VR-034 valve group",
+      "source_regions": [
+        "P12_TL",
+        "P12_TR"
+      ],
+      "blocking_reason": "The run crosses the TL/TR boundary and its 14N termination is not continuous at quadrant scale."
+    },
+    {
+      "id": "P12-U002-32-TL-AA21-TO-BREAKOUT",
+      "kind": "process",
+      "visible_path_evidence": "2-inch N line from flag 32 at the left edge runs right through a valve group and a breakout spool",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "blocking_reason": "The route between the left valves and the breakout spool is not continuous at quadrant scale."
+    },
+    {
+      "id": "P12-U003-VR032-BRANCH-TERMINATIONS",
+      "kind": "process",
+      "visible_path_evidence": "ROD OUT and FP groups at the ends of the 1-inch VR-032 branches sit beside the heater header",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "blocking_reason": "The final connection of each branch to the heater nozzle group is not continuous at this scale."
+    },
+    {
+      "id": "P12-U004-3IN-006-TO-BREAKOUT",
+      "kind": "process",
+      "visible_path_evidence": "3-inch MS 3201006 line from flag 14 runs left toward the breakout spool and the 3-inch N line from flag 32",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "blocking_reason": "Whether the MS and N lines join at the breakout spool or are separate is not resolved at this scale."
+    },
+    {
+      "id": "P12-U005-SHROUD-PURGE-LINE",
+      "kind": "process",
+      "visible_path_evidence": "2-inch MS 3201009 shroud purge line from flag 14 runs left with valve groups",
+      "source_regions": [
+        "P12_TR"
+      ],
+      "blocking_reason": "The left-end termination of the shroud purge line is not continuous in this crop."
+    },
+    {
+      "id": "P12-U006-SIGNAL-IS-403-TO-VALVE-CLOSURE",
+      "kind": "signal",
+      "visible_path_evidence": "32-50-030 signal flag from IS-403 runs to a dashed VALVE CLOSURE path toward the MOV 008 valve group",
+      "source_regions": [
+        "P12_TR",
+        "P12_BR"
+      ],
+      "blocking_reason": "The dashed signal path crosses sheets of the quadrant split and its valve endpoints are not confirmed."
+    },
+    {
+      "id": "P12-U007-SIGNAL-ZLL-005-HV-005-GROUP",
+      "kind": "signal",
+      "visible_path_evidence": "ZLL, ZL, ZSL and ZS 005 switches and the HV 005 / FC 005 group are on dashed signal lines",
+      "source_regions": [
+        "P12_TL"
+      ],
+      "blocking_reason": "Signal endpoints between the level switch group and the HV 005 valve are not traced to defensible termination."
+    },
+    {
+      "id": "P12-U008-3IN-MB-007-FL0-BRANCH",
+      "kind": "process",
+      "visible_path_evidence": "3-inch MB 3201007 line with FV 052B, FL-0 TSO valve group and a side branch to the bottom BR area",
+      "source_regions": [
+        "P12_TR",
+        "P12_BR"
+      ],
+      "blocking_reason": "The branch continuation into the BR band is not continuous at quadrant scale."
+    }
+  ]
+}

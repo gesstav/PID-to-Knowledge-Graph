@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "page_045_partial_admission",
+  "pages": {
+    "45": {
+      "page_state": "PARTIAL_ADMISSION",
+      "graph_approved": false,
+      "topology_approved": false,
+      "regions_persisted": [
+        "region01",
+        "region02",
+        "region03",
+        "region04",
+        "region05",
+        "region06"
+      ],
+      "region_bounds_px": {
+        "region01": [
+          0,
+          0,
+          2500,
+          1400
+        ],
+        "region02": [
+          2400,
+          0,
+          3800,
+          1400
+        ],
+        "region03": [
+          1800,
+          1400,
+          3800,
+          2600
+        ],
+        "region04": [
+          3800,
+          0,
+          5000,
+          2600
+        ],
+        "region05": [
+          1800,
+          2600,
+          5000,
+          3532
+        ],
+        "region06": [
+          0,
+          1400,
+          1800,
+          3532
+        ]
+      },
+      "spatial_provenance_complete": false,
+      "unresolved_spatial": {
+        "notes": [
+          "Region 5 two 32-50-216 flags are unmeasured (no closed outline)."
+        ]
+      },
+      "blocking_dimensions": [
+        "topology_review_complete",
+        "spatial_provenance_complete",
+        "identifier_provenance_complete",
+        "connector_reconciliation_complete",
+        "semantic_validation_complete"
+      ],
+      "cross_page_dependencies": "All connector and B.L. partners (32-V-003, 32-C-005, 32-V-004, 32-C-007, LC-209, 32-E-012, 32-E-001, 32-V-020, 01990-70-50-001/002, and the Region 1/2 neighbours) are on other sheets and remain unresolved. Region 1 and Region 2 have no handoff records, so 10 Region 3/6 top-edge handoffs and 2 Region 4 left-edge handoffs to Region 2 remain open.",
+      "page_disposition": "NOT_FINAL",
+      "reconciliation_package": {
+        "addendum": "regions/page_045_boundary_reconciliation_addendum.json",
+        "cross_sheet_resolution_queue": "regions/page_045_cross_sheet_resolution_queue.json",
+        "gate_schema_validation": "regions/page_045_gate_schema_validation.json",
+        "gate": "gate_batch_b_045_route_first.json",
+        "gate_validation_result": "PASS 31/31 against page-44 schema keys with documented page-45 extensions",
+        "edges_admitted": 0,
+        "boundary_reconciled_pairs": 2,
+        "cross_sheet_queue_items": 29
+      }
+    }
+  },
+  "restart_point": "Page 45 reconciliation package persisted (addendum, queue, schema validation, gate). Regions 1-6 unchanged. Next step needs partner-page evidence or a new page task; no further page-45 admissions without it. Do not run route_first_gate.py on this layout.",
+  "regions_modified": false,
+  "gate_file": "gate_batch_b_045_route_first.json"
+}

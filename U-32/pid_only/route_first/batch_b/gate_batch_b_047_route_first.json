@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [47],
+  "graph_approved": false,
+  "topology_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": true,
+  "gate_basis": "Page-level reconciliation of persisted regional reviews and sidecars R2-R15 (regions/page_047_region02..15), with Region 1 as a title band (0 endpoints, 0 routes). Compared against regions/page_047_reconciliation.json, regions/page_047_cross_sheet_resolution_queue.json and regions/page_047_unresolved_evidence.json. Earlier queues (Pages 45 and 46) are referenced for comparison only and were not modified. No canonical page review was produced, so the batch_a evaluator was not run. No edge is admitted. Deviation from the Page 46 gate: page_state is REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED, not PARTIAL_ADMISSION, because no edge is admitted and the review is complete at regional level only.",
+  "page_results": [
+    {
+      "page": 47,
+      "drawing_number": "01990-32-50-041",
+      "page_state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+      "page_disposition": "NOT_FINAL",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "regions": {
+        "region02": {"endpoints": 13, "routes": 9, "handoffs": 3, "unresolved_routes": 3, "status": "PERSISTED_VALIDATED"},
+        "region03": {"endpoints": 11, "routes": 8, "handoffs": 7, "unresolved_routes": 2, "status": "PERSISTED_VALIDATED"},
+        "region04": {"endpoints": 14, "routes": 7, "handoffs": 4, "unresolved_routes": 5, "status": "PERSISTED_VALIDATED_FROZEN"},
+        "region05": {"endpoints": 35, "routes": 15, "handoffs": 3, "unresolved_routes": 16, "status": "PERSISTED_VALIDATED_FROZEN"},
+        "region06": {"endpoints": 33, "routes": 5, "handoffs": 4, "unresolved_routes": 6, "status": "PERSISTED_VALIDATED"},
+        "region07": {"endpoints": 35, "routes": 9, "handoffs": 11, "unresolved_routes": 7, "status": "PERSISTED_VALIDATED"},
+        "region08": {"endpoints": 33, "routes": 9, "handoffs": 11, "unresolved_routes": 7, "status": "PERSISTED_VALIDATED"},
+        "region09": {"endpoints": 63, "routes": 8, "handoffs": 4, "unresolved_routes": 10, "status": "PERSISTED_VALIDATED_FROZEN"},
+        "region10": {"endpoints": 36, "routes": 6, "handoffs": 2, "unresolved_routes": 10, "status": "PERSISTED_VALIDATED"},
+        "region11": {"endpoints": 49, "routes": 9, "handoffs": 5, "unresolved_routes": 11, "status": "PERSISTED_VALIDATED"},
+        "region12": {"endpoints": 79, "routes": 11, "handoffs": 9, "unresolved_routes": 5, "status": "PERSISTED_VALIDATED"},
+        "region13": {"endpoints": 28, "routes": 4, "handoffs": 7, "unresolved_routes": 7, "status": "PERSISTED_VALIDATED"},
+        "region14": {"endpoints": 91, "routes": 13, "handoffs": 8, "unresolved_routes": 7, "status": "PERSISTED_VALIDATED"},
+        "region15": {"endpoints": 68, "routes": 10, "handoffs": 10, "unresolved_routes": 7, "status": "PERSISTED_VALIDATED"}
+      },
+      "region_totals": {"endpoints": 588, "routes": 123, "handoffs": 88},
+      "boundary_reconciliation": {
+        "position_consistent_pairs": 35,
+        "reconciled_continuous_pairs": 16,
+        "open_unpaired": 9,
+        "open_conflicts": 4,
+        "open_preserved_mismatch": 1,
+        "open_unrecorded_in_region9": 1,
+        "annotation_split_not_route": 1
+      },
+      "flag_59_identity": "CONFLICT_NOT_RESOLVED",
+      "orientation_4_inch_mark": "UNRESOLVED",
+      "cross_sheet_queue": {
+        "items_total": 24,
+        "items_deferred_unresolved": 24,
+        "cross_page_identities_created": 0
+      },
+      "blocking_reasons": [
+        "Flag 59 identity conflict between Region 4 (2-CD-3204117) and Region 5 (1-CD-3204142) is not resolved.",
+        "Boundary conflicts R13/R14, R14/R15 and open unpaired handoffs remain (see regions/page_047_reconciliation.json).",
+        "Region 5 J01-J04 junction contacts remain unconfirmed.",
+        "4-inch orientation mark remains unresolved.",
+        "Canonical page review was not produced."
+      ]
+    }
+  ]
+}

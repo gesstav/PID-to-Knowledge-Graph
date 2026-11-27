@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "page": 50,
+  "drawing_number": "01990-32-50-043",
+  "sheet": "2 OF 2 (title block, native crop x 8100-9923, y 5900-7016)",
+  "native_size_px": [9923, 7016],
+  "density_triage": "MODERATE_NOT_VERY_DENSE",
+  "triage_basis": "Full-sheet overview (work/U-32/rebuild/pages/page_50/overview.png). Roughly 2 pump/PSV/tank clusters plus a left feed column and a bottom loop. Far fewer endpoints than Page 49.",
+  "title_block": {
+    "process_area_printed": "UNIT 32-FLEXICOKING UNIT / FRACTIONATOR SECTION / FRACTIONATOR DISTILLATE & SOUR WATER PUMP",
+    "status": "PRINTED_TEXT_CANDIDATE_ONLY_NOT_A_SECTION_ASSIGNMENT"
+  },
+  "printed_equipment": ["32-PK-006 (POLYSULFIDE SKID, top)", "32-TK-011 (POLYSULFIDE TANK)", "32-P-056A (pump)", "32-P-056B (pump)", "32-P-014A/B (named by connector text)"],
+  "printed_connectors": [
+    {"tag": "32-50-043 1/2", "text": "POLYSULFIDE PHASE TO 32-P-014A/B", "location": "upper-left, native about x 1000-1500, y 1450-1600 (overview 160-245, 235-255)", "note": "Same drawing number as Page 49 with 2/2 suffix. Candidate pairing with Page 49 R3 E01 (32-50-043 2/2, POLYSULFIDE FROM 32-PK-006). Not admitted: sheet-number and suffix correspondence not yet verified on the Page 49 side."}
+  ],
+  "printed_flags": ["TR", "XS-006", "COMMON ALARM (two)", "PSV-510A", "PSV-510B", "PG-558A/B", "PDI/PSH/PAH and PSL/PSHH-like instrument bubbles (to be read in regions)", "24\"(MA) vent with cap", "CSO", "TO 32-P-056A/B and FAIL/RUN/START/STOP local indicators"],
+  "printed_notes": ["GENERAL NOTES: all instrument tags prefixed with '32' identification code", "SPECIFIC NOTES: 1. DRUM/TRUCK UNLOADING CONNECTION. 2. GRAVITY OVER FLOW NO POCKETS.", "Refers to P&ID 01990-32-50-005 for legend, control details, general notes."],
+  "proposed_regions": [
+    {"region": 1, "label": "Upper-left feed column and 32-50-043 1/2 connector", "native_bounds_estimate": [900, 1400, 3300, 5000], "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 2, "label": "Upper pump-discharge header, PSV-510A and PSV-510B, orifice and CSO cluster", "native_bounds_estimate": [3300, 2800, 6900, 4700], "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 3, "label": "Polysulfide tank 32-TK-011 and top manifold", "native_bounds_estimate": [5800, 1900, 9000, 4700], "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 4, "label": "Lower pump 32-P-056B cluster and bottom loop", "native_bounds_estimate": [3300, 4600, 6900, 6400], "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 5, "label": "Right-side tank outlet and 26 drop, title and notes (annotation)", "native_bounds_estimate": [6900, 4600, 9923, 7016], "bounds_status": "VISUAL_GRID_ESTIMATE"}
+  ],
+  "status": "TRIAGE_PERSISTED_REGION_REVIEWS_NOT_STARTED",
+  "topology_approved": false,
+  "graph_approved": false,
+  "note": "Region bounds are overview-based estimates. Each must be confirmed against the native raster before its review, per the standing rule."
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    41
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 41,
+      "drawing_number": "222-32-50-035",
+      "canonical_drawing": "222-32-50-035",
+      "page_state": "NOT_ADMITTED",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 4,
+        "signals": 4,
+        "connectors": 6,
+        "endpoints": 3,
+        "endpoints_complete_provenance": 1,
+        "unresolved_routes": 8,
+        "candidate_edges": 0,
+        "admitted_edges": 0,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P41-E-32-C-005",
+          "P41-E-32-P-014A-B"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P41-C-32-50-036-FC205",
+          "P41-C-32-50-037-OUT",
+          "P41-C-32-50-039-IN",
+          "P41-C-32-50-041-BPA",
+          "P41-C-32-50-041-PUMP-SHUTDOWN",
+          "P41-C-32-50-052-IN"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P41-C-32-50-036-FC205",
+          "P41-C-32-50-037-OUT",
+          "P41-C-32-50-039-IN",
+          "P41-C-32-50-041-BPA",
+          "P41-C-32-50-041-PUMP-SHUTDOWN",
+          "P41-C-32-50-052-IN"
+        ]
+      },
+      "edges": [],
+      "derived_edges": [],
+      "admitted_nodes": []
+    }
+  ]
+}

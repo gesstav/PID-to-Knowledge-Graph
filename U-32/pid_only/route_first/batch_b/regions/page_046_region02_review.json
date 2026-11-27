@@ -1,0 +1,117 @@
+{
+ "page": 46,
+ "drawing_number": "222-32-50-040",
+ "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": 2,
+ "native_region_px": [2450, 0, 4200, 1350],
+ "region_crop_px": [2450, 0, 4200, 1350],
+ "region_selection_basis": "Upper-right engineering band between the x=2450 cut from Region 1 and the x=4200 sheet edge, bounded by the y=1350 cut. Contains the TT/TI 215 pair, the FC 236 bypass loop with TV/TC/TT 236, the 4-PL-3204004-BA51 bypass line and the 6-PL-3204907-BA51 header with its 32-50-049 LKGD flag.",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "NOT_FINAL",
+ "reconciliation_notes": [
+  "Route 6-PL-3204001 (row 1219) continues from Region 1 across x 2450-2605 and 2637-3818; the 2605-2637 gap is not classified (possible valve or symbol break) and is left unresolved.",
+  "Region 1 handoff H-R1-R2-6PL3204001 at x=2450 is confirmed by row 1219 entering this region.",
+  "Tag 32-50-049 (LKGD FROM 32-E-040) here is a separate occurrence from the 32-50-049 SPONGE OIL TO 32-C-012 flag in Region 4; no merge on tag equality."
+ ],
+ "targeted_regions": [1, 4],
+ "discovered_endpoints": [
+  {"id": "P46R2-TT-215", "type": "instrument_bubble", "tag": "TT 215", "bbox_px": [3519, 335, 3581, 397], "binding": "UNIQUE"},
+  {"id": "P46R2-TI-215", "type": "instrument_bubble_with_square", "tag": "TI 215", "bbox_px": [3622, 339, 3677, 394], "binding": "UNIQUE", "note": "Square mounting outline not separated; circle bbox only."},
+  {"id": "P46R2-TV-236", "type": "instrument_bubble", "tag": "TV 236", "bbox_px": [2744, 890, 2800, 946], "binding": "UNIQUE"},
+  {"id": "P46R2-TC-236", "type": "instrument_bubble_with_square", "tag": "TC 236", "bbox_px": [2916, 947, 2971, 1002], "binding": "UNIQUE", "note": "Square mounting outline not separated; circle bbox only."},
+  {"id": "P46R2-TT-236", "type": "instrument_bubble", "tag": "TT 236", "bbox_px": [2915, 1114, 2970, 1169], "binding": "UNIQUE"},
+  {"id": "P46R2-FLAG-32-50-049-LKGD", "type": "off_sheet_connector", "tag": "32-50-049 LKGD FROM 32-E-040", "bbox_px": [3946, 887, 4161, 945], "binding": "UNIQUE"}
+ ],
+ "off_page_connectors": [
+  {"id": "P46R2-FLAG-32-50-049-LKGD", "tag": "32-50-049", "text": "LKGD FROM 32-E-040", "bbox_px": [3946, 887, 4161, 945], "connector_type": "continuation_flag_inbound", "destination_drawing": "32-E-040 (equipment reference, drawing not identified)", "status": "DEFERRED_CROSS_SHEET"}
+ ],
+ "signals_traced": [
+  {"id": "SIG-P46R2-TT236-TC236", "description": "Dashed signal line from TC 236 west to FC 236 pneumatic actuator symbol (x 2716-2911, y 1000 region); dashed run from TC 236 down to TT 236 (x about 2943)", "status": "PARTIAL_UNRESOLVED"}
+ ],
+ "routes": [
+  {
+   "id": "R2-LINE-4PL3204004-BYPASS",
+   "service_tag": "4\"-PL-3204004-BA51 (190C-PP), label BYPASS",
+   "measured_segments": [
+    {"row_y_px": 715, "x_span_px": [2719, 3474], "direction_evidence": "Arrowhead at x=2719 points west (native-measured tip); no arrow at east end"}
+   ],
+   "vertical_segments": [
+    {"col_x_px": 3474, "y_span_px": [199, 903], "note": "Vertical joins row 715 at x=3474; upper arrow at y=199 pointing up"}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["East continuation beyond x=4199 is off this region; line label reads 4-PL-3204004-BA51 at top right (not measured as a route end).", "Upper vertical arrow at (3474,199) has no measured destination in this region."]
+  },
+  {
+   "id": "R2-LINE-6PL3204907-HDR",
+   "service_tag": "6\"-PL-3204907-BA51 (190C-PP)",
+   "measured_segments": [
+    {"row_y_px": 903, "x_span_px": [3474, 3952], "direction_evidence": "Arrowhead at x=3474 points west"}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["East end terminates at LKGD flag FLAG-32-50-049-LKGD (x 3946-4161) - handoff to off-sheet connector, not a pipe continuation.", "Whether the 6-PL-3204907 header ties into the 4-PL-3204004 vertical at x=3474 is not resolved from pixels."]
+  },
+  {
+   "id": "R2-LOOP-2IN-CL300",
+   "service_tag": "2\" CL300 loop (left of FC 236)",
+   "measured_segments": [
+    {"col_x_px": 2527, "y_span_px": [802, 960]},
+    {"col_x_px": 2527, "y_span_px": [992, 1156]},
+    {"row_y_px": 1156, "x_span_px": [2527, 2719]}
+  ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Top at y=802 meets a wavy break line (about x 2515-2719, y 800) - break symbol, continuation not measured.", "Gap at y 960-992 (valve symbol) - not classified."]
+  },
+  {
+   "id": "R2-MAIN-VERT-2719",
+   "service_tag": "Main vertical at x=2719 (FC 236 run)",
+   "measured_segments": [
+    {"row_y_px": 1258, "x_span_px": [2718, 2943], "note": "Horizontal run at y=1258 from x=2718 east (signal/process run continuing to TT 236 side)"}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Vertical x=2719 run from y 715 to y 1219 is broken by FC 236 valve symbols (3/4 in and 3 in valves); individual valve and reducer attachments not measured as native endpoints."]
+  },
+  {
+   "id": "R2-LINE-6PL3204001-CONT",
+   "service_tag": "6-PL-3204001 (continuation from Region 1)",
+   "measured_segments": [
+    {"row_y_px": 1219, "x_span_px": [2450, 2605]},
+    {"row_y_px": 1219, "x_span_px": [2637, 3818]}
+   ],
+   "vertical_segments": [
+    {"col_x_px": 3818, "y_span_px": [1218, 1349], "note": "Drops at x=3818 toward Region 4 boundary (y 1350)"}
+   ],
+   "status": "PARTIAL_UNRESOLVED",
+   "unresolved_items": ["Gap 2605-2637 not classified.", "Drop at x=3818 handed to lower region."]
+  },
+  {
+   "id": "R2-DIM-15DIA",
+   "service_tag": "15 DIA dimension (not a route)",
+   "note": "Dimension line near y 1270 is not a pipe and is excluded from routes."
+  }
+ ],
+ "junction_manifold_tracing": [
+  {"id": "J-R2-3474-715", "location_px": [3474, 715], "members": ["4-PL-3204004 row 715", "vertical x=3474"], "status": "UNRESOLVED_TEE_ORIENTATION"},
+  {"id": "J-R2-3474-903", "location_px": [3474, 903], "members": ["6-PL-3204907 header end", "vertical x=3474 bottom"], "status": "UNRESOLVED_ENDPOINT_CONTACT"}
+ ],
+ "orientation_evidence": [
+  {"id": "ORI-R2-4PL3204004", "evidence": "Arrowhead tip at (2719, 715) points west; native-measured", "status": "MEASURED"},
+  {"id": "ORI-R2-6PL3204907", "evidence": "Arrowhead at (3474, 903) points west; native-measured", "status": "MEASURED"},
+  {"id": "ORI-R2-VERT-3474-TOP", "evidence": "Arrow at (3474, 199) points up; native-measured", "status": "MEASURED"}
+ ],
+ "handoff_records": [
+  {"id": "H-R2-R1-6PL3204001", "boundary": "x=2450", "row_y_px": 1219, "to_region": 1, "status": "CONFIRMED_CONTINUATION_FROM_REGION_1"},
+  {"id": "H-R2-R4-6PL3204001-DROP", "boundary": "y=1350", "col_x_px": 3818, "to_region": 4, "status": "OPEN_HANDOFF"},
+  {"id": "H-R2-R4-2719-VERT", "boundary": "y=1350", "col_x_px": 2719, "to_region": 4, "status": "OPEN_HANDOFF_IF_CONTINUES"},
+  {"id": "H-R2-R1-6PL3204016-HDR", "boundary": "y=1350", "note": "No 6-PL-3204016 header crosses in this region (Region 1 handoff at x<2014 is outside Region 2)", "status": "NOT_APPLICABLE_IN_REGION_2"}
+ ],
+ "unresolved_routes": [
+  {"id": "UR-P46-R2-01", "description": "2\" CL300 loop left of FC 236: top at break y=802 and valve gap at y 960-992", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R2-02", "description": "4-PL-3204004 bypass: arrow up at (3474,199) destination unknown", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R2-03", "description": "6-PL-3204907 header end at flag 32-50-049 LKGD vs pipe continuation at x=3474", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R2-04", "description": "6-PL-3204001 gap 2605-2637 at row 1219", "status": "UNRESOLVED"},
+  {"id": "UR-P46-R2-05", "description": "TT/TC/TV 236 signal connections (dashed) partially traced; TC-to-FC actuator link and TT 236 dashed drop unresolved", "status": "UNRESOLVED"}
+ ],
+ "semantic_candidates": []
+}

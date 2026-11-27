@@ -1,0 +1,149 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 45,
+  "region": 6,
+  "artifact_scope": "REGION_PROVISIONAL",
+  "purpose": "Native measurement sidecar for page 45 Region 6 (lower-left process network): seven off-page flags and the two B.L. tempered-water blocks. Provisional evidence for page reconciliation; not a page-level approval.",
+  "source_identity": {
+    "drawing_number": "222-32-50-039",
+    "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+    "extraction": "title block identifies 222-32-50-039 as P&ID (BPA steam generator piping & instrument diagram)"
+  },
+  "native_raster": {
+    "width_px": 5000,
+    "height_px": 3532,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "region_crop_px": [0, 1400, 1800, 3532],
+  "region_selection_basis": "Engineering continuity: bounded by the Region 1 bottom edge at y=1400 (BFW/BPA lines leaving the top-left), the Region 3 left-edge handoffs at x=1800, and the Region 5 left edge at y=2600-3532. Contains the lower-left off-page flags and the TW distribution network to the vacuum unit.",
+  "measurement_method": "Off-page flags: outer horizontal rules located by scanning the native raster for rows with at least 120 dark pixels in x 262-470 (stroke threshold <110). Flag x extent 261-460 from the rule ends. Interior-hole contour detection is not used for the pentagon flags because tag text breaks the hole. B.L. blocks: rectangular interior-hole contour with 2 px expansion; the block left and right strokes were confirmed on row 3257 at x 533/730 and 747/944 (outlines 531-733 and 746-947). Label text lies inside each object outline; no separate label extent was measured.",
+  "endpoints": [
+    {
+      "id": "P45R6-OPC-019-BFW-FROM",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 1585, 460, 1613],
+      "label_bbox_px": null,
+      "note": "Off-page flag BFW FROM 32-V-003, tag 32-50-019. Bbox 28 px high from the outer rules. Second flag with this tag; identity with the Region 1 flag not asserted."
+    },
+    {
+      "id": "P45R6-OPC-035-BPA-RETURN",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 1881, 460, 1909],
+      "label_bbox_px": null,
+      "note": "Off-page flag BPA RETURN TO 32-C-005, tag 32-50-035. Bbox 28 px high from the outer rules."
+    },
+    {
+      "id": "P45R6-OPC-020-BD-BLOWDOWN",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 1966, 460, 1994],
+      "label_bbox_px": null,
+      "note": "Off-page flag BPA STEAM GENERATOR BLOWDOWN TO 32-V-004, tag 32-50-020. Bbox 28 px high from the outer rules."
+    },
+    {
+      "id": "P45R6-OPC-037-HKGO-DISCH",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 2062, 460, 2090],
+      "label_bbox_px": null,
+      "note": "Off-page flag HKGO DISCHARGE TO 32-C-007, tag 32-50-037. Bbox 28 px high from the outer rules."
+    },
+    {
+      "id": "P45R6-OPC-037-SIGNAL-LC209",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 2132, 460, 2160],
+      "label_bbox_px": null,
+      "note": "Off-page flag SIGNAL FROM LC-209, tag 32-50-037. Bbox 28 px high from the outer rules. Second flag with this tag; identity not asserted."
+    },
+    {
+      "id": "P45R6-OPC-038-HKGO-FROM-E012",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 2528, 460, 2556],
+      "label_bbox_px": null,
+      "note": "Off-page flag HKGO FROM 32-E-012, tag 32-50-038. Bbox 28 px high from the outer rules."
+    },
+    {
+      "id": "P45R6-OPC-001-FROM-E001",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [261, 2848, 460, 2876],
+      "label_bbox_px": null,
+      "note": "Off-page flag FROM 32-E-001, tag 32-50-001. Bbox 28 px high from the outer rules."
+    },
+    {
+      "id": "P45R6-BL-TW-TO-VAC",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [531, 3214, 733, 3298],
+      "label_bbox_px": null,
+      "note": "Battery-limit block B.L. TEMPERED WATER TO VACUUM UNIT, LINE 6-TW-7001008-AA21. Outline from interior-hole contour with 2 px expansion."
+    },
+    {
+      "id": "P45R6-BL-TW-FROM-VAC",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox_px": [746, 3214, 947, 3298],
+      "label_bbox_px": null,
+      "note": "Battery-limit block B.L. TEMPERED WATER FROM VACUUM UNIT, LINE 6-TW-7001007-AA21. Outline from interior-hole contour with 2 px expansion."
+    }
+  ],
+  "connector_measurements": [],
+  "route_geometry": [],
+  "off_sheet_partners": [
+    {
+      "endpoint_id": "P45R6-OPC-019-BFW-FROM",
+      "partner": "UNRESOLVED",
+      "note": "32-V-003 and DWG for HB-3201910-DA22 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-035-BPA-RETURN",
+      "partner": "UNRESOLVED",
+      "note": "32-C-005 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-020-BD-BLOWDOWN",
+      "partner": "UNRESOLVED",
+      "note": "32-V-004 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-037-HKGO-DISCH",
+      "partner": "UNRESOLVED",
+      "note": "32-C-007 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-037-SIGNAL-LC209",
+      "partner": "UNRESOLVED",
+      "note": "LC-209 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-038-HKGO-FROM-E012",
+      "partner": "UNRESOLVED",
+      "note": "32-E-012 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-OPC-001-FROM-E001",
+      "partner": "UNRESOLVED",
+      "note": "32-E-001 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-BL-TW-TO-VAC",
+      "partner": "UNRESOLVED",
+      "note": "Partner sheet 01990-70-50-001 not on this page."
+    },
+    {
+      "endpoint_id": "P45R6-BL-TW-FROM-VAC",
+      "partner": "UNRESOLVED",
+      "note": "Partner sheet 01990-70-50-001 not on this page."
+    }
+  ],
+  "unresolved_in_region": [
+    "UR-P45-R6-01: 6-HB-3201910-DA22 upstream and downstream connection not confirmed.",
+    "Top-edge routes at y=1400 have no recorded bottom-edge handoff in Region 1 (HO-R6-T-R1-938/1373/1535/1741).",
+    "Raw right-edge band HO-R6-R-RAW-1800-2600-3427 not matched to a Region 5 record."
+  ]
+}

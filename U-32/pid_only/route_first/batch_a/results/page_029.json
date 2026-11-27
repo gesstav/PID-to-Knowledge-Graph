@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 29,
+  "drawing_number": "222-32-50-023",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_029.json",
+  "candidate_extraction_sha256": "ee8d5e602e1a3163bbfb59084c5d9651fa91b32c5fe23eb2036015884b71d92a",
+  "native_image_sha256": "596ae5ca73709c9f48df2e15d3b1e8bc46a4a6a1c82ad7ae96cecabd018ca172",
+  "summary": {
+    "page": 29,
+    "drawing_number": "222-32-50-023",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 3,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 1,
+    "unresolved_routes": 6,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 1,
+      "topology_total": 1
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P29_PK_003",
+      "purpose": "equipment_tag_32-PK-003_centre_top",
+      "bbox": [
+        0.3302,
+        0.1197,
+        0.3633,
+        0.1263
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_29/01_P29_PK_003.jpg",
+      "sha256": "920f04b65ea65fc1f2347ebfb4ad4f4c7326a2789bc64e721fca5675ceb6bbfc"
+    },
+    {
+      "id": "P29_MX_006",
+      "purpose": "equipment_tag_32-MX-006_centre_top",
+      "bbox": [
+        0.4995,
+        0.1199,
+        0.5328,
+        0.1263
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_29/02_P29_MX_006.jpg",
+      "sha256": "5e917bfc0b98562e468588045dced422be8e0fd2d2fabd1754796a2019f9ecec"
+    },
+    {
+      "id": "P29_P_030",
+      "purpose": "equipment_header_32-P-030_pump_dosing_top_right",
+      "bbox": [
+        0.6836,
+        0.1202,
+        0.7128,
+        0.1266
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_29/03_P29_P_030.jpg",
+      "sha256": "2b6a26cb8f7026a8b972a7c5ea00c049268e5946101c6a0d2fa8679e8cda5bcc"
+    },
+    {
+      "id": "P29_AC_305",
+      "purpose": "callout_AC-305_lower_left",
+      "bbox": [
+        0.0562,
+        0.9266,
+        0.0694,
+        0.9312
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_29/04_P29_AC_305.jpg",
+      "sha256": "c363bdb5dd67baa874f96d61f0bb8dd4bf8c5649e9b4b6b4af92d71468e6081d"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P29-C-AC-305",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "AC-305",
+      "line_identifier": "dashed CONTROL CAPACITY line, lower left",
+      "source_regions": [
+        "P29_AC_305"
+      ],
+      "bbox": [
+        0.0562,
+        0.9266,
+        0.0694,
+        0.9312
+      ],
+      "confidence": 0.72,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout 'AC-305' (OCR conf 72) at the lower left on the CONTROL CAPACITY line. The far-end drawing is not mapped in source_map, and the line is not traced to its far end. Direction is unknown."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P29-E-PK-003",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-PK-003",
+      "source_regions": [
+        "P29_PK_003"
+      ],
+      "bbox": [
+        0.3302,
+        0.1197,
+        0.3633,
+        0.1263
+      ],
+      "confidence": 0.81,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Injection package label '32-PK-003' (OCR conf 81) at the top of the enclosure. Its visible lines are not traced to defensible endpoints."
+    },
+    {
+      "id": "P29-E-MX-006",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-MX-006",
+      "source_regions": [
+        "P29_MX_006"
+      ],
+      "bbox": [
+        0.4995,
+        0.1199,
+        0.5328,
+        0.1263
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Mixer label '32-MX-006' (OCR conf 85) at the top centre. Its inlet and outlet routes are not traced."
+    },
+    {
+      "id": "P29-E-P-030",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-P-030",
+      "source_regions": [
+        "P29_P_030"
+      ],
+      "bbox": [
+        0.6836,
+        0.1202,
+        0.7128,
+        0.1266
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Pump label '32-P-030' (OCR conf 70, at the endpoint threshold). The A/B suffixes are not separately confirmed by OCR, and the individual pump routes are not traced."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P29-U001-TK010-PROCESS-LINES",
+      "kind": "process",
+      "visible_path_evidence": "Storage tank 32-TK-010 (tag OCR conf 66, below the endpoint threshold) has visible process lines to the 32-PK-003 package and the 32-MX-006 mixer. Continuity from the tank to these items is not confirmed by OCR-measured endpoints.",
+      "source_regions": [
+        "P29_PK_003",
+        "P29_MX_006"
+      ],
+      "blocking_reason": "needs-coordinate-review: the TK-010 tag is below the endpoint threshold, so no bbox was measured. Route continuity, shared manifold versus serial flow, and direction are not established."
+    },
+    {
+      "id": "P29-U002-P030-PUMP-ROUTES",
+      "kind": "process",
+      "visible_path_evidence": "Pump header 32-P-030 (conf 70) at the top right has visible process lines toward the mixer and injection package.",
+      "source_regions": [
+        "P29_P_030"
+      ],
+      "blocking_reason": "needs-coordinate-review: the A/B pump suffixes and per-pump routes are not confirmed. Manifold versus serial flow and direction are not established."
+    },
+    {
+      "id": "P29-U003-LP-PK-003-PACKAGE",
+      "kind": "utility",
+      "visible_path_evidence": "Package label 32-LP-PK-003 is visible at conf 63 (below the endpoint threshold), at the lower centre.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: the label is below the endpoint threshold, no bbox was measured, and its connections are not traced."
+    },
+    {
+      "id": "P29-U004-CONTROL-CAPACITY-LINE",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed CONTROL CAPACITY line runs along the lower left, tied to the AC-305 callout.",
+      "source_regions": [
+        "P29_AC_305"
+      ],
+      "blocking_reason": "needs-coordinate-review: the far end of the signal path and its termination are not established."
+    },
+    {
+      "id": "P29-U005-PUMP-SIGNALS",
+      "kind": "signal",
+      "visible_path_evidence": "Visible instrument and control tags are near the pump header. Their OCR reads are below the endpoint threshold.",
+      "source_regions": [
+        "P29_P_030"
+      ],
+      "blocking_reason": "needs-coordinate-review: the signal endpoints and tag readings are not confirmed at the endpoint threshold."
+    },
+    {
+      "id": "P29-U006-TITLE-BLOCK-CONFLICT",
+      "kind": "identifier",
+      "visible_path_evidence": "The title block visually reads 01990-32-50-023. Its prefix is OCR-read at conf 81, and the canonical source identity is 222-32-50-023 (source_page 3).",
+      "source_regions": [],
+      "blocking_reason": "Identifier conflict recorded only. 01990-32-50-023 and 222-32-50-023 are not treated as equivalent."
+    }
+  ]
+}

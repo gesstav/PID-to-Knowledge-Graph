@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "page": 41,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 41 route-first review is not modified by this file.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-035.pdf",
+    "title_block_drawing_number": "01990-32-50-035",
+    "title_block_evidence": "Visual reading of the title block at overview scale; not OCR-confirmed. Recorded as a conflicting identifier only.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_41/page.png",
+    "width_px": 5000,
+    "height_px": 3532,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "circles": "Ring fit on dark pixels (<128) with +/-1 px tolerance over 720 samples. RD-201 fit scored 720/720.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance.",
+    "not_measured": "32-C-005 vessel, 32-P-014A/B pump symbols and all connector flags remain unmeasured."
+  },
+  "endpoints": [
+    {
+      "id": "P41-E-RD-201",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3502, 2391, 3560, 2449],
+      "tag_bbox": null,
+      "note": "RD 201 circle; ring fit centre (3531, 2420), r 29, ring-ink fraction 1.0. The tag text is not the object."
+    }
+  ],
+  "connector_measurements": []
+}

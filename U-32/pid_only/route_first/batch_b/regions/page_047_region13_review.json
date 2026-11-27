@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 13,
+  "region_label": "Right-middle PDI/PDT 223 impulse lines and diaphragm seals, 10-PL-3204114-BA51 header with gate valves and branch valves in revision clouds, 04162-BA51 and HC/ST service tags, lower-right frame rectangles",
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [5253, 3311, 8074, 4578],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER (scripted edge-ink scan, threshold <128: top ink at x 6627 and 6866-6871 matches Region 12 bottom handoffs; left ink at y 3460, 3859-3875, 3954, 4020-4053; bottom ink at x 5455-5474, 6509-6513, 6868-6887, 7914-7917; right edge has no pipe ink; 1:1 crop r13_full.png checked)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review at 1:1 crop (r13_full.png) and scripted edge-ink checks. Endpoint bboxes are VISUAL_GRID_ESTIMATE derived from display coordinates via scale 0.7055 with origin (5253,3311) (see /tmp/p47/r13_conv.py); the sidecar page_047_region13_measurements.tmp.json carries the same bboxes. Tag and valve reading is at 1:1 scale; page-level confirmation is deferred to reconciliation.",
+  "plan_corrections": [
+    "Bounds [5253,3311,8074,4578] confirmed on native raster. No subdivision applied: the PDI/PDT 223 impulse system, the 10-inch header and its branch valves form one engineering area, and a cut would split the header from its valves.",
+    "The lower-right frame rectangles and the left frame rectangle are recorded as annotation only, not process routes.",
+    "No pipe crosses the right edge."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R13-E01", "kind": "INSTRUMENT", "label": "PDI 223 indicator bubble", "bbox_px": [5626, 3484, 5738, 3597], "binding": "ANNOTATION_ONLY", "note": "Instrument bubble. Its link to the impulse lines is not confirmed."},
+    {"endpoint_id": "P47-R13-E02", "kind": "INSTRUMENT", "label": "PDT 223 transmitter", "bbox_px": [5626, 3687, 5739, 3801], "binding": "CANDIDATE_UNRESOLVED", "note": "Transmitter for the impulse system. Identity is not confirmed against the Flag 59 conflict and is not chosen."},
+    {"endpoint_id": "P47-R13-E03", "kind": "UNBOUND_GLYPH", "label": "diaphragm seal, left impulse", "bbox_px": [5529, 3804, 5582, 3830], "binding": "UNBOUND_GLYPH", "note": "Left diaphragm seal glyph on the impulse line. Not bound to a tag."},
+    {"endpoint_id": "P47-R13-E04", "kind": "VALVE", "label": "isolation valve, left impulse", "bbox_px": [5583, 3731, 5607, 3756], "binding": "UNIQUE", "note": "Valve on the left impulse line."},
+    {"endpoint_id": "P47-R13-E05", "kind": "VALVE", "label": "isolation valve, right impulse", "bbox_px": [5763, 3731, 5787, 3756], "binding": "UNIQUE", "note": "Valve on the right impulse line."},
+    {"endpoint_id": "P47-R13-E06", "kind": "UNBOUND_GLYPH", "label": "diaphragm seal, right impulse", "bbox_px": [5785, 3804, 5837, 3830], "binding": "UNBOUND_GLYPH", "note": "Right diaphragm seal glyph. Not bound to a tag."},
+    {"endpoint_id": "P47-R13-E07", "kind": "VERTICAL_DOUBLE", "label": "impulse vertical from top edge", "bbox_px": [6631, 3311, 6656, 3878], "binding": "UNIQUE", "note": "Vertical double from the top edge at x 6627, continuing from Region 12 H_BOT_6627. Drawn as an impulse double."},
+    {"endpoint_id": "P47-R13-E08", "kind": "PIPE_TURN", "label": "impulse horizontal to left and right diaphragms", "bbox_px": [5253, 3850, 6653, 3885], "binding": "UNIQUE", "note": "Horizontal impulse run from the E07 vertical to the left and right diaphragm seals. Crosses the left edge at about y 3859-3875."},
+    {"endpoint_id": "P47-R13-E09", "kind": "PIPE_TURN", "label": "process line y 107 with arrow to vertical x 1025", "bbox_px": [5253, 3453, 6713, 3474], "binding": "UNIQUE", "note": "Horizontal process line from the left edge at y 3460 to the vertical at x 6696-6716. Arrow direction is not used for inference."},
+    {"endpoint_id": "P47-R13-E10", "kind": "PIPE_TURN", "label": "vertical x 1025 from process line to header level", "bbox_px": [6696, 3453, 6716, 4279], "binding": "UNIQUE", "note": "Vertical from E09 down toward the header. It crosses E12 near y 4025; no junction is inferred."},
+    {"endpoint_id": "P47-R13-E11", "kind": "PIPE_TURN", "label": "vertical x 1145 from top edge through header", "bbox_px": [6866, 3311, 6886, 4578], "binding": "UNIQUE", "note": "HC vertical from Region 12 H_BOT_6866 through the header to the bottom edge. It crosses E12 without junction evidence."},
+    {"endpoint_id": "P47-R13-E12", "kind": "PIPE_TURN", "label": "10-inch header BA51 west segment", "bbox_px": [5253, 4017, 6883, 4034], "binding": "UNIQUE", "note": "10-PL-3204114-BA51 header, continuing to the left edge at y 4030. Crosses E10 and E11 without junction evidence."},
+    {"endpoint_id": "P47-R13-E13", "kind": "VALVE_GATE", "label": "gate valve on 10-inch header, west", "bbox_px": [6217, 4008, 6279, 4042], "binding": "UNIQUE", "note": "Gate valve on the header."},
+    {"endpoint_id": "P47-R13-E14", "kind": "VALVE_GATE", "label": "gate valve on 10-inch header, east", "bbox_px": [6437, 4008, 6498, 4042], "binding": "UNIQUE", "note": "Gate valve on the header."},
+    {"endpoint_id": "P47-R13-E15", "kind": "UNBOUND_GLYPH", "label": "small circle on header, point of measurement", "bbox_px": [6415, 3956, 6437, 3998], "binding": "UNBOUND_GLYPH", "note": "Small circle on the header. Read as a point-of-measurement glyph. Not bound to a tag."},
+    {"endpoint_id": "P47-R13-E16", "kind": "VALVE", "label": "valve on upper branch in revision cloud", "bbox_px": [6373, 3913, 6401, 3989], "binding": "UNIQUE", "note": "Branch valve inside the revision cloud E27."},
+    {"endpoint_id": "P47-R13-E17", "kind": "VALVE", "label": "valve on lower branch below header", "bbox_px": [6295, 4062, 6352, 4147], "binding": "UNIQUE", "note": "Branch valve inside the revision cloud E28."},
+    {"endpoint_id": "P47-R13-E18", "kind": "TAG_TEXT", "label": "tag 04162-BA51 (clipped)", "bbox_px": [5253, 3959, 5466, 4020], "binding": "ANNOTATION_ONLY", "note": "Clipped tag on the wavy line at the left edge. Full text is at the Region 8 side."},
+    {"endpoint_id": "P47-R13-E19", "kind": "TAG_TEXT", "label": "10-inch line tag 10-PL-3204114-BA51 with (281C-ST)", "bbox_px": [5792, 4048, 6189, 4154], "binding": "ANNOTATION_ONLY", "note": "Line tag for the header. Its link to E12 is by the line number."},
+    {"endpoint_id": "P47-R13-E20", "kind": "TAG_TEXT", "label": "clipped temperature tag (C-HC)", "bbox_px": [5253, 4037, 5381, 4069], "binding": "ANNOTATION_ONLY", "note": "Clipped tag at the left edge near the header."},
+    {"endpoint_id": "P47-R13-E21", "kind": "TAG_TEXT", "label": "HC / ST service tags right of header", "bbox_px": [6904, 3991, 7067, 4027], "binding": "ANNOTATION_ONLY", "note": "Service tags beside the HC vertical. Not bound to a line."},
+    {"endpoint_id": "P47-R13-E22", "kind": "TAG_TEXT", "label": "HC / ST service tags lower branch", "bbox_px": [6713, 4154, 6869, 4190], "binding": "ANNOTATION_ONLY", "note": "Service tags beside the lower branch."},
+    {"endpoint_id": "P47-R13-E23", "kind": "PIPE_TURN", "label": "branch from x 1145 to HC/ST lower stub", "bbox_px": [6791, 4091, 6982, 4275], "binding": "CANDIDATE_UNRESOLVED", "note": "Possible branch from E11 to the lower stub. Junction with E11 not established."},
+    {"endpoint_id": "P47-R13-E24", "kind": "FRAME", "label": "left rectangle frame, left edge with arrow at top", "bbox_px": [5454, 4091, 5480, 4578], "binding": "ANNOTATION_ONLY", "note": "Frame rectangle line. Not a process route."},
+    {"endpoint_id": "P47-R13-E25", "kind": "FRAME", "label": "lower-right rectangle frame", "bbox_px": [6515, 4275, 7946, 4578], "binding": "ANNOTATION_ONLY", "note": "Frame rectangle. Not a process route."},
+    {"endpoint_id": "P47-R13-E26", "kind": "PIPE_TURN", "label": "horizontal line along lower-right frame top with arrow", "bbox_px": [6515, 4272, 7932, 4289], "binding": "CANDIDATE_UNRESOLVED", "note": "Horizontal line with an arrow along the frame top. Whether it is a route is unresolved."},
+    {"endpoint_id": "P47-R13-E27", "kind": "REVISION_CLOUD", "label": "revision cloud around upper valves", "bbox_px": [6344, 3892, 6472, 3991], "binding": "ANNOTATION_ONLY", "note": "Revision cloud. Annotation only."},
+    {"endpoint_id": "P47-R13-E28", "kind": "REVISION_CLOUD", "label": "revision cloud around lower valve", "bbox_px": [6285, 4055, 6361, 4156], "binding": "ANNOTATION_ONLY", "note": "Revision cloud. Annotation only."}
+  ],
+  "routes": [
+    {"route_id": "R13-01", "lines": "PDI/PDT 223 impulse lines", "endpoints": ["P47-R13-E07", "P47-R13-E08", "P47-R13-E04", "P47-R13-E05", "P47-R13-E03", "P47-R13-E06"], "status": "CANDIDATE_UNRESOLVED", "note": "Impulse double from the top edge runs to the left and right isolation valves and diaphragm seals. The link to the E01/E02 instrument bubbles is not confirmed."},
+    {"route_id": "R13-02", "lines": "process line y 107 to vertical x 1025", "endpoints": ["P47-R13-E09", "P47-R13-E10"], "status": "UNIQUE", "note": "Horizontal line from the left edge, then a vertical down to header level. Crossing with E12 is not joined."},
+    {"route_id": "R13-03", "lines": "HC vertical x 1145", "endpoints": ["P47-R13-E11", "P47-R13-E23"], "status": "UNIQUE", "note": "Vertical from the top handoff through the header to the bottom handoff. Branch E23 is candidate only."},
+    {"route_id": "R13-04", "lines": "10-PL-3204114-BA51 header", "endpoints": ["P47-R13-E12", "P47-R13-E13", "P47-R13-E14", "P47-R13-E15", "P47-R13-E16", "P47-R13-E17"], "status": "UNIQUE", "note": "Header from the left edge with gate valves E13 and E14, point-of-measurement E15 and branch valves E16 and E17 in revision clouds."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_6627", "line": "impulse vertical double from Region 12 H_BOT_6627", "boundary": "top", "boundary_px": [6627, 3311], "to_region": 12, "status": "CANDIDATE_HANDOFF", "note": "Matches the Region 12 bottom handoff at x 6627-6628."},
+    {"handoff_id": "H_TOP_6868", "line": "HC vertical x 1145 from Region 12 H_BOT_6866", "boundary": "top", "boundary_px": [6868, 3311], "to_region": 12, "status": "CANDIDATE_HANDOFF", "note": "Matches the Region 12 bottom handoff at x 6866-6870."},
+    {"handoff_id": "H_BOT_6868", "line": "HC vertical x 1145 continuing down", "boundary": "bottom", "boundary_px": [6870, 4578], "to_region": 14, "status": "CANDIDATE_HANDOFF_UNVERIFIED", "note": "Bottom ink at x 6868-6887. Region 14 linkage is not verified."},
+    {"handoff_id": "H_LEFT_3460", "line": "process line y 107 (E09)", "boundary": "left", "boundary_px": [5253, 3460], "to_region": 8, "status": "CANDIDATE_HANDOFF_UNVERIFIED", "note": "Left ink at y 3460. Region 8 linkage is not verified."},
+    {"handoff_id": "H_LEFT_3867", "line": "impulse horizontal (E08)", "boundary": "left", "boundary_px": [5253, 3867], "to_region": 8, "status": "CANDIDATE_HANDOFF_UNVERIFIED", "note": "Left ink cluster at y 3859-3875. Region 8 linkage is not verified."},
+    {"handoff_id": "H_LEFT_3954", "line": "04162-BA51 wavy line (E18)", "boundary": "left", "boundary_px": [5253, 3954], "to_region": 8, "status": "CANDIDATE_HANDOFF_UNVERIFIED", "note": "Left ink at y 3954. Line identity is from the clipped tag only."},
+    {"handoff_id": "H_LEFT_4030", "line": "10-PL-3204114-BA51 header (E12)", "boundary": "left", "boundary_px": [5253, 4030], "to_region": 8, "status": "CANDIDATE_HANDOFF_UNVERIFIED", "note": "Left ink cluster at y 4020-4053 with the clipped (C-HC) tag. Region 8 linkage is not verified."}
+  ],
+  "not_handoffs": [
+    {"px_x": 5464, "px_y_range": [4578, 4578], "note": "Bottom ink at x 5455-5474 is the left frame rectangle line (E24). Annotation only."},
+    {"px_x": 6511, "px_y_range": [4578, 4578], "note": "Bottom ink at x 6509-6513 is the lower-right frame left edge (E25). Annotation only."},
+    {"px_x": 7916, "px_y_range": [4578, 4578], "note": "Bottom ink at x 7914-7917 is frame or zone material. Not a route."}
+  ],
+  "unresolved_routes": [
+    {"item": "Crossing of E10 with header E12 near x 6706, y 4025", "endpoints": ["P47-R13-E10", "P47-R13-E12"], "note": "No junction evidence. Not inferred."},
+    {"item": "Crossing of E11 with header E12 near x 6876, y 4025", "endpoints": ["P47-R13-E11", "P47-R13-E12"], "note": "No junction evidence. Not inferred."},
+    {"item": "Branch E23 from HC vertical E11 to HC/ST lower stub", "endpoints": ["P47-R13-E23"], "note": "Junction with E11 not established. Candidate only."},
+    {"item": "PDT 223 transmitter E02 and PDI 223 bubble E01 linkage to impulse route R13-01", "endpoints": ["P47-R13-E01", "P47-R13-E02", "P47-R13-E07"], "note": "Instrument identity is not chosen. Flag 59 is not resolved here."},
+    {"item": "Lower-right horizontal line E26 along frame top with arrow", "endpoints": ["P47-R13-E26"], "note": "Route status unresolved. Arrow not used for orientation."},
+    {"item": "Unbound glyphs E03, E06, E15", "endpoints": ["P47-R13-E03", "P47-R13-E06", "P47-R13-E15"], "note": "Kept unbound."},
+    {"item": "Tag text E18 and E20 at the left edge", "endpoints": ["P47-R13-E18", "P47-R13-E20"], "note": "Clipped tags. The full text is at the Region 8 side."}
+  ],
+  "annotations_not_routes": [
+    "E21, E22 HC/ST service tags",
+    "E24, E25 frame rectangles",
+    "E27, E28 revision clouds",
+    "E19 10-inch line tag"
+  ],
+  "restart_point": "Page 47 Region 13 persisted. Next is Region 14 (y 4578-6043). Region 14 must check H_BOT_6868 and the bottom edge ink at x 5455-5474 and 6509-6513 (frame material), and confirm the header continuation."
+}

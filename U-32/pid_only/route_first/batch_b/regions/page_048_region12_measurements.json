@@ -1,0 +1,39 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 12,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [2826, 2891, 4175, 3508],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP_AND_3X_TOP_ZOOM; endpoint bboxes are visual ESTIMATES",
+  "measurement_basis": "Edge ink-run scans on native grayscale (threshold <128) for the four region edges, a 1:1 crop and a 3x zoom of the top band. Endpoint bboxes are visual estimates (ESTIMATE). Coordinates are absolute page pixels.",
+  "endpoints": [
+    {"endpoint_id": "P48-R12-E01", "measurement_status": "ESTIMATE", "bbox_px": [3246, 3066, 3281, 3101], "binding": "page-48 flag 26 (local)"},
+    {"endpoint_id": "P48-R12-E02", "measurement_status": "ESTIMATE", "bbox_px": [3571, 3106, 3604, 3131], "binding": "page-48 flag 59 (local)"},
+    {"endpoint_id": "P48-R12-E03", "measurement_status": "ESTIMATE", "bbox_px": [3326, 3081, 3586, 3113], "binding": "2\"-CD-3204265-AA51"},
+    {"endpoint_id": "P48-R12-E04", "measurement_status": "ESTIMATE", "bbox_px": [3586, 2931, 3656, 3026], "binding": "3/4 inch branch (CD-3204265 leg)"},
+    {"endpoint_id": "P48-R12-E05", "measurement_status": "ESTIMATE", "bbox_px": [3616, 3001, 3656, 3091], "binding": "free-draining note (text)"},
+    {"endpoint_id": "P48-R12-E06", "measurement_status": "ESTIMATE", "bbox_px": [3781, 3096, 3816, 3131], "binding": "page-48 flag 59 (local)"},
+    {"endpoint_id": "P48-R12-E07", "measurement_status": "ESTIMATE", "bbox_px": [3851, 3071, 4071, 3113], "binding": "2\"-CD-3204261-AA51"},
+    {"endpoint_id": "P48-R12-E08", "measurement_status": "ESTIMATE", "bbox_px": [3816, 2936, 3856, 2996], "binding": "3/4 inch branch (CD-3204261 leg)"},
+    {"endpoint_id": "P48-R12-E09", "measurement_status": "ESTIMATE", "bbox_px": [4021, 3006, 4056, 3036], "binding": "page-48 flag 26 (local)"},
+    {"endpoint_id": "P48-R12-E10", "measurement_status": "ESTIMATE", "bbox_px": [3956, 3122, 4175, 3157], "binding": "off-sheet connector 32-50-043 (upper)"},
+    {"endpoint_id": "P48-R12-E11", "measurement_status": "ESTIMATE", "bbox_px": [3956, 3231, 4175, 3266], "binding": "off-sheet connector 32-50-043 (lower)"},
+    {"endpoint_id": "P48-R12-E12", "measurement_status": "ESTIMATE", "bbox_px": [3956, 3316, 4175, 3351], "binding": "off-sheet connector 32-50-044"},
+    {"endpoint_id": "P48-R12-E13", "measurement_status": "ESTIMATE", "bbox_px": [3096, 3116, 3196, 3136], "binding": "NOTE 6 (annotation)"},
+    {"endpoint_id": "P48-R12-E14", "measurement_status": "ESTIMATE", "bbox_px": [3116, 3226, 3226, 3246], "binding": "NOTE 6 (annotation)"},
+    {"endpoint_id": "P48-R12-E15", "measurement_status": "ESTIMATE", "bbox_px": [3120, 2891, 3145, 2910], "binding": "dashed corner (unassigned)"},
+    {"endpoint_id": "P48-R12-E16", "measurement_status": "ESTIMATE", "bbox_px": [2826, 3480, 4175, 3508], "binding": "frame (annotation only)"}
+  ],
+  "edge_checks": {
+    "left_x2826_runs_y": [2895, 2904, 3141, 3332, 3482, 3506],
+    "right_x4174_runs_y": [3482, 3506],
+    "top_y2891_runs_x": [3129, 3263, 3332, 3347, 3420, 3429, 3435, 3448, 3462, 3487, 3491, 3495, 3501, 3512, 3582, 3590, 3798, 4031, 4044],
+    "bottom_y3507_runs_x": [2826],
+    "notes": [
+      "Left-edge dashed run at about y 3248 is missed by the threshold scan; recorded as a visual candidate (H_LEFT_2826_3248).",
+      "Top-edge runs at 3347, 3420-3512 cluster, 3590 and 4044 are valve-body or text strokes (zoomed), not separate contacts.",
+      "Bottom-edge run at x 2826 is the frame corner, not a process contact.",
+      "Right-edge x 4174 has no process run; the off-sheet connectors end near x 4175 and are not handoffs."
+    ]
+  }
+}

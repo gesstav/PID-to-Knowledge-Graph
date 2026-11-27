@@ -1,0 +1,51 @@
+{
+  "page": 23,
+  "drawing_number": "222-32-50-019",
+  "native_image": "work/U-32/rebuild/pages/page_23/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-019 (OCR conf 75, title block bottom right)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-019",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-019. The title block reads 01990-32-50-019, which is a conflict and is recorded separately. The 222-* form was not confirmed in the title block."
+  },
+  "targeted_regions": [
+    {"id": "P23_SL_001", "purpose": "equipment_tag_32-SL-001", "bbox": [0.31, 0.0734, 0.342, 0.0801]},
+    {"id": "P23_E_003", "purpose": "equipment_tag_32-E-003", "bbox": [0.5971, 0.0721, 0.6265, 0.0788]},
+    {"id": "P23_E_004", "purpose": "equipment_tag_32-E-004", "bbox": [0.7126, 0.0724, 0.742, 0.0791]},
+    {"id": "P23_V_003", "purpose": "equipment_tag_32-V-003", "bbox": [0.4132, 0.3119, 0.4439, 0.3184]},
+    {"id": "P23_E_009", "purpose": "equipment_tag_32-E-009", "bbox": [0.7947, 0.5157, 0.8121, 0.5204]},
+    {"id": "P23_E_013", "purpose": "equipment_tag_32-E-013", "bbox": [0.7951, 0.4952, 0.8121, 0.5]},
+    {"id": "P23_E_002", "purpose": "equipment_tag_32-E-002", "bbox": [0.0776, 0.482, 0.0951, 0.4869]},
+    {"id": "P23_Z_002", "purpose": "equipment_tag_32-Z-002", "bbox": [0.5049, 0.5362, 0.5224, 0.5409]},
+    {"id": "P23_PSV_303", "purpose": "equipment_tag_32-PSV-303", "bbox": [0.8839, 0.6683, 0.9071, 0.6729]},
+    {"id": "P23_CALL_E002", "purpose": "callout_WATER_TO_32-E-002", "bbox": [0.0557, 0.4819, 0.0951, 0.4869]},
+    {"id": "P23_CALL_E013", "purpose": "callout_WATER_TO_32-E-013", "bbox": [0.7731, 0.4952, 0.8121, 0.5]},
+    {"id": "P23_CALL_E009", "purpose": "callout_WATER_TO_32-E-009", "bbox": [0.7728, 0.5158, 0.8121, 0.5204]},
+    {"id": "P23_CALL_E010", "purpose": "callout_WATER_TO_32-E-010", "bbox": [0.7735, 0.3324, 0.8121, 0.3371]},
+    {"id": "P23_TB_DWG", "purpose": "title_block_drawing_number", "bbox": [0.8462, 0.9743, 0.876, 0.9786]},
+    {"id": "P23_DETAIL_REFS", "purpose": "DETAIL_and_SEE_callouts", "bbox": [0.5494, 0.298, 0.5716, 0.3026]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P23-E-SL-001", "category": "equipment", "kind": "equipment_tag", "tag": "32-SL-001", "source_regions": ["P23_SL_001"], "bbox": [0.31, 0.0734, 0.342, 0.0801], "confidence": 0.78, "review_status": "SOURCE_REVIEWED", "evidence_note": "Title label '32-SL-001' (STEAM VENT & SILENCER), OCR conf 78."},
+    {"id": "P23-E-E-003", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-003", "source_regions": ["P23_E_003"], "bbox": [0.5971, 0.0721, 0.6265, 0.0788], "confidence": 0.86, "review_status": "SOURCE_REVIEWED", "evidence_note": "Title label '32-E-003' (LBG STEAM GENERATOR), OCR conf 86."},
+    {"id": "P23-E-E-004", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-004", "source_regions": ["P23_E_004"], "bbox": [0.7126, 0.0724, 0.742, 0.0791], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Title label '32-E-004' (BFW PREHEATER), OCR conf 85."},
+    {"id": "P23-E-V-003", "category": "equipment", "kind": "equipment_tag", "tag": "32-V-003", "source_regions": ["P23_V_003"], "bbox": [0.4132, 0.3119, 0.4439, 0.3184], "confidence": 0.87, "review_status": "SOURCE_REVIEWED", "evidence_note": "Title label '32-V-003' (HIGH PRESSURE STEAM SEPARATOR), OCR conf 87."},
+    {"id": "P23-E-E-009", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-009", "source_regions": ["P23_E_009"], "bbox": [0.7947, 0.5157, 0.8121, 0.5204], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag beside the WATER TO 32-E-009 callout, OCR conf 89. A second 32-E-009 instance exists at y 0.4316 and is not used."},
+    {"id": "P23-E-E-013", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-013", "source_regions": ["P23_E_013"], "bbox": [0.7951, 0.4952, 0.8121, 0.5], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag beside the WATER TO 32-E-013 callout, OCR conf 89."},
+    {"id": "P23-E-E-002", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-002", "source_regions": ["P23_E_002"], "bbox": [0.0776, 0.482, 0.0951, 0.4869], "confidence": 0.89, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag in the WATER TO 32-E-002 callout at the left edge, OCR conf 89. Its drawing location is not established."},
+    {"id": "P23-E-Z-002", "category": "equipment", "kind": "equipment_tag", "tag": "32-Z-002", "source_regions": ["P23_Z_002"], "bbox": [0.5049, 0.5362, 0.5224, 0.5409], "confidence": 0.86, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-Z-002' near the lower centre, OCR conf 86."},
+    {"id": "P23-E-PSV-303", "category": "equipment", "kind": "equipment_tag", "tag": "32-PSV-303", "source_regions": ["P23_PSV_303"], "bbox": [0.8839, 0.6683, 0.9071, 0.6729], "confidence": 0.77, "review_status": "SOURCE_REVIEWED", "evidence_note": "Safety valve tag '32-PSV-303' at the lower right, OCR conf 77. Its note states that it is safety critical."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P23-C-WATER-TO-E002", "direction": "unknown", "other_drawing": "unresolved", "other_item": "WATER TO 32-E-002 callout", "line_identifier": "unresolved", "source_regions": ["P23_CALL_E002"], "bbox": [0.0557, 0.4819, 0.0951, 0.4869], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'WATER TO 32-E-002' (OCR 'WATER', 'TO', '32-E-002' all matched). The line and far-end drawing are not identified."},
+    {"id": "P23-C-WATER-TO-E013", "direction": "unknown", "other_drawing": "unresolved", "other_item": "WATER TO 32-E-013 callout", "line_identifier": "unresolved", "source_regions": ["P23_CALL_E013"], "bbox": [0.7731, 0.4952, 0.8121, 0.5], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'WATER TO 32-E-013' (OCR confirmed). The line is not traced."},
+    {"id": "P23-C-WATER-TO-E009", "direction": "unknown", "other_drawing": "unresolved", "other_item": "WATER TO 32-E-009 callout", "line_identifier": "unresolved", "source_regions": ["P23_CALL_E009"], "bbox": [0.7728, 0.5158, 0.8121, 0.5204], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'WATER TO 32-E-009' (OCR confirmed). The line is not traced."},
+    {"id": "P23-C-WATER-TO-E010", "direction": "unknown", "other_drawing": "unresolved", "other_item": "WATER TO 32-E-010 callout", "line_identifier": "unresolved", "source_regions": ["P23_CALL_E010"], "bbox": [0.7735, 0.3324, 0.8121, 0.3371], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'WATER TO 32-E-010' (OCR confirmed). 32-E-010 is in the candidate extraction. The line is not traced."}
+  ],
+  "unresolved_routes": [
+    {"id": "P23-U001-HP-STEAM-AND-BFW-MANIFOLDS", "kind": "process", "visible_path_evidence": "Multiple OCR-visible line labels (for example 6in-MQP-3201903-DA22, 2in-BD-3201901-DA22, 24in-HB-3201918-DA22) run across the separator, LBG and BFW equipment. Routes were not traced to defensible endpoints.", "source_regions": ["P23_V_003", "P23_E_003", "P23_E_004"], "blocking_reason": "needs-coordinate-review: route continuity, shared manifold versus serial flow, and direction are not established. No bbox was estimated for the routes."},
+    {"id": "P23-U002-DETAIL-AND-SEE-REFERENCES", "kind": "process", "visible_path_evidence": "OCR-confirmed DETAIL, DETAILS and SEE callouts (for example 'SEE DETAIL' near 32-E-003 and the 01990-00-50-001 reference) point to other views.", "source_regions": ["P23_DETAIL_REFS"], "blocking_reason": "needs-coordinate-review: the referenced detail views are not in this review. No continuity is inferred."},
+    {"id": "P23-U003-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "Instrument tags (for example FT, FC, LT, PIC) are visible around the separator and LBG steam generator. OCR found them only partially, and signal paths were not traced.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal connectivity and instrument-to-line relationships are not established."},
+    {"id": "P23-U004-UTILITY-LINE-TERMINATIONS", "kind": "utility", "visible_path_evidence": "Callouts 'STEAM/WATER FROM' and 'PHOSPHATE FROM' are OCR-visible at the right and left edges, and the line termination for each callout was not confirmed.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the far end of each utility line is not established. No connectivity is inferred."}
+  ]
+}

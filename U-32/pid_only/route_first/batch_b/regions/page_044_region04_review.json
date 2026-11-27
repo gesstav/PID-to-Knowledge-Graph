@@ -1,0 +1,152 @@
+{
+  "page": 44,
+  "drawing_number": "222-32-50-038",
+  "native_image": "work/U-32/rebuild/pages/page_44/page.png",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "region": "Region 4: 32-V-004 / 32-C-007 areas",
+  "graph_approved": false,
+  "topology_approved": false,
+  "page_level_status": "REGION_PROVISIONAL_NOT_APPROVED",
+  "reconciliation_notes": [
+    "Region 4 is provisional and not approved. Cross-region matching is deferred to the page-44 reconciliation pass.",
+    "The extraction boxes for 32-C-007 and 32-V-004 are not drawn equipment on this sheet. The 32-C-007 box is the text of an inbound connector label reading FROM 32-C-007. The 32-V-004 and 32-V-004#2 boxes are General Note 8 and connector text. No drawn 32-V-004 vessel symbol was found in Region 4. They are not treated as native vessel endpoints.",
+    "Region 3 handoffs UR-R3-01 to UR-R3-06 (15A/B suction west, 15A/B discharge north, vent toward BF51) are not connected here. Region 4 does not show explicit continuity to them in the drawing geometry.",
+    "The 2-inch LP blowdown line near native y 2976 to 2999 shares a y band with the Region 3 suction line near y 2998. No continuity is asserted between them.",
+    "Region 1 and Region 2 were not modified. Region 3 was not modified."
+  ],
+  "targeted_regions": [
+    {
+      "id": "P44_R4_LEFT_C007_V004",
+      "purpose": "Left band with the 32-C-007 inbound connector label, the 6-inch PL-3203703-BF51 line, and the HP blowdown connector for 32-V-004.",
+      "bbox": [0.0, 0.29989, 0.12, 0.65998],
+      "native_crop_px": [0, 1061, 600, 2335]
+    },
+    {
+      "id": "P44_R4_MIDBAND_BF51",
+      "purpose": "Uncovered band between Region 1 and Region 3 holding the BF51 6-inch descent, the HP blowdown run, and the 3/4-inch bowtie and valve area.",
+      "bbox": [0.12, 0.47993, 0.38, 0.65998],
+      "native_crop_px": [600, 1698, 1900, 2335]
+    },
+    {
+      "id": "P44_R4_LEFT_LOWER_LP_BLOWDOWN",
+      "purpose": "Lower-left band with the LP blowdown connector and its 2-inch BD-3203807 run, plus the west end of the Region 3 suction band.",
+      "bbox": [0.0, 0.65998, 0.38, 0.94997],
+      "native_crop_px": [0, 2335, 1900, 3361]
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P44R4-OPC-C007",
+      "kind": "off_page_connector",
+      "bbox": [0.038, 0.3273, 0.0798, 0.33889],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Inbound connector label 32-50-037 / FROM 32-C-007 at the left margin. The native ink fit is clipped at x 399 by the measurement window, so the right edge may be slightly short."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "kind": "off_page_connector",
+      "bbox": [0.038, 0.6043, 0.0798, 0.61447],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Connector 32-50-020 HKGO HP steam generator blowdown to 32-V-004 at the left margin. The native ink fit is clipped at x 399 by the measurement window."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "kind": "off_page_connector",
+      "bbox": [0.038, 0.84115, 0.0798, 0.84765],
+      "bbox_provenance": "native_object",
+      "tag_bbox": null,
+      "tag_bbox_provenance": "not_separated",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Connector 32-50-020 HKGO LP steam generator blowdown to 32-V-004 at the left margin. The native ink fit is clipped at x 399 by the measurement window."
+    }
+  ],
+  "off_page_connectors": [
+    {
+      "id": "P44R4-OPC-C007",
+      "direction": "in",
+      "other_drawing": "32-C-007 (the label text names the source; the partner sheet is not stated)",
+      "other_item": "32-C-007",
+      "line_identifier": "6-PL-3203703-BF51",
+      "source_regions": ["P44_R4_LEFT_C007_V004"],
+      "bbox": [0.038, 0.3273, 0.0798, 0.33889],
+      "bbox_provenance": "native_object",
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads FROM 32-C-007, which is explicit textual direction. The 6-inch line runs east to about x 1540 and turns south. The far end at the BF51 header is not located in Region 4."
+    },
+    {
+      "id": "P44R4-OPC-HPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "32-V-004",
+      "line_identifier": "2-BD-3203808-AA22",
+      "source_regions": ["P44_R4_LEFT_C007_V004"],
+      "bbox": [0.038, 0.6043, 0.0798, 0.61447],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads TO 32-V-004. Its direction relative to this sheet is not shown, so it is kept as unknown. 32-V-004 is not drawn in Region 4."
+    },
+    {
+      "id": "P44R4-OPC-LPBD",
+      "direction": "unknown",
+      "other_drawing": "not identified on this sheet",
+      "other_item": "32-V-004",
+      "line_identifier": "2-BD-3203807-AA22",
+      "source_regions": ["P44_R4_LEFT_LOWER_LP_BLOWDOWN"],
+      "bbox": [0.038, 0.84115, 0.0798, 0.84765],
+      "bbox_provenance": "native_object",
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "The label reads TO 32-V-004. The line runs east to about x 2330 and turns north. Its end is not located in Region 4 and direction is not shown."
+    }
+  ],
+  "signals_traced": [],
+  "routes": [],
+  "unresolved_routes": [
+    {
+      "id": "UR-R4-01-C007-BF51",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-C007 (FROM 32-C-007), the 6-inch PL-3203703-BF51 line runs east to about x 1540, turns south, and meets a horizontal solid/dashed double line near native y 1985 to 1995.",
+      "source_regions": ["P44_R4_LEFT_C007_V004", "P44_R4_MIDBAND_BF51"],
+      "blocking_reason": "The header continues beyond Region 4 toward the BF51 header area. Its far end and any branch are not located in this region. Reconcile on the page-44 pass."
+    },
+    {
+      "id": "UR-R4-02-HPBD-TO-V004",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-HPBD, the 2-BD-3203808-AA22 line runs east to a NOTE 8 valve/FS symbol near x 1280, then north to a 3/4-inch bowtie, valve 32-Z-004, and the double line near y 1990.",
+      "source_regions": ["P44_R4_LEFT_C007_V004", "P44_R4_MIDBAND_BF51"],
+      "blocking_reason": "The NOTE 8 valve/FS, the 3/4-inch bowtie, and valve 32-Z-004 were not native-measured as endpoints. The destination 32-V-004 is not drawn here. No complete route is defensible."
+    },
+    {
+      "id": "UR-R4-03-LPBD-TO-V004",
+      "kind": "process",
+      "visible_path_evidence": "From connector P44R4-OPC-LPBD, the 2-BD-3203807-AA22 line runs east to about x 2330 and turns north.",
+      "source_regions": ["P44_R4_LEFT_LOWER_LP_BLOWDOWN"],
+      "blocking_reason": "The north-turn destination is not located in Region 4. It may run into the Region 3 band near y 2976 to 2999, but no explicit continuity is shown. Not connected."
+    },
+    {
+      "id": "UR-R4-04-R3-VENT-TO-BF51",
+      "kind": "process",
+      "visible_path_evidence": "The 3/4-inch vent valves VE-03806 and VE-03807 with a 6-inch vertical run near x 2950 to 3000 and y 2000 to 2360 are visible at the Region 3 handoff.",
+      "source_regions": ["P44_R4_MIDBAND_BF51", "P44_R3_PUMPS"],
+      "blocking_reason": "The vent valves were not native-measured as endpoints in this pass. The continuation toward the BF51 header is not drawn as explicit continuity. Matches Region 3 UR-R3 vent handoffs. Not connected."
+    },
+    {
+      "id": "UR-R4-05-R3-SUCTION-WEST",
+      "kind": "process",
+      "visible_path_evidence": "The Region 3 suction route for 32-P-015A/B leaves west, near the y 2998 band, which lies inside P44_R4_LEFT_LOWER_LP_BLOWDOWN.",
+      "source_regions": ["P44_R4_LEFT_LOWER_LP_BLOWDOWN", "P44_R3_PUMPS"],
+      "blocking_reason": "Region 4 did not confirm a line identifier or continuity for this route at y 2998. It was not connected to the LP blowdown connector. Reconcile with Region 1 and Region 3 on the page-44 pass."
+    }
+  ]
+}

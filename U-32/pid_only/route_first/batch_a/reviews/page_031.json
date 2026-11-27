@@ -1,0 +1,28 @@
+{
+  "page": 31,
+  "drawing_number": "222-32-50-025",
+  "native_image": "work/U-32/rebuild/pages/page_31/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-025 (visual reading; OCR only partially confirms with DWG token conf 73)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-025",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-025. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-025."
+  },
+  "targeted_regions": [
+    {"id": "P31_C_003", "purpose": "equipment_tag_32-C-003_upper_left", "bbox": [0.0551, 0.1740, 0.0725, 0.1786]},
+    {"id": "P31_E_005B", "purpose": "equipment_tag_32-E-005B_centre_left", "bbox": [0.2207, 0.7101, 0.2542, 0.7168]},
+    {"id": "P31_C_004", "purpose": "equipment_tag_32-C-004_right_centre", "bbox": [0.7954, 0.4259, 0.8128, 0.4306]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P31-E-C-003", "category": "equipment", "kind": "equipment_tag", "tag": "32-C-003", "source_regions": ["P31_C_003"], "bbox": [0.0551, 0.1740, 0.0725, 0.1786], "confidence": 0.88, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-C-003' (OCR conf 88) at the upper left. Its visible process lines are not traced to defensible endpoints."},
+    {"id": "P31-E-E-005B", "category": "equipment", "kind": "equipment_tag", "tag": "32-E-005B", "source_regions": ["P31_E_005B"], "bbox": [0.2207, 0.7101, 0.2542, 0.7168], "confidence": 0.76, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-E-005B' (OCR conf 76) at the centre left. Its inlet and outlet routes are not traced."},
+    {"id": "P31-E-C-004", "category": "equipment", "kind": "equipment_tag", "tag": "32-C-004", "source_regions": ["P31_C_004"], "bbox": [0.7954, 0.4259, 0.8128, 0.4306], "confidence": 0.83, "review_status": "SOURCE_REVIEWED", "evidence_note": "Equipment tag '32-C-004' (OCR conf 83) at the right centre. Its visible process lines are not traced to defensible endpoints."}
+  ],
+  "routes": [],
+  "off_page_connectors": [],
+  "unresolved_routes": [
+    {"id": "P31-U001-E005A-E005B-PAIR", "kind": "process", "visible_path_evidence": "Exchanger 32-E-005A (OCR conf 64, below the endpoint threshold) is visibly drawn alongside 32-E-005B (conf 76). Their shared or serial arrangement is not confirmed.", "source_regions": ["P31_E_005B"], "blocking_reason": "needs-coordinate-review: the 32-E-005A reading is below the endpoint threshold, so no bbox was measured. Manifold versus serial flow and direction are not established."},
+    {"id": "P31-U002-V016-PROCESS-VALVE", "kind": "process", "visible_path_evidence": "Valve tag 32-V-016 is visible (OCR conf 68, below the endpoint threshold) on a process line.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the valve tag is below the endpoint threshold, so no bbox was measured. Its upstream and downstream connections are not traced."},
+    {"id": "P31-U003-PSV-309-RELIEF", "kind": "signal", "visible_path_evidence": "A relief valve tag PSV-309 is visible at a relief location. OCR confidence is 40, so the reading is unusable.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the tag reading is unusable at conf 40, so no endpoint or bbox is recorded."},
+    {"id": "P31-U004-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-025. OCR only partially confirms it (DWG token conf 73), and the canonical source identity is 222-32-50-025.", "source_regions": [], "blocking_reason": "Identifier conflict recorded only. 01990-32-50-025 and 222-32-50-025 are not treated as equivalent."}
+  ]
+}

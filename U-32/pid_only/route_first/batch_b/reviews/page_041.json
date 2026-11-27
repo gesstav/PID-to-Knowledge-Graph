@@ -1,0 +1,200 @@
+{
+  "page": 41,
+  "drawing_number": "222-32-50-035",
+  "native_image": "work/U-32/rebuild/pages/page_41/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-035 (CAD FILE NAME and DWG REPLACEMENT block, visual reading at overview scale; not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-035",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-035. The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-035."
+  },
+  "targeted_regions": [
+    {
+      "id": "P41_RD201",
+      "purpose": "rupture_disk_RD-201_and_1.5in_LS-3203507-AA22_stub",
+      "bbox": [0.694, 0.6652, 0.72, 0.7022]
+    },
+    {
+      "id": "P41_PUMP_FLAG_ROW",
+      "purpose": "12in_PL-3203504-BF51_and_32-50-041_32-50-036_32-50-052_flags_right_of_vessel",
+      "bbox": [0.66, 0.5379, 0.86, 0.7926]
+    },
+    {
+      "id": "P41_LOW_MID_LOOPS",
+      "purpose": "TT_TI_232_238_222_and_LC_LAX_loops_and_IS_659_lower_vessel_region",
+      "bbox": [0.38, 0.5944, 0.6, 0.9343]
+    },
+    {
+      "id": "P41_VESSEL_32C005",
+      "purpose": "fractionator_32-C-005_outline_for_nozzle_context",
+      "bbox": [0.38, 0.1416, 0.45, 0.9343]
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P41-E-RD-201",
+      "category": "component",
+      "kind": "rupture_disk_tag",
+      "tag": "RD 201",
+      "source_regions": ["P41_RD201"],
+      "bbox": [0.7004, 0.677, 0.712, 0.6933],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 201 circle on the 1.5 inch LS-3203507-AA22 stub. The bbox is the native ring measured by circle fit (centre 3531, 2420; r 29; ring ink 1.0), normalised by the raster size. The tag text is not the object."
+    },
+    {
+      "id": "P41-E-32-C-005",
+      "category": "equipment",
+      "kind": "column_fractionator",
+      "tag": "32-C-005",
+      "source_regions": ["P41_VESSEL_32C005"],
+      "bbox": [0.387, 0.1546, 0.4336, 0.9088],
+      "confidence": 0.8,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Fractionator 32-C-005 outline. The bbox is read at overview scale and is not native-measured. Its nozzles are not bound to specific routes on this sheet, so no route uses it as an endpoint."
+    },
+    {
+      "id": "P41-E-32-P-014A-B",
+      "category": "equipment",
+      "kind": "pump_pair",
+      "tag": "32-P-014A/B",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.75957, 0.58123, 0.83036, 0.59206],
+      "confidence": 0.75,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Pump pair named by the 32-50-041 flags on the 12 inch line and the pump shutdown signal. The pump symbol is not native-measured, and the pump A and B instances are not bound to a symbol, so no route uses it as an endpoint."
+    }
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {
+      "id": "P41-C-32-50-039-IN",
+      "direction": "in",
+      "other_drawing": "32-50-039 (reciprocal sheet not paired)",
+      "other_item": "32-E-009 return",
+      "line_identifier": "32-50-039 RETURN FROM 32-E-009",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7808, 0.5088, 0.8496, 0.5335],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Flag label text at the upper-right of the process column. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    },
+    {
+      "id": "P41-C-32-50-037-OUT",
+      "direction": "out",
+      "other_drawing": "32-50-037 (reciprocal sheet not paired)",
+      "other_item": "LV-202 signal",
+      "line_identifier": "32-50-037 SIGNAL TO LV-202",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7989, 0.4348, 0.8492, 0.4493],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Signal flag for LV-202 on the dashed signal line. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    },
+    {
+      "id": "P41-C-32-50-041-PUMP-SHUTDOWN",
+      "direction": "out",
+      "other_drawing": "32-50-041 (reciprocal sheet not paired)",
+      "other_item": "32-P-014A/B pump shutdown",
+      "line_identifier": "32-50-041 PUMP SHUTDOWN TO 32-P-014A/B",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7989, 0.3921, 0.8492, 0.4078],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Pump shutdown signal flag. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    },
+    {
+      "id": "P41-C-32-50-041-BPA",
+      "direction": "out",
+      "other_drawing": "32-50-041 (reciprocal sheet not paired)",
+      "other_item": "32-P-014A/B BPA",
+      "line_identifier": "12in PL-3203504-BF51 32-50-041 BPA TO 32-P-014A/B",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7989, 0.3564, 0.8492, 0.3739],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "BPA flag on the 12 inch PL-3203504-BF51 line. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    },
+    {
+      "id": "P41-C-32-50-036-FC205",
+      "direction": "out",
+      "other_drawing": "32-50-036 (reciprocal sheet not paired)",
+      "other_item": "FC-205 signal",
+      "line_identifier": "32-50-036 SIGNAL TO FC-205",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7989, 0.2818, 0.8492, 0.2978],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "Signal flag for FC-205 on the dashed signal line. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    },
+    {
+      "id": "P41-C-32-50-052-IN",
+      "direction": "in",
+      "other_drawing": "32-50-052 (reciprocal sheet not paired)",
+      "other_item": "32-E-022 A/B MPA return",
+      "line_identifier": "10in PL-3205208-BA51 32-50-052 MPA RETURN FROM 32-E-022 A/B",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "bbox": [0.7989, 0.5971, 0.8492, 0.6158],
+      "confidence": 0.7,
+      "review_status": "UNRESOLVED",
+      "evidence_note": "MPA return flag on the 10 inch PL-3205208-BA51 line. The flag outline is not native-measured, and the reciprocal sheet is not established."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P41-U001-RD201-1IN5-STUB-TO-NOTE15",
+      "kind": "process",
+      "visible_path_evidence": "The 1.5 inch LS-3203507-AA22 line leaves RD 201 and runs right through a valve, a bleed/instrument stub and a check-type valve, then ends at a boxed reference marked 15.",
+      "source_regions": ["P41_RD201", "P41_PUMP_FLAG_ROW"],
+      "blocking_reason": "unresolved: the terminal box 15 is a numbered note reference (note 15, PSV-222 tie-in location), not a drawing-backed equipment or line endpoint. The downstream connection is not established, and the valve and bleed sequence is not bound to a second endpoint."
+    },
+    {
+      "id": "P41-U002-12IN-BF51-TO-32-50-041-BPA",
+      "kind": "process",
+      "visible_path_evidence": "The 12 inch PL-3203504-BF51 line runs right on a dashed double-line pattern to the 32-50-041 BPA flag.",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "blocking_reason": "unresolved: the line leaves the sheet at the 32-50-041 flag. Reciprocal pairing with the 32-P-014A/B sheet is not established, and the upstream source is not traced on this sheet."
+    },
+    {
+      "id": "P41-U003-10IN-BA51-TO-32-50-052-MPA-RETURN",
+      "kind": "process",
+      "visible_path_evidence": "The 10 inch PL-3205208-BA51 line runs right, turns up, and ends at the 32-50-052 MPA return flag.",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "blocking_reason": "unresolved: the route leaves the sheet at the 32-50-052 flag. Reciprocal pairing is not established, and the upstream 32-E-022 A/B link is not traced on this sheet."
+    },
+    {
+      "id": "P41-U004-3IN-PW-AA53-VERTICAL-HEADER",
+      "kind": "process",
+      "visible_path_evidence": "A 3 inch PW-3203541-AA53 vertical run is shown at the lower-left of the fractionator and runs down out of the sheet.",
+      "source_regions": ["P41_LOW_MID_LOOPS"],
+      "blocking_reason": "unresolved: the run leaves the sheet with no visible endpoint, and no connector flag is bound to it on this sheet."
+    },
+    {
+      "id": "P41-U005-SIGNAL-TT232-TI232",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed loop joins TT 232 and TI 232 at the upper-left of the lower column region.",
+      "source_regions": ["P41_LOW_MID_LOOPS"],
+      "blocking_reason": "unresolved: the dashed loop has no arrowhead or orientation mark, so no MEASURES or CONTROLS direction is shown. Connectivity is not a physical route."
+    },
+    {
+      "id": "P41-U006-SIGNAL-TT238-TI238",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed loop joins TT 238 and TI 238 at the mid-left of the lower column region.",
+      "source_regions": ["P41_LOW_MID_LOOPS"],
+      "blocking_reason": "unresolved: no arrowhead or orientation mark is shown on the dashed loop, so the signal direction is unknown."
+    },
+    {
+      "id": "P41-U007-SIGNAL-TT222-TI222",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed loop joins TT 222 and TI 222 at the lower-left of the column, near the bottom head.",
+      "source_regions": ["P41_LOW_MID_LOOPS"],
+      "blocking_reason": "unresolved: no arrowhead or orientation mark is shown, so the signal direction is unknown."
+    },
+    {
+      "id": "P41-U008-GPF-SIGNAL-JSLL-006",
+      "kind": "signal",
+      "visible_path_evidence": "A dashed GPF SIGNAL line runs left into the IS 756 diamond with an arrowhead at the IS 756 end, from a SS diamond at the right.",
+      "source_regions": ["P41_PUMP_FLAG_ROW"],
+      "blocking_reason": "unresolved: the SS diamond and IS 756 symbol are not native-measured, so no endpoint can be bound. The arrowhead orientation is recorded but cannot support a directed relationship without measured endpoints."
+    }
+  ]
+}

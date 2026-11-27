@@ -1,0 +1,33 @@
+{
+  "page": 29,
+  "drawing_number": "222-32-50-023",
+  "native_image": "work/U-32/rebuild/pages/page_29/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-023 (visual reading; OCR prefix '01990-32' conf 81, remaining digits not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-023",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-023 (source_page 3). The title-block reading is recorded as a conflicting identifier only and is not treated as equivalent to 222-32-50-023."
+  },
+  "targeted_regions": [
+    {"id": "P29_PK_003", "purpose": "equipment_tag_32-PK-003_centre_top", "bbox": [0.3302, 0.1197, 0.3633, 0.1263]},
+    {"id": "P29_MX_006", "purpose": "equipment_tag_32-MX-006_centre_top", "bbox": [0.4995, 0.1199, 0.5328, 0.1263]},
+    {"id": "P29_P_030", "purpose": "equipment_header_32-P-030_pump_dosing_top_right", "bbox": [0.6836, 0.1202, 0.7128, 0.1266]},
+    {"id": "P29_AC_305", "purpose": "callout_AC-305_lower_left", "bbox": [0.0562, 0.9266, 0.0694, 0.9312]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P29-E-PK-003", "category": "equipment", "kind": "equipment_tag", "tag": "32-PK-003", "source_regions": ["P29_PK_003"], "bbox": [0.3302, 0.1197, 0.3633, 0.1263], "confidence": 0.81, "review_status": "SOURCE_REVIEWED", "evidence_note": "Injection package label '32-PK-003' (OCR conf 81) at the top of the enclosure. Its visible lines are not traced to defensible endpoints."},
+    {"id": "P29-E-MX-006", "category": "equipment", "kind": "equipment_tag", "tag": "32-MX-006", "source_regions": ["P29_MX_006"], "bbox": [0.4995, 0.1199, 0.5328, 0.1263], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "Mixer label '32-MX-006' (OCR conf 85) at the top centre. Its inlet and outlet routes are not traced."},
+    {"id": "P29-E-P-030", "category": "equipment", "kind": "equipment_tag", "tag": "32-P-030", "source_regions": ["P29_P_030"], "bbox": [0.6836, 0.1202, 0.7128, 0.1266], "confidence": 0.70, "review_status": "SOURCE_REVIEWED", "evidence_note": "Pump label '32-P-030' (OCR conf 70, at the endpoint threshold). The A/B suffixes are not separately confirmed by OCR, and the individual pump routes are not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P29-C-AC-305", "direction": "unknown", "other_drawing": "unresolved", "other_item": "AC-305", "line_identifier": "dashed CONTROL CAPACITY line, lower left", "source_regions": ["P29_AC_305"], "bbox": [0.0562, 0.9266, 0.0694, 0.9312], "confidence": 0.72, "review_status": "SOURCE_REVIEWED", "evidence_note": "Callout 'AC-305' (OCR conf 72) at the lower left on the CONTROL CAPACITY line. The far-end drawing is not mapped in source_map, and the line is not traced to its far end. Direction is unknown."}
+  ],
+  "unresolved_routes": [
+    {"id": "P29-U001-TK010-PROCESS-LINES", "kind": "process", "visible_path_evidence": "Storage tank 32-TK-010 (tag OCR conf 66, below the endpoint threshold) has visible process lines to the 32-PK-003 package and the 32-MX-006 mixer. Continuity from the tank to these items is not confirmed by OCR-measured endpoints.", "source_regions": ["P29_PK_003", "P29_MX_006"], "blocking_reason": "needs-coordinate-review: the TK-010 tag is below the endpoint threshold, so no bbox was measured. Route continuity, shared manifold versus serial flow, and direction are not established."},
+    {"id": "P29-U002-P030-PUMP-ROUTES", "kind": "process", "visible_path_evidence": "Pump header 32-P-030 (conf 70) at the top right has visible process lines toward the mixer and injection package.", "source_regions": ["P29_P_030"], "blocking_reason": "needs-coordinate-review: the A/B pump suffixes and per-pump routes are not confirmed. Manifold versus serial flow and direction are not established."},
+    {"id": "P29-U003-LP-PK-003-PACKAGE", "kind": "utility", "visible_path_evidence": "Package label 32-LP-PK-003 is visible at conf 63 (below the endpoint threshold), at the lower centre.", "source_regions": [], "blocking_reason": "needs-coordinate-review: the label is below the endpoint threshold, no bbox was measured, and its connections are not traced."},
+    {"id": "P29-U004-CONTROL-CAPACITY-LINE", "kind": "signal", "visible_path_evidence": "A dashed CONTROL CAPACITY line runs along the lower left, tied to the AC-305 callout.", "source_regions": ["P29_AC_305"], "blocking_reason": "needs-coordinate-review: the far end of the signal path and its termination are not established."},
+    {"id": "P29-U005-PUMP-SIGNALS", "kind": "signal", "visible_path_evidence": "Visible instrument and control tags are near the pump header. Their OCR reads are below the endpoint threshold.", "source_regions": ["P29_P_030"], "blocking_reason": "needs-coordinate-review: the signal endpoints and tag readings are not confirmed at the endpoint threshold."},
+    {"id": "P29-U006-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-023. Its prefix is OCR-read at conf 81, and the canonical source identity is 222-32-50-023 (source_page 3).", "source_regions": [], "blocking_reason": "Identifier conflict recorded only. 01990-32-50-023 and 222-32-50-023 are not treated as equivalent."}
+  ]
+}

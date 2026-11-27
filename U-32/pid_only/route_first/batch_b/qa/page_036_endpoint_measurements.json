@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "page": 36,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 36 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-030.pdf",
+    "title_block_drawing_number": "222-32-50-030",
+    "title_block_evidence": "Read visually from the native title block: AF DWG N° 222-32-50-030, CAD file 222-32-50-030, DWG REPLACEMENT 01990-32-50-030. The replacement number is kept separate; equivalence is not asserted.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_36/page.png",
+    "width_px": 18823,
+    "height_px": 13244,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "outline": "Bounding box snapped to the strong ink edges of the object (dark-pixel fraction over each edge span), then checked visually against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance."
+  },
+  "endpoints": [
+    {
+      "id": "P36-E-E-036",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [2929, 3345, 3917, 3789],
+      "tag_bbox": null,
+      "note": "Coil shell; all four edges are strong ink (fraction 1.0)."
+    },
+    {
+      "id": "P36-E-ELEMENT-36",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3256, 4394, 3586, 4616],
+      "tag_bbox": null,
+      "note": "Electric element enclosing the element symbol (min edge fraction 0.77)."
+    },
+    {
+      "id": "P36-E-TEM504-36",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3946, 3694, 4166, 3914],
+      "tag_bbox": null,
+      "note": "TEM 504 instrument circle. Ring fit centre (4056, 3804), radius 110 px; ring-ink fraction 1.0 at r 108-110. The tag text is not the object."
+    }
+  ],
+  "route_geometry": [
+    {
+      "route_id": "P36-R001-SHELL-LOOP-TO-ELEMENT",
+      "continuity": "CONFIRMED",
+      "continuity_evidence": "Native pixel check: the left vertical from the coil shell to the horizontal run has ink on 98% of rows between y 3780 and 4507 at x about 2991. The horizontal run at y 4500-4506 is inked from x 3010 to 3250. The right vertical at x 3857-3864 and the right horizontal at y 4501-4507 are inked, so the loop is continuous."
+    }
+  ],
+  "connector_measurements": []
+}

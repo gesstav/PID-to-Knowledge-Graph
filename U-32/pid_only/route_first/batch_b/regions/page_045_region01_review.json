@@ -1,0 +1,66 @@
+{
+ "page": 45,
+ "drawing_number": "222-32-50-039",
+ "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 1: top-left HP steam/BFW inlet and two-phase line (native raster upper-left quadrant)",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "PENDING_RECONCILIATION",
+ "reconciliation_notes": "Only the 32-50-019 off-page flag and TW 613 were native-measured in this region. The 6-inch HS line, PSV-204A/B, PT/TT/PI/TI 220/244 and the remaining routes are not yet traced to endpoints and stay unresolved. Routes that leave the region must be reconciled with Regions 2-4 before any page-level gate.",
+ "targeted_regions": [
+  {
+   "id": "P45_R1_HP_INLET",
+   "purpose": "HP steam/BFW inlet from off-page flag 32-50-019 along 6-inch HS line to the two-phase flow leg, with TW 613 and 220/244 instrument bubbles at left",
+   "bbox": [0.0, 0.0, 0.5, 0.4]
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "P45R1-OPC-32-50-019",
+   "category": "connector",
+   "kind": "off_page_flag",
+   "tag": "32-50-019",
+   "source_regions": ["P45_R1_HP_INLET"],
+   "bbox": [0.0524, 0.37599, 0.0922, 0.38447],
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Pentagon off-page flag object. Its label text (HP STEAM/BFW TO 32-V-003) sits below the outline and is not part of the object geometry. The flag's partner sheet is not identified in this region; the partner is unresolved."
+  },
+  {
+   "id": "P45R1-TW-613",
+   "category": "instrument",
+   "kind": "thermowell",
+   "tag": "TW 613",
+   "source_regions": ["P45_R1_HP_INLET"],
+   "bbox": [0.1466, 0.18432, 0.1574, 0.20044],
+   "confidence": 0.7,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Circular thermowell bubble on the two-phase leg. The circle is native-measured; attachment to the line is not separately traced in this pass."
+  }
+ ],
+ "off_page_connectors": [
+  {
+   "id": "P45R1-OPC-32-50-019",
+   "tag": "32-50-019",
+   "partner_sheet": "UNRESOLVED",
+   "status": "PARTNER_UNRESOLVED",
+   "evidence_note": "Flag reads HP STEAM/BFW TO 32-V-003. Partner page is not identified from this region's drawing evidence."
+  }
+ ],
+ "routes": [],
+ "unresolved_routes": [
+  {
+   "id": "UR-P45-R1-01",
+   "from": "P45R1-OPC-32-50-019",
+   "to": "UNRESOLVED",
+   "reason": "Line from off-page flag 32-50-019 along 6-inch-HS-3203930 to the two-phase leg is visible but its downstream endpoint was not traced in this region; continuity with Region 2/3 is unconfirmed."
+  },
+  {
+   "id": "UR-P45-R1-02",
+   "from": "P45R1-TW-613",
+   "to": "UNRESOLVED",
+   "reason": "Thermowell attachment to the two-phase leg is not separately traced in this pass."
+  }
+ ]
+}

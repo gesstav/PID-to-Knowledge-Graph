@@ -1,0 +1,2951 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    44
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 44,
+      "drawing_number": "222-32-50-038",
+      "canonical_drawing": "222-32-50-038",
+      "page_state": "PARTIAL_ADMISSION",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 58,
+        "signals": 6,
+        "connectors": 19,
+        "endpoints": 75,
+        "endpoints_complete_provenance": 62,
+        "unresolved_routes": 37,
+        "candidate_edges": 23,
+        "admitted_edges": 15,
+        "rejected_edges": 0,
+        "unresolved_edges": 8
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [
+          "P44R2-JCT-J6",
+          "P44R2-NOZ-MB4IN",
+          "P44R2-NOZ-TOP6IN",
+          "P44R2-PSE-202A",
+          "P44R2-PSE-202B",
+          "P44R2-TAP-PG258",
+          "P44R2-TAP-PG259",
+          "P44R3-NOZ-015A-DIS2",
+          "P44R3-NOZ-015A-SUC4",
+          "P44R3-NOZ-015B-DIS2",
+          "P44R3-NOZ-015B-SUC4",
+          "P44R3-V-015A",
+          "P44R3-V-015B"
+        ],
+        "spatial_unmeasured_connectors": [
+          "P44R2-OPC-5-LS8IN"
+        ],
+        "identifier": [],
+        "connectors_unpaired": [
+          "P44R1-OPC-34-L",
+          "P44R1-OPC-34-R",
+          "P44R1-OPC-54",
+          "P44R1-OPC-59",
+          "P44R2-OPC-46-MB",
+          "P44R2-OPC-5-LS8IN",
+          "P44R2-OPC-54-HDO3852",
+          "P44R4-OPC-C007",
+          "P44R4-OPC-HPBD",
+          "P44R4-OPC-LPBD",
+          "P44R5-OPC-01",
+          "P44R5-OPC-02",
+          "P44R5-OPC-03",
+          "P44R5-OPC-04",
+          "P44R5-OPC-05",
+          "P44R5-OPC-06",
+          "P44R5-OPC-07",
+          "P44R5-OPC-08",
+          "P44R5-OPC-09"
+        ]
+      },
+      "edges": [
+        {
+          "route_id": "P44R1-RT-01-BD-3203810",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-PSE-203A",
+          "to": "P44R1-OPC-34-L",
+          "stored_candidate_order": [
+            "P44R1-PSE-203A",
+            "P44R1-OPC-34-L"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R1-OPC-34-L: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "continuity not confirmed: UNCONFIRMED_SEGMENT_ONLY"
+          ],
+          "provenance": {
+            "line_identifier": "6-BD-3203810-AA52",
+            "service": "steam-out/blowdown (PEAK=263 C-PP)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this branch. 'SLOPE' notes describe line slope only.",
+            "confidence": 0.8,
+            "evidence_note": "Complete within this region from the PSE-203A junction to the boxed 34 connector. The far side is not identified on this sheet and is not inferred.",
+            "endpoints": [
+              {
+                "id": "P44R1-PSE-203A",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "PSE-203A",
+                "bbox": [
+                  1775,
+                  1272,
+                  1805,
+                  1302
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Relief valve X-symbol on the 6-inch BD branch. The PSE-203A label box is a tag box and is not the object.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.355,
+                  0.35953,
+                  0.361,
+                  0.368
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-OPC-34-L",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  1772,
+                  820,
+                  1804,
+                  852
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed '34' connector at the top of the 6-inch BD-3203810 branch. The partner sheet is not stated on this drawing, so it is not inferred.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.3544,
+                  0.23177,
+                  0.3608,
+                  0.24081
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-02-BD-3203811",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-PSE-203B",
+          "to": "P44R1-OPC-34-R",
+          "stored_candidate_order": [
+            "P44R1-PSE-203B",
+            "P44R1-OPC-34-R"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R1-OPC-34-R: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "continuity not confirmed: UNCONFIRMED_SEGMENT_ONLY"
+          ],
+          "provenance": {
+            "line_identifier": "6-BD-3203811-AA52",
+            "service": "steam-out/blowdown (PEAK=263 C-PP)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this branch.",
+            "confidence": 0.8,
+            "evidence_note": "Complete within this region from the PSE-203B junction to the boxed 34 connector. The far side is not identified on this sheet and is not inferred.",
+            "endpoints": [
+              {
+                "id": "P44R1-PSE-203B",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "PSE-203B",
+                "bbox": [
+                  2072,
+                  1272,
+                  2102,
+                  1302
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Relief valve X-symbol on the second 6-inch BD branch. The PSE-203B label box is a tag box and is not the object.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4144,
+                  0.35953,
+                  0.4204,
+                  0.368
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-OPC-34-R",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  2072,
+                  820,
+                  2104,
+                  852
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Boxed '34' connector at the top of the 6-inch BD-3203811 branch. The partner sheet is not stated on this drawing, so it is not inferred.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.4144,
+                  0.23177,
+                  0.4208,
+                  0.24081
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-03-PSE-A-SUPPLY",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-JCT-6in-3803-A",
+          "to": "P44R1-PSE-203A",
+          "stored_candidate_order": [
+            "P44R1-JCT-6in-3803-A",
+            "P44R1-PSE-203A"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "6-PL-3203803-BF51 (branch)",
+            "service": "relief supply (PSE-203A)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this branch.",
+            "confidence": 0.75,
+            "evidence_note": "Complete within this region from the 3803 header junction to the PSE-203A junction. Supply direction is not stated.",
+            "endpoints": [
+              {
+                "id": "P44R1-JCT-6in-3803-A",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "6-PL-3203803-BF51",
+                "bbox": [
+                  1775,
+                  1421,
+                  1805,
+                  1451
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSO/FP valve that feeds PSE-203A.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.355,
+                  0.40164,
+                  0.361,
+                  0.41012
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PSE-203A",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "PSE-203A",
+                "bbox": [
+                  1775,
+                  1272,
+                  1805,
+                  1302
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Relief valve X-symbol on the 6-inch BD branch. The PSE-203A label box is a tag box and is not the object.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.355,
+                  0.35953,
+                  0.361,
+                  0.368
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-04-PSE-B-SUPPLY",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-JCT-6in-3803-B",
+          "to": "P44R1-PSE-203B",
+          "stored_candidate_order": [
+            "P44R1-JCT-6in-3803-B",
+            "P44R1-PSE-203B"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "6-PL-3203803-BF51 (branch)",
+            "service": "relief supply (PSE-203B)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No flow arrowhead on this branch.",
+            "confidence": 0.75,
+            "evidence_note": "Complete within this region from the 3803 header junction to the PSE-203B junction. Supply direction is not stated.",
+            "endpoints": [
+              {
+                "id": "P44R1-JCT-6in-3803-B",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "6-PL-3203803-BF51",
+                "bbox": [
+                  2073,
+                  1421,
+                  2103,
+                  1451
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSC/FP valve that feeds PSE-203B.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4146,
+                  0.40164,
+                  0.4206,
+                  0.41012
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PSE-203B",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "PSE-203B",
+                "bbox": [
+                  2072,
+                  1272,
+                  2102,
+                  1302
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Relief valve X-symbol on the second 6-inch BD branch. The PSE-203B label box is a tag box and is not the object.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4144,
+                  0.35953,
+                  0.4204,
+                  0.368
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-05-4in-3827",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-TOP-JCT-3827",
+          "to": "P44R1-BOT-JCT-3827",
+          "stored_candidate_order": [
+            "P44R1-TOP-JCT-3827",
+            "P44R1-BOT-JCT-3827"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "continuity not confirmed: UNCONFIRMED_SEGMENT_ONLY"
+          ],
+          "provenance": {
+            "line_identifier": "4-PL-3203827-BF51",
+            "service": "process (351 C-ST)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Check-valve symbol does not establish the drawn flow direction for this segment.",
+            "confidence": 0.75,
+            "evidence_note": "Complete within this region between the top header and the bottom 3801 junction.",
+            "endpoints": [
+              {
+                "id": "P44R1-TOP-JCT-3827",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203827-BF51",
+                "bbox": [
+                  2147,
+                  541,
+                  2167,
+                  561
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Where the 3827 vertical meets the top 4-inch header.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4294,
+                  0.15291,
+                  0.4334,
+                  0.15856
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-BOT-JCT-3827",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203801-BF51",
+                "bbox": [
+                  2147,
+                  1589,
+                  2167,
+                  1609
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Where the 3827 vertical meets the bottom 4-inch 3801 line.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.4294,
+                  0.44912,
+                  0.4334,
+                  0.45478
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-06-PT212-TAP",
+          "page": 44,
+          "type": "MEASURES",
+          "declared_type": "MEASURES",
+          "from": "P44R1-TAP-PT212",
+          "to": "P44R1-PT-212",
+          "stored_candidate_order": [
+            "P44R1-PT-212",
+            "P44R1-TAP-PT212"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown; no SHOWN orientation"
+          ],
+          "provenance": {
+            "line_identifier": "TWO-PHASE",
+            "service": "process tap for pressure measurement",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No direction applies to the tap.",
+            "confidence": 0.75,
+            "evidence_note": "Tap is explicit in this region. The TWO-PHASE line's continuation is UR-11.",
+            "endpoints": [
+              {
+                "id": "P44R1-TAP-PT212",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "TWO-PHASE line",
+                "bbox": [
+                  953,
+                  696,
+                  963,
+                  706
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short stub from the TWO-PHASE line to PT 212.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.1906,
+                  0.19672,
+                  0.1926,
+                  0.19955
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PT-212",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PT 212",
+                "bbox": [
+                  930,
+                  612,
+                  986,
+                  668
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.186,
+                  0.17298,
+                  0.1972,
+                  0.18881
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-07-TT220-TAP",
+          "page": 44,
+          "type": "MEASURES",
+          "declared_type": "MEASURES",
+          "from": "P44R1-TAP-TT220",
+          "to": "P44R1-TT-220",
+          "stored_candidate_order": [
+            "P44R1-TT-220",
+            "P44R1-TAP-TT220"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown; no SHOWN orientation"
+          ],
+          "provenance": {
+            "line_identifier": "TWO-PHASE",
+            "service": "process tap for temperature measurement",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No direction applies to the tap.",
+            "confidence": 0.75,
+            "evidence_note": "Tap is explicit in this region.",
+            "endpoints": [
+              {
+                "id": "P44R1-TAP-TT220",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "TWO-PHASE line",
+                "bbox": [
+                  1070,
+                  696,
+                  1080,
+                  706
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Short stub from the TWO-PHASE line to TT 220.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.214,
+                  0.19672,
+                  0.216,
+                  0.19955
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-TT-220",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TT 220",
+                "bbox": [
+                  1046,
+                  612,
+                  1102,
+                  668
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.2092,
+                  0.17298,
+                  0.2204,
+                  0.18881
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-08-TT221-TAP",
+          "page": 44,
+          "type": "MEASURES",
+          "declared_type": "MEASURES",
+          "from": "P44R1-TAP-TT221",
+          "to": "P44R1-TT-221",
+          "stored_candidate_order": [
+            "P44R1-TT-221",
+            "P44R1-TAP-TT221"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown; no SHOWN orientation"
+          ],
+          "provenance": {
+            "line_identifier": "4-PL top header",
+            "service": "process tap for temperature measurement",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No direction applies to the tap.",
+            "confidence": 0.8,
+            "evidence_note": "Tap is explicit in this region. The signal leaving TT 221 is UR-08.",
+            "endpoints": [
+              {
+                "id": "P44R1-TAP-TT221",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL top header",
+                "bbox": [
+                  1775,
+                  541,
+                  1795,
+                  561
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Stub from the top 4-inch header up to TT 221.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.355,
+                  0.15291,
+                  0.359,
+                  0.15856
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-TT-221",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TT 221",
+                "bbox": [
+                  1755,
+                  454,
+                  1813,
+                  512
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.351,
+                  0.12832,
+                  0.3626,
+                  0.14471
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-09-PG256-TAP",
+          "page": 44,
+          "type": "MEASURES",
+          "declared_type": "MEASURES",
+          "from": "P44R1-TAP-PG256",
+          "to": "P44R1-PG-256",
+          "stored_candidate_order": [
+            "P44R1-PG-256",
+            "P44R1-TAP-PG256"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown; no SHOWN orientation"
+          ],
+          "provenance": {
+            "line_identifier": "dashed loop (line identifier not shown on the stub)",
+            "service": "process tap for pressure gauge",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No direction applies to the tap.",
+            "confidence": 0.75,
+            "evidence_note": "Tap is explicit in this region.",
+            "endpoints": [
+              {
+                "id": "P44R1-TAP-PG256",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "dashed loop",
+                "bbox": [
+                  1623,
+                  771,
+                  1633,
+                  781
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Stub from the dashed loop line to PG 256.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3246,
+                  0.21792,
+                  0.3266,
+                  0.22075
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PG-256",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PG 256",
+                "bbox": [
+                  1536,
+                  748,
+                  1592,
+                  804
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Gauge bubble with tag inside.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3072,
+                  0.21142,
+                  0.3184,
+                  0.22725
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-RT-10-PG257-TAP",
+          "page": 44,
+          "type": "MEASURES",
+          "declared_type": "MEASURES",
+          "from": "P44R1-TAP-PG257",
+          "to": "P44R1-PG-257",
+          "stored_candidate_order": [
+            "P44R1-PG-257",
+            "P44R1-TAP-PG257"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "UNRESOLVED",
+          "semantic_status": "UNRESOLVED",
+          "rejected_reasons": [],
+          "unresolved_reasons": [
+            "MEASURES direction unknown; no SHOWN orientation"
+          ],
+          "provenance": {
+            "line_identifier": "dashed loop (line identifier not shown on the stub)",
+            "service": "process tap for pressure gauge",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No direction applies to the tap.",
+            "confidence": 0.75,
+            "evidence_note": "Tap is explicit in this region.",
+            "endpoints": [
+              {
+                "id": "P44R1-TAP-PG257",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "dashed loop",
+                "bbox": [
+                  1623,
+                  1267,
+                  1633,
+                  1277
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Stub from the dashed loop line to PG 257.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3246,
+                  0.35811,
+                  0.3266,
+                  0.36094
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PG-257",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PG 257",
+                "bbox": [
+                  1536,
+                  1244,
+                  1592,
+                  1300
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Gauge bubble with tag inside.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.3072,
+                  0.35161,
+                  0.3184,
+                  0.36744
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-SG-01-PT212-PI212",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-PT-212",
+          "to": "P44R1-PI-212",
+          "stored_candidate_order": [
+            "P44R1-PT-212",
+            "P44R1-PI-212"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "not labelled on this sheet",
+            "service": "instrument link (transmitter to local indicator)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No arrowhead on the link.",
+            "confidence": 0.75,
+            "evidence_note": "Non-directional instrument link. Recorded as CONNECTED_TO. No signal function is inferred.",
+            "endpoints": [
+              {
+                "id": "P44R1-PT-212",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PT 212",
+                "bbox": [
+                  930,
+                  612,
+                  986,
+                  668
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.186,
+                  0.17298,
+                  0.1972,
+                  0.18881
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-PI-212",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PI 212",
+                "bbox": [
+                  930,
+                  514,
+                  986,
+                  570
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Square-in-circle indicator linked above PT 212.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.186,
+                  0.14528,
+                  0.1972,
+                  0.16111
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R1-SG-02-TT220-TI220",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R1-TT-220",
+          "to": "P44R1-TI-220",
+          "stored_candidate_order": [
+            "P44R1-TT-220",
+            "P44R1-TI-220"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "not labelled on this sheet",
+            "service": "instrument link (transmitter to local indicator)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No arrowhead on the link.",
+            "confidence": 0.75,
+            "evidence_note": "Non-directional instrument link. Recorded as CONNECTED_TO. No signal function is inferred.",
+            "endpoints": [
+              {
+                "id": "P44R1-TT-220",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TT 220",
+                "bbox": [
+                  1046,
+                  612,
+                  1102,
+                  668
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.2092,
+                  0.17298,
+                  0.2204,
+                  0.18881
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R1-TI-220",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TI 220",
+                "bbox": [
+                  1046,
+                  514,
+                  1102,
+                  570
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R1_HP_SG"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Square-in-circle indicator linked above TT 220.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.2092,
+                  0.14528,
+                  0.2204,
+                  0.16111
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-01-TAP-3883",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-01",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-01"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-01: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203883-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-01",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1172,
+                  4109,
+                  1204
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.3313,
+                  0.8218,
+                  0.3403
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-02-TAP-3884",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-02",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-02"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-02: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203884-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-02",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1340,
+                  4110,
+                  1375
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.3787,
+                  0.822,
+                  0.3886
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-03-TAP-3885",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-03",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-03"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-03: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203885-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-03",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1477,
+                  4111,
+                  1507
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.4175,
+                  0.8222,
+                  0.4259
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-04-TAP-3886",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-04",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-04"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-04: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203886-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-04",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1582,
+                  4111,
+                  1612
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.4471,
+                  0.8222,
+                  0.4556
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-05-TAP-3887",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-05",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-05"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-05: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203887-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-05",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1671,
+                  4111,
+                  1700
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.4723,
+                  0.8222,
+                  0.4805
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-06-TAP-3888",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-06",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-06"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-06: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203888-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-06",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1745,
+                  4111,
+                  1780
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.4932,
+                  0.8222,
+                  0.5031
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-07-TAP-3889",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-VERT",
+          "to": "P44R5-OPC-07",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-VERT",
+            "P44R5-OPC-07"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-07: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "2-PL-3203889-BF51",
+            "service": "not stated (line tag suffix -ST as printed)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Flag shows only its number. No FROM/TO text and no line arrowhead on this tap.",
+            "confidence": 0.75,
+            "evidence_note": "Native-measured valve and flag. Service is not stated beyond the line tag.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-VERT",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 vertical",
+                "bbox": [
+                  3855,
+                  1180,
+                  3868,
+                  1472
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.771,
+                  0.3335,
+                  0.7736,
+                  0.4161
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-07",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3900,
+                  1821,
+                  4111,
+                  1856
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.78,
+                  0.5147,
+                  0.8222,
+                  0.5246
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-08-BA51-BASE-TO-3547",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BA51-BASE",
+          "to": "P44R5-EP-3547-UP",
+          "stored_candidate_order": [
+            "P44R5-EP-BA51-BASE",
+            "P44R5-EP-3547-UP"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "4-PL-3203845-BA51 (base turn; tag on x 3547 run not read)",
+            "service": "not stated",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No arrowhead on the horizontal.",
+            "confidence": 0.7,
+            "evidence_note": "Both endpoints are native-measured. The horizontal is traced visually and its ink extent is not separately measured.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BA51-BASE",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203845-BA51 base",
+                "bbox": [
+                  3850,
+                  1455,
+                  3880,
+                  1485
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bottom of the BA51 vertical where the header turns west toward the x 3547 run.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.77,
+                  0.4112,
+                  0.776,
+                  0.4197
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-EP-3547-UP",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-inch run at x 3547, y 1470",
+                "bbox": [
+                  3546,
+                  1455,
+                  3560,
+                  1485
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_UPPER_FLAG_TAPS"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Junction on the 4-inch vertical at x 3547. The run continues north into Region 2 and is not connected here.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7092,
+                  0.4112,
+                  0.712,
+                  0.4197
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-09-3806-TO-32-50-039",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-3547-LO",
+          "to": "P44R5-OPC-09",
+          "stored_candidate_order": [
+            "P44R5-EP-3547-LO",
+            "P44R5-OPC-09"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded",
+            "connector P44R5-OPC-09: local attachment only; cross-sheet partner not asserted"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "4-PL-3203806-BA51 (186C-ST)",
+            "service": "not stated (tag suffix -ST as printed); connector text reads HKGO TO 32-E-037",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Connector text reads TO 32-E-037. No arrowhead on the 4-inch line itself.",
+            "confidence": 0.8,
+            "evidence_note": "Both endpoints and the connector are native-measured. Line direction is taken only from the connector text.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-3547-LO",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "4-PL-3203806-BA51 turn at x 3547",
+                "bbox": [
+                  3543,
+                  2540,
+                  3560,
+                  2567
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Lower turn where the 4-inch run turns east as 4-PL-3203806-BA51 toward connector 32-50-039.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7086,
+                  0.7179,
+                  0.712,
+                  0.7256
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-OPC-09",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": null,
+                "tag": null,
+                "bbox": [
+                  3908,
+                  2545,
+                  4117,
+                  2580
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": true,
+                "off_sheet_boundary": false,
+                "evidence_note": "Text reads HKGO TO 32-E-037, which is explicit outbound direction. The 4-inch line tag and the TO text are measured separately from the flag geometry.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": null,
+                "tag_bbox": null,
+                "label_bbox": [
+                  0.7816,
+                  0.7193,
+                  0.8234,
+                  0.7292
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-10-BF51-SPINE-TO-PG",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-BF51-SPINE",
+          "to": "P44R5-EP-PG-REUSED",
+          "stored_candidate_order": [
+            "P44R5-EP-BF51-SPINE",
+            "P44R5-EP-PG-REUSED"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "BF51 spine horizontal y 2350 (tag not read)",
+            "service": "not stated",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No arrowhead on the horizontal or tap.",
+            "confidence": 0.7,
+            "evidence_note": "Endpoints and the valve are native-measured. The check valve and horizontal extent are visual only.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-BF51-SPINE",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "component",
+                "tag": "BF51 spine elbow at y 2350",
+                "bbox": [
+                  3780,
+                  2335,
+                  3801,
+                  2361
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Elbow where the BF51 spine meets the west horizontal at y 2350. The spine is a dashed double line and its vertical extent was not ink-measured.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.756,
+                  0.66,
+                  0.7602,
+                  0.6673
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-EP-PG-REUSED",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "PG REUSED",
+                "bbox": [
+                  3696,
+                  2262,
+                  3746,
+                  2312
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Circle PG bubble tapped below the BF51 horizontal at x about 3720.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7392,
+                  0.6393,
+                  0.7492,
+                  0.6535
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        },
+        {
+          "route_id": "P44R5-RT-SG-01-TI224-TT224",
+          "page": 44,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P44R5-EP-TI-224",
+          "to": "P44R5-EP-TT-224",
+          "stored_candidate_order": [
+            "P44R5-EP-TI-224",
+            "P44R5-EP-TT-224"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "instrument link TI-224 to TT-224 (dashed)",
+            "service": "instrument tags TI 224 / TT 224; no service text beyond tags",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "Dashed link carries no arrowhead.",
+            "confidence": 0.75,
+            "evidence_note": "Both bubbles are native-measured. Only the tag-level CONNECTED_TO link is recorded; no signal function is inferred.",
+            "endpoints": [
+              {
+                "id": "P44R5-EP-TI-224",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TI 224",
+                "bbox": [
+                  3592,
+                  2372,
+                  3651,
+                  2434
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Bubble with function letters TI over 224. Connected to TT-224 by a dashed instrument link.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7184,
+                  0.6704,
+                  0.7302,
+                  0.688
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P44R5-EP-TT-224",
+                "page": 44,
+                "drawing": "222-32-50-038",
+                "category": "instrument",
+                "tag": "TT 224",
+                "bbox": [
+                  3592,
+                  2466,
+                  3650,
+                  2532
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P44_R5_LOWER_BF51_TI_PG_3806"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Circle bubble with TT over 224. Its tap to the 4-inch 3806 line at x about 3621 is not separately measured.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.7184,
+                  0.697,
+                  0.73,
+                  0.7157
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "derived_edges": [],
+      "admitted_nodes": [
+        {
+          "id": "P44R1-JCT-6in-3803-A",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "6-PL-3203803-BF51",
+          "bbox": [
+            1775,
+            1421,
+            1805,
+            1451
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSO/FP valve that feeds PSE-203A.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.355,
+            0.40164,
+            0.361,
+            0.41012
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-JCT-6in-3803-B",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "6-PL-3203803-BF51",
+          "bbox": [
+            2073,
+            1421,
+            2103,
+            1451
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Vertical branch meets the 6-inch 3803 header at this point, below the CSC/FP valve that feeds PSE-203B.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4146,
+            0.40164,
+            0.4206,
+            0.41012
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-PI-212",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "PI 212",
+          "bbox": [
+            930,
+            514,
+            986,
+            570
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Square-in-circle indicator linked above PT 212.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.186,
+            0.14528,
+            0.1972,
+            0.16111
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-PSE-203A",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "PSE-203A",
+          "bbox": [
+            1775,
+            1272,
+            1805,
+            1302
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Relief valve X-symbol on the 6-inch BD branch. The PSE-203A label box is a tag box and is not the object.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.355,
+            0.35953,
+            0.361,
+            0.368
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-PSE-203B",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "PSE-203B",
+          "bbox": [
+            2072,
+            1272,
+            2102,
+            1302
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Relief valve X-symbol on the second 6-inch BD branch. The PSE-203B label box is a tag box and is not the object.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.4144,
+            0.35953,
+            0.4204,
+            0.368
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-PT-212",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "PT 212",
+          "bbox": [
+            930,
+            612,
+            986,
+            668
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.186,
+            0.17298,
+            0.1972,
+            0.18881
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-TI-220",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "TI 220",
+          "bbox": [
+            1046,
+            514,
+            1102,
+            570
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Square-in-circle indicator linked above TT 220.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.2092,
+            0.14528,
+            0.2204,
+            0.16111
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R1-TT-220",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "TT 220",
+          "bbox": [
+            1046,
+            612,
+            1102,
+            668
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R1_HP_SG"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Bubble with tag inside; the tag and the object are the same box.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.2092,
+            0.17298,
+            0.2204,
+            0.18881
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-3547-LO",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "4-PL-3203806-BA51 turn at x 3547",
+          "bbox": [
+            3543,
+            2540,
+            3560,
+            2567
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Lower turn where the 4-inch run turns east as 4-PL-3203806-BA51 toward connector 32-50-039.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7086,
+            0.7179,
+            0.712,
+            0.7256
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-3547-UP",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "4-inch run at x 3547, y 1470",
+          "bbox": [
+            3546,
+            1455,
+            3560,
+            1485
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Junction on the 4-inch vertical at x 3547. The run continues north into Region 2 and is not connected here.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7092,
+            0.4112,
+            0.712,
+            0.4197
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-BA51-BASE",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "4-PL-3203845-BA51 base",
+          "bbox": [
+            3850,
+            1455,
+            3880,
+            1485
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Bottom of the BA51 vertical where the header turns west toward the x 3547 run.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.77,
+            0.4112,
+            0.776,
+            0.4197
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-BA51-VERT",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "4-PL-3203845-BA51 vertical",
+          "bbox": [
+            3855,
+            1180,
+            3868,
+            1472
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Vertical 4-inch BA51 header run with the 2-inch tap valves. Native ink fit on x 3861. The top at the NC valve is outside this region (Region 2 handoff).",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.771,
+            0.3335,
+            0.7736,
+            0.4161
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-BF51-SPINE",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "component",
+          "tag": "BF51 spine elbow at y 2350",
+          "bbox": [
+            3780,
+            2335,
+            3801,
+            2361
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Elbow where the BF51 spine meets the west horizontal at y 2350. The spine is a dashed double line and its vertical extent was not ink-measured.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.756,
+            0.66,
+            0.7602,
+            0.6673
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-PG-REUSED",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "PG REUSED",
+          "bbox": [
+            3696,
+            2262,
+            3746,
+            2312
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Circle PG bubble tapped below the BF51 horizontal at x about 3720.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7392,
+            0.6393,
+            0.7492,
+            0.6535
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-TI-224",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "TI 224",
+          "bbox": [
+            3592,
+            2372,
+            3651,
+            2434
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Bubble with function letters TI over 224. Connected to TT-224 by a dashed instrument link.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7184,
+            0.6704,
+            0.7302,
+            0.688
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-EP-TT-224",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": "instrument",
+          "tag": "TT 224",
+          "bbox": [
+            3592,
+            2466,
+            3650,
+            2532
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Circle bubble with TT over 224. Its tap to the 4-inch 3806 line at x about 3621 is not separately measured.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.7184,
+            0.697,
+            0.73,
+            0.7157
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P44R5-OPC-01",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1172,
+            4109,
+            1204
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.3313,
+            0.8218,
+            0.3403
+          ]
+        },
+        {
+          "id": "P44R5-OPC-02",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1340,
+            4110,
+            1375
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.3787,
+            0.822,
+            0.3886
+          ]
+        },
+        {
+          "id": "P44R5-OPC-03",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1477,
+            4111,
+            1507
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.4175,
+            0.8222,
+            0.4259
+          ]
+        },
+        {
+          "id": "P44R5-OPC-04",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1582,
+            4111,
+            1612
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.4471,
+            0.8222,
+            0.4556
+          ]
+        },
+        {
+          "id": "P44R5-OPC-05",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1671,
+            4111,
+            1700
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.4723,
+            0.8222,
+            0.4805
+          ]
+        },
+        {
+          "id": "P44R5-OPC-06",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1745,
+            4111,
+            1780
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.4932,
+            0.8222,
+            0.5031
+          ]
+        },
+        {
+          "id": "P44R5-OPC-07",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3900,
+            1821,
+            4111,
+            1856
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_UPPER_FLAG_TAPS"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Off-page flag with explicit number and no FROM/TO text. Line tag sits above the flag and is not part of the connector geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.78,
+            0.5147,
+            0.8222,
+            0.5246
+          ]
+        },
+        {
+          "id": "P44R5-OPC-09",
+          "page": 44,
+          "drawing": "222-32-50-038",
+          "category": null,
+          "tag": null,
+          "bbox": [
+            3908,
+            2545,
+            4117,
+            2580
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P44_R5_LOWER_BF51_TI_PG_3806"
+          ],
+          "native_measured": true,
+          "off_page": true,
+          "off_sheet_boundary": false,
+          "evidence_note": "Text reads HKGO TO 32-E-037, which is explicit outbound direction. The 4-inch line tag and the TO text are measured separately from the flag geometry.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": null,
+          "tag_bbox": null,
+          "label_bbox": [
+            0.7816,
+            0.7193,
+            0.8234,
+            0.7292
+          ]
+        }
+      ]
+    }
+  ]
+}

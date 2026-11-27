@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 10,
+  "region_label": "Region 10 (row 4, column 1): pump 32-P-018A suction/discharge, distillate and sour-water connectors, EBV-202/203 dashed connectors",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [446, 5291, 2806, 7012],
+  "bounds_status": "REGION_BOUNDS_VISUAL_GRID_ESTIMATE; top handoffs x 1463/1702/2121/2503 and right handoffs y 5831/6265/6461 confirmed by native ink scan (threshold <128, dashed 6265 faint at x 2804-2806 value ~184)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Native edge ink scan for top/right handoffs; display crop (scale 0.55) for endpoint and route tracing; route-first, no junction or direction inferred without printed evidence.",
+  "plan_corrections": [
+    "Region 10 bounds per plan are [446,5291,2806,7012] (column 1, row 4). The checkpoint previously listed [2806,5291,5420,7012] by mistake; that is Region 11.",
+    "Region 8 bottom handoffs (2977, 3992, 4376) and Region 9 bottom handoffs (5510-7638) are NOT Region 10 handoffs; they belong to Region 11 and Region 12 respectively. Recorded in checkpoint handoff_label_correction."
+  ],
+  "process_metadata": {
+    "printed_connector_labels": ["32-50-042 DISTILLATE FROM 32-V-008", "32-50-042 SOUR WATER FROM DRUM 32-V-008", "32-50-042 FROM EBV-202", "32-50-042 FROM EBV-203"],
+    "printed_equipment": ["32-P-018A (NOTE 3)", "PG 881", "IS 759", "M (motor)"],
+    "printed_line_specs": ["3\"CL300 suction", "4\"CL300 discharge", "8\" line", "3/4\"-PL-3204323-AA52 (43C-NI)", "3/4\"-CD-3204327-AA51 (43C-NI)"],
+    "service_classification": "UNKNOWN (printed suffixes NI/43C-NI are printed text only; meaning not established)",
+    "section_assignment": "NOT_ASSIGNED",
+    "printed_title_candidate": "32-P-018A (NOTE 3) title is a printed candidate only; pump train/package membership not established",
+    "instrument_signal": "IS 759 with dashed signal to M is printed; instrument/loop class not established. Flag 59 identity not assigned.",
+    "apc_evidence": "NONE_IN_REGION",
+    "utility_offsite_evidence": "NONE_PRINTED_IN_REGION; 32-50-042 connectors are off-sheet continuations"
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R10-E01", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-042 DISTILLATE FROM 32-V-008", "bbox_px": [610, 5515, 1470, 5575], "binding": "UNIQUE", "note": "Off-sheet connector; repeats 32-50-042 identity elsewhere on page (Regions 7, 10). Not merged."},
+    {"endpoint_id": "P49-R10-E02", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-042 SOUR WATER FROM DRUM 32-V-008", "bbox_px": [610, 5630, 1712, 5695], "binding": "UNIQUE", "note": "Off-sheet connector; repeated identity not merged."},
+    {"endpoint_id": "P49-R10-E03", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-042 FROM EBV-202 (dashed)", "bbox_px": [615, 6255, 1010, 6320], "binding": "UNIQUE", "note": "Dashed off-sheet connector; repeated identity not merged."},
+    {"endpoint_id": "P49-R10-E04", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-042 FROM EBV-203 (dashed)", "bbox_px": [620, 6440, 1020, 6510], "binding": "UNIQUE", "note": "Dashed off-sheet connector; repeated identity not merged."},
+    {"endpoint_id": "P49-R10-E05", "kind": "ARROW_TERMINUS", "label": "DISTILLATE arrow terminus at 8-in vertical", "bbox_px": [1440, 5520, 1480, 5555], "binding": "TOUCHES_LINE_NO_JUNCTION", "note": "Arrowhead touches vertical line at x 1463; connectivity beyond touch not established."},
+    {"endpoint_id": "P49-R10-E06", "kind": "ARROW_TERMINUS", "label": "SOUR WATER arrow terminus at 6-in vertical", "bbox_px": [1685, 5630, 1725, 5665], "binding": "TOUCHES_LINE_NO_JUNCTION", "note": "Arrowhead touches vertical line at x 1702; connectivity beyond touch not established."},
+    {"endpoint_id": "P49-R10-E07", "kind": "DASHED_CONTACT", "label": "dashed three-way contact (EBV-202 dashed, vertical dashed to IS 759, horizontal)", "bbox_px": [1685, 6260, 1725, 6300], "binding": "AMBIGUOUS_NO_JUNCTION_EVIDENCE", "note": "Dashed lines meet near (1704,6282); no printed junction dot. Not treated as junction."},
+    {"endpoint_id": "P49-R10-E08", "kind": "INSTRUMENT_SYMBOL", "label": "IS 759 (diamond-in-square)", "bbox_px": [1877, 5700, 1990, 5818], "binding": "UNIQUE", "note": "Printed IS 759 symbol; class not established."},
+    {"endpoint_id": "P49-R10-E09", "kind": "EQUIPMENT_SYMBOL", "label": "M (motor)", "bbox_px": [2155, 5724, 2219, 5786], "binding": "UNIQUE", "note": "Printed motor tag M; associated pump drive is printed adjacency only."},
+    {"endpoint_id": "P49-R10-E10", "kind": "EQUIPMENT_TITLE", "label": "32-P-018A (NOTE 3)", "bbox_px": [1755, 5527, 2091, 5636], "binding": "UNIQUE", "note": "Printed title candidate; not an assigned package/train."},
+    {"endpoint_id": "P49-R10-E11", "kind": "EQUIPMENT", "label": "32-P-018A pump body", "bbox_px": [2120, 5515, 2250, 5650], "binding": "UNIQUE", "note": "Centrifugal pump symbol."},
+    {"endpoint_id": "P49-R10-E12", "kind": "NOZZLE_SIZE", "label": "3\"CL300 suction", "bbox_px": [2100, 5430, 2145, 5500], "binding": "UNIQUE", "note": "Suction nozzle; 3-in vs 6-in size transition at upper line not resolved."},
+    {"endpoint_id": "P49-R10-E13", "kind": "INSTRUMENT_TAP", "label": "PG 881", "bbox_px": [2355, 5380, 2440, 5475], "binding": "UNIQUE", "note": "Printed pressure gauge tag."},
+    {"endpoint_id": "P49-R10-E14", "kind": "NOZZLE_SIZE", "label": "4\"CL300 discharge", "bbox_px": [2240, 5515, 2345, 5550], "binding": "UNIQUE", "note": "Discharge nozzle."},
+    {"endpoint_id": "P49-R10-E15", "kind": "LINE_TERMINUS", "label": "8\" line terminus near pump discharge", "bbox_px": [2455, 5455, 2495, 5530], "binding": "AMBIGUOUS_TERMINUS", "note": "8-in line from top edge x 2503 ends near discharge/PG 881 tap; terminus versus nozzle not resolved."},
+    {"endpoint_id": "P49-R10-E16", "kind": "VALVE", "label": "valve on pump vent/drain branch", "bbox_px": [2295, 5655, 2340, 5700], "binding": "UNIQUE", "note": "Valve symbol; type not printed."},
+    {"endpoint_id": "P49-R10-E17", "kind": "VALVE", "label": "valve on pump discharge branch", "bbox_px": [2355, 5655, 2395, 5700], "binding": "UNIQUE", "note": "Valve symbol; type not printed."},
+    {"endpoint_id": "P49-R10-E18", "kind": "LINE_LABEL", "label": "3/4\"-PL-3204323-AA52 (43C-NI)", "bbox_px": [2340, 5785, 2800, 5840], "binding": "UNIQUE", "note": "Printed label; right-edge continuation at y 5831."},
+    {"endpoint_id": "P49-R10-E19", "kind": "FLAG", "label": "flag 59 (box at lower end of 3/4\"-CD-3204327-AA51)", "bbox_px": [2375, 6170, 2450, 6250], "binding": "UNIQUE", "note": "Flag 59 occurrence. Identity not assigned (Page 47 Flag 59 conflict remains open)."},
+    {"endpoint_id": "P49-R10-E20", "kind": "LINE_LABEL", "label": "3/4\"-CD-3204327-AA51 (43C-NI)", "bbox_px": [1890, 6155, 2350, 6215], "binding": "UNIQUE", "note": "Printed label for drain/CD line to flag 59."},
+    {"endpoint_id": "P49-R10-E21", "kind": "BOUNDARY_CONTINUATION", "label": "dashed EBV-202 continuation at right edge", "bbox_px": [2760, 6250, 2800, 6280], "binding": "UNIQUE", "note": "Dashed line at y ~6265; ink at x 2796-2800 threshold <128, faint at 2804."},
+    {"endpoint_id": "P49-R10-E22", "kind": "BOUNDARY_CONTINUATION", "label": "dashed EBV-203 continuation at right edge", "bbox_px": [2760, 6450, 2800, 6470], "binding": "UNIQUE", "note": "Dashed line at y 6461 (ink 6459-6462 at x 2804-2806)."},
+    {"endpoint_id": "P49-R10-E23", "kind": "BOUNDARY_CONTINUATION", "label": "3/4\" PL-3204323 continuation at right edge", "bbox_px": [2760, 5815, 2800, 5845], "binding": "UNIQUE", "note": "Line at y 5831 (ink 5829-5833 at x 2804-2806)."}
+  ],
+  "routes": [
+    {"route_id": "R10-01", "lines": ["8-in PL-3204204 vertical (top handoff x 1463)"], "from": "P49-R10-E01 (32-50-042 DISTILLATE FROM 32-V-008)", "to": "top handoff H_TOP_1463_5291 (Region 7 H_BOTTOM_1463_5291)", "status": "CONNECTOR_ARROW_TOUCHES_LINE_CONTINUES_UP", "semantic_relationship": "OFF_PAGE_CONTINUATION_CANDIDATE", "flow_evidence": "Arrowhead at E05 points into the vertical line; direction is the printed connector arrow only and is not used for FLOWS_TO without route confirmation. Relationship to the line above is CONNECTED_TO candidate only.", "passes": ["E05", "x 1463 top edge"], "service_metadata": {"service": "UNKNOWN", "size": "8-in", "spec": "PL-3204204 (as Region 7 printed)"}},
+    {"route_id": "R10-02", "lines": ["6-in PW-3204207 vertical (top handoff x 1702)"], "from": "P49-R10-E02 (32-50-042 SOUR WATER FROM DRUM 32-V-008)", "to": "top handoff H_TOP_1702_5291 (Region 7 H_BOTTOM_1702_5291)", "status": "CONNECTOR_ARROW_TOUCHES_LINE_CONTINUES_UP", "semantic_relationship": "OFF_PAGE_CONTINUATION_CANDIDATE", "flow_evidence": "Arrowhead at E06 touches vertical line; no direction beyond printed arrow. Not FLOWS_TO.", "passes": ["E06", "x 1702 top edge"], "service_metadata": {"service": "UNKNOWN", "size": "6-in", "spec": "PW-3204207 (as Region 7 printed)"}},
+    {"route_id": "R10-03", "lines": ["6-in PL-3204302 (top handoff x 2121)", "3\"CL300 suction branch"], "from": "top handoff H_TOP_2121_5291 (Region 7 H_BOTTOM_2121_5291)", "to": "P49-R10-E12 (3-in CL300 suction) and pump 32-P-018A (P49-R10-E11)", "status": "PHYSICAL_PATH_TO_PUMP_SUCTION_SIZE_TRANSITION", "semantic_relationship": "PUMP_SUCTION_CONNECTION_CANDIDATE", "flow_evidence": "No printed flow arrow on the suction run in region; 3-in reducer from 6-in line is printed size transition. Direction not inferred.", "passes": ["x 2121 top edge", "E12"], "service_metadata": {"service": "UNKNOWN", "size": "6-in to 3-in", "spec": "PL-3204302 (as Region 7)"}},
+    {"route_id": "R10-04", "lines": ["8-in vertical (top handoff x 2503)"], "from": "top handoff H_TOP_2503_5291 (Region 7 U09, unresolved; native continuous)", "to": "P49-R10-E15 (8-in line terminus) and PG 881 tap (P49-R10-E13)", "status": "PARTIAL_TERMINUS_UNRESOLVED", "semantic_relationship": "CONNECTED_TO_CANDIDATE", "flow_evidence": "No printed flow arrow. Terminus versus pump discharge nozzle (4-in CL300) is not resolved.", "passes": ["x 2503 top edge", "E15", "E13"], "service_metadata": {"service": "UNKNOWN", "size": "8-in", "spec": "unlabelled in region"}},
+    {"route_id": "R10-05", "lines": ["pump discharge 4-in CL300 nozzle", "3/4-in PL-3204323-AA52 branch with valves"], "from": "P49-R10-E14 (4-in CL300 discharge)", "to": "P49-R10-E18 (3/4-in PL-3204323-AA52) and right-edge continuation H_RIGHT_2806_5831", "status": "PHYSICAL_PATH_PARTLY_TRACED", "semantic_relationship": "PUMP_DISCHARGE_TO_SMALL_BORE_CANDIDATE", "flow_evidence": "No printed arrow on the discharge-to-3/4-in run; direction not inferred.", "passes": ["E14", "E16", "E17", "E18"], "service_metadata": {"service": "UNKNOWN", "size": "4-in to 3/4-in", "spec": "3/4-in PL-3204323-AA52 (43C-NI printed)"}},
+    {"route_id": "R10-06", "lines": ["3/4-in CD-3204327-AA51 down to flag 59"], "from": "3/4-in PL-3204323 branch (E18) via valve chain", "to": "P49-R10-E19 (flag 59) and P49-R10-E20 (CD-3204327 label)", "status": "PHYSICAL_PATH_TO_FLAG_59", "semantic_relationship": "DRAIN_OR_CD_BRANCH_CANDIDATE", "flow_evidence": "Arrowhead on CD label points toward flag 59 box (printed label arrow only). Not FLOWS_TO without further evidence.", "passes": ["E20", "E19"], "service_metadata": {"service": "UNKNOWN", "size": "3/4-in", "spec": "CD-3204327-AA51 (43C-NI printed)"}},
+    {"route_id": "R10-07", "lines": ["dashed signal IS 759 to M motor"], "from": "P49-R10-E08 (IS 759)", "to": "P49-R10-E09 (M motor)", "status": "DASHED_PRINTED_SIGNAL_LINE", "semantic_relationship": "INSTRUMENT_OR_ELECTRICAL_SIGNAL_CANDIDATE", "flow_evidence": "Dashed line with arrowhead pointing to M; direction printed as signal only. Signal class not established.", "passes": ["E08", "E09"], "service_metadata": {"service": "NOT_APPLICABLE_SIGNAL", "size": "NA", "spec": "dashed printed signal"}},
+    {"route_id": "R10-08", "lines": ["dashed EBV-202 connector line", "dashed vertical to IS 759 left side"], "from": "P49-R10-E03 (32-50-042 FROM EBV-202)", "to": "dashed contact P49-R10-E07 and right-edge continuation H_RIGHT_2806_6265", "status": "DASHED_THREE_WAY_CONTACT_UNRESOLVED", "semantic_relationship": "OFF_PAGE_CONTINUATION_CANDIDATE_WITH_UNRESOLVED_BRANCH", "flow_evidence": "No junction dot at contact. Vertical dashed to IS 759 is printed signal path; whether it is part of the EBV-202 line is not established.", "passes": ["E03", "E07", "E21"], "service_metadata": {"service": "UNKNOWN", "size": "NA", "spec": "dashed line"}},
+    {"route_id": "R10-09", "lines": ["dashed EBV-203 connector line"], "from": "P49-R10-E04 (32-50-042 FROM EBV-203)", "to": "right-edge continuation H_RIGHT_2806_6461", "status": "DASHED_CONNECTOR_TO_RIGHT_EDGE", "semantic_relationship": "OFF_PAGE_CONTINUATION_CANDIDATE", "flow_evidence": "Printed connector arrow at left only; direction beyond printed arrow not inferred.", "passes": ["E04", "E22"], "service_metadata": {"service": "UNKNOWN", "size": "NA", "spec": "dashed connector"}}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_TOP_1463_5291", "line": "8-in PL-3204204 vertical (R10-01)", "boundary": "top", "boundary_px": [1463, 5291], "to_region": "7", "status": "MATCHES_REGION_7_H_BOTTOM_1463_5291", "evidence": "Native ink 1461-1464 at rows 5291/5293. Region 7 bottom handoff recorded at same x."},
+    {"handoff_id": "H_TOP_1702_5291", "line": "6-in PW-3204207 vertical (R10-02)", "boundary": "top", "boundary_px": [1702, 5291], "to_region": "7", "status": "MATCHES_REGION_7_H_BOTTOM_1702_5291", "evidence": "Native ink 1700-1704 at rows 5291/5293. Region 7 bottom handoff recorded at same x."},
+    {"handoff_id": "H_TOP_2121_5291", "line": "6-in PL-3204302 (R10-03)", "boundary": "top", "boundary_px": [2121, 5291], "to_region": "7", "status": "MATCHES_REGION_7_H_BOTTOM_2121_5291", "evidence": "Native ink 2119-2123 at rows 5291/5293. Region 7 bottom handoff recorded at same x."},
+    {"handoff_id": "H_TOP_2503_5291", "line": "8-in vertical (R10-04)", "boundary": "top", "boundary_px": [2503, 5291], "to_region": "7", "status": "NATIVE_CONTINUOUS_UNMATCHED_IN_REGION_7 (U09)", "evidence": "Native ink 2501-2504 at row 5291 and 2501-2505 at row 5293, continuous vertical. Region 7 recorded U09 as unresolved; Region 7 is not modified."},
+    {"handoff_id": "H_RIGHT_2806_5831", "line": "3/4-in PL-3204323-AA52 (R10-05)", "boundary": "right", "boundary_px": [2806, 5831], "to_region": "11", "status": "CONTINUES_TO_REGION_11_IDENTITY_UNVERIFIED", "evidence": "Native ink 5829-5833 at x 2804-2806. Region 11 prints 3/4-in PL-3204324-AA52 at the same row band; identity numbers differ (3204323 vs 3204324), so not merged on equality."},
+    {"handoff_id": "H_RIGHT_2806_6265", "line": "dashed EBV-202 connector (R10-08)", "boundary": "right", "boundary_px": [2806, 6265], "to_region": "11", "status": "DASHED_FAINT_AT_BOUNDARY", "evidence": "Dashed ink at x 2796-2800 threshold <128 at rows 6264-6267; at x 2804 the value is ~184 (faint), and x 2806 has no ink below 128. Treated as continuing dashed connector; confidence reduced for page reconciliation."},
+    {"handoff_id": "H_RIGHT_2806_6461", "line": "dashed EBV-203 connector (R10-09)", "boundary": "right", "boundary_px": [2806, 6461], "to_region": "11", "status": "DASHED_CONTINUES_TO_REGION_11", "evidence": "Native ink 6459-6462 at x 2804-2806 (threshold <128); continuous dashed run."}
+  ],
+  "not_handoffs": [
+    "Bottom edge y 7012 is drawing frame/zone strip; no route handoff.",
+    "Left edge x 446 is drawing border and vertical zone text; no route handoff.",
+    "Region 8 bottom handoffs (2977, 3992, 4376) are outside Region 10 x range; belong to Region 11."
+  ],
+  "unresolved_routes": [
+    {"id": "U10-01", "item": "DISTILLATE connector arrowhead touches 8-in vertical at x 1463; no junction or direction evidence beyond touch.", "severity": "MEDIUM"},
+    {"id": "U10-02", "item": "SOUR WATER connector arrowhead touches 6-in vertical at x 1702; no junction or direction evidence beyond touch.", "severity": "MEDIUM"},
+    {"id": "U10-03", "item": "Dashed three-way contact near (1704,6282): EBV-202 dashed, vertical dashed to IS 759, and horizontal dashed. No printed junction dot; not treated as junction.", "severity": "HIGH"},
+    {"id": "U10-04", "item": "8-in line from top edge x 2503 terminates near pump discharge/PG 881 tap; terminus versus 4-in CL300 nozzle not resolved. Region 7 U09 is the same line.", "severity": "HIGH"},
+    {"id": "U10-05", "item": "3-in CL300 suction versus 6-in PL 3204302 size transition at top edge x 2121: reducer not clearly printed.", "severity": "MEDIUM"},
+    {"id": "U10-06", "item": "Flag 59 at lower end of 3/4-in CD-3204327-AA51 (native ~2420,6222). Identity NOT assigned; Page 47 Flag 59 conflict (1-CD-3204142 vs 2-CD-3204117) remains open. Region 4 P49-R04-E13, Region 6 P49-R06-E10, Region 8 (two), Region 11 (4266,6257) are other flag 59 occurrences; not merged by equality.", "severity": "HIGH"},
+    {"id": "U10-07", "item": "IS 759 printed; class and loop membership not established. Dashed signal to M motor printed; M is not confirmed as pump drive.", "severity": "MEDIUM"},
+    {"id": "U10-08", "item": "32-50-042 printed on four connectors in this region (DISTILLATE, SOUR WATER, EBV-202, EBV-203) plus Region 7 LEVEL SIGNAL FROM LC-214. Repeats not merged; each is a distinct printed connector pending cross-sheet resolution.", "severity": "HIGH"},
+    {"id": "U10-09", "item": "3/4-in PL-3204323-AA52 at right edge y 5831 vs Region 11 3/4-in PL-3204324-AA52: printed numbers differ; not merged on equality.", "severity": "MEDIUM"},
+    {"id": "U10-10", "item": "32-P-018A (NOTE 3) title is a printed candidate only; pump train/package membership and 32-P-018B pairing not established.", "severity": "MEDIUM"},
+    {"id": "U10-11", "item": "Dashed EBV-202 at right edge y 6265 is faint at x 2804-2806 (value ~184); continuity into Region 11 requires page-level confirmation.", "severity": "LOW"},
+    {"id": "U10-12", "item": "Printed suffixes NI, 43C-NI, AA51, AA52 are printed text only; meaning UNKNOWN.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "Title block / zone labels A-F and 1-10 along bottom and left edges.",
+    "Drawing border text (vertical text at left: 'THE INFORMATION ... OR USED WITHOUT ...')."
+  ],
+  "restart_point": "Region 11: row 4, column 2, planned bounds [2806,5291,5420,7012]. Region 10 is complete and validated (23 endpoints, 9 routes, 7 handoffs, 12 unresolved). Region 11 must confirm right-edge handoffs from Region 10 at y 5831, 6265 (faint), 6461, and Region 8 bottom handoffs at x 2977, 3992, 4376. Confirm bounds on native edge scan, trace, persist as a .tmp pair, validate, rename, read back. Regions 1-10 are not to be modified."
+}

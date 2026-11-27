@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "page": 46,
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png",
+  "native_size_px": [
+    5000,
+    3532
+  ],
+  "scope": "P&ID only; no PFD evidence used",
+  "artifact_scope": "TRIAGE_PROVISIONAL",
+  "page_state": "IN_PROGRESS",
+  "graph_approved": false,
+  "topology_approved": false,
+  "triage_basis": "Full-page overview and native crops inspected. Page is DENSE (two air-cooler banks with 8 loops, trim cooler 32-E-018A/B, PSV-205/235 with orifice tables, a lower header network with FC/FV/PV loops, and a bottom battery-limit and signal band). Following the batch-B procedure, regions are split by engineering continuity, not fixed tiling.",
+  "planned_regions": [
+    {
+      "region": 1,
+      "name": "EA-001 A/B air-cooler banks, electrical/instrument loops and inlet/outlet headers",
+      "provisional_bounds_px": [
+        0,
+        0,
+        2450,
+        1350
+      ],
+      "measured_bounds_px": [
+        0,
+        0,
+        2450,
+        1350
+      ],
+      "status": "NOT_STARTED",
+      "note": "Bottom cut measured at y=1350: row 1341 is the continuous 6-PL-3204016 header, rows 1342-1357 are clear (dark fraction <=0.013), and the PSV-205 table begins near y=1358. Right cut x=2450 has no vertical run of 150+ px in y 0-1350."
+    },
+    {
+      "region": 2,
+      "name": "32-E-018A/B trim cooler, bypass 4-PL-3204004 and CL300 vessel/PSV-235 area",
+      "provisional_bounds_px": [
+        2450,
+        0,
+        4200,
+        1350
+      ],
+      "measured_bounds_px": [
+        2450,
+        0,
+        4200,
+        1350
+      ],
+      "status": "NOT_STARTED",
+      "note": "Right edge of the drawing area and nomenclature table start near x~4210."
+    },
+    {
+      "region": 3,
+      "name": "Lower-left 32-F-01A/B and 6-PL-3204002/3204003 header with FC/FV/PV loops",
+      "provisional_bounds_px": [
+        0,
+        1400,
+        2600,
+        2800
+      ],
+      "measured_bounds_px": [
+        0,
+        1350,
+        2613,
+        2790
+      ],
+      "status": "NOT_STARTED",
+      "note": "Top at y=1350 (clean gap, see Region 1). Right cut at x=2613: the only vertical run in the lower band is short (<=10 px dark). Bottom at y=2790: gap between rules at y=2776 and y=2800. Splits the 6-PL-3204016/3204002 header network."
+    },
+    {
+      "region": 4,
+      "name": "Lower-right cloud/LKGD area with off-sheet connectors 32-50-049 and 32-50-053",
+      "provisional_bounds_px": [
+        2550,
+        1400,
+        4200,
+        2800
+      ],
+      "measured_bounds_px": [
+        2613,
+        1350,
+        4200,
+        2790
+      ],
+      "status": "NOT_STARTED",
+      "note": "Off-sheet connector bboxes at approx (3970-4190, 1815) and (3970-4190, 2710), to be measured."
+    },
+    {
+      "region": 5,
+      "name": "Bottom battery-limit/signal band and LC-254 level/LC-211 loops",
+      "provisional_bounds_px": [
+        0,
+        2750,
+        4200,
+        3532
+      ],
+      "measured_bounds_px": [
+        0,
+        2790,
+        4200,
+        3532
+      ],
+      "status": "NOT_STARTED",
+      "note": "Contains B.L. blocks and the 32-50-037 SIGNAL FROM LC-211 flag."
+    }
+  ],
+  "cross_sheet_candidates_from_page45_queue": [
+    {
+      "page46_item": "32-50-037 SIGNAL FROM LC-211 (left edge, approx native x145-350, y2150)",
+      "page45_queue_item": "Region 6 flag 32-50-037 -> LC-209",
+      "status": "IDENTITY_CONFLICT_OPEN",
+      "reason": "Tag 32-50-037 matches but the loop IDs differ (LC-211 vs LC-209). Not merged and not resolved."
+    }
+  ],
+  "off_sheet_connectors_noted_for_queue": "Page 46 off-sheet connectors (32-50-040 LKGD FROM 32-E-040; 32-50-049 SPONGE OIL TO 32-C-012; 32-50-053 and 32-50-049 LEVEL SIGNAL FROM LC-254; battery-limit blocks 01990-70-50-001/002 with LINE 4-PL-7002002-BA51 to be verified). Bboxes are not measured yet and are not queued.",
+  "regions_persisted": [],
+  "restart_point": "Page 46 triage persisted. Next: measure the region bottom edges, then review regions 1-5 in order, each persisted with a sidecar before the next starts."
+}

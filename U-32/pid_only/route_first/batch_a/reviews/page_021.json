@@ -1,0 +1,29 @@
+{
+  "page": 21,
+  "drawing_number": "222-32-50-017",
+  "native_image": "work/U-32/rebuild/pages/page_21/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "unresolved",
+    "dwg_replacement_reference": "01990-32-50-017 (visual read of the overview; not OCR-confirmed)",
+    "evidence": "Title-block OCR did not confirm a drawing number on this page. The 01990-32-50-017 form is visible in the overview only. Not treated as equivalent to 222-32-50-017 (unresolved identifier conflict)."
+  },
+  "targeted_regions": [
+    {"id": "P21_PURGE_NOZZLE", "purpose": "PURGE_NOZZLE_label", "bbox": [0.1618, 0.1368, 0.1730, 0.1415]},
+    {"id": "P21_DETAIL_A", "purpose": "DETAIL_flag_upper_right", "bbox": [0.3964, 0.0831, 0.4155, 0.0889]},
+    {"id": "P21_DETAIL_B", "purpose": "DETAIL_flag_centre", "bbox": [0.4293, 0.0959, 0.4419, 0.1005]},
+    {"id": "P21_DETAIL_C", "purpose": "DETAIL_flag_left", "bbox": [0.1580, 0.1213, 0.1771, 0.1271]}
+  ],
+  "discovered_endpoints": [],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P21-C-DETAIL-A", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (upper right)", "line_identifier": "unresolved", "source_regions": ["P21_DETAIL_A"], "bbox": [0.3964, 0.0831, 0.4155, 0.0889], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [3935,583,4125,624] native px. The referenced detail and line are not identified."},
+    {"id": "P21-C-DETAIL-B", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (centre)", "line_identifier": "unresolved", "source_regions": ["P21_DETAIL_B"], "bbox": [0.4293, 0.0959, 0.4419, 0.1005], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [4262,673,4387,705] native px. The referenced detail and line are not identified."},
+    {"id": "P21-C-DETAIL-C", "direction": "unknown", "other_drawing": "unresolved", "other_item": "DETAIL flag (left)", "line_identifier": "unresolved", "source_regions": ["P21_DETAIL_C"], "bbox": [0.1580, 0.1213, 0.1771, 0.1271], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "DETAIL OCR box [1568,851,1758,892] native px. The referenced detail and line are not identified."}
+  ],
+  "unresolved_routes": [
+    {"id": "P21-U001-PURGE-NOZZLE-PIPING", "kind": "utility", "visible_path_evidence": "A PURGE NOZZLE label is visible on the left of the sheet, with NITROGEN and TEMPERED labels further right.", "source_regions": ["P21_PURGE_NOZZLE"], "blocking_reason": "needs-coordinate-review: the purge nozzle's line and its endpoint are not traced at native resolution; no route is inferred."},
+    {"id": "P21-U002-LINE-LABELS-NOT-OCR-CONFIRMED", "kind": "utility", "visible_path_evidence": "The detail sheet shows steam and attrition piping, but the line labels (for example 3in and 4in PL-3200204-BG51) were not OCR-confirmed on this page.", "source_regions": [], "blocking_reason": "needs-coordinate-review: no line-number bbox is established; the piping cannot be traced or classified as manifold or serial flow."},
+    {"id": "P21-U003-DETAIL-REFERENCES", "kind": "process", "visible_path_evidence": "Three DETAIL flags point to other views.", "source_regions": ["P21_DETAIL_A", "P21_DETAIL_B", "P21_DETAIL_C"], "blocking_reason": "needs-coordinate-review: the referenced detail and line for each flag are unresolved; no continuity is inferred."},
+    {"id": "P21-U004-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "No instrument or control signal tag was OCR-confirmed on this sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."}
+  ]
+}

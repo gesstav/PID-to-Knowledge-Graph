@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "source_page": 47,
+  "drawing_number": "01990-32-50-041",
+  "artifact_scope": "Page 47 unresolved evidence. Records items that are preserved as open. Nothing is resolved by choice here. Regions 1-5 and Page 46 are not modified.",
+  "source_artifacts": [
+    "regions/page_047_reconciliation.json",
+    "regions/page_047_cross_sheet_resolution_queue.json",
+    "regions/page_047_region02..15_review.json",
+    "regions/page_047_region02..15_measurements.json"
+  ],
+  "items": [
+    {"unresolved_id": "U47-01", "category": "FLAG_59_IDENTITY_CONFLICT", "evidence": "Region 5 P47-R05-E06 binds flag 59 at the foot of 1-CD-3204142-AA51. Region 4 P47-R04-E02 (frozen) attributes flag 59 to 2-CD-3204117. Neither identity is chosen.", "decision": "NOT_RESOLVED", "needed_evidence": "Page-level native tracing of the 1-CD and 2-CD headers to flag 59, or the other sheet's flag 59 identity.", "related": ["P47-XS-011", "P47-XS-020", "P47-XS-024"]},
+    {"unresolved_id": "U47-02", "category": "BOUNDARY_MISMATCH_X2165", "evidence": "1-CD-3204142 crosses the Region 5 top boundary near x 2165 (BND-P47-OPEN-R5-R4-X2165). Region 4 has no matching bottom-edge handoff. Region 4 was not modified.", "decision": "PRESERVED_MISMATCH", "needed_evidence": "Page-level native tracing of the 1-CD crossing at x 2165."},
+    {"unresolved_id": "U47-03", "category": "REGION5_JUNCTION_CONTACTS", "evidence": "P47-R05-E25 (J01), P47-R05-E26 (J02), P47-R05-E27 (J03), P47-R05-E28 (J04) are recorded as JUNCTION_UNCONFIRMED. No junction is inferred from touching geometry.", "decision": "NOT_RESOLVED", "needed_evidence": "Independent junction evidence from later regions or page-level native tracing."},
+    {"unresolved_id": "U47-04", "category": "ORIENTATION_4_INCH_MARK", "evidence": "The 4-inch line orientation mark is not resolved. The 32-50-001 connector arrowhead (P47-R05-E01) is not used to infer orientation because no route evidence establishes that relationship.", "decision": "UNRESOLVED", "needed_evidence": "Route evidence that ties the 4-inch orientation mark to the 32-50-001 arrowhead, or a native-raster reading of the mark."},
+    {"unresolved_id": "U47-05", "category": "BOUNDARY_OPEN_UNPAIRED", "evidence": "Open unpaired handoffs: BND-P47-OPEN-R3-R4-X1343, BND-P47-OPEN-R3-R8-Y4201, BND-P47-OPEN-R9-R4-Y6030, BND-P47-OPEN-R5-R10-Y6301, BND-P47-OPEN-R10-R9-Y6043-X4060, BND-P47-OPEN-R7-R12-Y1974, BND-P47-OPEN-R8-R13-Y3954, BND-P47-OPEN-R14-R15-X5908, BND-P47-OPEN-R14-R15-X7283.", "decision": "NOT_RESOLVED", "needed_evidence": "Counterpart records in the adjacent region, or page-level native tracing."},
+    {"unresolved_id": "U47-06", "category": "BOUNDARY_CONFLICT_R13_R14", "evidence": "R13 bottom not_handoffs at x 5464, 6511 and 7916 (annotation, E24/E25, frame or zone notes) conflict with R14 top candidates at the same x positions: BND-P47-OPEN-R13-R14-X5463, BND-P47-OPEN-R13-R14-X6511, BND-P47-OPEN-R13-R14-X7916.", "decision": "OPEN_CONFLICT", "needed_evidence": "Native review of the frame, zone and revision-cloud geometry at those x positions."},
+    {"unresolved_id": "U47-07", "category": "BOUNDARY_CONFLICT_R14_R15", "evidence": "R14 bottom not_handoffs at x 5572 (6-in CL300 elbow annotation) and 7330 (12-PL-3204113 tag text) conflict with R15 top candidates at 5572 and 7283. BND-P47-OPEN-R14-R15-X5572 is open. The 12-in and 10-in main continuity across R14/R15 is not inferred.", "decision": "OPEN_CONFLICT", "needed_evidence": "Native tracing of the 12-in and 10-in mains across the R14/R15 boundary."},
+    {"unresolved_id": "U47-08", "category": "R9_H_TOP_4459_OMISSION", "evidence": "H_TOP_4459 is present on native raster but was not recorded in Region 9 (frozen). Preserved as BND-P47-OPEN-R10-R9-Y6043-X4459.", "decision": "PRESERVED_UNRECORDED", "needed_evidence": "Native confirmation of the Region 9 top-edge record. Region 9 is not modified."},
+    {"unresolved_id": "U47-09", "category": "R10_TOP_TURBINE_CANDIDATE", "evidence": "R10 top x 4060 is a CANDIDATE_TURBINE_ATTACHMENT_NOT_CONFIRMED. Pump-bell and attachment touches are not connectivity.", "decision": "NOT_RESOLVED", "needed_evidence": "Native confirmation of the turbine attachment and its connection type."},
+    {"unresolved_id": "U47-10", "category": "ANNOTATION_SPLIT_LEFT_TAGS", "evidence": "R15 left split tags at y 6187, 6243 and 6293 are ANNOTATION_SPLIT_UNVERIFIED. R10 records clipped text at x 5253. They are not routes.", "decision": "NOT_A_ROUTE", "needed_evidence": "None required for topology. Recorded for audit."},
+    {"unresolved_id": "U47-11", "category": "BOX_59_INSTANCES_UNMERGED", "evidence": "Five box/flag 59 instances are kept separate (see reconciliation route_identity_reconciliation.box_59_instances_not_merged). Equality of label does not establish identity.", "decision": "NOT_MERGED", "needed_evidence": "Independent identity evidence for each instance."},
+    {"unresolved_id": "U47-12", "category": "BOX_54_INSTANCES_UNMERGED", "evidence": "Four box/flag 54 instances (R9 E27, R11 E30, R14 E14, R14 E73) are kept separate.", "decision": "NOT_MERGED", "needed_evidence": "Independent identity evidence for each instance."},
+    {"unresolved_id": "U47-13", "category": "CONNECTOR_32_50_053", "evidence": "P47-R12-E78 (32-50-053 MPA TO 32-E-025A/B) and Page 46 P46-XS-007 (32-50-053, no further text) share a tag only.", "decision": "DEFERRED_TAG_ONLY", "needed_evidence": "Drawing identity or matching service text on both sides."},
+    {"unresolved_id": "U47-14", "category": "CONNECTOR_32_50_001", "evidence": "P47-R02-E04 (BPA TO 32-E-001), P47-R05-E01 (START-UP VGO/LGO FROM HEADER) and Page 45 XS-027 (FROM 32-E-001) share tag 32-50-001. Service text and direction differ. Not merged.", "decision": "DEFERRED_TAG_ONLY", "needed_evidence": "Drawing identity or matching service and direction on both sides."},
+    {"unresolved_id": "U47-15", "category": "PUMP_CONNECTIVITY_NOT_INFERRED", "evidence": "Pump-bell touches on the R15 top edge are recorded as contact only. Connectivity is not inferred from touching geometry.", "decision": "NOT_INFERRED", "needed_evidence": "Native junction or connection evidence."},
+    {"unresolved_id": "U47-16", "category": "CROSSINGS_NO_JUNCTION", "evidence": "P47-R02-X01 and P47-R03-C01 are crossings with no junction symbol. No junction is inferred.", "decision": "NO_JUNCTION", "needed_evidence": "Junction symbol or other independent evidence."}
+  ],
+  "counts": {
+    "items_total": 16,
+    "boundary_open_entries_from_reconciliation": 16,
+    "flag_59_conflicts": 1,
+    "orientation_marks_unresolved": 1
+  },
+  "graph_approved": false,
+  "topology_approved": false
+}

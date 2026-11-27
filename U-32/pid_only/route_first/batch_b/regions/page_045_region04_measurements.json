@@ -1,0 +1,153 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 45,
+ "region": 4,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 45 Region 4 (right-hand process column): off-page flags 32-50-041 (two), 32-50-069 and 32-50-076; the 4-PL-3203911 turn-down; and the Detail A inset with PSV-601B/C, connectors 54 and 59 (two), and the unlabelled central square. Provisional evidence for later page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-039",
+  "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+  "extraction": "title block identifies 222-32-50-039 as P&ID (BPA steam generator piping & instrument diagram)"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [3800, 0, 5000, 2600],
+ "region_selection_basis": "Engineering continuity: the process lines that leave Regions 2 and 3 at x=3800 (6-PL-3204103, 4-PL-3204102, 3-HC-3203926-D, 4-PL-3203911 and the LC-426 high-level signal) all terminate at off-page flags or at the Detail A inset in this column. Bounds do not overlap Region 2 (x 2400-3800, y<=1400) or Region 3 (x 1800-3800, y 1400-2600) beyond the shared edge at x=3800. The bottom bound at y=2600 is shared with Region 3 and is where the 4-PL-3203911 vertical pair is handed to the bottom band.",
+ "measurement_method": "Interior-hole contour detection on the native raster in narrow windows around each object centre (stroke threshold <110), with a 2 px expansion for the ring stroke. Bounds are native-measured. Flag and connector boxes that are square bubbles with a divider were checked visually; the detector returns half-height boxes for those, so only the full-height boxes are recorded. Pipe rows and the vertical pair were located by native dark-run profiling. Objects not separable from adjacent ink are not measured.",
+ "endpoints": [
+  {
+   "id": "P45R4-OPC-041-6PL",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3865, 447, 4066, 479],
+   "note": "Off-page flag, BPA BYPASS FROM 32-P-014A/B, tag 32-50-041 (upper)."
+  },
+  {
+   "id": "P45R4-OPC-041-4PL",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3865, 733, 4066, 765],
+   "note": "Off-page flag, BPA FROM 32-P-014A/B, tag 32-50-041 (lower). Same tag as the upper flag at a different position."
+  },
+  {
+   "id": "P45R4-OPC-069",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3865, 1808, 4066, 1840],
+   "note": "Off-page flag, CONDENSATE TO 32-V-033, tag 32-50-069."
+  },
+  {
+   "id": "P45R4-OPC-076",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [3865, 2395, 4066, 2427],
+   "note": "Off-page flag, HIGH LEVEL SIGNAL FROM LC-426, tag 32-50-076."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-L",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [4245, 2205, 4275, 2235],
+   "note": "Square connector 59, left of the Detail A inset."
+  },
+  {
+   "id": "P45R4-DA-OPC-54",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [4493, 2215, 4523, 2245],
+   "note": "Square connector 54, top of the Detail A inset."
+  },
+  {
+   "id": "P45R4-DA-OPC-59-B",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [4712, 2492, 4742, 2522],
+   "note": "Square connector 59, lower right of the Detail A inset."
+  },
+  {
+   "id": "P45R4-PSV-601BC",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [4388, 2213, 4403, 2228],
+   "note": "Relief valve symbol, 32-PSV-601B/C. Its tag box is recorded separately in connector_measurements."
+  },
+  {
+   "id": "P45R4-DA-SQ-UNLABELLED",
+   "measurement_status": "NATIVE_MEASURED",
+   "binding": "UNIQUE",
+   "object_bbox_px": [4522, 2384, 4589, 2446],
+   "note": "Unlabelled central square inside the Detail A inset. No tag is printed on it; identity is not asserted."
+  }
+ ],
+ "connector_measurements": [
+  {
+   "id": "P45R4-PSV-601BC-TAG",
+   "measurement_status": "NATIVE_MEASURED",
+   "object_bbox_px": [4531, 2130, 4661, 2232],
+   "note": "Tag/label box for 32-PSV-601B/C. Separate from the valve symbol bbox P45R4-PSV-601BC."
+  }
+ ],
+ "route_geometry": [
+  {
+   "id": "RG-R4-6PL3204103",
+   "rows_px": [462, 471],
+   "x_span_px": [3800, 3865],
+   "status": "NATIVE_MEASURED",
+   "note": "Two parallel walls at rows 462-463 and 470-471 run continuously from x=3800 to the flag at x=3865."
+  },
+  {
+   "id": "RG-R4-4PL3204102",
+   "rows_px": [748, 756],
+   "x_span_px": [3800, 3865],
+   "status": "NATIVE_MEASURED",
+   "note": "Two parallel walls at rows 748 and 756 run from x=3800 to the flag at x=3865."
+  },
+  {
+   "id": "RG-R4-3HC3926",
+   "rows_px": [1823, 1824],
+   "x_span_px": [3800, 3865],
+   "status": "NATIVE_MEASURED",
+   "note": "Continuous run at rows 1823-1824 from x=3800 to the flag at x=3865."
+  },
+  {
+   "id": "RG-R4-SIG-LC426",
+   "rows_px": [2410, 2411],
+   "x_span_px": [3800, 3865],
+   "status": "NATIVE_MEASURED",
+   "note": "Signal line at rows 2410-2411 from x=3800 to the flag at x=3865. Circle markers near x 3800 and 3843 are not interpreted."
+  },
+  {
+   "id": "RG-R4-4PL3911",
+   "rows_px": [2228, 2229],
+   "x_span_px": [3800, 3827],
+   "status": "NATIVE_MEASURED",
+   "note": "Horizontal run at rows 2228-2229 from x=3800 turning down at x 3818-3827 into the vertical pair in RG-R4-4PL3911-VERT."
+  },
+  {
+   "id": "RG-R4-4PL3911-VERT",
+   "x_px": [[3818, 3819], [3826, 3827]],
+   "y_span_px": [2230, 2600],
+   "status": "NATIVE_MEASURED",
+   "note": "Solid wall at x 3818-3819 and dashed wall at x 3826-3827, both continuous from y 2230 to the bottom bound at y 2600. Which wall is the process pipe is not asserted."
+  }
+ ],
+ "off_sheet_partners": [
+  {"endpoint_id": "P45R4-OPC-041-6PL", "partner": "UNRESOLVED", "note": "Partner sheet not identified."},
+  {"endpoint_id": "P45R4-OPC-041-4PL", "partner": "UNRESOLVED", "note": "Partner sheet not identified."},
+  {"endpoint_id": "P45R4-OPC-069", "partner": "UNRESOLVED", "note": "Partner sheet not identified."},
+  {"endpoint_id": "P45R4-OPC-076", "partner": "UNRESOLVED", "note": "LC-426 not on this page."},
+  {"endpoint_id": "P45R4-DA-OPC-59-L", "partner": "UNRESOLVED", "note": "Partner not identified."},
+  {"endpoint_id": "P45R4-DA-OPC-54", "partner": "UNRESOLVED", "note": "Partner not identified."},
+  {"endpoint_id": "P45R4-DA-OPC-59-B", "partner": "UNRESOLVED", "note": "Partner not identified."}
+ ],
+ "unresolved_in_region": [
+  "Detail A internal piping and the PSV-601B/C inlet and outlet are not measured or traced.",
+  "Circle markers on the LC-426 signal line near x 3800 and 3843 are not interpreted.",
+  "The unlabelled central square's nozzles are not measured.",
+  "Non-process legend, nomenclature, design data, notes and title block are excluded from measurement."
+ ]
+}

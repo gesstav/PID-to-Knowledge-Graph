@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [
+    43
+  ],
+  "graph_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": false,
+  "page_results": [
+    {
+      "page": 43,
+      "drawing_number": "222-32-50-037",
+      "canonical_drawing": "222-32-50-037",
+      "page_state": "PARTIAL_ADMISSION",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": true,
+        "identifier_provenance_complete": true,
+        "connector_reconciliation_complete": true,
+        "semantic_validation_complete": true
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "metrics": {
+        "lines": 1,
+        "signals": 3,
+        "connectors": 0,
+        "endpoints": 2,
+        "endpoints_complete_provenance": 2,
+        "unresolved_routes": 3,
+        "candidate_edges": 1,
+        "admitted_edges": 1,
+        "rejected_edges": 0,
+        "unresolved_edges": 0
+      },
+      "blockers": {
+        "spatial_unmeasured_endpoints": [],
+        "spatial_unmeasured_connectors": [],
+        "identifier": [],
+        "connectors_unpaired": []
+      },
+      "edges": [
+        {
+          "route_id": "P43-R001-LT209-LC209-LINK",
+          "page": 43,
+          "type": "CONNECTED_TO",
+          "declared_type": "CONNECTED_TO",
+          "from": "P43-E-LT209",
+          "to": "P43-E-LC209",
+          "stored_candidate_order": [
+            "P43-E-LT209",
+            "P43-E-LC209"
+          ],
+          "notes": [
+            "orientation UNKNOWN: no explicit drawn direction recorded"
+          ],
+          "status": "ADMITTED",
+          "semantic_status": "VALID",
+          "rejected_reasons": [],
+          "unresolved_reasons": [],
+          "provenance": {
+            "line_identifier": "not labelled on this sheet",
+            "service": "instrument signal link between LT 209 and LC 209 (no label on the link)",
+            "direction": "unknown",
+            "orientation": {
+              "state": "UNKNOWN"
+            },
+            "direction_evidence": "No arrowhead on the dashed link at either end.",
+            "confidence": 0.7,
+            "evidence_note": "Non-directional instrument-loop link between two instruments. Recorded as CONNECTED_TO; no direction and no signal function are inferred from the sheet.",
+            "endpoints": [
+              {
+                "id": "P43-E-LT209",
+                "page": 43,
+                "drawing": "222-32-50-037",
+                "category": "instrument",
+                "tag": "LT 209",
+                "bbox": [
+                  4431,
+                  2080,
+                  4541,
+                  2190
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P43_LT_LC_LINK",
+                  "P43_LT209_OBJECT"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Level transmitter circle LT 209 on the left of the dashed link, with a DP label and a vertical leader below it. The bbox is the native ring measured in the QA sidecar (ring ink 1.0, radius 55 px); the tag text is not the object.",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.44645,
+                  0.29647,
+                  0.45753,
+                  0.31214
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              },
+              {
+                "id": "P43-E-LC209",
+                "page": 43,
+                "drawing": "222-32-50-037",
+                "category": "instrument",
+                "tag": "LC 209",
+                "bbox": [
+                  6455,
+                  2082,
+                  6567,
+                  2193
+                ],
+                "bbox_kind": "native_object",
+                "source_regions": [
+                  "P43_LT_LC_LINK",
+                  "P43_LC209_OBJECT"
+                ],
+                "native_measured": true,
+                "off_page": false,
+                "off_sheet_boundary": false,
+                "evidence_note": "Level controller LC 209 drawn as a circle inside a square panel-style outline on the right of the dashed link, with H and L marks. The bbox is the outer square measured in the QA sidecar (edge ink 1.0 on all four sides).",
+                "bbox_space": "native_px",
+                "review_bbox_approximate": [
+                  0.65038,
+                  0.29675,
+                  0.66166,
+                  0.31257
+                ],
+                "tag_bbox": null,
+                "label_bbox": null
+              }
+            ]
+          }
+        }
+      ],
+      "derived_edges": [],
+      "admitted_nodes": [
+        {
+          "id": "P43-E-LC209",
+          "page": 43,
+          "drawing": "222-32-50-037",
+          "category": "instrument",
+          "tag": "LC 209",
+          "bbox": [
+            6455,
+            2082,
+            6567,
+            2193
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P43_LT_LC_LINK",
+            "P43_LC209_OBJECT"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Level controller LC 209 drawn as a circle inside a square panel-style outline on the right of the dashed link, with H and L marks. The bbox is the outer square measured in the QA sidecar (edge ink 1.0 on all four sides).",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.65038,
+            0.29675,
+            0.66166,
+            0.31257
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        },
+        {
+          "id": "P43-E-LT209",
+          "page": 43,
+          "drawing": "222-32-50-037",
+          "category": "instrument",
+          "tag": "LT 209",
+          "bbox": [
+            4431,
+            2080,
+            4541,
+            2190
+          ],
+          "bbox_kind": "native_object",
+          "source_regions": [
+            "P43_LT_LC_LINK",
+            "P43_LT209_OBJECT"
+          ],
+          "native_measured": true,
+          "off_page": false,
+          "off_sheet_boundary": false,
+          "evidence_note": "Level transmitter circle LT 209 on the left of the dashed link, with a DP label and a vertical leader below it. The bbox is the native ring measured in the QA sidecar (ring ink 1.0, radius 55 px); the tag text is not the object.",
+          "bbox_space": "native_px",
+          "review_bbox_approximate": [
+            0.44645,
+            0.29647,
+            0.45753,
+            0.31214
+          ],
+          "tag_bbox": null,
+          "label_bbox": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+ "page": 44,
+ "drawing_number": "222-32-50-038",
+ "native_image": "work/U-32/rebuild/pages/page_44/page.png",
+ "artifact_scope": "REGION_PROVISIONAL",
+ "region": "Region 3: 32-P-015A/B pump block (lower-centre band of the native raster)",
+ "graph_approved": false,
+ "topology_approved": false,
+ "page_level_status": "REGION_PROVISIONAL_PARTIAL_BOUNDARY",
+ "reconciliation_notes": "Provisional regional evidence only (topology_approved=false, graph_approved=false). Regions 1 and 2 are not modified. Endpoint inventory here is the review-side list; the sidecar holds the same 12 IDs. Native-measured from the raster: 32-P-015A and 32-P-015B pump bodies (Hough circle fit), PG 642A and PG 643A (contour fit, 58 x 58 px), and motors M 32-P-015A and M 32-P-015B (34 x 34 px contours). Review-approximate (about 10 px manual seed, not admissible for semantic use): vent valves V 32-P-015A and V 32-P-015B, and the four pump nozzle flanges. No off-page connector is attached to the pump routes inside this crop. All six pump-linked routes end at the crop boundary or at an unresolved junction and are held as UNRESOLVED.",
+ "targeted_regions": [
+  {
+   "id": "P44_R3_PUMPS",
+   "purpose": "32-P-015A/B centrifugal pumps with suction and discharge flanges, vent valves, PG 642A/643A taps, motors, and the bottom process and vent lines",
+   "bbox": [0.38, 0.65856, 0.77, 0.9186],
+   "native_crop_px": [1900, 2330, 3850, 3250]
+  }
+ ],
+ "discovered_endpoints": [
+  {
+   "id": "32-P-015A#R3",
+   "category": "equipment",
+   "kind": "centrifugal_pump",
+   "tag": "32-P-015A",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.4318, 0.8372, 0.4438, 0.85415],
+   "bbox_provenance": "native_object",
+   "tag_bbox": [0.449, 0.83804, 0.483, 0.84935],
+   "tag_bbox_provenance": "tag_or_label",
+   "confidence": 0.85,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Pump casing circle, native Hough fit (r about 30 px). The base triangle and the motor are excluded. 4-inch CL300 suction enters from the west and 2-inch CL300 discharge leaves north. Tag label '32-P-015A (NOTES 5,13)' is stored separately."
+  },
+  {
+   "id": "32-P-015B#R3",
+   "category": "equipment",
+   "kind": "centrifugal_pump",
+   "tag": "32-P-015B",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.6224, 0.83607, 0.6356, 0.85472],
+   "bbox_provenance": "native_object",
+   "tag_bbox": [0.6436, 0.83804, 0.6776, 0.84935],
+   "tag_bbox_provenance": "tag_or_label",
+   "confidence": 0.85,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Pump casing circle, native Hough fit (r about 33 px). 4-inch CL300 suction from the west and 2-inch CL300 discharge north. Tag label '32-P-015B (NOTES 5,13)' is stored separately."
+  },
+  {
+   "id": "PG-642A#R3",
+   "category": "instrument",
+   "kind": "pressure_gauge",
+   "tag": "PG 642A",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.405, 0.80837, 0.4166, 0.82476],
+   "bbox_provenance": "native_object",
+   "confidence": 0.85,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Gauge circle, native contour fit 58 x 58 px. The tag text sits inside the circle, so no separate tag box is stored. Tapped from the horizontal process line at y about 2998 through a small valve."
+  },
+  {
+   "id": "PG-643A#R3",
+   "category": "instrument",
+   "kind": "pressure_gauge",
+   "tag": "PG 643A",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.593, 0.81656, 0.6046, 0.83296],
+   "bbox_provenance": "native_object",
+   "confidence": 0.85,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Gauge circle, native contour fit 58 x 58 px. Tapped from the horizontal process line at y about 2998 through a small valve, the same arrangement as PG 642A."
+  },
+  {
+   "id": "P44R3-M-015A",
+   "category": "component",
+   "kind": "motor",
+   "tag": "M",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.4344, 0.86603, 0.4412, 0.87564],
+   "bbox_provenance": "native_object",
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Motor box below pump 32-P-015A, native contour 34 x 34 px. The drive line from the motor to the pump is not separately traced."
+  },
+  {
+   "id": "P44R3-M-015B",
+   "category": "component",
+   "kind": "motor",
+   "tag": "M",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.6256, 0.86603, 0.6324, 0.87564],
+   "bbox_provenance": "native_object",
+   "confidence": 0.8,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Motor box below pump 32-P-015B, native contour 34 x 34 px."
+  },
+  {
+   "id": "P44R3-V-015A",
+   "category": "component",
+   "kind": "vent_valve",
+   "tag": "(V)",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.4224, 0.86122, 0.4264, 0.86687],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Vent valve '(V)' on the pump 32-P-015A casing. Only a 15 x 16 px contour fragment was found, so the box is a manual seed and not admissible for semantic use."
+  },
+  {
+   "id": "P44R3-V-015B",
+   "category": "component",
+   "kind": "vent_valve",
+   "tag": "(V)",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.6136, 0.86122, 0.6176, 0.86687],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "Vent valve '(V)' on the pump 32-P-015B casing. Manual seed box, not a native object measurement."
+  },
+  {
+   "id": "P44R3-NOZ-015A-SUC4",
+   "category": "component",
+   "kind": "pump_nozzle",
+   "tag": "4\"CL300",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.426, 0.84228, 0.43, 0.84794],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "4-inch CL300 suction flange at the west side of pump 32-P-015A. Manual seed, not native-measured."
+  },
+  {
+   "id": "P44R3-NOZ-015A-DIS2",
+   "category": "component",
+   "kind": "pump_nozzle",
+   "tag": "2\"CL300",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.442, 0.81826, 0.446, 0.82391],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "2-inch CL300 discharge flange at the top of pump 32-P-015A. Manual seed, not native-measured."
+  },
+  {
+   "id": "P44R3-NOZ-015B-SUC4",
+   "category": "component",
+   "kind": "pump_nozzle",
+   "tag": "4\"CL300",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.619, 0.84228, 0.623, 0.84794],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "4-inch CL300 suction flange at the west side of pump 32-P-015B. Manual seed, not native-measured."
+  },
+  {
+   "id": "P44R3-NOZ-015B-DIS2",
+   "category": "component",
+   "kind": "pump_nozzle",
+   "tag": "2\"CL300",
+   "source_regions": ["P44_R3_PUMPS"],
+   "bbox": [0.633, 0.82956, 0.637, 0.83522],
+   "bbox_provenance": "review_approximate",
+   "confidence": 0.6,
+   "review_status": "SOURCE_REVIEWED",
+   "evidence_note": "2-inch CL300 discharge flange at the top of pump 32-P-015B. Manual seed, not native-measured."
+  }
+ ],
+ "off_page_connectors": [],
+ "signals_traced": [
+  {
+   "id": "P44R3-SIG-PG642A",
+   "kind": "process_tap_to_gauge",
+   "source_endpoint": "UNRESOLVED_PROCESS_LINE_Y2998",
+   "target_endpoint": "PG-642A#R3",
+   "status": "TRACED_BOUNDED",
+   "evidence_note": "Tap stub from the horizontal process line at y about 2998 (west of pump 32-P-015A) up through a small valve bowtie to the PG 642A bubble. The line's own tag lies outside this crop."
+  },
+  {
+   "id": "P44R3-SIG-PG643A",
+   "kind": "process_tap_to_gauge",
+   "source_endpoint": "UNRESOLVED_PROCESS_LINE_Y2998",
+   "target_endpoint": "PG-643A#R3",
+   "status": "TRACED_BOUNDED",
+   "evidence_note": "Tap stub from the horizontal process line at y about 2998 (west of pump 32-P-015B) up through a small valve bowtie to the PG 643A bubble."
+  }
+ ],
+ "routes": [],
+ "unresolved_routes": [
+  {
+   "id": "UR-R3-01-15A-SUCTION",
+   "kind": "process",
+   "visible_path_evidence": "Solid horizontal line at y about 2998 enters the 4-inch CL300 suction of pump 32-P-015A from the west, with the PG 642A tap on it.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The line continues west past the crop edge at x 1900. Its line identifier and far endpoint are not visible in this region. Reconcile with the Region 1 side."
+  },
+  {
+   "id": "UR-R3-02-15A-DISCHARGE",
+   "kind": "process",
+   "visible_path_evidence": "2-inch CL300 discharge leaves pump 32-P-015A north from the flange near (2220, 2905) and runs up past the top of this region.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The discharge leaves the region above y 2330, where the VE-03803 header is. Reconcile with the top-band region. No line identifier was read here."
+  },
+  {
+   "id": "UR-R3-03-15B-SUCTION",
+   "kind": "process",
+   "visible_path_evidence": "Solid horizontal line at y about 2998 enters the 4-inch CL300 suction of pump 32-P-015B, with the PG 643A tap on it.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The line runs west to about x 2900, where it meets the 32-P-015A pump area. The junction at that point is not resolved, so it is not joined to the 015A suction."
+  },
+  {
+   "id": "UR-R3-04-15B-DISCHARGE",
+   "kind": "process",
+   "visible_path_evidence": "2-inch CL300 discharge leaves pump 32-P-015B north from the flange near (3175, 2945) and runs up past the top of this region.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The discharge leaves the region above y 2330. The header it joins is outside this crop. No line identifier was read here."
+  },
+  {
+   "id": "UR-R3-05-15A-VENT",
+   "kind": "process",
+   "visible_path_evidence": "Vent valve (V) on the pump 32-P-015A casing drains down to the lower dashed line at y about 3095, which runs west toward the 2-inch 3203830-BF51 line.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The lower dashed line leaves the crop at x 1900 toward the 2-inch BF51 line. The far end is not in this region. The vent valve box is review_approximate."
+  },
+  {
+   "id": "UR-R3-06-15B-VENT",
+   "kind": "process",
+   "visible_path_evidence": "Vent valve (V) on the pump 32-P-015B casing drains down to the lower dashed line at y about 3095, which runs west to about x 2970.",
+   "source_regions": ["P44_R3_PUMPS"],
+   "blocking_reason": "The dashed line meets a vertical dashed run near x 2970 and a loop back to the 015B suction. That junction is not resolved, and the vent valve box is review_approximate."
+  }
+ ]
+}

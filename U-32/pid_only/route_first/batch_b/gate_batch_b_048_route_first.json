@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_gate_read_only",
+  "pages": [48],
+  "graph_approved": false,
+  "topology_approved": false,
+  "production_records_modified": false,
+  "graph_json_generated": false,
+  "duckdb_generated": false,
+  "explorer_html_generated": false,
+  "batch_b_started": true,
+  "gate_basis": "Page-level reconciliation of persisted regional reviews and sidecars for Regions 1-13 (Region 13 annotation only). Compared against regions/page_048_reconciliation.json (54 pairs, 1 ambiguous, 19 unpaired, 128 handoff records), regions/page_048_cross_sheet_resolution_queue.json (31 items, all deferred) and regions/page_048_unresolved_evidence.json (16 items). Regions 4 and 7 are frozen. Region 6 and Region 8 received post-persistence amendments that are recorded in their review files. Earlier queues (Pages 45-47) are referenced for comparison only and were not modified. No canonical page review was produced, so the batch_a evaluator was not run. No edge is admitted.",
+  "page_results": [
+    {
+      "page": 48,
+      "drawing_number": "01990-32-50-042",
+      "native_size_px": [5000, 3537],
+      "page_state": "REGIONAL_REVIEW_COMPLETE_NO_EDGES_ADMITTED",
+      "page_disposition": "NOT_FINAL",
+      "decisions": {
+        "topology_review_complete": false,
+        "spatial_provenance_complete": false,
+        "identifier_provenance_complete": false,
+        "connector_reconciliation_complete": false,
+        "semantic_validation_complete": false
+      },
+      "graph_approved": false,
+      "graph_approval_eligible": false,
+      "regions_persisted_validated": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "region_13": "ANNOTATION_ONLY_NOT_TOPOLOGY",
+      "frozen_regions": [4, 7],
+      "post_persistence_amendments": ["Region 8: H_RIGHT_2826_2260 added", "Region 6: H_BOTTOM_3131_2176 and H_BOTTOM_3139_2176 added with bottom_y2176_note"],
+      "blocking_reasons": [
+        "Identity conflicts I01-I05 unresolved",
+        "Label conflicts L01-L03 unresolved",
+        "Boundary gaps G01-G05 preserved",
+        "19 unpaired handoff records and 1 ambiguous record preserved",
+        "31 cross-sheet queue items deferred",
+        "Off-sheet connector identities not established"
+      ]
+    }
+  ],
+  "no_edge_admission_rationale": "No connector, handoff or boundary pair is accepted as identity-complete. Coordinate-only pairs are recorded as pairs, not as edges.",
+  "restart_point": "Page 49 triage. Resume from checkpoint_048_complete.json."
+}

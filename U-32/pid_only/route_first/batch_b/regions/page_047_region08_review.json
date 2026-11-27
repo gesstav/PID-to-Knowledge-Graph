@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 8,
+  "region_label": "32-P-014A/B pump-side loops (FI/FT/FE/PT 289/287 tap) and 6-inch BF51/BA51 header",
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [3829, 3311, 5253, 4578],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER (scripted edge-ink scan: top ink matches Region 7 bottom handoffs at x 4229, 4356, 4445; left, bottom and right ink listed in edge_checks; 1:1 crop checked, region is 1424x1267 native px)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png at 1:1 crop (r08_full.png). Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar page_047_region08_measurements.tmp.json). Edge-ink checks scripted on the native raster (threshold <128). Semantic kinds are provisional and are not admitted as topology without page-level confirmation.",
+  "plan_corrections": [
+    "Bounds confirmed on native raster; no subdivision needed. The instrument tap cluster (FI/FT/FE/PT) is kept in this region because it sits on the 6-inch BF51/BA51 header and is bounded by the same edges.",
+    "Left-edge ink at y 4190-4560 (dashed signal to PT287, MIN. line, and STOP valve symbol) is annotation or instrument signal and is NOT recorded as pipe handoffs."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R08-E01", "kind": "INSTRUMENT_BUBBLE", "label": "FI 289 (L)", "bbox_px": [3967, 3483, 4077, 3593], "binding": "UNIQUE", "note": "Indicator on the instrument tap; not a route endpoint."},
+    {"endpoint_id": "P47-R08-E02", "kind": "INSTRUMENT_BUBBLE", "label": "FT 289", "bbox_px": [3962, 3681, 4084, 3803], "binding": "UNIQUE", "note": "Transmitter; signal line to FI."},
+    {"endpoint_id": "P47-R08-E03", "kind": "INSTRUMENT_BUBBLE", "label": "FE 289", "bbox_px": [4074, 3758, 4185, 3869], "binding": "UNIQUE", "note": "Element; leader to FT."},
+    {"endpoint_id": "P47-R08-E04", "kind": "INSTRUMENT_BUBBLE", "label": "PT 287", "bbox_px": [4084, 4056, 4195, 4168], "binding": "UNIQUE", "note": "Transmitter below the 6-inch header tap."},
+    {"endpoint_id": "P47-R08-E05", "kind": "INLINE_SYMBOL_WAVY", "label": "wavy symbol on PT tap", "bbox_px": [4114, 3994, 4164, 4016], "binding": "UNBOUND_GLYPH", "note": "Symbol on the instrument tap line. Type not established."},
+    {"endpoint_id": "P47-R08-E06", "kind": "VALVE_BOWTIE", "label": "valve on 6-inch line (west)", "bbox_px": [4239, 4006, 4301, 4038], "binding": "UNIQUE", "note": "Valve on the 6-inch PL at y about 4019."},
+    {"endpoint_id": "P47-R08-E07", "kind": "VALVE_BOWTIE", "label": "valve on 6-inch line (mid)", "bbox_px": [4454, 4006, 4519, 4038], "binding": "UNIQUE", "note": "Valve on the 6-inch PL at y about 4019."},
+    {"endpoint_id": "P47-R08-E08", "kind": "VALVE_3_4_TEE", "label": "3/4 in valve above 6-inch line", "bbox_px": [4399, 3911, 4424, 3983], "binding": "UNIQUE", "note": "3/4 in valve tee on the 6-inch PL."},
+    {"endpoint_id": "P47-R08-E09", "kind": "UNBOUND_GLYPH", "label": "hatched circle on 6-inch line", "bbox_px": [4297, 3951, 4321, 4001], "binding": "UNBOUND_GLYPH", "note": "Hatched circle on the tap near the 6-inch PL. Type not established."},
+    {"endpoint_id": "P47-R08-E10", "kind": "VALVE_3_4_DRAIN", "label": "3/4 in drain valve", "bbox_px": [4334, 4056, 4365, 4133], "binding": "UNIQUE", "note": "Drain valve below the 6-inch PL."},
+    {"endpoint_id": "P47-R08-E11", "kind": "VALVE_BOWTIE", "label": "valve on 3860 horizontal", "bbox_px": [4729, 3841, 4794, 3876], "binding": "UNIQUE", "note": "Valve on the horizontal that turns from the double vertical at x 4446 and runs east to the right boundary."},
+    {"endpoint_id": "P47-R08-E12", "kind": "TAG_CLOUD_ANNOTATION", "label": "BF51 / BA51 cloud tags", "bbox_px": [4179, 4119, 4451, 4201], "binding": "ANNOTATION_ONLY", "note": "Cloud with tag text. Leader-to-line binding not established."},
+    {"endpoint_id": "P47-R08-E13", "kind": "TAG_LEADER_ARROW", "label": "BF51 tag leader arrow", "bbox_px": [4277, 4163, 4311, 4181], "binding": "ANNOTATION_ONLY", "note": "Arrow of the tag leader; annotation, not a route endpoint."},
+    {"endpoint_id": "P47-R08-E14", "kind": "LINE_LABEL", "label": "6\"-PL-32... (label continues past region)", "bbox_px": [5074, 3971, 5253, 4011], "binding": "UNIQUE", "note": "Line label for the 6-inch PL at y about 4019; text continues into the right neighbour."},
+    {"endpoint_id": "P47-R08-E15", "kind": "ANNOTATION_TEXT", "label": "(359 C-ST) continuation", "bbox_px": [5169, 4036, 5253, 4066], "binding": "ANNOTATION_ONLY", "note": "Temperature class note continuing past the right edge."},
+    {"endpoint_id": "P47-R08-E16", "kind": "MIN_ANNOTATION_TEXT", "label": "MIN.", "bbox_px": [4591, 4299, 4661, 4333], "binding": "ANNOTATION_ONLY", "note": "MIN. note."},
+    {"endpoint_id": "P47-R08-E17", "kind": "MIN_ANNOTATION_LINE", "label": "MIN. dimension line", "bbox_px": [3969, 4336, 5184, 4346], "binding": "ANNOTATION_ONLY", "note": "Dimension line. Annotation only; not a pipe."},
+    {"endpoint_id": "P47-R08-E18", "kind": "ANNOTATION_SYMBOL", "label": "STOP valve symbol (left edge)", "bbox_px": [3829, 4426, 3944, 4541], "binding": "ANNOTATION_ONLY", "note": "Valve/stop symbol at the left edge. Belongs to the neighbouring region; not a route here."},
+    {"endpoint_id": "P47-R08-E19", "kind": "DIRECTION_GLYPH", "label": "arrowhead on 3944 vertical", "bbox_px": [3936, 3916, 3952, 3941], "binding": "UNIQUE", "note": "Arrowhead on the double vertical at x 3944. Observed glyph only; orientation not inferred."},
+    {"endpoint_id": "P47-R08-E20", "kind": "DIRECTION_GLYPH", "label": "arrowhead on 10-inch line (west)", "bbox_px": [4204, 3909, 4221, 3923], "binding": "UNIQUE", "note": "Arrowhead on the 10-inch horizontal at y about 3916. Observed glyph only."},
+    {"endpoint_id": "P47-R08-E21", "kind": "DIRECTION_GLYPH", "label": "arrowhead on 10-inch line (east)", "bbox_px": [4329, 3909, 4349, 3923], "binding": "UNIQUE", "note": "Arrowhead on the 10-inch horizontal at y about 3916, just west of x 4356. Observed glyph only."},
+    {"endpoint_id": "P47-R08-E22", "kind": "JUNCTION_CANDIDATE_CROSSING", "label": "crossing at (3944, 3916)", "bbox_px": [3929, 3901, 3969, 3941], "binding": "CANDIDATE_UNRESOLVED", "note": "Double vertical crosses the 10-inch horizontal. Crossing without junction evidence; recorded as J09, not inferred as a junction."},
+    {"endpoint_id": "P47-R08-E23", "kind": "JUNCTION_CANDIDATE_ELBOW", "label": "elbow candidate at x 3979", "bbox_px": [3970, 3905, 3995, 4030], "binding": "CANDIDATE_UNRESOLVED", "note": "Visual elbow between the 10-inch line and the 6-inch PL. Connection not inferred from touching geometry; recorded as J10."},
+    {"endpoint_id": "P47-R08-E24", "kind": "JUNCTION_CANDIDATE_CONTACT", "label": "contact of 4229 vertical with 10-inch line", "bbox_px": [4215, 3902, 4245, 3930], "binding": "CANDIDATE_UNRESOLVED", "note": "6-inch PL at x 4229 reaches the 10-inch line. Contact not proven to be a junction; recorded as J11."},
+    {"endpoint_id": "P47-R08-E25", "kind": "JUNCTION_CANDIDATE_CONTACT", "label": "contact of 4356 vertical with 10-inch line", "bbox_px": [4341, 3902, 4371, 3930], "binding": "CANDIDATE_UNRESOLVED", "note": "Vertical at x 4356 reaches the 10-inch line. Contact not proven to be a junction; recorded as J12."},
+    {"endpoint_id": "P47-R08-E26", "kind": "CROSSING_NOT_JUNCTION", "label": "full-width horizontal crossing verticals at 4229, 4356, 4446", "bbox_px": [4215, 3450, 4460, 3472], "binding": "CROSSING_NOT_JUNCTION", "note": "Full-width horizontal at y about 3462 crosses three verticals. No junction evidence; crossings are not connections."},
+    {"endpoint_id": "P47-R08-E27", "kind": "INSTRUMENT_SIGNAL_DASHED", "label": "dashed signal to PT287", "bbox_px": [3829, 4198, 4140, 4210], "binding": "NOT_A_PIPE", "note": "Dashed instrument signal running to the left edge at y about 4204. Not a pipe handoff."},
+    {"endpoint_id": "P47-R08-E28", "kind": "LINE_HORIZONTAL", "label": "horizontal at y about 4401", "bbox_px": [3829, 4395, 5119, 4407], "binding": "UNIQUE", "note": "Horizontal line from the left edge that turns down at x 5119 to the bottom edge."},
+    {"endpoint_id": "P47-R08-E29", "kind": "DOUBLE_VERTICAL", "label": "double vertical at x 3944/3961", "bbox_px": [3940, 3916, 3965, 4578], "binding": "UNIQUE", "note": "Solid and dashed vertical from the 10-inch line to the bottom edge."},
+    {"endpoint_id": "P47-R08-E30", "kind": "DOUBLE_VERTICAL", "label": "double vertical at x 5119/5137", "bbox_px": [5116, 4401, 5140, 4578], "binding": "UNIQUE", "note": "Solid and dashed vertical from the 4401 horizontal to the bottom edge."},
+    {"endpoint_id": "P47-R08-E31", "kind": "DOUBLE_VERTICAL", "label": "double vertical at x 4446", "bbox_px": [4440, 3311, 4465, 3862], "binding": "UNIQUE", "note": "Double vertical from the top edge (matches Region 7 H_BOTTOM_4445) to the corner at y about 3859."},
+    {"endpoint_id": "P47-R08-E32", "kind": "VERTICAL_LINE", "label": "vertical at x 4229", "bbox_px": [4224, 3311, 4235, 3916], "binding": "UNIQUE", "note": "6-inch PL continuing from Region 7 (H_BOTTOM_4229) to the 10-inch line contact."},
+    {"endpoint_id": "P47-R08-E33", "kind": "VERTICAL_LINE", "label": "vertical at x 4356", "bbox_px": [4350, 3311, 4361, 3916], "binding": "UNIQUE", "note": "Vertical continuing from Region 7 (H_BOTTOM_4356) to the 10-inch line contact."}
+  ],
+  "routes": [
+    {
+      "route_id": "P47-R08-R01",
+      "lines": ["full-width horizontal at y about 3462 (identity not read in this region)"],
+      "from": "P47-R08-H_LEFT_3462",
+      "to": "P47-R08-H_RIGHT_5253_3462",
+      "status": "CONTINUES_THROUGH_REGION_BOTH_BOUNDARIES_IDENTITY_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E26 crossings at x 4229, 4356, 4446 (no junction evidence)"],
+      "note": "Crossings are not connections."
+    },
+    {
+      "route_id": "P47-R08-R02",
+      "lines": ["6\"-PL line continuing from Region 7 (identity not read; label at E14 is truncated at the right edge)"],
+      "from": "P47-R08-H_TOP_4229",
+      "to": "P47-R08-E24 contact with 10-inch line (J11)",
+      "status": "ENDS_AT_CONTACT_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E32 vertical"],
+      "note": "Continuation below y about 3916 is not traced in this region."
+    },
+    {
+      "route_id": "P47-R08-R03",
+      "lines": ["vertical at x 4356 continuing from Region 7"],
+      "from": "P47-R08-H_TOP_4356",
+      "to": "P47-R08-E25 contact with 10-inch line (J12)",
+      "status": "ENDS_AT_CONTACT_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E33 vertical", "P47-R08-E21 arrowhead (glyph only)"],
+      "note": "Not inferred as a junction."
+    },
+    {
+      "route_id": "P47-R08-R04",
+      "lines": ["double vertical at x 4446 (line identity not read in this region)"],
+      "from": "P47-R08-H_TOP_4445",
+      "to": "P47-R08-H_RIGHT_5253_3860",
+      "status": "CONTINUES_TO_RIGHT_BOUNDARY_VIA_CORNER",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E31 double vertical", "P47-R08-E11 valve on the 3860 horizontal"],
+      "note": "Corner at (4446, 3859) is a visual continuation; not a junction."
+    },
+    {
+      "route_id": "P47-R08-R05",
+      "lines": ["10-inch horizontal at y about 3916 (identity not read in this region)"],
+      "from": "P47-R08-H_LEFT_3918",
+      "to": "P47-R08-E25 contact at x 4356 (J12)",
+      "status": "ENDS_AT_CONTACT_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E20 arrowhead (glyph only)", "P47-R08-E22 crossing (J09)", "P47-R08-E24 contact (J11)"],
+      "note": "No ink continues east of x 4356 at this height."
+    },
+    {
+      "route_id": "P47-R08-R06",
+      "lines": ["6-inch PL at y about 4019 (line label P47-R08-E14)"],
+      "from": "P47-R08-E23 elbow candidate (J10)",
+      "to": "P47-R08-H_RIGHT_5253_4022",
+      "status": "CONTINUES_TO_RIGHT_BOUNDARY_START_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R08-E06 valve", "P47-R08-E08 3/4 in tee valve", "P47-R08-E09 hatched circle", "P47-R08-E07 valve", "P47-R08-E10 drain valve", "P47-R08-E14 line label"],
+      "note": "Start at the elbow is not inferred as a connection to R05."
+    },
+    {
+      "route_id": "P47-R08-R07",
+      "lines": ["horizontal at y about 4401 (identity not read in this region)"],
+      "from": "P47-R08-H_LEFT_4401",
+      "to": "P47-R08-H_BOTTOM_5119",
+      "status": "CONTINUES_TO_BOTTOM_BOUNDARY_VIA_CORNER",
+      "flow_evidence": "NOT_ESTABLISHED. Arrowhead on this line at x about 5095 is not in the region list; not used for orientation.",
+      "via": ["P47-R08-E28 horizontal", "P47-R08-E30 double vertical"]
+    },
+    {
+      "route_id": "P47-R08-R08",
+      "lines": ["double vertical at x 3944 / 3961 (identity not read in this region)"],
+      "from": "P47-R08-E22 crossing with 10-inch line (J09)",
+      "to": "P47-R08-H_BOTTOM_3945",
+      "status": "CONTINUES_TO_BOTTOM_BOUNDARY_UPPER_END_AT_CROSSING",
+      "flow_evidence": "NOT_ESTABLISHED. Arrowhead E19 recorded as observed glyph only.",
+      "via": ["P47-R08-E29 double vertical", "P47-R08-E19 arrowhead (glyph only)"],
+      "note": "Crossing is not a junction."
+    },
+    {
+      "route_id": "P47-R08-R09",
+      "lines": ["instrument signal lines (FI/FT/FE/PT)"],
+      "from": "P47-R08-E01 FI 289",
+      "to": "P47-R08-E04 PT 287",
+      "status": "NOT_A_PIPE_INSTRUMENT_SIGNAL",
+      "flow_evidence": "NOT_APPLICABLE",
+      "via": ["P47-R08-E02 FT 289", "P47-R08-E03 FE 289", "P47-R08-E27 dashed signal to left edge"],
+      "note": "Instrument signals are not route topology."
+    }
+  ],
+  "handoff_records": [
+    {
+      "handoff_id": "P47-R08-H_TOP_4229",
+      "line": "6\"-PL (identity not read in this region)",
+      "boundary": "top",
+      "boundary_px": [4229, 3311],
+      "to_region": "7 (frozen, Region 7 bottom handoff P47-R07-H_BOTTOM_4229)",
+      "status": "IDENTITY_MATCHES_REGION7_HANDOFF_PENDING_PAGE_RECONCILIATION",
+      "note": "Ink at x 4228-4231 on y 3311 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_TOP_4356",
+      "line": "vertical at x 4356",
+      "boundary": "top",
+      "boundary_px": [4356, 3311],
+      "to_region": "7 (frozen, Region 7 bottom handoff P47-R07-H_BOTTOM_4356)",
+      "status": "POSITION_MATCHES_REGION7_HANDOFF_PENDING_PAGE_RECONCILIATION",
+      "note": "Ink at x 4355-4359 on y 3311 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_TOP_4445",
+      "line": "double vertical at x 4444-4462",
+      "boundary": "top",
+      "boundary_px": [4445, 3311],
+      "to_region": "7 (frozen, Region 7 bottom handoff P47-R07-H_BOTTOM_4445)",
+      "status": "POSITION_MATCHES_REGION7_HANDOFF_PENDING_PAGE_RECONCILIATION",
+      "note": "Ink at x 4444-4446 solid and 4459-4462 dashed on y 3311 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_LEFT_3462",
+      "line": "full-width horizontal at y about 3462",
+      "boundary": "left",
+      "boundary_px": [3829, 3462],
+      "to_region": "3 (frozen, planned left neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 3829 on y 3459-3465 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_LEFT_3918",
+      "line": "10-inch horizontal at y about 3916",
+      "boundary": "left",
+      "boundary_px": [3829, 3918],
+      "to_region": "3 (frozen, planned left neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 3829 on y 3916-3920 (scripted). Dashed partner at y 3932-3934 is recorded in the same handoff."
+    },
+    {
+      "handoff_id": "P47-R08-H_LEFT_4401",
+      "line": "horizontal at y about 4401",
+      "boundary": "left",
+      "boundary_px": [3829, 4401],
+      "to_region": "3 (frozen, planned left neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 3829 on y 4397-4402 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_RIGHT_5253_3462",
+      "line": "full-width horizontal at y about 3462",
+      "boundary": "right",
+      "boundary_px": [5253, 3462],
+      "to_region": "13 (planned right neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5253 on y 3460-3464 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_RIGHT_5253_3860",
+      "line": "horizontal from corner at x 4446 (solid and dashed)",
+      "boundary": "right",
+      "boundary_px": [5253, 3860],
+      "to_region": "13 (planned right neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5253 on y 3859-3861 (scripted); 3875-3876 is the dashed partner."
+    },
+    {
+      "handoff_id": "P47-R08-H_RIGHT_5253_4022",
+      "line": "6-inch PL at y about 4019",
+      "boundary": "right",
+      "boundary_px": [5253, 4022],
+      "to_region": "13 (planned right neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5253 on y 4020-4024 (scripted). 4038-4041 and 4053-4056 are the (359 C-ST) annotation cloud, not handoffs."
+    },
+    {
+      "handoff_id": "P47-R08-H_BOTTOM_3945",
+      "line": "double vertical at x 3944 / 3961",
+      "boundary": "bottom",
+      "boundary_px": [3945, 4578],
+      "to_region": "9 (planned bottom neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 3943-3947 solid and 3959-3962 dashed on y 4578 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R08-H_BOTTOM_5119",
+      "line": "double vertical at x 5119 / 5137",
+      "boundary": "bottom",
+      "boundary_px": [5119, 4578],
+      "to_region": "9 (planned bottom neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5118-5121 solid and 5136-5138 dashed on y 4578 (scripted)."
+    }
+  ],
+  "not_handoffs": [
+    {"at": "bottom x 5180-5181", "reason": "MIN. dimension extension line (E17). Annotation."},
+    {"at": "left y 4204-4207", "reason": "Dashed instrument signal to PT287 (E27). Not a pipe."},
+    {"at": "left y 4339-4342", "reason": "MIN. dimension line (E17). Annotation."},
+    {"at": "left y 4429-4540", "reason": "STOP valve symbol and annotation at the left edge (E18). Not a pipe here."},
+    {"at": "right y 3955-3957", "reason": "Top of the 6-inch PL label cloud. Annotation cloud."},
+    {"at": "right y 4038-4056", "reason": "(359 C-ST) annotation cloud (E15). Not a handoff."}
+  ],
+  "unresolved_routes": [
+    {"id": "P47-R08-U01", "item": "Crossing J09 at (3944, 3916) and contact J11/J12 at x 4229 and 4356 with the 10-inch line. No junction evidence; connectivity not inferred.", "severity": "HIGH"},
+    {"id": "P47-R08-U02", "item": "Elbow J10 at x 3979 between the 10-inch line and the 6-inch PL at y 4019. Connection not bound.", "severity": "HIGH"},
+    {"id": "P47-R08-U03", "item": "Identity of the 10-inch line at y 3916 and of the full-width horizontal at y 3462 is not read in this region.", "severity": "MEDIUM"},
+    {"id": "P47-R08-U04", "item": "Arrowheads E19, E20 and E21 are observed glyphs. Orientation not inferred.", "severity": "MEDIUM"},
+    {"id": "P47-R08-U05", "item": "Hatched circle E09 and wavy symbol E05 on the PT tap are unbound.", "severity": "LOW"},
+    {"id": "P47-R08-U06", "item": "BF51/BA51 cloud tags (E12) and their leaders are not bound to a route.", "severity": "LOW"},
+    {"id": "P47-R08-U07", "item": "Horizontal at y 4401 turns down at x 5119. Its identity and whether the arrowhead near the corner belongs to it are not established.", "severity": "MEDIUM"}
+  ],
+  "annotations_not_routes": [
+    "E12 BF51/BA51 cloud", "E13 BF51 tag leader arrow", "E15 (359 C-ST) continuation", "E16 MIN. text", "E17 MIN. dimension line", "E18 STOP valve symbol", "E27 dashed signal"
+  ],
+  "restart_point": "Region 8 persisted (pending validation). Next: region 9 (32-PT-014B steam turbine loops and PSV-207) after confirming its provisional bbox on the native raster."
+}

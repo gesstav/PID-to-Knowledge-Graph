@@ -1,0 +1,82 @@
+{
+  "page": 40,
+  "drawing_number": "222-32-50-034",
+  "native_image": "work/U-32/rebuild/pages/page_40/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "01990-32-50-034 (visual reading of the title block at overview scale; not OCR-confirmed)",
+    "dwg_replacement_reference": "not established; not treated as equivalent to 222-32-50-034",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-034. The title-block reading 01990-32-50-034 is recorded as a conflicting identifier only. General note B references 01990-32-50-005; this is a reference only and is not mapped to any 222-* sheet."
+  },
+  "targeted_regions": [
+    {"id": "P40_SL003", "purpose": "equipment_32-SL-003_silencer", "bbox": [0.0300, 0.0400, 0.0900, 0.0900]},
+    {"id": "P40_K005", "purpose": "equipment_32-K-005_coke_dust_induced_draft_fan", "bbox": [0.1500, 0.2200, 0.2000, 0.3300]},
+    {"id": "P40_F014", "purpose": "equipment_32-F-014_dust_collector", "bbox": [0.1700, 0.2400, 0.2300, 0.3900]},
+    {"id": "P40_VR009", "purpose": "equipment_32-VR-009_coke_rotary_feeder", "bbox": [0.1900, 0.4000, 0.2400, 0.4700]},
+    {"id": "P40_VR010", "purpose": "equipment_32-VR-010_screw_conveyor", "bbox": [0.1900, 0.4500, 0.2700, 0.4900]},
+    {"id": "P40_VR011_012", "purpose": "equipment_32-VR-011_12_common_chute_and_loading_spout", "bbox": [0.3500, 0.5700, 0.4200, 0.7200]},
+    {"id": "P40_VR013", "purpose": "equipment_32-VR-013_bed_coke_air_slide", "bbox": [0.3700, 0.4500, 0.5400, 0.5400]},
+    {"id": "P40_VR014", "purpose": "equipment_32-VR-014_truck_weight_scale", "bbox": [0.3300, 0.8400, 0.3800, 0.8800]},
+    {"id": "P40_F009", "purpose": "equipment_32-F-009_moisture_separator", "bbox": [0.7000, 0.5500, 0.7800, 0.6400]},
+    {"id": "P40_V039", "purpose": "equipment_32-V-039_ASR_tank", "bbox": [0.6700, 0.4900, 0.7200, 0.6400]},
+    {"id": "P40_PK007", "purpose": "equipment_32-PK-007_dry_coke_truck_loading_package", "bbox": [0.0900, 0.1400, 0.8100, 0.7300]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P40-E-SL-003", "category": "equipment", "kind": "equipment_tag", "tag": "32-SL-003", "source_regions": ["P40_SL003"], "bbox": [0.0300, 0.0400, 0.0900, 0.0900], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Silencer 32-SL-003 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-K-005", "category": "equipment", "kind": "equipment_tag", "tag": "32-K-005", "source_regions": ["P40_K005"], "bbox": [0.1500, 0.2200, 0.2000, 0.3300], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Coke dust induced draft fan 32-K-005 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-F-014", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-014", "source_regions": ["P40_F014"], "bbox": [0.1700, 0.2400, 0.2300, 0.3900], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Dust collector 32-F-014 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured. Nozzles are not traced."},
+    {"id": "P40-E-VR-009", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-009", "source_regions": ["P40_VR009"], "bbox": [0.1918, 0.4049, 0.2022, 0.4196], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Coke rotary feeder 32-VR-009 (X-symbol circle), native-measured. Its outlet connects down to 32-VR-010."},
+    {"id": "P40-E-VR-010", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-010", "source_regions": ["P40_VR010"], "bbox": [0.1932, 0.4725, 0.2492, 0.4808], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Screw conveyor 32-VR-010 housing, native-measured. Its top connects to the 32-VR-009 outlet."},
+    {"id": "P40-E-VR-011", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-011", "source_regions": ["P40_VR011_012"], "bbox": [0.3500, 0.5700, 0.4200, 0.6600], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Common chute 32-VR-011 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-VR-012", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-012", "source_regions": ["P40_VR011_012"], "bbox": [0.3500, 0.6600, 0.4200, 0.7200], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Telescopic loading spout 32-VR-012 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-VR-013", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-013", "source_regions": ["P40_VR013"], "bbox": [0.3700, 0.4500, 0.5400, 0.5400], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Bed coke air slide 32-VR-013 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-VR-014", "category": "equipment", "kind": "equipment_tag", "tag": "32-VR-014", "source_regions": ["P40_VR014"], "bbox": [0.3300, 0.8400, 0.3800, 0.8800], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "Truck weight scale 32-VR-014 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-F-009", "category": "equipment", "kind": "equipment_tag", "tag": "32-F-009", "source_regions": ["P40_F009"], "bbox": [0.7000, 0.5500, 0.7800, 0.6400], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "Moisture separator 32-F-009 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-V-039", "category": "equipment", "kind": "equipment_tag", "tag": "32-V-039", "source_regions": ["P40_V039"], "bbox": [0.6700, 0.4900, 0.7200, 0.6400], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "ASR tank 32-V-039 (tag visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-PK-007", "category": "equipment", "kind": "equipment_tag", "tag": "32-PK-007", "source_regions": ["P40_PK007"], "bbox": [0.0900, 0.1400, 0.8100, 0.7300], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Dry coke truck loading package 32-PK-007 (package boundary visible). Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-PSV-417", "category": "component", "kind": "relief_valve", "tag": "PSV-417", "source_regions": ["P40_K005"], "bbox": [0.1400, 0.1700, 0.1600, 0.2000], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-417 (0.05 kg/cm2 set, orifice NA) on the 32-SL-003 side. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-PSV-443", "category": "component", "kind": "relief_valve", "tag": "PSV-443", "source_regions": ["P40_F014"], "bbox": [0.2700, 0.2200, 0.3000, 0.2400], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-443 (orifice F) on the dust-collector side. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-PSV-560", "category": "component", "kind": "relief_valve", "tag": "PSV-560", "source_regions": ["P40_VR013"], "bbox": [0.4700, 0.3700, 0.5000, 0.4200], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-560 (orifice F) near the bed coke line. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."},
+    {"id": "P40-E-PSV-543", "category": "component", "kind": "relief_valve", "tag": "PSV-543", "source_regions": ["P40_V039"], "bbox": [0.5300, 0.6300, 0.5600, 0.6600], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Relief valve PSV-543 (orifice C) on the lower-right line. Overview-scale bbox, needs-coordinate-review=true. Not native-measured."}
+  ],
+  "routes": [
+    {
+      "id": "P40-R001-VR009-TO-VR010",
+      "kind": "process",
+      "source_endpoint": "P40-E-VR-009",
+      "target_endpoint": "P40-E-VR-010",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "The 32-VR-009 rotary feeder outlet is at the bottom of its X-symbol circle.",
+        "A continuous solid vertical line runs straight down from the feeder to the top of the 32-VR-010 screw conveyor housing."
+      ],
+      "branch_decisions": [],
+      "source_regions": ["P40_VR009", "P40_VR010"],
+      "line_identifier": "not labelled on this segment (32-VR-009 outlet to 32-VR-010 inlet)",
+      "service": "coke feed",
+      "direction": "unknown",
+      "direction_evidence": "No flow arrowhead is shown on the connecting line; direction is not shown.",
+      "off_page_flag": false,
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Drawn physical continuity between the 32-VR-009 rotary feeder and the 32-VR-010 screw conveyor. Recorded as non-directional CONNECTED_TO; no direction is inferred.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "P40-E-VR-009",
+        "to": "P40-E-VR-010",
+        "confidence": 0.85
+      }
+    }
+  ],
+  "off_page_connectors": [
+    {"id": "P40-C-50-029-RED-COKE", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-029", "line_identifier": "RED COKE FROM 32-IN-001", "source_regions": [], "bbox": [0.0280, 0.1080, 0.0690, 0.1180], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-029 (RED COKE FROM 32-IN-001) entering the sheet on 16\" PC-3202902-AA02. Read at overview scale and needs-coordinate-review=true. The partner is not paired."},
+    {"id": "P40-C-50-029-COKE-FINES", "direction": "in", "other_drawing": "unresolved", "other_item": "32-50-029", "line_identifier": "COKE FINES FROM 32-TK-001", "source_regions": [], "bbox": [0.0280, 0.1450, 0.0690, 0.1550], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Left-edge callout 32-50-029 (COKE FINES FROM 32-TK-001) entering the sheet on 16\" PC-3202903-AA02. Read at overview scale and needs-coordinate-review=true. The partner is not paired."}
+  ],
+  "unresolved_routes": [
+    {"id": "P40-U001-COKE-FEED-HEADERS", "kind": "process", "visible_path_evidence": "16 inch headers from the left edge (red coke and coke fines) run across the top toward 32-K-005, 32-F-014 and the 32-VR-009/010 feed.", "source_regions": ["P40_K005", "P40_VR009"], "blocking_reason": "unresolved: the header branches to the fan, dust collector and feeder are shown but not measured at native resolution, and whether they are shared manifold or serial flow is not established. The partner drawings are not paired."},
+    {"id": "P40-U002-FEED-TO-CHUTE-SEQUENCE", "kind": "process", "visible_path_evidence": "The 32-VR-010 screw conveyor discharges at its right end onto a diagonal chute that runs toward the 32-VR-011 common chute. The 32-VR-012 loading spout and 32-VR-013 air slide are shown in the same area.", "source_regions": ["P40_VR010", "P40_VR011_012", "P40_VR013"], "blocking_reason": "unresolved: the diagonal VR-010 chute ends short of the VR-011 inlet at native resolution, so continuity is not established. Direction is unknown and no FLOWS_TO is established. Whether the chute and spout are serial or branch connections is not confirmed. The VR-009 to VR-010 link is completed as P40-R001."},
+    {"id": "P40-U003-TRUCK-LOADING-PACKAGE", "kind": "process", "visible_path_evidence": "The 32-PK-007 truck loading package includes the 32-VR-014 weight scale, the truck, the earth tank connection and the 32-V-039 ASR tank.", "source_regions": ["P40_VR014", "P40_PK007"], "blocking_reason": "unresolved: the package boundary is visible, but the connections between the weight scale, earth tank connection and ASR tank are not measured. No boundary pairing is established."},
+    {"id": "P40-U004-MOISTURE-SEPARATOR-LINES", "kind": "process", "visible_path_evidence": "Lines around 32-F-009 and 32-V-039, with 2 inch and 3 inch branches and the PSV-542/543 attachments.", "source_regions": ["P40_F009", "P40_V039"], "blocking_reason": "unresolved: nozzle attachments are not measured at native resolution. Direction is unknown, and whether the branches share a manifold or are serial is not established."},
+    {"id": "P40-U005-INSTRUMENT-SIGNALS", "kind": "signal", "visible_path_evidence": "Instrument tags (FIC, FT, FV, LG, LT, LSH, LSL, TI, PI, XV and similar) appear across 32-K-005, 32-F-014, 32-VR-009/010/013 and 32-F-009 at overview scale.", "source_regions": ["P40_K005", "P40_F014", "P40_VR009"], "blocking_reason": "unresolved: the tags were read at overview scale and are below the endpoint threshold for measured bboxes. Signal direction is not shown, so no CONTROLS or MEASURES relation is admitted."},
+    {"id": "P40-U006-TITLE-BLOCK-CONFLICT", "kind": "identifier", "visible_path_evidence": "The title block visually reads 01990-32-50-034 at overview scale. The canonical source identity is 222-32-50-034.", "source_regions": [], "blocking_reason": "identifier: recorded as a conflicting identifier only. 01990-32-50-034 and 222-32-50-034 are not treated as equivalent."}
+  ]
+}

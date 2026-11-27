@@ -1,0 +1,170 @@
+{
+  "schema_version": "route_first_boundary_reconciliation_addendum/1",
+  "page": 45,
+  "drawing_number": "222-32-50-039",
+  "artifact_scope": "Read-only page-45 boundary reconciliation addendum. Separate from the Region 1 and Region 2 files. Region 1-6 review and measurement JSON files were not modified.",
+  "native_raster": "work/U-32/rebuild/pages/page_45/page.png (5000 x 3532 px)",
+  "dark_threshold": "gray < 110",
+  "tolerance_px": "coordinates within +/-4 px of the recorded handoff coordinate; a column or row is continuous when dark fraction >= 0.5 on both sides of the edge",
+  "immutable_region_sources_sha256": {
+    "page_045_region01_review.json": "99b4ec29bf21acf238cc6045c8d54e7e166c0c3a8ac07f463ae4e51ef39ed9a9",
+    "page_045_region01_measurements.json": "bbbd72a6eefb447c4e076710c38b86db137b16d0a36d60235692408812b62a83",
+    "page_045_region02_review.json": "204a97694e781b0c485812dbbf4737812a8bb3858d0c8481f5b6d6d6eac965df",
+    "page_045_region02_measurements.json": "07ed7bdf61167e62310788235b2a3679a539ee9b17b03118149a6dd81c17fcc8",
+    "page_045_region03_review.json": "161b6d22727f56a3c44e36f398af6009f1c3713a41f50590d107344965643e30",
+    "page_045_region03_measurements.json": "c9b81e9b367504e1897158e8d2b4ea8e56b2f10b6ce8c7b48f81f262ebd7f99c",
+    "page_045_region04_review.json": "dc703364fffa247d6132ba50ab411895c88db316863ba5e3945b593be4c00bf9",
+    "page_045_region04_measurements.json": "9adaa13b64700a6f78ecfbfd63346bef751aa5ec1628f0f12da8dc4fb16a9a48",
+    "page_045_region05_review.json": "121895ebff7975c84287d0aab62fdfd1e9f71ef241d8fb74ed086481ff38387a",
+    "page_045_region05_measurements.json": "8b2fd472c5f2651ed9c59657fc55196568a718123f54decbc0eacf86f994973f",
+    "page_045_region06_review.json": "44490bee762e5384663f80755dcbf96fce1b9a119e5a701fc7bc834098f74280",
+    "page_045_region06_measurements.json": "a040c4f34d56a16089c1311af44a2d9c3281012a36a75588b42ec85a9bd659ae"
+  },
+  "pixel_probe_method": "Dark-pixel runs sampled on the native raster. Vertical edge probes use a 1300-1396 window above and a 1404-1500 window below y=1400. Horizontal probes use x=3790-3811 for the Region 2/4 edge at x=3797-3800.",
+  "resolved_boundary_pairs": [
+    {
+      "id": "BND-R2R4-3204103",
+      "edge": "x=3797-3800, Region 2 / Region 4",
+      "handoff_ids": ["HO-R4-L-6PL3204103"],
+      "region2_record": "UR-P45-R2-01 (PL-3204103 6-inch walls, rows 462-463 and 470-471)",
+      "region4_record": "HO-R4-L-6PL3204103 (y 466, 6-inch double-wall pair)",
+      "native_evidence": "Column x=3797 dark on rows 462, 470, 748, 756 probe. Row 462 solid across x 3790-3811. Row 470 has a 4-px gap at x 3799-3802 on the Region 4 side and is solid at x=3797.",
+      "style": "double-wall pair, horizontal",
+      "orientation": "horizontal, crosses the edge",
+      "size_service_identity": "6-inch, tag 3204103 on both sides",
+      "status": "BOUNDARY_RECONCILED",
+      "edge_admitted": false,
+      "reason_not_admitted": "Region 2 has no traced downstream endpoint (UR-P45-R2-01 to UNRESOLVED). Boundary identity matches, but no endpoint pair exists to form an edge."
+    },
+    {
+      "id": "BND-R2R4-3204102",
+      "edge": "x=3797-3800, Region 2 / Region 4",
+      "handoff_ids": ["HO-R4-L-4PL3204102"],
+      "region2_record": "UR-P45-R2-02 (PL-3204102 4-inch walls, rows 747-748 and 755-757)",
+      "region4_record": "HO-R4-L-4PL3204102 (y 748, 4-inch double-wall pair)",
+      "native_evidence": "Row 748 solid across x 3790-3811. Row 756 has gaps at x 3790-3793 and x 3801-3803 only; it is solid at x 3794-3800 including x=3797.",
+      "style": "double-wall pair, horizontal",
+      "orientation": "horizontal, crosses the edge",
+      "size_service_identity": "4-inch, tag 3204102 on both sides",
+      "status": "BOUNDARY_RECONCILED",
+      "edge_admitted": false,
+      "reason_not_admitted": "Region 2 has no traced downstream endpoint (UR-P45-R2-02 to UNRESOLVED)."
+    }
+  ],
+  "top_edge_handoffs_y1400": [
+    {
+      "id": "HO-R3-T-1BD-2705",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 2705,
+      "x_measured": 2702,
+      "native_evidence": "Dark above 1.00, below 0.81. Continuous.",
+      "region2_record": "none at x 2702",
+      "status": "OPEN_GEOMETRY_ONLY",
+      "reason": "Crossing is continuous, but Region 2 has no record of this line. Identity 1-BD-3203902 is not on the Region 2 side."
+    },
+    {
+      "id": "HO-R3-T-6PL-3270",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 3270,
+      "x_measured": 3272,
+      "native_evidence": "Dashed pair, dark 0.74 above and 0.74 below. Continuous.",
+      "region2_record": "none at x 3272",
+      "status": "OPEN_GEOMETRY_ONLY",
+      "reason": "Geometry is continuous, but there is no Region 2 record. Identity 6-PL-3203902 is not on the Region 2 side."
+    },
+    {
+      "id": "HO-R3-T-6PL-3298",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 3298,
+      "x_measured": 3298,
+      "native_evidence": "Solid, dark 1.00 above and 1.00 below. Continuous.",
+      "region2_record": "none at x 3298",
+      "status": "OPEN_GEOMETRY_ONLY",
+      "reason": "Geometry is continuous, but there is no Region 2 record. Identity 6-PL-3203902 is not on the Region 2 side."
+    },
+    {
+      "id": "HO-R3-T-1BD-3400",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 3400,
+      "x_measured": 3400,
+      "native_evidence": "Solid at 3393, dark 1.00 on both sides. Dashed at 3400, dark 0.70 above and 0.68 below. Both continuous.",
+      "region2_record": "none at x 3393 or 3400",
+      "status": "OPEN_GEOMETRY_ONLY",
+      "reason": "Both lines are continuous, but there is no Region 2 record. Identity 1-BD-3203970-AA52 is not on the Region 2 side."
+    },
+    {
+      "id": "HO-R3-T-QIA-3488",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 3488,
+      "x_measured": 3486,
+      "native_evidence": "Dark 0.66 above and 0.74 below. Continuous signal line.",
+      "region2_record": "UR-P45-R2-04: circle-chain line from the left edge to x 3487, continuing below y 1400. The R2 record gives no tag.",
+      "status": "OPEN_ROUTE_CONSISTENT_TAG_UNCONFIRMED",
+      "reason": "Route and position are consistent with R2 UR-P45-R2-04, but Region 2 does not state the QIA tag. Not admitted."
+    },
+    {
+      "id": "HO-R3-T-QIA-3568",
+      "edge": "y=1400, Region 3 / Region 2",
+      "x_recorded": 3568,
+      "x_measured": 3567,
+      "native_evidence": "Dark 0.73 above and 0.72 below. Continuous vertical signal.",
+      "region2_record": "UR-P45-R2-05: P45R2-FI-292 vertical at x 3567, continuing below y 1400",
+      "status": "IDENTITY_CONFLICT",
+      "reason": "Region 3 labels this crossing QIA-201. Region 2 labels the same x-position FI-292. Preserved as a conflict; not admitted."
+    },
+    {
+      "id": "HO-R6-T-R1-938",
+      "edge": "y=1400, Region 6 / Region 1",
+      "x_recorded": 938,
+      "x_measured": 936,
+      "native_evidence": "Solid vertical. Dark 0.86 above and 1.00 below. A rotated 10\"X6\" reducer label is visible near R1 y ~1330.",
+      "region1_record": "none at x 936; Region 1 has no record for this line",
+      "status": "OPEN_GEOMETRY_ONLY",
+      "reason": "The crossing is continuous. The size on the Region 1 side is ambiguous (6-inch versus 10-inch label) and is not recorded in Region 1. Not reconciled."
+    },
+    {
+      "id": "HO-R6-T-R1-1373",
+      "edge": "y=1400, Region 6 / Region 1",
+      "x_recorded": 1373,
+      "x_measured": 1388,
+      "native_evidence": "Dark 0.21 above and 0.26 below. Not a continuous crossing. The line is a 2-inch valve stem that terminates inside Region 6.",
+      "region1_record": "none",
+      "status": "NOT_SUPPORTED_AS_BOUNDARY_CROSSING",
+      "reason": "The Region 6 valve stem does not cross y=1400 continuously. The handoff claim is not supported by pixel evidence. Recorded here as a correction only; Region 6 file unchanged."
+    },
+    {
+      "id": "HO-R6-T-R1-1535",
+      "edge": "y=1400, Region 6 / Region 1",
+      "x_recorded": 1535,
+      "x_measured": 1518,
+      "native_evidence": "Vertical dark run on both sides of the edge. Dark fraction 0.40 above and 0.42 below in the 100-px window. Consistent with a 4-inch nozzle line from the Region 6 header.",
+      "region1_record": "none at x 1518; the Region 1 vessel-bottom nozzle identity is not recorded",
+      "status": "OPEN_R1_SIDE_UNRECORDED",
+      "reason": "A crossing is present, but the Region 1 side is not recorded. The vessel identity (32-E-009 area) is unverified. Not reconciled."
+    },
+    {
+      "id": "HO-R6-T-R1-1741",
+      "edge": "y=1400, Region 6 / Region 1",
+      "x_recorded": 1741,
+      "x_measured": 1730,
+      "native_evidence": "Vertical dark run on both sides of the edge. Dark fraction 0.40 above and 0.43 below. Consistent with a 4-inch nozzle line from the Region 6 header.",
+      "region1_record": "none at x 1730; the Region 1 vessel-bottom nozzle identity is not recorded",
+      "status": "OPEN_R1_SIDE_UNRECORDED",
+      "reason": "A crossing is present, but the Region 1 side is not recorded. The vessel identity is unverified. Not reconciled."
+    }
+  ],
+  "counts": {
+    "region2_region4_left_edge_handoffs_checked": 2,
+    "boundary_reconciled": 2,
+    "top_edge_y1400_handoffs_checked": 10,
+    "top_edge_open_geometry_only": 5,
+    "top_edge_open_route_consistent_tag_unconfirmed": 1,
+    "top_edge_identity_conflict": 1,
+    "top_edge_not_supported_as_crossing": 1,
+    "top_edge_open_r1_side_unrecorded": 2,
+    "top_edge_resolved_to_admitted_edge": 0
+  },
+  "edges_admitted_by_addendum": 0,
+  "topology_approved": false,
+  "graph_approved": false
+}

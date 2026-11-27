@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 25,
+  "drawing_number": "222-32-50-021",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_025.json",
+  "candidate_extraction_sha256": "8672c10e204a4e9bcbe42e12bb5c82e86fe7fc844a3c44454a87c12e699cca69",
+  "native_image_sha256": "c541886c2504ef498ae5a236364fe7481460de64ae2b42c6b82ca67405ec2601",
+  "summary": {
+    "page": 25,
+    "drawing_number": "222-32-50-021",
+    "targeted_source_regions_created": 8,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 3,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 2,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 2,
+      "topology_total": 2
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P25_VR_002",
+      "purpose": "equipment_tag_32-VR-002",
+      "bbox": [
+        0.804,
+        0.2208,
+        0.8252,
+        0.2254
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/01_P25_VR_002.jpg",
+      "sha256": "af7a9e074465e6e9cfc6cf7fd38fbb11868348988fc6303e0caec8dfd0d34add"
+    },
+    {
+      "id": "P25_E_035",
+      "purpose": "equipment_tag_32-E-035",
+      "bbox": [
+        0.8394,
+        0.3615,
+        0.8532,
+        0.3654
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/02_P25_E_035.jpg",
+      "sha256": "37bf6be96d734a419659107484815f2d594145bb5745cfa02cd667d02f4746da"
+    },
+    {
+      "id": "P25_V_005",
+      "purpose": "equipment_tag_32-V-005_right",
+      "bbox": [
+        0.8794,
+        0.4719,
+        0.8982,
+        0.4764
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/03_P25_V_005.jpg",
+      "sha256": "d0da6f070bb73e52bd1eba18ba2a7456432c5b1278da99031b89985e3e274675"
+    },
+    {
+      "id": "P25_V_005_LEFT_LOW",
+      "purpose": "equipment_tag_32-V-005_left_low_conf_evidence_only",
+      "bbox": [
+        0.276,
+        0.3299,
+        0.3074,
+        0.3361
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/04_P25_V_005_LEFT_LOW.jpg",
+      "sha256": "cf9d43dbf8de85effd90371254b8fd7568f3a7f8a2b88530acfb1227c8d2de2d"
+    },
+    {
+      "id": "P25_INCINERATOR",
+      "purpose": "callout_INCINERATOR",
+      "bbox": [
+        0.9248,
+        0.2813,
+        0.9434,
+        0.2849
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/05_P25_INCINERATOR.jpg",
+      "sha256": "980837d9ebc4e9af8396fa5bb6b8202eebbc3bb88055de2de6413659b9155fb9"
+    },
+    {
+      "id": "P25_SEE_DWG_103",
+      "purpose": "SEE_DWG_reference_01990-32-50-103",
+      "bbox": [
+        0.9108,
+        0.5402,
+        0.9436,
+        0.5448
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/06_P25_SEE_DWG_103.jpg",
+      "sha256": "c53e517d39d99df72332c7fb4564ea164d5c3a91b66f083f260a74fa27f0eb92"
+    },
+    {
+      "id": "P25_TB_01990",
+      "purpose": "title_block_01990_identifier",
+      "bbox": [
+        0.9426,
+        0.9718,
+        0.9728,
+        0.9757
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/07_P25_TB_01990.jpg",
+      "sha256": "3f012905be6f75875ec4e202280dc5763b02a49d70af67b983888d6c18b687a7"
+    },
+    {
+      "id": "P25_TB_222",
+      "purpose": "title_block_222_identifier",
+      "bbox": [
+        0.9372,
+        0.9576,
+        0.9634,
+        0.9616
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_25/08_P25_TB_222.jpg",
+      "sha256": "c197bef59c9c4fc17bf0e8210b060e9fd48251837d08a3710af796ba42102f42"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P25-C-INCINERATOR",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "INCINERATOR callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P25_INCINERATOR"
+      ],
+      "bbox": [
+        0.9248,
+        0.2813,
+        0.9434,
+        0.2849
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout 'INCINERATOR' (OCR conf 96) with a 'TO' label. The line and far end are not traced."
+    },
+    {
+      "id": "P25-C-SEE-DWG-01990-32-50-103",
+      "direction": "unknown",
+      "other_drawing": "01990-32-50-103 (as printed on this sheet)",
+      "other_item": "SEE DWG callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P25_SEE_DWG_103"
+      ],
+      "bbox": [
+        0.9108,
+        0.5402,
+        0.9436,
+        0.5448
+      ],
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Printed reference '01990-32-50-103' (OCR conf 76), with DETAILS and SEE DWG labels. It is recorded as printed and is not mapped to a source_map identity."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P25-E-VR-002",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-VR-002",
+      "source_regions": [
+        "P25_VR_002"
+      ],
+      "bbox": [
+        0.804,
+        0.2208,
+        0.8252,
+        0.2254
+      ],
+      "confidence": 0.89,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-VR-002' upper right, OCR conf 89."
+    },
+    {
+      "id": "P25-E-E-035",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-E-035",
+      "source_regions": [
+        "P25_E_035"
+      ],
+      "bbox": [
+        0.8394,
+        0.3615,
+        0.8532,
+        0.3654
+      ],
+      "confidence": 0.74,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-E-035' right side, OCR conf 74."
+    },
+    {
+      "id": "P25-E-V-005-R",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-V-005",
+      "source_regions": [
+        "P25_V_005"
+      ],
+      "bbox": [
+        0.8794,
+        0.4719,
+        0.8982,
+        0.4764
+      ],
+      "confidence": 0.92,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-V-005' right side, OCR conf 92. The left-side reading (OCR conf 64) is not used as an endpoint."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P25-U001-PROCESS-ROUTES",
+      "kind": "process",
+      "visible_path_evidence": "Equipment tags 32-VR-002, 32-E-035 and 32-V-005 are OCR-visible on the right side. Route connections between them were not traced to defensible endpoints.",
+      "source_regions": [
+        "P25_VR_002",
+        "P25_E_035",
+        "P25_V_005"
+      ],
+      "blocking_reason": "needs-coordinate-review: route continuity, manifold versus serial flow, and direction are not established. No bbox was estimated for the routes."
+    },
+    {
+      "id": "P25-U002-LOW-CONFIDENCE-TAGS",
+      "kind": "process",
+      "visible_path_evidence": "A 32-V-005 reading on the left side (OCR conf 64) and one on the right side (OCR conf 51) are below the endpoint threshold and are not used as endpoints.",
+      "source_regions": [
+        "P25_V_005_LEFT_LOW"
+      ],
+      "blocking_reason": "needs-coordinate-review: the low-confidence tag readings are not confirmed, so their identity and connectivity are unresolved."
+    },
+    {
+      "id": "P25-U003-DRAWING-REFERENCES",
+      "kind": "process",
+      "visible_path_evidence": "Several printed references in the 32-50-0xx form (32-50-014, 32-50-022, 32-50-024, 32-50-029, 32-50-031) appear beside DETAILS and SEE labels. They are not confirmed as source_map identities.",
+      "source_regions": [
+        "P25_SEE_DWG_103"
+      ],
+      "blocking_reason": "needs-coordinate-review: the referenced sheets are not in this review and the printed form is not mapped to a source identity."
+    },
+    {
+      "id": "P25-U004-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument tag was confidently OCR-confirmed on this sheet. Signal paths were not traced.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal connectivity is not established."
+    }
+  ]
+}

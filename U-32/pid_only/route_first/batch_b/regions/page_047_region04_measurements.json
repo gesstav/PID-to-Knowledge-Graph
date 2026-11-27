@@ -1,0 +1,24 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 47,
+  "region": 4,
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [500, 4578, 3829, 6043],
+  "measurement_basis": "VISUAL_GRID_ESTIMATE from labelled native crop (scale 0.4806). Not pixel-measured by script; bbox values are for locating each endpoint.",
+  "endpoints": [
+    {"endpoint_id": "P47-R04-E01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1840, 5400, 1910, 5460], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-E02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2385, 5005, 2480, 5085], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-E03", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2880, 5600, 2950, 5668], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-E04", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3750, 4990, 3825, 5060], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-E05", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1015, 5690, 1130, 5780], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-I01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [781, 4578, 1166, 5046], "binding": "GROUP"},
+    {"endpoint_id": "P47-R04-I02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1400, 5525, 1515, 5640], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-I03", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2180, 5815, 2295, 5935], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-I04", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3275, 5440, 3385, 5550], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-V01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3476, 5425, 3611, 5573], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-D01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2549, 5764, 2622, 5910], "binding": "UNIQUE"},
+    {"endpoint_id": "P47-R04-D02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2851, 4578, 3829, 5119], "binding": "GROUP"},
+    {"endpoint_id": "P47-R04-J01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1610, 5666, 1670, 5726], "binding": "UNCONFIRMED"},
+    {"endpoint_id": "P47-R04-SB01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [1950, 5500, 2150, 5580], "binding": "SPEC_BREAK"}
+  ]
+}

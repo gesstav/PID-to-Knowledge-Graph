@@ -1,0 +1,76 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 9,
+  "region_label": "Right-centre: drum-side V-008 crossings, 24-in PZ/PG vertical, 20-PG main, 2-PW/2-PL drops to the bottom-right region",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [2826, 2176, 4175, 2891],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; BOTTOM_EDGE_CONTACT_X_VALUES_FROM_SCAN_ENDPOINT_BBOXES_ESTIMATE",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "route-first native-raster review: single-column ink scans of page.png on all four region edges (threshold <128), 1:1 crop viewed, 8x zoom checks at the top-edge dashed/solid pair near x 3126-3139. Endpoint bboxes are visual estimates. Flow directions and junctions not inferred.",
+  "plan_corrections": [
+    "Top-edge handoffs at x 3126, 3131 and 3139 were not all recorded by Region 6. Region 6 has now been amended (H_BOTTOM_3131_2176 and H_BOTTOM_3139_2176 added) so both sides list them.",
+    "Left-edge handoff H_LEFT_2826_2259 is the same 20-PG line as Region 8 H_RIGHT_2826_2260; the 1 px difference is scan rounding and is not a conflict.",
+    "Bottom-edge contact x values come from the scan and differ by up to 8 px from earlier visual estimates (riser 3131 to 3129, arrow drop 3338 to 3331, LOW POINT 3586 to 3582, terminal 4037 to 4030). The scan values are used for boundary_px."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R09-E01", "kind": "line_label", "label": "24\"-PZ rotated tag (reads PZ)", "bbox_px": [2862, 2176, 2890, 2300], "binding": "24-PZ vertical (identity conflict with Region 6 '24-PG')", "note": "UNRESOLVED_IDENTITY. The vertical has a gap at the 20-PG line (y 2252-2268); no junction is inferred."},
+    {"endpoint_id": "P48-R09-E02", "kind": "line_entry_left", "label": "20-PG main line (left entry)", "bbox_px": [2826, 2252, 2880, 2268], "binding": "20-PG main (from Region 8 H_RIGHT_2826_2260)", "note": "Heavy solid line crossing the left edge; continues right."},
+    {"endpoint_id": "P48-R09-E03", "kind": "line_entry_left", "label": "V-008 drum shell top (left entry)", "bbox_px": [2826, 2370, 2880, 2384], "binding": "V-008 shell", "note": "Drum-side symbol/shell crossing; not a process route."},
+    {"endpoint_id": "P48-R09-E04", "kind": "line_entry_left", "label": "V-008 drum shell bottom (left entry)", "bbox_px": [2826, 2606, 2880, 2618], "binding": "V-008 shell", "note": "Scan y 2612 vs Region 8 H_RIGHT_2826_2613: 1 px difference, not a conflict."},
+    {"endpoint_id": "P48-R09-E05", "kind": "line_entry_left", "label": "3/4-PW-3204254 (left entry)", "bbox_px": [2826, 2727, 2880, 2739], "binding": "3/4-PW-3204254", "note": "Region 8 recorded 2731; scan 2733. Within 2 px."},
+    {"endpoint_id": "P48-R09-E06", "kind": "line_entry_left", "label": "EBV-203 drain (left entry)", "bbox_px": [2826, 2782, 2880, 2794], "binding": "EBV-203 drain", "note": "Matches Region 8 H_RIGHT_2826_2788."},
+    {"endpoint_id": "P48-R09-E07", "kind": "line_bottom", "label": "3/4-PW-3204248 riser with arrow", "bbox_px": [3122, 2850, 3136, 2891], "binding": "3/4-PW-3204248", "note": "Continues to Region 12."},
+    {"endpoint_id": "P48-R09-E08", "kind": "line_bottom", "label": "2-PW-3204258 drop", "bbox_px": [3256, 2850, 3270, 2891], "binding": "2-PW-3204258", "note": "Continues to Region 12."},
+    {"endpoint_id": "P48-R09-E09", "kind": "line_bottom", "label": "2-PW-3204258 drop with arrow", "bbox_px": [3324, 2850, 3338, 2891], "binding": "2-PW-3204258", "note": "Arrow not used to infer direction; the horizontal between E08 and E09 is not connectivity."},
+    {"endpoint_id": "P48-R09-E10", "kind": "line_bottom", "label": "LOW POINT drain leg (candidate)", "bbox_px": [3575, 2850, 3589, 2891], "binding": "LOW POINT drain", "note": "Candidate; identity of the leg is not confirmed from the tag in this region."},
+    {"endpoint_id": "P48-R09-E11", "kind": "line_bottom", "label": "2-PL-3204260 drop", "bbox_px": [3791, 2850, 3805, 2891], "binding": "2-PL-3204260", "note": "Continues to Region 12."},
+    {"endpoint_id": "P48-R09-E12", "kind": "line_bottom", "label": "2-PL-3204260 terminal", "bbox_px": [4023, 2850, 4037, 2891], "binding": "2-PL-3204260", "note": "Scan 4030; terminates at the bottom edge of this region."},
+    {"endpoint_id": "P48-R09-E13", "kind": "annotation", "label": "revision cloud (right edge)", "bbox_px": [4160, 2360, 4175, 2510], "binding": "annotation only", "note": "Wavy revision cloud at the right edge (scan y 2367 and 2505). Not a process handoff."}
+  ],
+  "routes": [
+    {"route_id": "P48-R09-R01", "lines": ["24-in PZ/PG vertical"], "from": "P48-R09-E01 label", "to": "H_TOP_2888_2176 (Region 6 H_BOTTOM_2888_2176)", "status": "UNRESOLVED_IDENTITY", "flow_evidence": "Vertical continues from the top edge; label reads PZ here and PG in Region 6. Not merged."},
+    {"route_id": "P48-R09-R02", "lines": ["20-PG main"], "from": "H_LEFT_2826_2259", "to": "P48-R09-E02", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Crosses the 24-in vertical with a gap at y 2252-2268; no junction inferred."},
+    {"route_id": "P48-R09-R03", "lines": ["3/4-PW-3204254"], "from": "H_LEFT_2826_2733", "to": "P48-R09-E05", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Left-entry run matching Region 8 H_RIGHT_2826_2731."},
+    {"route_id": "P48-R09-R04", "lines": ["EBV-203 drain"], "from": "H_LEFT_2826_2788", "to": "P48-R09-E06", "status": "VISIBLE_CONTINUATION", "flow_evidence": "Matches Region 8 H_RIGHT_2826_2788."},
+    {"route_id": "P48-R09-R05", "lines": ["3/4-PW-3204248", "2-PW-3204258", "2-PL-3204260"], "from": "P48-R09-E07 to E12 bottom contacts", "to": "Region 12 (bottom edge)", "status": "VISIBLE_UNRESOLVED_CONTINUATION", "flow_evidence": "Vertical drops to the bottom edge. Each leg is recorded separately; no merging by equal tag."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_LEFT_2826_2259", "line": "20-PG main line", "boundary": "left", "boundary_px": [2826, 2259], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_RIGHT_2826_2260 (1 px scan difference). Same line."},
+    {"handoff_id": "H_LEFT_2826_2377", "line": "V-008 drum shell top", "boundary": "left", "boundary_px": [2826, 2377], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_RIGHT_2826_2376. Drum-side shell, not a process route."},
+    {"handoff_id": "H_LEFT_2826_2612", "line": "V-008 drum shell bottom", "boundary": "left", "boundary_px": [2826, 2612], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_RIGHT_2826_2613 (1 px scan difference)."},
+    {"handoff_id": "H_LEFT_2826_2733", "line": "3/4-PW-3204254", "boundary": "left", "boundary_px": [2826, 2733], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_RIGHT_2826_2731 (2 px scan difference)."},
+    {"handoff_id": "H_LEFT_2826_2788", "line": "EBV-203 drain", "boundary": "left", "boundary_px": [2826, 2788], "to_region": 8, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 8 H_RIGHT_2826_2788."},
+    {"handoff_id": "H_TOP_2888_2176", "line": "24-in PZ/PG vertical", "boundary": "top", "boundary_px": [2888, 2176], "to_region": 6, "status": "CONFIRMED_CONTINUATION", "evidence": "Matches Region 6 H_BOTTOM_2888_2176. Identity conflict PZ/PG recorded as UNRESOLVED_IDENTITY (P48-R09-E01)."},
+    {"handoff_id": "H_TOP_3126_2176", "line": "BD-3204250-AA52 dashed line (candidate)", "boundary": "top", "boundary_px": [3126, 2176], "to_region": 6, "status": "CANDIDATE_UNVERIFIED", "evidence": "Matches Region 6 H_BOTTOM_3126_2176 by scan (3126). Dashed BD run sits at x~3119 by 8x zoom; the scan value is a text-band value."},
+    {"handoff_id": "H_TOP_3131_2176", "line": "solid vertical (identity unread)", "boundary": "top", "boundary_px": [3131, 2176], "to_region": 6, "status": "CANDIDATE_UNVERIFIED", "evidence": "Scan 3130-3131. Matches Region 6 H_BOTTOM_3131_2176 (added this pass). Identity not assigned."},
+    {"handoff_id": "H_TOP_3139_2176", "line": "dashed companion (identity unread)", "boundary": "top", "boundary_px": [3139, 2176], "to_region": 6, "status": "CANDIDATE_UNVERIFIED", "evidence": "8x zoom only; below the scan threshold. Matches Region 6 H_BOTTOM_3139_2176 (added this pass)."},
+    {"handoff_id": "H_TOP_3298_2176", "line": "vertical 20-BD / 6-in line candidate", "boundary": "top", "boundary_px": [3298, 2176], "to_region": 6, "status": "CANDIDATE_UNVERIFIED", "evidence": "Scan 3298. Matches Region 6 H_BOTTOM_3298_2176."},
+    {"handoff_id": "H_BOTTOM_3129_2891", "line": "3/4-PW-3204248 riser", "boundary": "bottom", "boundary_px": [3129, 2891], "to_region": 12, "status": "CONFIRMED_CONTINUATION", "evidence": "Scan 3129; visual estimate 3131. Continues to Region 12 (to be confirmed there)."},
+    {"handoff_id": "H_BOTTOM_3263_2891", "line": "2-PW-3204258 drop", "boundary": "bottom", "boundary_px": [3263, 2891], "to_region": 12, "status": "CONFIRMED_CONTINUATION", "evidence": "Scan 3263."},
+    {"handoff_id": "H_BOTTOM_3331_2891", "line": "2-PW-3204258 drop with arrow", "boundary": "bottom", "boundary_px": [3331, 2891], "to_region": 12, "status": "CONFIRMED_CONTINUATION", "evidence": "Scan 3331; visual estimate 3338. Arrow not used to infer direction."},
+    {"handoff_id": "H_BOTTOM_3582_2891", "line": "LOW POINT drain leg", "boundary": "bottom", "boundary_px": [3582, 2891], "to_region": 12, "status": "CANDIDATE_UNVERIFIED", "evidence": "Scan 3582; visual estimate 3586. Identity of the leg not confirmed in this region."},
+    {"handoff_id": "H_BOTTOM_3798_2891", "line": "2-PL-3204260 drop", "boundary": "bottom", "boundary_px": [3798, 2891], "to_region": 12, "status": "CONFIRMED_CONTINUATION", "evidence": "Scan 3798."},
+    {"handoff_id": "H_BOTTOM_4030_2891", "line": "2-PL-3204260 terminal", "boundary": "bottom", "boundary_px": [4030, 2891], "to_region": 12, "status": "CONFIRMED_CONTINUATION", "evidence": "Scan 4030 (ink 4030 and 4044); visual estimate 4037. Terminates at the region edge."}
+  ],
+  "not_handoffs": [
+    "Right edge x=4175: scan ink at y 2367 and 2505 is the revision cloud only. No process handoff.",
+    "Left edge y 2855 (scan): drum-side symbol, not a route.",
+    "Top-edge text runs at x 2928-2931, 2990, 3335, 3366, 3598, 3632: label text, not handoffs.",
+    "Horizontal drawn between the 2-PW-3204258 drops (E08 to E09): not connectivity."
+  ],
+  "unresolved_routes": [
+    "24-in vertical identity conflict: label reads PZ here, PG in Region 6 (UNRESOLVED_IDENTITY).",
+    "Dashed companion at x 3139 (top edge) and solid run at x 3131: identity not assigned.",
+    "V-008 drum-side crossings at left x 2826: drum internals not traced.",
+    "LOW POINT drain leg (bottom x 3582): candidate only.",
+    "Dashed line parallel to the 20-PG at y ~2268: treated as tracing or insulation, not a route."
+  ],
+  "annotations_not_routes": [
+    "Revision cloud at the right edge (y 2367 to 2505)."
+  ],
+  "restart_point": "Region 9 persisted and validated. Next: Region 10 (confirm bounds first)."
+}

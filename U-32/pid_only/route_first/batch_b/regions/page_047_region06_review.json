@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 6,
+  "region_label": "BPA strainer top, PSV-563A and top header",
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [3829, 350, 5253, 1642],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER (scripted edge-ink scan: top clear; left border letters only; bottom and right carry crossings listed in handoff_records)",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png at 1:1 and 2x crops. Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar page_047_region06_measurements.json). Edge-ink checks scripted on the native raster (threshold <128). Semantic kinds below are provisional and are not admitted as topology without page-level confirmation.",
+  "plan_corrections": [
+    "Bounds of region 6 confirmed on native raster; no subdivision needed. Dense top-right PSV/header cluster kept as one region.",
+    "Bottom-edge ink at x 4721-4760 is an AA52/BJ22 tag leader and at x 4870-5090 is the PSV-563B box sides. Neither is a pipe handoff; both are recorded as NOT_A_HANDOFF."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R06-E01", "kind": "EQUIPMENT_OR_BOX", "label": "34", "bbox_px": [4249, 697, 4316, 765], "binding": "UNIQUE", "note": "Box 34 at the west end of the 3-inch line."},
+    {"endpoint_id": "P47-R06-E02", "kind": "VALVE_CS_FP", "label": "CS / FP", "bbox_px": [4522, 715, 4582, 748], "binding": "UNIQUE", "note": "CS/FP valve on 3-inch 3\"-BD-3204159-AA52 line."},
+    {"endpoint_id": "P47-R06-E03", "kind": "TAG_LEADER_ARROW", "label": "3\"-BD-3204159-AA52 leader arrow", "bbox_px": [4480, 720, 4500, 745], "binding": "UNIQUE", "note": "Arrow of the line tag leader; points to E02. Annotation, not a route endpoint."},
+    {"endpoint_id": "P47-R06-E04", "kind": "CLOUD_REVISION_MARK", "label": "AA52 cloud", "bbox_px": [4589, 597, 4722, 710], "binding": "ANNOTATION_ONLY", "note": "Cloud mark around the AA52 valve group."},
+    {"endpoint_id": "P47-R06-E05", "kind": "VALVE_3_4_IN_CLOUD", "label": "3/4 in valve in AA52 cloud", "bbox_px": [4665, 615, 4705, 695], "binding": "UNIQUE", "note": "3/4 in valve inside the cloud; cloud is an annotation, valve identity not bound to a route here."},
+    {"endpoint_id": "P47-R06-E06", "kind": "TAG_PAIR_TEXT", "label": "AA52 / BJ22", "bbox_px": [4622, 592, 4860, 612], "binding": "UNBOUND_GLYPH", "note": "Tag text pair above the top triangle. Identity of the leader it serves is not bound."},
+    {"endpoint_id": "P47-R06-E07", "kind": "JUNCTION_CANDIDATE_TRIANGLE", "label": "top triangle", "bbox_px": [4782, 712, 4832, 752], "binding": "CANDIDATE_UNRESOLVED", "note": "Triangle at the 3-inch line / 1-inch vertical meeting. Junction or valve type not established; recorded as J05 for unresolved junction review."},
+    {"endpoint_id": "P47-R06-E08", "kind": "DIRECTION_GLYPH", "label": "small arrow at triangle", "bbox_px": [4900, 745, 4935, 770], "binding": "UNIQUE", "note": "Short arrow glyph beside the triangle. Not used to infer direction."},
+    {"endpoint_id": "P47-R06-E09", "kind": "EQUIPMENT_DATASHEET_BOX", "label": "PSV-563A (V) 13.4 kg/cm2g IN 1 in CL300 ORIFICE D OUT 2 in CL150", "bbox_px": [4929, 539, 5146, 814], "binding": "UNIQUE", "note": "PSV-563A datasheet box. Attached by leader to the top triangle area; annotation of PSV-563A, not a route."},
+    {"endpoint_id": "P47-R06-E10", "kind": "HATCH_SYMBOL", "label": "hatched tick at triangle", "bbox_px": [4785, 695, 4808, 712], "binding": "UNBOUND_GLYPH", "note": "Hatched tick near the top triangle; purpose not established."},
+    {"endpoint_id": "P47-R06-E11", "kind": "SLOPE_ANNOTATION", "label": "SLOPE", "bbox_px": [4800, 668, 4830, 716], "binding": "ANNOTATION_ONLY", "note": "Slope note for the top vertical. Not a route."},
+    {"endpoint_id": "P47-R06-E12", "kind": "VALVE_CS_FP", "label": "CS / FP", "bbox_px": [4800, 832, 4832, 896], "binding": "UNIQUE", "note": "CS/FP valve on the 1-inch vertical below the triangle."},
+    {"endpoint_id": "P47-R06-E13", "kind": "SLOPE_ANNOTATION", "label": "SLOPE (lower)", "bbox_px": [4718, 890, 4780, 1000], "binding": "ANNOTATION_ONLY", "note": "Slope note for the 1-inch vertical."},
+    {"endpoint_id": "P47-R06-E14", "kind": "VALVE_3_4_TEE", "label": "3/4 in valve", "bbox_px": [4795, 955, 4825, 985], "binding": "UNIQUE", "note": "3/4 in valve on the 1-inch vertical tee."},
+    {"endpoint_id": "P47-R06-E15", "kind": "LINE_LABEL", "label": "1\"-PL-3204158-BJ22 (359 C-ST)", "bbox_px": [4880, 880, 5253, 937], "binding": "UNIQUE", "note": "Line label for the 1-inch PL. Text continues past x 5253 into the neighbouring region."},
+    {"endpoint_id": "P47-R06-E16", "kind": "VALVE_3WAY_VE", "label": "VE-04117", "bbox_px": [4842, 997, 4909, 1030], "binding": "UNIQUE", "note": "VE-04117 valve on the 6-inch header."},
+    {"endpoint_id": "P47-R06-E17", "kind": "INSTRUMENT_BUBBLE", "label": "PG 877", "bbox_px": [4936, 1123, 5043, 1230], "binding": "UNIQUE", "note": "Pressure gauge PG-877 tapped from the 6-inch header."},
+    {"endpoint_id": "P47-R06-E18", "kind": "INSTRUMENT_CONNECTION", "label": "PG-877 connection", "bbox_px": [4963, 1263, 5009, 1290], "binding": "UNIQUE", "note": "Gauge connection symbol below PG-877."},
+    {"endpoint_id": "P47-R06-E19", "kind": "VALVE_3_4_DRAIN", "label": "3/4 in drain valve", "bbox_px": [4789, 1303, 4849, 1343], "binding": "UNIQUE", "note": "3/4 in valve on the drain branch under VE-04117."},
+    {"endpoint_id": "P47-R06-E20", "kind": "MIN_ANNOTATION_LEADER", "label": "MIN.", "bbox_px": [4623, 1230, 4815, 1315], "binding": "UNIQUE", "note": "MIN. annotation line with arrow. Annotation only; not a route."},
+    {"endpoint_id": "P47-R06-E21", "kind": "VALVE_3_4_DRAIN", "label": "3/4 in valve", "bbox_px": [4800, 1380, 4835, 1450], "binding": "UNIQUE", "note": "3/4 in valve on the header drain branch."},
+    {"endpoint_id": "P47-R06-E22", "kind": "UNRESOLVED_SYMBOL", "label": "unresolved", "bbox_px": [5076, 1250, 5103, 1320], "binding": "UNRESOLVED", "note": "Symbol near the 5214 vertical. Type not established."},
+    {"endpoint_id": "P47-R06-E23", "kind": "ANNOTATION_TEXT", "label": "annotation", "bbox_px": [5122, 1288, 5156, 1305], "binding": "ANNOTATION_ONLY", "note": "Note text. Not a route."},
+    {"endpoint_id": "P47-R06-E24", "kind": "VALVE_VE_04105_BOTTOM", "label": "VE-04105 (lower-left)", "bbox_px": [4210, 1565, 4245, 1625], "binding": "UNIQUE", "note": "Valve on the left 6-inch vertical near the bottom edge."},
+    {"endpoint_id": "P47-R06-E25", "kind": "VALVE_3_4_LEFT", "label": "3/4 in valve", "bbox_px": [3984, 1492, 4159, 1530], "binding": "UNIQUE", "note": "3/4 in valve on the left branch."},
+    {"endpoint_id": "P47-R06-E26", "kind": "VALVE_3_4_LEFT", "label": "3/4 in valve", "bbox_px": [4011, 1577, 4189, 1630], "binding": "UNIQUE", "note": "3/4 in valve near the left bottom edge."},
+    {"endpoint_id": "P47-R06-E27", "kind": "MIN_ANNOTATION_LINE", "label": "MIN. dimension line", "bbox_px": [4082, 1350, 5080, 1570], "binding": "ANNOTATION_ONLY", "note": "Long MIN. dimension line. Annotation only."},
+    {"endpoint_id": "P47-R06-E28", "kind": "UNBOUND_GLYPH", "label": "unbound glyph", "bbox_px": [4218, 1310, 4240, 1340], "binding": "UNBOUND_GLYPH", "note": "Small glyph on the left vertical. Not bound."},
+    {"endpoint_id": "P47-R06-E29", "kind": "HATCHED_CIRCLE_CANDIDATE", "label": "hatched circle on 5214 vertical", "bbox_px": [5102, 1527, 5175, 1557], "binding": "UNIQUE", "note": "Hatched circle on the 5214 vertical. Identity unresolved; not bound to a tag."},
+    {"endpoint_id": "P47-R06-E30", "kind": "VALVE_ON_5214_VERTICAL", "label": "valve on 5214 vertical", "bbox_px": [5200, 1392, 5232, 1452], "binding": "UNIQUE", "note": "Valve on the vertical that continues to the bottom edge at x 5212-5231."},
+    {"endpoint_id": "P47-R06-E31", "kind": "PSV_563B_BOX_SIDES", "label": "PSV-563B box sides", "bbox_px": [4870, 1485, 5090, 1642], "binding": "NOT_A_PIPE", "note": "PSV-563B datasheet box whose sides cross the bottom edge. Not a route endpoint; not a boundary handoff."},
+    {"endpoint_id": "P47-R06-E32", "kind": "TAG_LEADER_CROSSING", "label": "AA52/BJ22 tag leader", "bbox_px": [4622, 1625, 4860, 1642], "binding": "NOT_A_PIPE", "note": "Tag leader crossing the bottom edge at x 4721-4760. Not a pipe; not a handoff."},
+    {"endpoint_id": "P47-R06-E33", "kind": "UNRESOLVED_SYMBOL", "label": "unresolved near bottom", "bbox_px": [5145, 1617, 5215, 1640], "binding": "UNRESOLVED", "note": "Symbol near the bottom edge. Not established."}
+  ],
+  "routes": [
+    {
+      "route_id": "P47-R06-R01",
+      "lines": ["3\"-BD-3204159-AA52 (45 C-NI)"],
+      "from": "P47-R06-E01 (box 34)",
+      "to": "P47-R06-E07 (top triangle)",
+      "status": "ENDS_AT_UNRESOLVED_TRIANGLE",
+      "flow_evidence": "NOT_ESTABLISHED. The SLOPE arrow is an annotation. No flow arrow on the line is bound.",
+      "via": ["P47-R06-E02 CS/FP valve", "P47-R06-E03 tag leader arrow"]
+    },
+    {
+      "route_id": "P47-R06-R02",
+      "lines": ["1\"-PL-3204158-BJ22 (359 C-ST)"],
+      "from": "P47-R06-E07 (top triangle, south branch)",
+      "to": "P47-R06-H_RIGHT_5253_1101",
+      "status": "CONTINUES_TO_RIGHT_BOUNDARY",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R06-E12 CS/FP valve", "P47-R06-E14 3/4 in tee valve", "P47-R06-E15 line label"],
+      "note": "Connection from the triangle to the vertical is a visual continuation. Triangle type is unresolved (J05)."
+    },
+    {
+      "route_id": "P47-R06-R03",
+      "lines": ["6-inch header (y about 1320 at right boundary)"],
+      "from": "P47-R06-H_LEFT_VERTICAL_4227 (left 6-inch vertical)",
+      "to": "P47-R06-H_RIGHT_5253_1321",
+      "status": "CONTINUES_THROUGH_REGION_TO_RIGHT_BOUNDARY",
+      "flow_evidence": "NOT_ESTABLISHED. Arrowhead on the left vertical is recorded as observed glyph only; orientation not inferred.",
+      "via": ["P47-R06-E16 VE-04117", "P47-R06-E17 PG-877 tap", "P47-R06-E19 drain valve"]
+    },
+    {
+      "route_id": "P47-R06-R04",
+      "lines": ["6-inch left vertical"],
+      "from": "P47-R06-R03 header",
+      "to": "P47-R06-H_BOTTOM_4227",
+      "status": "CONTINUES_TO_BOTTOM_BOUNDARY",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R06-E24 VE-04105", "P47-R06-E26 3/4 in valve"]
+    },
+    {
+      "route_id": "P47-R06-R05",
+      "lines": ["vertical double line at x about 5214"],
+      "from": "UNRESOLVED_TOP (cross-check P47-R06-E30 and E29)",
+      "to": "P47-R06-H_BOTTOM_5214",
+      "status": "CONTINUES_TO_BOTTOM_BOUNDARY_IDENTITY_UNRESOLVED",
+      "flow_evidence": "NOT_ESTABLISHED",
+      "via": ["P47-R06-E30 valve", "P47-R06-E29 hatched circle"]
+    }
+  ],
+  "handoff_records": [
+    {
+      "handoff_id": "P47-R06-H_RIGHT_5253_1101",
+      "line": "1\"-PL-3204158-BJ22",
+      "boundary": "right",
+      "boundary_px": [5253, 1101],
+      "to_region": "11 (planned neighbour per page_047_region_plan_measured.json: top-right MPA header)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5253 on y 1099-1103 (scripted). Counterpart not verified in region 11 yet. Label underline at y 919-922 is a label leader, not a pipe."
+    },
+    {
+      "handoff_id": "P47-R06-H_RIGHT_5253_1321",
+      "line": "6-inch header",
+      "boundary": "right",
+      "boundary_px": [5253, 1321],
+      "to_region": "11 (planned neighbour)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 5253 on y 1318-1323 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R06-H_BOTTOM_4227",
+      "line": "6-inch left vertical",
+      "boundary": "bottom",
+      "boundary_px": [4227, 1642],
+      "to_region": "7 (planned neighbour below, provisional)",
+      "status": "CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED",
+      "note": "Ink at x 4225-4229 on y 1642 (scripted)."
+    },
+    {
+      "handoff_id": "P47-R06-H_BOTTOM_5214",
+      "line": "vertical double line (identity unresolved)",
+      "boundary": "bottom",
+      "boundary_px": [5214, 1642],
+      "to_region": "UNRESOLVED (7 or 12 by plan column; not bound)",
+      "status": "CONTINUOUS_CROSSING_IDENTITY_UNRESOLVED",
+      "note": "Ink at x 5212-5216 solid and 5229-5231 dashed on y 1642 (scripted). Hatched circle E29 on this vertical is unresolved."
+    }
+  ],
+  "not_handoffs": [
+    {"at": "bottom x 4721-4760", "reason": "AA52/BJ22 tag leader (E32)."},
+    {"at": "bottom x 4870-5090", "reason": "PSV-563B box sides (E31)."},
+    {"at": "right y 919-922", "reason": "Label underline for 1-PL-3204158-BJ22 (E15)."},
+    {"at": "right y 391-494, 444-469", "reason": "Border letter band lines."}
+  ],
+  "unresolved_routes": [
+    {"id": "P47-R06-U01", "item": "Top triangle (E07) junction or valve type; connection between the 3-inch line and the 1-inch vertical is not bound. Do not infer a junction.", "severity": "HIGH"},
+    {"id": "P47-R06-U02", "item": "Left 6-inch header arrowhead (observed glyph) — orientation not inferred from the arrow.", "severity": "MEDIUM"},
+    {"id": "P47-R06-U03", "item": "Vertical double line at x about 5214: hatched circle E29 and valve E30 identity unresolved; line source at top not bound.", "severity": "MEDIUM"},
+    {"id": "P47-R06-U04", "item": "PSV-563B cap stub under the datasheet box (E31) and its connection to the 3/4 in valve (E21) not established.", "severity": "MEDIUM"},
+    {"id": "P47-R06-U05", "item": "Tag pair AA52/BJ22 (E06) and cloud valve group (E04/E05): leader-to-line binding not established.", "severity": "LOW"},
+    {"id": "P47-R06-U06", "item": "Symbols E22 and E33 unresolved; not bound to any route.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "E03 tag leader arrow", "E04 AA52 cloud", "E08 direction glyph", "E09 PSV-563A datasheet", "E11 and E13 SLOPE notes", "E20 and E27 MIN. annotation lines", "E23 annotation text", "E31 PSV-563B box sides", "E32 AA52/BJ22 tag leader"
+  ],
+  "restart_point": "Region 6 persisted (pending validation). Next: region 7 (BPA strainer mid, PSV-563B and 32-P-014A/B suction headers) after confirming its provisional bbox on the native raster."
+}

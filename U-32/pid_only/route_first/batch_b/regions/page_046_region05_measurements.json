@@ -1,0 +1,60 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 46,
+  "region": 5,
+  "artifact_scope": "REGION_PROVISIONAL",
+  "purpose": "Native measurement sidecar for page 46 Region 5. Provisional source evidence for page reconciliation; not a page-level approval.",
+  "source_identity": {"drawing_number": "222-32-50-040", "native_image": "work/U-32/rebuild/pages/page_46/page.png"},
+  "native_raster": {"width_px": 5000, "height_px": 3532, "coordinate_space": "native_px", "coordinate_order": "[x0, y0, x1, y1]"},
+  "region_crop_px": [0, 2790, 4200, 3532],
+  "measurement_method": "Solid horizontal runs (gray<110, length>=150 px) and vertical runs (length>=120 px) scanned in the region. Column and row probes at x=2670, 2792, 2909, 3075, 3819 and y=2800, 2810, 2860 for stubs and seam gaps. Bubble bboxes from HoughCircles (r=30) around each PG/TG centre, confirmed by overlay for all six. Box bboxes from box-edge runs at y=3280 and y=3364. LC-254 descriptive text bbox from ink rows 2783-2818 with the x=4174 ruler excluded. Dashed lines, dotted chains and arrowheads are visual only and are not measured.",
+  "endpoints": [
+    {"id": "P46R5-PG-666", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2563, 2920, 2623, 2980], "overlay_confirmed": true},
+    {"id": "P46R5-TG-623", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2563, 3001, 2623, 3061], "overlay_confirmed": true},
+    {"id": "P46R5-PG-667", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2968, 2921, 3028, 2981], "overlay_confirmed": true},
+    {"id": "P46R5-TG-624", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2968, 3001, 3028, 3061], "overlay_confirmed": true},
+    {"id": "P46R5-PG-668", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3712, 2920, 3772, 2980], "overlay_confirmed": true},
+    {"id": "P46R5-TG-625", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3712, 3001, 3772, 3061], "overlay_confirmed": true},
+    {"id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2565, 3280, 2775, 3364], "overlay_confirmed": true},
+    {"id": "P46R5-BOX-LKGD-TO-TANKAGE", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2934, 3280, 3143, 3364], "overlay_confirmed": true},
+    {"id": "P46R5-BOX-SIGNAL-FROM-60-TI-106", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3164, 3280, 3374, 3364], "overlay_confirmed": true},
+    {"id": "P46R5-BOX-LKGD-FROM-TK-11", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3394, 3280, 3604, 3364], "overlay_confirmed": true},
+    {"id": "P46R5-BOX-LKGD-TO-HYDROCRACKING", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3714, 3280, 3923, 3364], "overlay_confirmed": true},
+    {"id": "P46R5-FLAG-32-50-049-LC254-TEXT", "measurement_status": "NATIVE_MEASURED", "binding": "CONTINUATION_OF_P46R4-FLAG-32-50-049-LC254", "object_bbox_px": [4015, 2783, 4162, 2818], "crosses_region_boundary_y": 2790, "overlay_confirmed": true}
+  ],
+  "connector_measurements": [
+    {"id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "tag_bbox_px": [2565, 3280, 2775, 3364], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "P46R5-BOX-LKGD-TO-TANKAGE", "tag_bbox_px": [2934, 3280, 3143, 3364], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "P46R5-BOX-SIGNAL-FROM-60-TI-106", "tag_bbox_px": [3164, 3280, 3374, 3364], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "P46R5-BOX-LKGD-FROM-TK-11", "tag_bbox_px": [3394, 3280, 3604, 3364], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "P46R5-BOX-LKGD-TO-HYDROCRACKING", "tag_bbox_px": [3714, 3280, 3923, 3364], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "P46R5-FLAG-32-50-049-LC254-TEXT", "tag_bbox_px": [4015, 2783, 4162, 2818], "measurement_status": "NATIVE_MEASURED"}
+  ],
+  "route_geometry": [
+    {"id": "R5-LINE-4PL7002020-BA21", "col_x_px": 2670, "y_spans_px": [[2788, 2833], [2843, 3142], [3173, 3280]], "gaps_px": [[2757, 2787], [2834, 2842], [3143, 3172]], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-LINE-6PL7002012-BA21", "col_x_px": 3075, "y_spans_px": [[2788, 2833], [2843, 3142], [3173, 3280]], "gaps_px": [[2757, 2787], [2834, 2842], [3143, 3172]], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-LINE-6PL7001003-BA51", "col_x_px": 3819, "y_spans_px": [[2740, 2833], [2843, 3142], [3173, 3280]], "gaps_px": [[2834, 2842], [3143, 3172]], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-HORIZ-3-4IN-Y2800", "row_y_px": 2800, "x_spans_px": [[2670, 2715], [2747, 2909]], "gaps_px": [[2716, 2746]], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-STUB-2909", "col_x_px": 2909, "y_span_px": [2740, 2800], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-DRAIN-X2792", "col_x_px": 2792, "y_spans_px": [[2800, 2821], [2836, 2839]], "gaps_px": [[2822, 2835]], "measurement_status": "NATIVE_MEASURED"},
+    {"id": "R5-DOTTED-X3269", "col_x_px": 3269, "measurement_status": "VISUAL_ONLY"},
+    {"id": "R5-DOTTED-X3443", "col_x_px": 3443, "measurement_status": "VISUAL_ONLY"}
+  ],
+  "off_sheet_partners": [
+    {"id": "P46R5-BOX-TO-INTERMEDIATE-TANKAGE", "tag": "4-PL-7002020-BA21", "expected_destination": "01990-70-50-002 sheet 2/2", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-TO-TANKAGE", "tag": "6-PL-7002012-BA21", "expected_destination": "01990-70-50-002 sheet 2/2", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-SIGNAL-FROM-60-TI-106", "tag": "DWG 200-60-50-KE-10", "expected_destination": "200-60-50-KE-10", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-FROM-TK-11", "tag": "HOLD 1", "expected_destination": "not identified", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-BOX-LKGD-TO-HYDROCRACKING", "tag": "6-PL-7001003-BA51", "expected_destination": "01990-70-50-001", "status": "DEFERRED_CROSS_SHEET"},
+    {"id": "P46R5-FLAG-32-50-049-LC254-TEXT", "tag": "32-50-049", "expected_destination": "LC-254 (not identified)", "status": "DEFERRED_CROSS_SHEET", "identity_conflict": "Same tag as Region 2 LKGD flag and Region 4 SPONGE flag; not merged"}
+  ],
+  "unresolved_in_region": [
+    "Seam gap 2757-2787 on x=2670 and x=3075 (31 px) is unclassified.",
+    "Junction at (2670,2800) with the 3/4-inch horizontal run: tee or elbow not classified.",
+    "Stub at x=2909 from 2740 to 2800 continues above into Region 4; terminal not measured.",
+    "Drain branch at x=2792 ends without a measured terminal.",
+    "Dotted chains at x~3269 and x~3443 are visual only; upper continuation not confirmed.",
+    "Dashed line parallel to the solid arrow near x~3090 at the LKGD TO TANKAGE box is visual only.",
+    "Line label conflicts at x=2670, x=3075 and x=3819 against Region 4 labels are not merged."
+  ]
+}

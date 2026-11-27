@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "page_044_partial_admission",
+  "pages": {
+    "44": {
+      "page_state": "PARTIAL_ADMISSION",
+      "graph_approved": false,
+      "regions_persisted": [
+        "region01",
+        "region02",
+        "region03",
+        "region04",
+        "region05"
+      ],
+      "spatial_provenance_complete": false,
+      "unresolved_spatial": {
+        "endpoints": 13,
+        "connectors": 1
+      },
+      "blocking_dimensions": [
+        "topology_review_complete",
+        "spatial_provenance_complete",
+        "connector_reconciliation_complete",
+        "semantic_validation_complete"
+      ],
+      "cross_page_dependencies": "P44R2-OPC-5-LS8IN identity unresolved; other connector partners require partner-page reviews not yet present"
+    }
+  },
+  "restart_point": "Resume page 45 in the route-first workflow; page 44 partner-page dependencies recheck when partner pages are reviewed.",
+  "regions_modified": false
+}

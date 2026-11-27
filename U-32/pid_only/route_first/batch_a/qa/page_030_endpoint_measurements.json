@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "page": 30,
+  "purpose": "Native-raster endpoint and connector measurements consumed by route_first_gate.py. The page 30 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-024.pdf",
+    "canonical_source_map_row": 31,
+    "title_block_drawing_number": null,
+    "title_block_evidence": "No title-block identifier for page 30 is recorded in persisted U-32 text artifacts; none is asserted.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_30/page.png",
+    "width_px": 9926,
+    "height_px": 7016,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "equipment": "Circle fit on ring ink (threshold <128); accepted at ring-ink fraction 0.96 to 0.99.",
+    "instrument_pairs": "Outline of the two-box IS logic pair from horizontal rules (column and row ink sums at or above 0.7 of max).",
+    "connector_flags": "Outline of the flag body from the longest contiguous ink run on its top and bottom edges. The pointed tip and the pipe leaving the flag are excluded.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null for every endpoint, and object bboxes are the admission provenance."
+  },
+  "endpoints": [
+    {
+      "id": "32-E-006A",
+      "review_record": "absent",
+      "review_status": "SOURCE_REVIEWED",
+      "category": "equipment",
+      "kind": "heat_exchanger",
+      "tag": "32-E-006A",
+      "source_regions": ["P30_UPPER_EXCHANGERS"],
+      "evidence_note": "Shell symbol with printed 32-E-006A tag and 18-inch nozzles; the 16-inch CS line leaves its outlet.",
+      "binding": "UNIQUE",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [2965, 1555, 3123, 1713],
+      "center": [3044, 1634],
+      "radius_px": 79,
+      "tag_bbox": null
+    },
+    {
+      "id": "32-E-006B",
+      "review_record": "present",
+      "binding": "UNIQUE",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [4202, 1555, 4360, 1713],
+      "center": [4281, 1634],
+      "radius_px": 79,
+      "review_bbox_approximate": [0.67, 0.36, 0.75, 0.43],
+      "tag_bbox": null
+    },
+    {
+      "id": "32-E-006D",
+      "review_record": "present",
+      "binding": "UNIQUE",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [3266, 2895, 3424, 3053],
+      "center": [3345, 2974],
+      "radius_px": 79,
+      "review_bbox_approximate": [0.53, 0.45, 0.61, 0.53],
+      "tag_bbox": null
+    },
+    {
+      "id": "32-E-006E",
+      "review_record": "absent",
+      "review_status": "SOURCE_REVIEWED",
+      "category": "equipment",
+      "kind": "heat_exchanger",
+      "tag": "32-E-006E",
+      "source_regions": ["P30_LOWER_EXCHANGERS"],
+      "evidence_note": "Shell symbol with printed 32-E-006E tag and 18-inch nozzles; the 16-inch CS line enters its inlet.",
+      "binding": "UNIQUE",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [4578, 2895, 4736, 3053],
+      "center": [4657, 2974],
+      "radius_px": 79,
+      "tag_bbox": null
+    },
+    {
+      "id": "IS-612",
+      "review_record": "present",
+      "binding": "AMBIGUOUS_DUPLICATE_TAG",
+      "measurement_status": "NOT_BOUND",
+      "object_bbox": null,
+      "tag_bbox": null,
+      "instances": [
+        {"location": "right logic pair, top box", "outline_bbox": [4075, 4881, 4186, 4991]},
+        {"location": "left logic pair, bottom box", "outline_bbox": [1196, 6220, 1307, 6330]}
+      ],
+      "binding_reason": "The tag occurs twice on the sheet and both HIGH LEVEL and LOW LOW signal paths branch toward both pairs, so one instance cannot be bound."
+    },
+    {
+      "id": "IS-715",
+      "review_record": "present",
+      "binding": "AMBIGUOUS_DUPLICATE_TAG",
+      "measurement_status": "NOT_BOUND",
+      "object_bbox": null,
+      "tag_bbox": null,
+      "instances": [
+        {"location": "right logic pair, bottom box", "outline_bbox": [4075, 4991, 4186, 5102]},
+        {"location": "left logic pair, top box", "outline_bbox": [1196, 6109, 1307, 6220]}
+      ],
+      "binding_reason": "The tag occurs twice on the sheet and the signal paths branch toward both pairs, so one instance cannot be bound."
+    }
+  ],
+  "off_sheet_partners": [
+    {
+      "id": "LT-341",
+      "status": "NOT_DRAWN_ON_SHEET",
+      "evidence": "Named only in the HIGH LEVEL SIGNAL flag F4. No instrument bubble for LT-341 is drawn on this P&ID, so it cannot be measured here."
+    },
+    {
+      "id": "LT-310",
+      "status": "NOT_DRAWN_ON_SHEET",
+      "evidence": "Named only in the LOW LOW LEVEL SIGNAL flag F5. No instrument bubble for LT-310 is drawn on this P&ID, so it cannot be measured here."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "OPC_P30_32-50-022_PW",
+      "measurement_status": "NOT_MEASURED",
+      "object_bbox": null,
+      "reason": "The 32-50-022 PW continuation has no visible flag that can be matched to it. The nearby 32-50-022 flags F1 to F3 go to 32-C-003, not to E-006A."
+    },
+    {"id": "F1", "label": "PSV-308A relief to 32-C-003", "measurement_status": "NATIVE_MEASURED", "object_bbox": [576, 1120, 940, 1177], "review_connector_mapping": null},
+    {"id": "F2", "label": "WATER WASH to 32-C-003 (12-inch PW)", "measurement_status": "NATIVE_MEASURED", "object_bbox": [575, 2181, 940, 2237], "review_connector_mapping": null},
+    {"id": "F3", "label": "PSV-308B relief to 32-C-003", "measurement_status": "NATIVE_MEASURED", "object_bbox": [576, 2316, 940, 2372], "review_connector_mapping": null},
+    {"id": "F4", "label": "HIGH LEVEL SIGNAL FROM LT-341 (IS-612)", "measurement_status": "NATIVE_MEASURED", "object_bbox": [548, 4904, 913, 4960], "review_connector_mapping": null},
+    {"id": "F5", "label": "LOW LOW LEVEL SIGNAL FROM LT-310 (IS-715)", "measurement_status": "NATIVE_MEASURED", "object_bbox": [548, 5110, 912, 5167], "review_connector_mapping": null}
+  ],
+  "route_geometry": [
+    {
+      "route_id": "P30-R001-E006A-TO-E006B",
+      "continuity": "CONFIRMED",
+      "continuity_evidence": "The 16-inch CS line runs from the E-006A outlet to the E-006B inlet. At native row y=1634, 94% of columns between the nozzles carry ink within a plus or minus 2 px band; the remainder is the flange and arrow symbols.",
+      "crossings": [
+        {
+          "crosses": "vertical PW line (label not read at the crossing)",
+          "location_px": [3222, 1634],
+          "vertical_gap_rows": [1622, 1645],
+          "kind": "hop",
+          "evidence": "The vertical PW line is broken on both sides of the CS line, and the CS line is continuous across the gap."
+        }
+      ]
+    },
+    {
+      "route_id": "P30-R002-E006D-TO-E006E",
+      "continuity": "CONFIRMED",
+      "continuity_evidence": "The 16-inch CS line runs from the E-006D outlet to the E-006E inlet. At native row y=2974, 95% of columns between the nozzles carry ink within a plus or minus 2 px band; the remainder is the flange and arrow symbols.",
+      "crossings": [
+        {
+          "crosses": "vertical PW line (label not read at the crossing)",
+          "location_px": [3534, 2974],
+          "vertical_gap_rows": [2964, 2987],
+          "kind": "hop",
+          "evidence": "The vertical PW line is broken on both sides of the CS line, and the CS line is continuous across the gap."
+        }
+      ]
+    }
+  ]
+}

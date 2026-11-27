@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "page": 39,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 39 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-033.pdf",
+    "title_block_drawing_number": "01990-32-50-033",
+    "title_block_evidence": "Visual reading of the title block at overview scale; not OCR-confirmed. Recorded as a conflicting identifier only.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_39/page.png",
+    "width_px": 5000,
+    "height_px": 3532,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "connector_flags": "Flag outline snapped to the strong ink edges of the flag body, then checked visually against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance.",
+    "not_measured": "Dashed boundaries (VR-005, PK-010) have no solid edges. Circular pump/vessel symbols were not accurately boxed. PSV-411A/B snapped to nameplate labels, not valve symbols."
+  },
+  "endpoints": [
+    {
+      "id": "P39-E-VR-005",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [1762, 1758, 1905, 1930],
+      "tag_bbox": null,
+      "note": "Venturi cone, throat and elbow assembly, native-measured by overlay check. The box encloses the cone top to the elbow bottom."
+    },
+    {
+      "id": "P39-E-TK-007",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [1977, 1718, 2169, 2533],
+      "tag_bbox": null,
+      "note": "Separator tank shell with dome top and bottom head, native-measured from the shell walls at x 1977-1980 and 2166-2169 and checked by overlay."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P39-C-50-032-A",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [134, 847, 350, 876],
+      "tag_bbox": null
+    },
+    {
+      "id": "P39-C-50-032-B",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [134, 1055, 350, 1084],
+      "tag_bbox": null
+    },
+    {
+      "id": "P39-C-50-032-C",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [134, 1201, 352, 1230],
+      "tag_bbox": null
+    }
+  ]
+}

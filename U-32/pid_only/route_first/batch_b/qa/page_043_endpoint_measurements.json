@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "page": 43,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 43 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-037.pdf",
+    "title_block_drawing_number": "222-32-50-037",
+    "title_block_evidence": "Read visually from the native title block. No equivalence is asserted to any other number.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_43/page.png",
+    "width_px": 9925,
+    "height_px": 7016,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "outline": "Ring fit for the circle (LT 209). Box-edge snap on dark pixels (<128) for the LC 209 outer square; each edge fraction is checked against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance."
+  },
+  "endpoints": [
+    {
+      "id": "P43-E-LT209",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [4431, 2080, 4541, 2190],
+      "tag_bbox": null,
+      "note": "LT 209 circle. Ring fit centre (4486, 2135), radius 55 px; ring-ink fraction 1.0."
+    },
+    {
+      "id": "P43-E-LC209",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [6455, 2082, 6567, 2193],
+      "tag_bbox": null,
+      "note": "LC 209 outer square. Edge ink fraction 1.0 on top, bottom, left and right. The inner circle is not used as the object."
+    }
+  ],
+  "route_geometry": [
+    {
+      "route_id": "P43-R001-LT209-LC209-LINK",
+      "continuity": "CONFIRMED",
+      "continuity_evidence": "The dashed link runs from the LT 209 circle edge (x 4541) to the LC 209 square edge (x 6455) at native y about 2135-2139. Dashes are visible along the full span; ink is present in 1360 of 1906 columns across the gap band x 4545-6450, y 2131-2141. The crop shows no crossing or junction between the two objects."
+    }
+  ],
+  "connector_measurements": [],
+  "off_sheet_partners": []
+}

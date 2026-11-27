@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "source_page": 47,
+  "drawing_number": "01990-32-50-041",
+  "artifact_scope": "PAGE_LEVEL_RECONCILIATION_OF_IMMUTABLE_REGIONAL_EVIDENCE. Regions 1-15 are read only. No regional review, sidecar or checkpoint of Regions 1-15 is modified by this artifact. Pages 46 and earlier are read only.",
+  "source_artifacts": {
+    "regions": "regions/page_047_region01..15_review.json and regions/page_047_region01..15_measurements.json",
+    "region_plan": "regions/page_047_region_plan_measured.json",
+    "native_raster": "work/U-32/rebuild/pages/page_47/page.png",
+    "cross_sheet_inputs": ["regions/page_046_cross_sheet_resolution_queue.json", "regions/page_045_cross_sheet_resolution_queue.json", "regions/page_046_reconciliation.json"]
+  },
+  "region_plan": [
+    {"region": 1, "bounds_px": "title band (no endpoints)"},
+    {"region": 2, "bounds_px": "left-top (see region plan)"},
+    {"region": 3, "bounds_px": "left-middle (see region plan)"},
+    {"region": 4, "bounds_px": "left-lower (see region plan)"},
+    {"region": 5, "bounds_px": "left-bottom (see region plan)"},
+    {"region": 6, "bounds_px": "middle-top column (see region plan)"},
+    {"region": 7, "bounds_px": "middle column x 3829-5253, y 1642-3311"},
+    {"region": 8, "bounds_px": "middle column x 3829-5253, y 3311-4578"},
+    {"region": 9, "bounds_px": "middle column x 3829-5253, y 4578-6043"},
+    {"region": 10, "bounds_px": [3829, 6043, 5253, 6915]},
+    {"region": 11, "bounds_px": "right column x 5253-8074, y 350-1642"},
+    {"region": 12, "bounds_px": [5253, 1642, 8074, 3311]},
+    {"region": 13, "bounds_px": [5253, 3311, 8074, 4578]},
+    {"region": 14, "bounds_px": [5253, 4578, 8074, 6043]},
+    {"region": 15, "bounds_px": [5253, 6043, 8074, 6915]}
+  ],
+  "bounds_basis": "Region bounds are VISUAL_GRID_ESTIMATE per region sidecar, except where a region records CONFIRMED_ON_NATIVE_RASTER. Boundary coordinates below are as recorded in each region. They are not re-measured here.",
+  "region_totals": {
+    "regions_persisted": 15,
+    "endpoint_records": 588,
+    "routes": 123,
+    "handoff_records": 88,
+    "not_handoff_records": "as recorded per region"
+  },
+  "boundary_reconciliation": {
+    "method": "Each recorded handoff on one side was paired with a recorded handoff on the other side of the same boundary. A pair counts as position-consistent when the coordinates along the boundary agree within 8 px. Position agreement alone does not confirm route identity. Unpaired records stay open.",
+    "reconciled_position_consistent": [
+      {"id": "BND-P47-R2-R7-X3829-Y2029", "side_a": "R2 right [3829,2029]", "side_b": "R7 left [3829,2031]", "delta_px": 2, "result": "POSITION_CONSISTENT", "identity_status": "R2 CONTINUOUS; R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R2-R7-X3829-Y3070", "side_a": "R2 right [3829,3070]", "side_b": "R7 left [3829,3070]", "delta_px": 0, "result": "POSITION_CONSISTENT", "identity_status": "R2 CONTINUOUS; R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R2-R7-X3829-Y3187", "side_a": "R2 right [3829,3187]", "side_b": "R7 left [3829,3189]", "delta_px": 2, "result": "POSITION_CONSISTENT", "identity_status": "R2 CONTINUOUS; R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R3-R8-X3829-Y3461", "side_a": "R3 right [3829,3461]", "side_b": "R8 left [3829,3462]", "delta_px": 1, "result": "POSITION_CONSISTENT", "identity_status": "R3 CONTINUOUS; R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R3-R8-X3829-Y3914", "side_a": "R3 right [3829,3914]", "side_b": "R8 left [3829,3918]", "delta_px": 4, "result": "POSITION_CONSISTENT", "identity_status": "R3 CONTINUOUS; R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R3-R8-X3829-Y4397", "side_a": "R3 right [3829,4397]", "side_b": "R8 left [3829,4401]", "delta_px": 4, "result": "POSITION_CONSISTENT", "identity_status": "R3 CONTINUOUS; R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R3-R4-Y4578-X1640", "side_a": "R3 bottom [1640,4578]", "side_b": "R4 top [1640,4578]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R3 CONTINUOUS; R4 CONTINUOUS"},
+      {"id": "BND-P47-R3-R4-Y4578-X1187", "side_a": "R3 bottom [1187,4578]", "side_b": "R4 top [1187,4578]", "delta_px": 0, "result": "POSITION_CONSISTENT", "identity_status": "R3 PROBABLE; R4 PROBABLE_CONTINUOUS"},
+      {"id": "BND-P47-R4-R5-Y6043-X1187", "side_a": "R4 bottom [1187,6043]", "side_b": "R5 top [1187,6043]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R4 CONTINUOUS; R5 CONTINUOUS"},
+      {"id": "BND-P47-R4-R9-X3829-Y5696", "side_a": "R4 right [3829,5696]", "side_b": "R9 left [3829,5693]", "delta_px": 3, "result": "POSITION_CONSISTENT", "identity_status": "R4 CONTINUOUS; R9 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED"},
+      {"id": "BND-P47-R6-R11-X5253-Y1101", "side_a": "R6 right [5253,1101]", "side_b": "R11 left [5253,1105]", "delta_px": 4, "result": "POSITION_CONSISTENT", "identity_status": "R6 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R11 CANDIDATE_UNRESOLVED"},
+      {"id": "BND-P47-R6-R11-X5253-Y1321", "side_a": "R6 right [5253,1321]", "side_b": "R11 left [5253,1320]", "delta_px": 1, "result": "POSITION_CONSISTENT", "identity_status": "R6 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R11 CANDIDATE_UNRESOLVED"},
+      {"id": "BND-P47-R6-R7-Y1642-X4227", "side_a": "R6 bottom [4227,1642]", "side_b": "R7 top [4227,1642]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R7 IDENTITY_MATCHES_REGION6_HANDOFF_PENDING"},
+      {"id": "BND-P47-R6-R7-Y1642-X5214", "side_a": "R6 bottom [5214,1642]", "side_b": "R7 top [5214,1642]", "delta_px": 0, "result": "POSITION_CONSISTENT", "identity_status": "R6 CONTINUOUS_CROSSING_IDENTITY_UNRESOLVED; R7 POSITION_MATCHES_REGION6_HANDOFF"},
+      {"id": "BND-P47-R7-R8-Y3311-X4229", "side_a": "R7 bottom [4229,3311]", "side_b": "R8 top [4229,3311]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R8 IDENTITY_MATCHES_REGION7_HANDOFF_PENDING"},
+      {"id": "BND-P47-R7-R8-Y3311-X4356", "side_a": "R7 bottom [4356,3311]", "side_b": "R8 top [4356,3311]", "delta_px": 0, "result": "POSITION_CONSISTENT", "identity_status": "R8 POSITION_MATCHES_REGION7_HANDOFF_PENDING"},
+      {"id": "BND-P47-R7-R8-Y3311-X4445", "side_a": "R7 bottom [4445,3311]", "side_b": "R8 top [4445,3311]", "delta_px": 0, "result": "POSITION_CONSISTENT", "identity_status": "R8 POSITION_MATCHES_REGION7_HANDOFF_PENDING"},
+      {"id": "BND-P47-R8-R9-Y4578-X3945", "side_a": "R8 bottom [3945,4578]", "side_b": "R9 top [3945,4578]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R9 POSITION_MATCHES_REGION8_HANDOFF_PENDING"},
+      {"id": "BND-P47-R8-R9-Y4578-X5119", "side_a": "R8 bottom [5119,4578]", "side_b": "R9 top [5119,4578]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R9 POSITION_MATCHES_REGION8_HANDOFF_PENDING"},
+      {"id": "BND-P47-R11-R12-Y1642-X5420", "side_a": "R11 bottom [5420,1642]", "side_b": "R12 top [5420,1642]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R11 CANDIDATE_UNRESOLVED; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R11-R12-Y1642-X6583", "side_a": "R11 bottom [6583,1642]", "side_b": "R12 top [6583,1642]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R11 CANDIDATE_UNRESOLVED; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R11-R12-Y1642-X6780", "side_a": "R11 bottom [6780,1642]", "side_b": "R12 top [6780,1642]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R11 PRESENT_ON_NATIVE_PENDING_REGION12_MATCH; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R7-R12-X5253-Y2143", "side_a": "R7 right [5253,2143]", "side_b": "R12 left [5253,2149]", "delta_px": 6, "result": "POSITION_CONSISTENT", "identity_status": "R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R7-R12-X5253-Y2442", "side_a": "R7 right [5253,2442]", "side_b": "R12 left [5253,2440]", "delta_px": 2, "result": "POSITION_CONSISTENT", "identity_status": "R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R7-R12-X5253-Y3071", "side_a": "R7 right [5253,3071]", "side_b": "R12 left [5253,3078]", "delta_px": 7, "result": "POSITION_CONSISTENT", "identity_status": "R7 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R12 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R12-R13-Y3311-X6627", "side_a": "R12 bottom [6627,3311]", "side_b": "R13 top [6627,3311]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R12 CANDIDATE_HANDOFF; R13 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R12-R13-Y3311-X6868", "side_a": "R12 bottom [6868,3311]", "side_b": "R13 top [6868,3311]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R12 CANDIDATE_HANDOFF; R13 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R8-R13-X5253-Y3462", "side_a": "R8 right [5253,3462]", "side_b": "R13 left [5253,3460]", "delta_px": 2, "result": "POSITION_CONSISTENT", "identity_status": "R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R13 CANDIDATE_HANDOFF_UNVERIFIED"},
+      {"id": "BND-P47-R8-R13-X5253-Y3860", "side_a": "R8 right [5253,3860]", "side_b": "R13 left [5253,3867]", "delta_px": 7, "result": "POSITION_CONSISTENT", "identity_status": "R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R13 CANDIDATE_HANDOFF_UNVERIFIED"},
+      {"id": "BND-P47-R8-R13-X5253-Y4022", "side_a": "R8 right [5253,4022]", "side_b": "R13 left [5253,4030]", "delta_px": 8, "result": "POSITION_CONSISTENT", "identity_status": "R8 CONTINUOUS_TO_PLANNED_NEIGHBOUR_UNVERIFIED; R13 CANDIDATE_HANDOFF_UNVERIFIED"},
+      {"id": "BND-P47-R13-R14-Y4578-X6870", "side_a": "R13 bottom [6870,4578]", "side_b": "R14 top [6870,4578]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R13 CANDIDATE_HANDOFF_UNVERIFIED; R14 CANDIDATE_HANDOFF"},
+      {"id": "BND-P47-R14-R15-Y6043-X5461", "side_a": "R14 bottom [5461,6043]", "side_b": "R15 top [5461,6043]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R14 CANDIDATE_UNRESOLVED; R15 CANDIDATE_HANDOFF_UNVERIFIED"},
+      {"id": "BND-P47-R14-R15-Y6043-X5972", "side_a": "R14 bottom [5972,6043]", "side_b": "R15 top [5972,6043]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R14 CANDIDATE_UNRESOLVED; R15 CANDIDATE_UNVERIFIED"},
+      {"id": "BND-P47-R14-R15-Y6043-X6875", "side_a": "R14 bottom [6875,6043]", "side_b": "R15 top [6875,6043]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R14 CANDIDATE_UNRESOLVED; R15 CANDIDATE_HANDOFF_UNVERIFIED"},
+      {"id": "BND-P47-R14-R15-Y6043-X6987", "side_a": "R14 bottom [6987,6043]", "side_b": "R15 top [6987,6043]", "delta_px": 0, "result": "RECONCILED_CONTINUOUS", "identity_status": "R14 CANDIDATE_UNRESOLVED; R15 CANDIDATE_HANDOFF_UNVERIFIED"}
+    ],
+    "open_unpaired_or_conflicting": [
+      {"id": "BND-P47-OPEN-R5-R4-X2165", "record": "R5 top [2165,6043] CONTINUOUS_CROSSING_COUNTERPART_NOT_RECORDED", "counterpart": "none. Region 4 (frozen) has no bottom handoff at x 2165.", "result": "OPEN_PRESERVED_MISMATCH", "note": "Carried forward. Region 4 is not modified to create this handoff. Route 1-CD-3204142 crosses here."},
+      {"id": "BND-P47-OPEN-R3-R4-X1343", "record": "R3 bottom [1343,4578] SIGNAL", "counterpart": "none recorded in R4 top", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R3-R8-Y4201", "record": "R3 right [3829,4201] SIGNAL", "counterpart": "none recorded in R8 left (R8 left y 3462, 3918, 4401)", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R9-R4-Y6030", "record": "R9 left [3829,6030]", "counterpart": "none recorded in R4 right (R4 right y 5696 only). R4 is frozen.", "result": "OPEN_UNPAIRED", "note": "Region 9 left handoffs to Region 4 are unverified per Region 9 notes."},
+      {"id": "BND-P47-OPEN-R5-R10-Y6301", "record": "R5 right [3829,6301] UNCONFIRMED_CONTINUATION", "counterpart": "none recorded in R10 left. R10 records clipped text at x 5253 and no pipe at its right edge; its left edge at x 3829 is not recorded.", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R10-R9-Y6043-X4459", "record": "R10 top [4459,6043] H_TOP_4459 PRESENT_ON_NATIVE_UNRECORDED_IN_REGION9", "counterpart": "none. Region 9 (frozen) omits this bottom handoff.", "result": "OPEN_PRESERVED_UNRECORDED_IN_R9", "note": "Region 9 is not modified."},
+      {"id": "BND-P47-OPEN-R10-R9-Y6043-X4060", "record": "R10 top [4060,6043] CANDIDATE_TURBINE_ATTACHMENT_NOT_CONFIRMED", "counterpart": "none recorded in R9 bottom", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R7-R12-Y1974", "record": "R12 left [5253,1974] CANDIDATE_HANDOFF", "counterpart": "none recorded in R7 right (R7 right y 2143, 2442, 3071). R6 right ends at y 1321.", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R8-R13-Y3954", "record": "R13 left [5253,3954] CANDIDATE_HANDOFF_UNVERIFIED", "counterpart": "none recorded in R8 right (R8 right y 3462, 3860, 4022)", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R13-R14-X5463", "record": "R14 top [5463,4578] CANDIDATE_HANDOFF", "counterpart": "R13 bottom has no handoff at 5463. R13 not_handoff at px_x 5464 classes the same ink as frame rectangle E24. The Region 13 note conflicts with the Region 14 candidate.", "result": "OPEN_CONFLICT", "note": "Do not choose either reading until native evidence at page level."},
+      {"id": "BND-P47-OPEN-R13-R14-X6511", "record": "R14 top [6511,4578] CANDIDATE_HANDOFF_UNVERIFIED", "counterpart": "R13 not_handoff px_x 6511 (frame E25 left edge). Conflict.", "result": "OPEN_CONFLICT"},
+      {"id": "BND-P47-OPEN-R13-R14-X7916", "record": "R14 top [7916,4578] CANDIDATE_HANDOFF_UNVERIFIED", "counterpart": "R13 not_handoff px_x 7916 (frame or zone material). Conflict.", "result": "OPEN_CONFLICT"},
+      {"id": "BND-P47-OPEN-R14-R15-X5572", "record": "R15 top [5572,6043] CANDIDATE_UNVERIFIED", "counterpart": "R14 bottom not_handoff px_x 5572 (6-in CL300 elbow annotation E85 family)", "result": "OPEN_CONFLICT"},
+      {"id": "BND-P47-OPEN-R14-R15-X5908", "record": "R15 top [5908,6043] CANDIDATE_UNVERIFIED", "counterpart": "none recorded in R14 bottom (R14 bottom x 5461, 5972, 6875, 6987). Native header run x 5906-6027 noted in R14/R15.", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-OPEN-R14-R15-X7283", "record": "R15 top [7283,6043] CANDIDATE_UNVERIFIED (right 10-in main)", "counterpart": "none recorded in R14 bottom. R14 bottom not_handoff at 7281-7378 is 12-PL-3204113 tag text tangent to the boundary.", "result": "OPEN_UNPAIRED"},
+      {"id": "BND-P47-SPLIT-R15-R10-Y6187-6293", "record": "R15 left [5253,6187], [5253,6243], [5253,6293] ANNOTATION_SPLIT_UNVERIFIED", "counterpart": "R10 right edge: R10 records clipped text at x 5253 y 6187-6323, not pipes.", "result": "ANNOTATION_SPLIT_NOT_ROUTE", "note": "Treated as annotation split. No route is linked across this boundary."}
+    ]
+  },
+  "route_identity_reconciliation": {
+    "flag_59_identity_conflict": {
+      "id": "FLAG-59-CONFLICT-P47",
+      "region_5": "Flag 59 (E06) bound to 1-CD-3204142-AA51 by leader and vertical (R5, E06; E29 AA51/BF51 tag)",
+      "region_4": "P47-R04-E02 attributes flag 59 to 2-CD-3204117 (frozen)",
+      "result": "OPEN_IDENTITY_CONFLICT",
+      "decision": "NOT_CHOSEN. Neither identity is selected. Native page-level evidence is required."
+    },
+    "box_59_instances_not_merged": [
+      {"id": "B59-R09-E19", "region": 9, "location": "right end of 2-CD line, E19 (tag E17 reads 2-CD-3204118-AA51)", "status": "CANDIDATE_UNRESOLVED"},
+      {"id": "B59-R10-E28", "region": 10, "location": "end of right vertical E18 (from H_TOP_4459)", "status": "CANDIDATE_UNRESOLVED", "note": "Second box 59 on the page; kept separate from B59-R09-E19 by region evidence, not by identity."},
+      {"id": "B59-R12-CANDIDATES", "region": 12, "location": "ends of 2-CD-3204124, 2-CD-3204157 and 2-CD-3204123", "status": "CANDIDATE_UNRESOLVED"},
+      {"id": "B59-R14-E35-E64", "region": 14, "location": "ends of 2-CD-3204119/3204120 lines (flow arrow on 2-CD-3204119-AA51)", "status": "CANDIDATE_UNRESOLVED"},
+      {"id": "B59-R15-L28-R28", "region": 15, "location": "left (L28) and right (R28) candidates", "status": "CANDIDATE_UNRESOLVED"}
+    ],
+    "box_54_instances_not_merged": [
+      {"id": "B54-R09-E27", "region": 9, "location": "2-HD line from double vertical x 3944 to the right vertical x 5119", "status": "CANDIDATE_UNRESOLVED"},
+      {"id": "B54-R11-E30", "region": 11, "location": "end of 2-HD-3204136-AA21 line, x 8005-8065", "status": "OFF_SHEET_CONNECTOR_CANDIDATE_DEFERRED"},
+      {"id": "B54-R14-E14", "region": 14, "location": "left unit, 2-in HDD-3204134-AA21 to unit east boundary", "status": "OFF_SHEET_CONNECTOR_CANDIDATE_DEFERRED"},
+      {"id": "B54-R14-E73", "region": 14, "location": "right unit, 2-in AA21 line", "status": "OFF_SHEET_CONNECTOR_CANDIDATE_DEFERRED"}
+    ],
+    "connector_32_50_053": {
+      "id": "CONN-32-50-053-P47-R12-E78",
+      "region": 12,
+      "text": "32-50-053 connector box, MPA TO 32-E-025A/B",
+      "status": "OFF_SHEET_CONNECTOR_CANDIDATE_DEFERRED"
+    },
+    "connector_32_50_001": {
+      "ids": ["CONN-32-50-001-P47-R05-E01", "LINE-32-50-001-P47-R02-BPA-TO-32-E-001"],
+      "texts": ["R5 E01: START-UP VGO/LGO FROM START-UP VGO/LGO HEADER, box with arrowhead into 4-PL corner", "R2: 32-50-001 BPA TO 32-E-001"],
+      "status": "TWO_SAME_TAG_IDENTITIES_ON_PAGE_NOT_MERGED",
+      "note": "Two same-tag items appear on this page with different function text. They are not merged."
+    },
+    "orientation_4_inch_mark": {"status": "UNRESOLVED", "note": "The 4-inch-line orientation mark is not resolved. The 32-50-001 arrowhead is not used to infer orientation because no route evidence establishes that relationship."}
+  },
+  "line_service_size_evidence": {
+    "method": "Carried as recorded per region. Not converted to graph attributes.",
+    "notable": [
+      "10-PL-3204114-BA51 main (R14) and the 10-in mains (R15 left x approximately 5908, right x approximately 7283) are not linked to each other. Left 10-in main in R15 is not linked to R14 mains at x approximately 5460 and 6884.",
+      "12-PL-3204112/3204113 bottom headers (R14) and 12-PL-3204113 tag text tangent to the R14 bottom edge (x 7281-7378).",
+      "2-CD-3204118-AA51 tag (R9 E17) and 2-CD-3204119/3204120 lines (R14) are separate tags; no identity link is inferred.",
+      "1-CD-3204142-AA51 (R5) is the Flag 59 conflict identity and is not linked to other 1-CD tags by equality."
+    ]
+  },
+  "pump_connectivity": {
+    "status": "NOT_INFERRED",
+    "note": "32-P-016A and 32-P-016B bells touch the Region 15 top boundary (R15). Only touching geometry is recorded. Pump-to-main connectivity is not inferred."
+  },
+  "junctions_and_crossings": {
+    "region_5_J01_J04": "UNRESOLVED. Preserved as junction or contact questions. No junction is inferred from the crossing evidence in Regions 5 and 10 (R10 E14 touch at about y 6291 by touching geometry only).",
+    "no_junction_inferred": true
+  },
+  "immutability": {
+    "regions_modified": false,
+    "region_4_modified_for_x2165": false,
+    "region_9_modified_for_4459": false,
+    "page_46_modified": false
+  },
+  "counts": {
+    "boundary_pairs_position_consistent": 35,
+    "boundary_pairs_reconciled_continuous": 16,
+    "boundary_pairs_position_consistent_only": 19,
+    "boundary_open_unpaired": 9,
+    "boundary_open_conflicts": 4,
+    "boundary_open_preserved_mismatch": 1,
+    "boundary_open_unrecorded_in_r9": 1,
+    "boundary_annotation_split_records": 1,
+    "flag_59_conflicts": 1,
+    "box_59_instances_unmerged": 5,
+    "box_54_instances_unmerged": 4,
+    "off_sheet_connector_candidates_deferred": 5
+  },
+  "graph_approved": false,
+  "topology_approved": false
+}

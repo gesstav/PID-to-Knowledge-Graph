@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_size_px": [9927, 7016],
+  "artifact_scope": "REGION_PLAN_MEASURED",
+  "graph_approved": false,
+  "topology_approved": false,
+  "measurement_method": "Cut lines refined to the least-ink row/column within +-60 px of the provisional cut on the native raster (threshold <128 grey). Cell ink density recorded per cell. Cut scores are mean ink fraction along the cut line; values under 0.01 are clean gaps, values 0.01-0.03 are crossed by pipe runs and recorded as boundary crossings rather than as cut-free.",
+  "supersedes_provisional": "regions/page_047_triage.json planned_regions (six provisional regions). Region 4 of the provisional plan was too wide and is subdivided here. Provisional regions are not preserved.",
+  "cuts": {
+    "y_px": [
+      {"nominal": 1365, "measured": 1363, "ink_score": 0.0075},
+      {"nominal": 1642, "measured": 1642, "ink_score": 0.0106},
+      {"nominal": 3282, "measured": 3311, "ink_score": 0.0038},
+      {"nominal": 4578, "measured": 4578, "ink_score": 0.0104},
+      {"nominal": 6044, "measured": 6043, "ink_score": 0.0243}
+    ],
+    "x_px": [
+      {"nominal": 3829, "measured": 3829, "ink_score": 0.0256},
+      {"nominal": 5195, "measured": 5253, "ink_score": 0.0207}
+    ]
+  },
+  "outer_bounds_px": [500, 350, 8074, 6915],
+  "regions": [
+    {"region": 1, "column": "left", "bounds_px": [500, 350, 3829, 1363], "ink_density": 0.0246, "name": "Top-left title/frame band (sparse; 32-P-014A/B title and nomenclature area only if present)", "status": "MEASURED"},
+    {"region": 2, "column": "left", "bounds_px": [500, 1363, 3829, 3311], "ink_density": 0.0032, "name": "BPA bypass 32-50-039, BPA TO 32-E-009, 32-50-036 wash oil, 32-50-001 and 32-50-035/037 signal lines", "status": "MEASURED"},
+    {"region": 3, "column": "left", "bounds_px": [500, 3311, 3829, 4578], "ink_density": 0.0369, "name": "12-inch 32-50-035 BPA FROM 32-C-005 and 4-inch/10-inch header network", "status": "MEASURED"},
+    {"region": 4, "column": "left", "bounds_px": [500, 4578, 3829, 6043], "ink_density": 0.0756, "name": "Lower-left 32-P-014A pump loops, 32-F-014A and strainer network", "status": "MEASURED"},
+    {"region": 5, "column": "left", "bounds_px": [500, 6043, 3829, 6915], "ink_density": 0.0674, "name": "Bottom-left 32-50-001 START-UP VGD/LGD header, 1-inch 3204109 and 6-inch 3204142 lines", "status": "MEASURED"},
+    {"region": 6, "column": "middle", "bounds_px": [3829, 350, 5253, 1642], "ink_density": 0.0624, "name": "BPA strainer top, PSV-563A and top header", "status": "MEASURED"},
+    {"region": 7, "column": "middle", "bounds_px": [3829, 1642, 5253, 3311], "ink_density": 0.0536, "name": "BPA strainer 32-F-013A/B mid, PSV-563B and 32-P-014A/B suction headers", "status": "MEASURED"},
+    {"region": 8, "column": "middle", "bounds_px": [3829, 3311, 5253, 4578], "ink_density": 0.0522, "name": "32-P-014A/B pump-side loops and 10-inch 3204108 header", "status": "MEASURED"},
+    {"region": 9, "column": "middle", "bounds_px": [3829, 4578, 5253, 6043], "ink_density": 0.0675, "name": "Middle-lower 32-PT-014B steam turbine loops and PSV-207", "status": "MEASURED"},
+    {"region": 10, "column": "middle", "bounds_px": [3829, 6043, 5253, 6915], "ink_density": 0.0526, "name": "Bottom middle 6-inch CL300 and 2-inch vent/drain loops", "status": "MEASURED"},
+    {"region": 11, "column": "right", "bounds_px": [5253, 350, 8074, 1642], "ink_density": 0.0541, "name": "Top-right MPA header and 32-F-013A/B top loops", "status": "MEASURED"},
+    {"region": 12, "column": "right", "bounds_px": [5253, 1642, 8074, 3311], "ink_density": 0.0531, "name": "32-F-013B bottom, FC/FT/FE/FV-230 loop and 32-P-016 suction", "status": "MEASURED"},
+    {"region": 13, "column": "right", "bounds_px": [5253, 3311, 8074, 4578], "ink_density": 0.0284, "name": "Right-middle 32-P-016A/B branch headers and 10-inch 3204114", "status": "MEASURED"},
+    {"region": 14, "column": "right", "bounds_px": [5253, 4578, 8074, 6043], "ink_density": 0.0654, "name": "Lower-right 32-P-016A pump loops (VE-04113 to 04116)", "status": "MEASURED"},
+    {"region": 15, "column": "right", "bounds_px": [5253, 6043, 8074, 6915], "ink_density": 0.0558, "name": "Bottom-right 32-P-016B loops and CL300 drains", "status": "MEASURED"}
+  ],
+  "regions_status": "PLAN_MEASURED. Region names are working labels from the grid overlay and must be confirmed during native review; a region label that does not match its content is corrected in the review artifact, not here.",
+  "restart_point": "Measured region plan persisted. Next: native review of regions 1-15 sequentially, one review + sidecar pair per region, atomic persistence before the next region."
+}

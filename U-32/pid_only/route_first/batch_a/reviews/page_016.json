@@ -1,0 +1,149 @@
+{
+  "page": 16,
+  "drawing_number": "222-32-50-013",
+  "native_image": "work/U-32/rebuild/pages/page_16/page.png",
+  "targeted_regions": [
+    {"id": "P16_HEADING", "purpose": "32-VR-027_gasifier_coke_return_line_heading", "bbox": [0.6418, 0.0824, 0.6769, 0.0891]},
+    {"id": "P16_COKE_FROM_BN002", "purpose": "32-50-012_coke_from_32-BN-002_flag", "bbox": [0.0556, 0.0737, 0.0764, 0.084]},
+    {"id": "P16_COKE_TO_R002", "purpose": "32-50-009_coke_return_to_32-R-002_flag", "bbox": [0.0556, 0.1239, 0.088, 0.134]},
+    {"id": "P16_PC_TOP", "purpose": "top_24in_PC-3201204-BA51_30deg_from_vertical_line_label", "bbox": [0.3507, 0.0629, 0.427, 0.0676]},
+    {"id": "P16_VET_1341", "purpose": "VET-01341_tag", "bbox": [0.394, 0.1708, 0.4134, 0.1755]},
+    {"id": "P16_VET_1340", "purpose": "VET-01340_tag", "bbox": [0.3941, 0.2292, 0.4269, 0.234]},
+    {"id": "P16_VET_1339", "purpose": "VET-01339_tag", "bbox": [0.3941, 0.2878, 0.4269, 0.2928]},
+    {"id": "P16_VET_1338", "purpose": "VET-01338_tag", "bbox": [0.3941, 0.3462, 0.427, 0.3509]},
+    {"id": "P16_VET_1337", "purpose": "VET-01337_tag", "bbox": [0.3942, 0.4046, 0.427, 0.4094]},
+    {"id": "P16_VET_1336", "purpose": "VET-01336_tag", "bbox": [0.3941, 0.4629, 0.426, 0.4681]},
+    {"id": "P16_VET_1335", "purpose": "VET-01335_tag", "bbox": [0.4424, 0.5001, 0.4627, 0.5048]},
+    {"id": "P16_VET_1345", "purpose": "VET-01345_tag", "bbox": [0.4373, 0.492, 0.4575, 0.4966]},
+    {"id": "P16_VET_1342", "purpose": "VET-01342_tag", "bbox": [0.5843, 0.5348, 0.6043, 0.5395]},
+    {"id": "P16_VET_1343", "purpose": "VET-01343_tag", "bbox": [0.5876, 0.6194, 0.6078, 0.624]},
+    {"id": "P16_VET_1324_1326", "purpose": "VET-01324_to_01326_tag_group", "bbox": [0.5945, 0.6401, 0.6184, 0.6571]},
+    {"id": "P16_VET_1333", "purpose": "VET-01333_tag", "bbox": [0.4823, 0.5983, 0.5056, 0.6029]},
+    {"id": "P16_VET_1332", "purpose": "VET-01332_tag", "bbox": [0.5026, 0.6474, 0.5261, 0.6518]},
+    {"id": "P16_VER_0130X", "purpose": "VER-01301_to_01303_tag_group", "bbox": [0.5486, 0.3342, 0.5718, 0.3513]},
+    {"id": "P16_PDT059", "purpose": "PDT-059_tag", "bbox": [0.4322, 0.3203, 0.4372, 0.3302]},
+    {"id": "P16_R003_COKE_FROM", "purpose": "32-50-014_coke_return_from_32-R-003_flag", "bbox": [0.7748, 0.3032, 0.812, 0.3114]},
+    {"id": "P16_R003_DILUTE", "purpose": "32-50-014_from_32-R-003_dilute_phase_flag", "bbox": [0.7828, 0.5034, 0.812, 0.5135]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P16-E-BN002", "category": "equipment", "kind": "tagged_equipment", "tag": "32-BN-002", "source_regions": ["P16_COKE_FROM_BN002"], "bbox": [0.0556, 0.0737, 0.0764, 0.084], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "32-BN-002 text is OCR-read at [554,556,751,589] native px, inside the union box. Its nozzle and internal connection are not traced."},
+    {"id": "P16-E-R002", "category": "equipment", "kind": "tagged_equipment", "tag": "32-R-002", "source_regions": ["P16_COKE_TO_R002"], "bbox": [0.0556, 0.1239, 0.088, 0.134], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "32-R-002 text fragment is OCR-read at [577,908,705,940] native px. The reactor nozzle is not traced."},
+    {"id": "P16-E-PDT059", "category": "instrument", "kind": "pressure_differential_transmitter", "tag": "PDT-059", "source_regions": ["P16_PDT059"], "bbox": [0.4322, 0.3203, 0.4372, 0.3302], "confidence": 0.6, "review_status": "SOURCE_REVIEWED", "evidence_note": "PDT 059 is visible near the 305mm seal-leg area. The OCR box is [4296,2247,4346,2317] native px. Its signal link is not traced."},
+    {"id": "P16-E-VET1341", "category": "component", "kind": "tagged_component", "tag": "VET-01341", "source_regions": ["P16_VET_1341"], "bbox": [0.394, 0.1708, 0.4134, 0.1755], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01341 OCR box [3916,1198,4109,1231] native px. Its connected branch is not traced."},
+    {"id": "P16-E-VET1340", "category": "component", "kind": "tagged_component", "tag": "VET-01340", "source_regions": ["P16_VET_1340"], "bbox": [0.3941, 0.2292, 0.4269, 0.234], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01340 OCR box [3917,1608,4243,1642] native px including the NIP label. Its connected branch is not traced."},
+    {"id": "P16-E-VET1339", "category": "component", "kind": "tagged_component", "tag": "VET-01339", "source_regions": ["P16_VET_1339"], "bbox": [0.3941, 0.2878, 0.4269, 0.2928], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01339 OCR box [3917,2019,4243,2054] native px including the NIO label. Its connected branch is not traced."},
+    {"id": "P16-E-VET1338", "category": "component", "kind": "tagged_component", "tag": "VET-01338", "source_regions": ["P16_VET_1338"], "bbox": [0.3941, 0.3462, 0.427, 0.3509], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01338 OCR box [3917,2429,4244,2462] native px including the NIN label. Its connected branch is not traced."},
+    {"id": "P16-E-VET1337", "category": "component", "kind": "tagged_component", "tag": "VET-01337", "source_regions": ["P16_VET_1337"], "bbox": [0.3942, 0.4046, 0.427, 0.4094], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01337 OCR box [3918,2839,4244,2872] native px including the NIM label. Its connected branch is not traced."},
+    {"id": "P16-E-VET1336", "category": "component", "kind": "tagged_component", "tag": "VET-01336", "source_regions": ["P16_VET_1336"], "bbox": [0.3941, 0.4629, 0.426, 0.4681], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01336 OCR box [3917,3248,4234,3284] native px including the NIL label. Its connected branch is not traced."},
+    {"id": "P16-E-VET1335", "category": "component", "kind": "tagged_component", "tag": "VET-01335", "source_regions": ["P16_VET_1335"], "bbox": [0.4424, 0.5001, 0.4627, 0.5048], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01335 OCR box [4397,3509,4599,3542] native px. Its connected branch is not traced."},
+    {"id": "P16-E-VET1345", "category": "component", "kind": "tagged_component", "tag": "VET-01345", "source_regions": ["P16_VET_1345"], "bbox": [0.4373, 0.492, 0.4575, 0.4966], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01345 OCR box [4347,3452,4548,3484] native px. Its connected branch is not traced."},
+    {"id": "P16-E-VET1342", "category": "component", "kind": "tagged_component", "tag": "VET-01342", "source_regions": ["P16_VET_1342"], "bbox": [0.5843, 0.5348, 0.6043, 0.5395], "confidence": 0.6, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01342 OCR box [5808,3752,6007,3785] native px. OCR confidence is moderate. Its connected branch is not traced."},
+    {"id": "P16-E-VET1343", "category": "component", "kind": "tagged_component", "tag": "VET-01343", "source_regions": ["P16_VET_1343"], "bbox": [0.5876, 0.6194, 0.6078, 0.624], "confidence": 0.6, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01343 OCR box [5841,4346,6042,4378] native px. OCR confidence is moderate. Its connected branch is not traced."},
+    {"id": "P16-E-VET1333", "category": "component", "kind": "tagged_component", "tag": "VET-01333", "source_regions": ["P16_VET_1333"], "bbox": [0.4823, 0.5983, 0.5056, 0.6029], "confidence": 0.6, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01333 OCR box [4794,4198,5026,4230] native px. Its connected branch is not traced."},
+    {"id": "P16-E-VET1332", "category": "component", "kind": "tagged_component", "tag": "VET-01332", "source_regions": ["P16_VET_1332"], "bbox": [0.5026, 0.6474, 0.5261, 0.6518], "confidence": 0.5, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01332 OCR box [4996,4542,5229,4573] native px with low OCR confidence (60). Its connected branch is not traced."},
+    {"id": "P16-E-VET1324", "category": "component", "kind": "tagged_component", "tag": "VET-01324_01326", "source_regions": ["P16_VET_1324_1326"], "bbox": [0.5945, 0.6401, 0.6184, 0.6571], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VET-01324, VET-01325 and VET-01326 tag group at [5909,4491,6147,4610] native px. Each tag's connection is not traced."},
+    {"id": "P16-E-VER0130X", "category": "component", "kind": "tagged_component", "tag": "VER-01301_01303", "source_regions": ["P16_VER_0130X"], "bbox": [0.5486, 0.3342, 0.5718, 0.3513], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "VER-01301, VER-01302 and VER-01303 tag group at [5453,2345,5684,2465] native px. Their function and line connections are not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {
+      "id": "P16-C-COKE-FROM-BN002",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "COKE FROM 32-BN-002",
+      "line_identifier": "32-50-012",
+      "source_regions": ["P16_COKE_FROM_BN002"],
+      "bbox": [0.0556, 0.0737, 0.0764, 0.084],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "COKE FROM 32-BN-002 flag. OCR boxes [553,517,759,549] and [554,556,751,589] native px. The 32-50-012 sheet reference is not mapped to a source-map stem, so other_drawing is unresolved."
+    },
+    {
+      "id": "P16-C-COKE-TO-R002",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "COKE RETURN TO 32-R-002",
+      "line_identifier": "32-50-009",
+      "source_regions": ["P16_COKE_TO_R002"],
+      "bbox": [0.0556, 0.1239, 0.088, 0.134],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "COKE RETURN TO 32-R-002 flag. OCR boxes [553,869,806,901] and [577,908,705,940] native px. The 32-50-009 reference is visually read and not OCR-confirmed."
+    },
+    {
+      "id": "P16-C-R003-COKE-RETURN-FROM",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "COKE RETURN FROM 32-R-003",
+      "line_identifier": "32-50-014",
+      "source_regions": ["P16_R003_COKE_FROM"],
+      "bbox": [0.7748, 0.3032, 0.812, 0.3114],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "COKE RETURN FROM 32-R-003 flag. OCR boxes [7702,2127,7792,2159] and [7981,2127,8071,2185] native px. The 585mm ID LINING line is traced only as far as its label. The 32-50-014 reference is visually read."
+    },
+    {
+      "id": "P16-C-R003-DILUTE-PHASE-FROM",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "FROM 32-R-003 DILUTE PHASE",
+      "line_identifier": "32-50-014",
+      "source_regions": ["P16_R003_DILUTE"],
+      "bbox": [0.7828, 0.5034, 0.812, 0.5135],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "FROM 32-R-003 DILUTE PHASE flag. OCR boxes [7781,3532,8071,3603] native px. The 32-50-014 reference is visually read and not OCR-confirmed."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P16-U001-24IN-PC-3201401-HEADER",
+      "kind": "process",
+      "visible_path_evidence": "The 24-inch PC-3201401 line (935°C-ND, 203mm I.D. lining) runs across the top of the sheet from the top-left COKE RETURN TO 32-R-002 flag toward the CNIF / CNIJ bend region.",
+      "source_regions": ["P16_PC_TOP", "P16_COKE_TO_R002"],
+      "blocking_reason": "needs-coordinate-review: the header's continuity through the top bend and its branch points are not located at reliable native coordinates, so flow direction and termination remain unknown."
+    },
+    {
+      "id": "P16-U002-EIGHT-1IN-BA22-SEAL-LEG-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "Eight 1-inch BA22 branches with VET-01336 through VET-01341 tags leave the 24-inch header and each carries a 305mm MIN vertical seal leg.",
+      "source_regions": ["P16_VET_1341", "P16_VET_1340", "P16_VET_1339", "P16_VET_1338", "P16_VET_1337", "P16_VET_1336"],
+      "blocking_reason": "needs-coordinate-review: whether the branches form a shared manifold or serial flow, and the direction of each branch, cannot be decided from the OCR-measured endpoints."
+    },
+    {
+      "id": "P16-U003-CN-NOZZLE-BEND-LINES",
+      "kind": "process",
+      "visible_path_evidence": "The 24-inch and 40-inch x 24-inch lining bend runs from CN1A, CN1B and CN2 nozzle labels down to the VET-01333 to VET-01335 tags.",
+      "source_regions": ["P16_VET_1335", "P16_VET_1333", "P16_VET_1332", "P16_VET_1345"],
+      "blocking_reason": "needs-coordinate-review: the bend's continuity between the nozzles and the VET tags is not traced to defensible endpoints, so no route is stored."
+    },
+    {
+      "id": "P16-U004-1IN-BA22-LOWER-BRANCHES",
+      "kind": "process",
+      "visible_path_evidence": "Lower 1-inch BA22 branches with VET-01342, VET-01343 and VET-01324 to VET-01326 tags leave the lower-centre header.",
+      "source_regions": ["P16_VET_1342", "P16_VET_1343", "P16_VET_1324_1326"],
+      "blocking_reason": "needs-coordinate-review: branch origins and shared-manifold versus serial status are not located; the TOP WELD and CN1A/CN1B nozzle linkages are unresolved."
+    },
+    {
+      "id": "P16-U005-VER-01301-03-LINES",
+      "kind": "process",
+      "visible_path_evidence": "VER-01301, VER-01302 and VER-01303 tags sit on the right-hand vertical lines near the 585mm ID lining header.",
+      "source_regions": ["P16_VER_0130X", "P16_R003_COKE_FROM"],
+      "blocking_reason": "needs-coordinate-review: the valve-to-line linkage and flow direction are not established, so no route is stored."
+    },
+    {
+      "id": "P16-U006-PDT059-SIGNAL-LINKS",
+      "kind": "signal",
+      "visible_path_evidence": "PDT-059 and the adjacent seal-leg instrument line sit on the upper-middle instrument group.",
+      "source_regions": ["P16_PDT059"],
+      "blocking_reason": "needs-coordinate-review: the PDT-059 signal destination is not located, so no signal link is stored."
+    },
+    {
+      "id": "P16-U007-DILUTE-PHASE-LINE",
+      "kind": "process",
+      "visible_path_evidence": "The DILUTE PHASE line from 32-R-003 enters the lower-right bend, next to the VET-01324 to VET-01326 tag group.",
+      "source_regions": ["P16_R003_DILUTE", "P16_VET_1324_1326"],
+      "blocking_reason": "needs-coordinate-review: the line's continuity between the 32-R-003 flag and the lower-right bend is not traced; direction remains unknown."
+    }
+  ]
+}

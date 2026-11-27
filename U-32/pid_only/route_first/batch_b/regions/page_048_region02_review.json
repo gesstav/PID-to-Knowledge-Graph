@@ -1,0 +1,77 @@
+{
+  "schema_version": "region-review-v1",
+  "page": 48,
+  "region": 2,
+  "region_label": "Top-centre-left: PSV-208E, FE/FT/FI-610 loop, 24-PG and 36X24 header, 14-CR chain, 12 off-sheet connector",
+  "drawing_number": "01990-32-50-042",
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [1500, 28, 2826, 1170],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "native-pixel route-first: 1:1 crop of native bounds plus 2x right-edge strip plus scripted ink-run scan of all four edges; left-edge runs cross-checked against Region 1 handoffs",
+  "plan_corrections": [
+    "Bounds [1500,28,2826,1170] confirmed as an ink-scanned estimate; left and right cuts are not clean gaps (lines cross both).",
+    "Left-edge run 181-191 coincides with a 3/4-in valve glyph and tag text; Region 1 handoff at y~190 is not confirmed here.",
+    "Left-edge run 1070-1076 (TT-634A instrument chain) has no Region 1 handoff; recorded as a boundary mismatch, Region 1 not modified."
+  ],
+  "discovered_endpoints": [
+    {"endpoint_id": "P48-R02-E01", "kind": "equipment_box", "label": "PSV-208E box: 4.73 kg/cm2, IN 6in CL150, ORIFICE R, OUT 8in CL150", "bbox_px": [1748, 573, 1867, 718], "binding": "PSV-208E", "note": "Datasheet text read visually."},
+    {"endpoint_id": "P48-R02-E02", "kind": "line_end", "label": "16in riser with arrowhead up to 36-in BD header", "bbox_px": [1662, 493, 1680, 628], "binding": "unlabelled 16in riser", "note": "Arrowhead observed; flow direction not resolved."},
+    {"endpoint_id": "P48-R02-E03", "kind": "valve", "label": "3/4in gate valve at PSV-208D/E inlet tapping", "bbox_px": [1610, 711, 1650, 723], "binding": "3/4in valve glyph", "note": "Size read visually."},
+    {"endpoint_id": "P48-R02-E04", "kind": "valve", "label": "3/4in valve on FREE DRAINING branch", "bbox_px": [1678, 803, 1715, 820], "binding": "3/4in valve glyph", "note": "Size read visually."},
+    {"endpoint_id": "P48-R02-E05", "kind": "line_end", "label": "12in FREE DRAINING riser to CSD/FP at bottom", "bbox_px": [1725, 860, 1745, 978], "binding": "12in riser", "note": "Terminates at CSD/FP symbol; no tag."},
+    {"endpoint_id": "P48-R02-E06", "kind": "instrument", "label": "FE610 / FT610 bubbles on tapping loop", "bbox_px": [2020, 600, 2125, 720], "binding": "FE-610, FT-610", "note": "Tag text read visually."},
+    {"endpoint_id": "P48-R02-E07", "kind": "instrument", "label": "FI610A bubble with READABLE leader", "bbox_px": [2130, 608, 2190, 663], "binding": "FI-610A", "note": "READABLE annotation is a leader, not a line."},
+    {"endpoint_id": "P48-R02-E08", "kind": "instrument", "label": "FI610 square local indicator", "bbox_px": [2195, 668, 2252, 728], "binding": "FI-610", "note": "Tag text read visually."},
+    {"endpoint_id": "P48-R02-E09", "kind": "valve", "label": "1-1/2in valve on 3in x 1-1/2in reducer run", "bbox_px": [1990, 818, 2005, 843], "binding": "1-1/2in valve", "note": "NOTE 2 annotation nearby."},
+    {"endpoint_id": "P48-R02-E10", "kind": "valve", "label": "2in gate valve on lower 2in run", "bbox_px": [1988, 968, 2005, 998], "binding": "2in valve", "note": "Size read visually."},
+    {"endpoint_id": "P48-R02-E11", "kind": "valve", "label": "3/4in valve on 2in x 1-1/2in branch", "bbox_px": [2020, 898, 2055, 918], "binding": "3/4in valve", "note": "Size read visually."},
+    {"endpoint_id": "P48-R02-E12", "kind": "line_end", "label": "24in-PG-3203501-AA52 (91C-PP) line, right to 2826 and left to bottom handoff at x 2056", "bbox_px": [2056, 976, 2826, 990], "binding": "24in-PG-3203501-AA52", "note": "Tag fully read; SYMMETRICAL PIPING and SEE DETAIL A are annotations."},
+    {"endpoint_id": "P48-R02-E13", "kind": "reducer_envelope", "label": "36X24 reducer envelope (dashed top, solid bottom)", "bbox_px": [2385, 933, 2475, 983], "binding": "36X24", "note": "Connectivity to 36-in header drop not independently confirmed."},
+    {"endpoint_id": "P48-R02-E14", "kind": "off_sheet_connector", "label": "Number box 12 (off-sheet connector, 18in line)", "bbox_px": [1568, 1128, 1600, 1153], "binding": "connector 12", "note": "Number only; no sheet reference read in this region."},
+    {"endpoint_id": "P48-R02-E15", "kind": "reducer", "label": "18in x 14in reducer", "bbox_px": [1945, 1138, 1970, 1153], "binding": "18in x 14in", "note": "Size read visually."},
+    {"endpoint_id": "P48-R02-E16", "kind": "line_end", "label": "14in-CR-3204219-AA58 (42C-NI) circle chain start", "bbox_px": [2425, 1123, 2826, 1138], "binding": "14in-CR-3204219-AA58", "note": "Tag read visually; chain continues to right edge."},
+    {"endpoint_id": "P48-R02-E17", "kind": "arrowhead", "label": "vertical line with arrowhead near bottom edge, tag 58 (rotated)", "bbox_px": [1730, 1148, 1745, 1170], "binding": "58 (rotated tag text)", "note": "Arrowhead observed; flow direction not resolved."},
+    {"endpoint_id": "P48-R02-E18", "kind": "line_entry", "label": "instrument circle chain (TT-634A side) entering at left edge", "bbox_px": [1500, 1065, 1530, 1080], "binding": "unresolved", "note": "No Region 1 handoff at this height."}
+  ],
+  "routes": [
+    {"route_id": "P48-R02-R01", "lines": ["36in PG header (continues from Region 1 handoff y 372)"], "from": "H_LEFT_1500_0372", "to": "E13 36X24 envelope via arrow drop at x~2425", "status": "PARTIAL_VISUAL_CONTINUITY", "flow_evidence": "Drop ends in a down-pointing arrowhead at the envelope; connectivity to the envelope not confirmed."},
+    {"route_id": "P48-R02-R02", "lines": ["36in BD header (continues from Region 1 handoff y 493)"], "from": "H_LEFT_1500_0493", "to": "E02 16in riser at x~1670", "status": "VISUAL_CONTINUITY", "flow_evidence": "Upward arrowhead at riser; no junction symbol at the tee."},
+    {"route_id": "P48-R02-R03", "lines": ["MIN. service line (tag not read)"], "from": "H_RIGHT_2826_0260", "to": "36in PG header at x~2170 via down-pointing arrow", "status": "ARROW_TERMINATION_ON_HEADER", "flow_evidence": "Arrowhead touches header; no junction evidence."},
+    {"route_id": "P48-R02-R04", "lines": ["3in-PL-3204202-AA52 (198C-PP)"], "from": "H_RIGHT_2826_0324", "to": "36in PG header at x~2280 via down-pointing arrow", "status": "ARROW_TERMINATION_ON_HEADER", "flow_evidence": "Arrowhead touches header; no junction evidence."},
+    {"route_id": "P48-R02-R05", "lines": ["24in-PG-3203501-AA52"], "from": "E12", "to": "H_BOTTOM_2056_1170 (down leg) and H_RIGHT_2826_0980", "status": "VISUAL_CONTINUITY", "flow_evidence": "Left-pointing arrowhead at x~2056 bend; direction not inferred."},
+    {"route_id": "P48-R02-R06", "lines": ["14in-CR-3204219-AA58 circle chain"], "from": "H_RIGHT_2826_1093", "to": "H_BOTTOM_2423_1170 via dashed drop at x~2423", "status": "UNRESOLVED_CONTINUITY", "flow_evidence": "Chain and dashed drop meet by adjacency only; no junction evidence."},
+    {"route_id": "P48-R02-R07", "lines": ["18in line from connector 12 (E14)"], "from": "E14", "to": "E15 18x14 reducer, then H_BOTTOM_1737_1170 via arrow at x~1737", "status": "VISUAL_CONTINUITY", "flow_evidence": "Arrowhead at bottom of x~1737 riser; direction not resolved."},
+    {"route_id": "P48-R02-R08", "lines": ["FE610/FT610 tapping loop with FI610 local indicator"], "from": "E06", "to": "E08", "status": "INSTRUMENT_LOOP_NO_LINE_TAG", "flow_evidence": "Loop geometry only; no service tag."}
+  ],
+  "handoff_records": [
+    {"handoff_id": "H_LEFT_1500_0190", "line": "2in HBG candidate (from Region 1)", "boundary": "left", "boundary_px": [1500, 190], "to_region": 1, "status": "UNCONFIRMED_CANDIDATE", "evidence": "Left-edge ink 181-191 coincides with a 3/4in valve glyph and tag text; no 2in continuation identified in Region 2."},
+    {"handoff_id": "H_LEFT_1500_0372", "line": "36in PG header", "boundary": "left", "boundary_px": [1500, 372], "to_region": 1, "status": "CONFIRMED_CONTINUATION", "evidence": "Continuous horizontal ink at y 371-372 from x 1500 to arrow at x~2425."},
+    {"handoff_id": "H_LEFT_1500_0493", "line": "36in BD header", "boundary": "left", "boundary_px": [1500, 493], "to_region": 1, "status": "CONFIRMED_CONTINUATION", "evidence": "Continuous ink at y 492-493 from x 1500 to 16in riser at x~1670."},
+    {"handoff_id": "H_LEFT_1500_1073", "line": "instrument circle chain / TT-634A side", "boundary": "left", "boundary_px": [1500, 1073], "to_region": 1, "status": "MISMATCH_PRESERVED", "evidence": "Ink run 1070-1076 at x 1500 with no Region 1 handoff at this height. Region 1 not modified."},
+    {"handoff_id": "H_RIGHT_2826_0260", "line": "MIN. service line", "boundary": "right", "boundary_px": [2826, 260], "to_region": 3, "status": "CONFIRMED_LINE_CROSSING", "evidence": "Full-width horizontal ink at y 259-260 to right edge."},
+    {"handoff_id": "H_RIGHT_2826_0324", "line": "3in-PL-3204202-AA52", "boundary": "right", "boundary_px": [2826, 324], "to_region": 3, "status": "CONFIRMED_LINE_CROSSING", "evidence": "Full-width horizontal ink at y 323-324 to right edge."},
+    {"handoff_id": "H_RIGHT_2826_0552", "line": "unlabelled horizontal line", "boundary": "right", "boundary_px": [2826, 552], "to_region": 3, "status": "UNRESOLVED_IDENTITY", "evidence": "Full-width ink at y 552 with left arrowhead at x~2585; no tag read in this region."},
+    {"handoff_id": "H_RIGHT_2826_0936", "line": "36X24 dashed envelope top", "boundary": "right", "boundary_px": [2826, 936], "to_region": 3, "status": "UNRESOLVED_IDENTITY", "evidence": "Dashed ink at y 936 to right edge; envelope label 36X24 is inside Region 2."},
+    {"handoff_id": "H_RIGHT_2826_0980", "line": "24in-PG-3203501-AA52", "boundary": "right", "boundary_px": [2826, 980], "to_region": 3, "status": "CONFIRMED_LINE_CROSSING", "evidence": "Solid ink at y 980-981 to right edge; tag read in Region 2."},
+    {"handoff_id": "H_RIGHT_2826_1093", "line": "14in-CR-3204219-AA58 chain", "boundary": "right", "boundary_px": [2826, 1093], "to_region": 3, "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at y 1093 at right edge; chain height ~1071-1094 is not confirmed as the same line."},
+    {"handoff_id": "H_BOTTOM_1737_1170", "line": "18in/58 riser with arrowhead", "boundary": "bottom", "boundary_px": [1737, 1170], "to_region": "lower", "status": "UNRESOLVED_IDENTITY", "evidence": "Ink at x 1737 at bottom edge; arrowhead inside Region 2."},
+    {"handoff_id": "H_BOTTOM_2056_1170", "line": "24in-PG down leg", "boundary": "bottom", "boundary_px": [2056, 1170], "to_region": "lower", "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2056-2057 at bottom edge from bend at 24in-PG line."},
+    {"handoff_id": "H_BOTTOM_2423_1170", "line": "dashed drop from 14in-CR chain", "boundary": "bottom", "boundary_px": [2423, 1170], "to_region": "lower", "status": "UNRESOLVED_CONTINUATION", "evidence": "Ink at x 2423-2424 at bottom edge."},
+    {"handoff_id": "H_BOTTOM_2721_1170", "line": "vertical arrow riser", "boundary": "bottom", "boundary_px": [2721, 1170], "to_region": "lower", "status": "UNRESOLVED_IDENTITY", "evidence": "Ink at x 2721-2722 at bottom edge with arrowhead inside Region 2."}
+  ],
+  "not_handoffs": [
+    "Left-edge runs 572-721 are PSV-208D box text and outline, owned by Region 1.",
+    "Right-edge runs 359-378 are AA5 tag text; 751-752 and 842 are '3in' and '1-1/2in' text; 875-879 are size text; 903-904 is a 3/4in valve glyph."
+  ],
+  "unresolved_routes": [
+    "P48-R02-R06 14in-CR chain: dashed drop and chain meet by adjacency only.",
+    "P48-R02-R01 36in PG drop onto 36X24 envelope: no junction or connectivity evidence."
+  ],
+  "annotations_not_routes": [
+    "TOP OF LINE / WET H2S, SELF DRAINING / TOWARDS CONDENSERS, SYMMETRICAL PIPING, SEE DETAIL A, READABLE, NOTE 2, MIN., AA21/AA52, 32-E-011A-D title block text, FREE DRAINING, 16in and 12in size labels."
+  ],
+  "restart_point": "Page 48 Region 2 persisted pending validation. Next: Region 3 (x 2826-4175), with handoffs H_RIGHT_2826_* carried in."
+}

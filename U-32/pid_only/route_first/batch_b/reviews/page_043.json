@@ -1,0 +1,27 @@
+{
+  "page": 43,
+  "drawing_number": "222-32-50-037",
+  "native_image": "work/U-32/rebuild/pages/page_43/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "222-32-50-037",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-037 (work/U-32/source_map.csv, page 43). The title block was read visually on the native crop; no equivalence to any other number is asserted."
+  },
+  "targeted_regions": [
+    {"id": "P43_LT_LC_LINK", "purpose": "instrument_loop_LT209_to_LC209_dashed_link", "bbox": [0.44332, 0.29219, 0.66690, 0.31628]},
+    {"id": "P43_LT209_OBJECT", "purpose": "LT_209_transmitter_circle_native_measurement", "bbox": [0.44131, 0.29219, 0.45945, 0.31642]},
+    {"id": "P43_LC209_OBJECT", "purpose": "LC_209_controller_square_native_measurement", "bbox": [0.64887, 0.29361, 0.66398, 0.31642]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P43-E-LT209", "category": "instrument", "kind": "instrument", "tag": "LT 209", "source_regions": ["P43_LT_LC_LINK", "P43_LT209_OBJECT"], "bbox": [0.44645, 0.29647, 0.45753, 0.31214], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Level transmitter circle LT 209 on the left of the dashed link, with a DP label and a vertical leader below it. The bbox is the native ring measured in the QA sidecar (ring ink 1.0, radius 55 px); the tag text is not the object."},
+    {"id": "P43-E-LC209", "category": "instrument", "kind": "instrument", "tag": "LC 209", "source_regions": ["P43_LT_LC_LINK", "P43_LC209_OBJECT"], "bbox": [0.65038, 0.29675, 0.66166, 0.31257], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Level controller LC 209 drawn as a circle inside a square panel-style outline on the right of the dashed link, with H and L marks. The bbox is the outer square measured in the QA sidecar (edge ink 1.0 on all four sides)."}
+  ],
+  "routes": [
+    {"id": "P43-R001-LT209-LC209-LINK", "kind": "signal", "source_endpoint": "P43-E-LT209", "target_endpoint": "P43-E-LC209", "intermediate_components": [], "ordered_path_evidence": ["Dashed line leaves the right edge of the LT 209 circle at native y about 2135.", "It runs horizontally to the left edge of the LC 209 square, passing no other object on the link.", "Dashes are visible with gaps along the link; ink is present in 1360 of 1906 columns across the gap band (native check, y 2131-2141, x 4545-6450)."], "branch_decisions": [], "source_regions": ["P43_LT_LC_LINK"], "line_identifier": "not labelled on this sheet", "service": "instrument signal link between LT 209 and LC 209 (no label on the link)", "direction": "unknown", "direction_evidence": "No arrowhead on the dashed link at either end.", "off_page_flag": false, "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Non-directional instrument-loop link between two instruments. Recorded as CONNECTED_TO; no direction and no signal function are inferred from the sheet.", "semantic_edge_candidate": {"type": "CONNECTED_TO", "from": "P43-E-LT209", "to": "P43-E-LC209", "confidence": 0.7}}
+  ],
+  "off_page_connectors": [],
+  "unresolved_routes": [
+    {"id": "P43-U001-PUMP-SUCTION-LINE-OFF-SHEET-035", "kind": "process", "visible_path_evidence": "Process lines arrive from the 32-50-035 off-sheet connectors (8 inch line from LKGD FROM 32-C-005, 6 inch PG line to 32-C-005) on this sheet. Their routes to the measured nozzles are not traced to a measured endpoint on this pass.", "source_regions": ["P43_LT_LC_LINK"], "blocking_reason": "unresolved: the off-sheet connectors are not measured in this pass and the route junctions near the 8 inch and 6 inch lines are not confirmed; no edge is admitted."},
+    {"id": "P43-U002-LT209-LEADER", "kind": "signal", "visible_path_evidence": "A vertical leader runs from the bottom of the LT 209 circle toward the process line below it, with a DP label beside the circle.", "source_regions": ["P43_LT209_OBJECT"], "blocking_reason": "unresolved: the leader's far end is not traced to a measured process endpoint or connector on this pass, so no connectivity is inferred."},
+    {"id": "P43-U003-LC209-LEADER", "kind": "signal", "visible_path_evidence": "A vertical leader runs from the bottom of the LC 209 square toward the process line below it, with H and L marks at its right side.", "source_regions": ["P43_LC209_OBJECT"], "blocking_reason": "unresolved: the leader's far end is not traced to a measured process endpoint or connector on this pass, so no connectivity is inferred."}
+  ]
+}

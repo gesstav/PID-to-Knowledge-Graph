@@ -1,0 +1,43 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 4,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [104, 1170, 1500, 2176],
+  "bounds_status": "ESTIMATE_EDGE_INK_SCANNED",
+  "measurement_basis": "Region edges measured by scripted ink-run scan of the native raster at x=104, x=1500, y=1170, y=2176; endpoint bboxes are visual estimates from 1:1 crop coordinates plus origin offset (104,1170).",
+  "endpoints": [
+    {"endpoint_id": "P48-R04-E01", "measurement_status": "ESTIMATE", "bbox_px": [104, 1285, 318, 1316], "binding": "32-50-035"},
+    {"endpoint_id": "P48-R04-E02", "measurement_status": "ESTIMATE", "bbox_px": [317, 1288, 1384, 1312], "binding": "signal chain"},
+    {"endpoint_id": "P48-R04-E03", "measurement_status": "ESTIMATE", "bbox_px": [1394, 1188, 1500, 1335], "binding": "PSV-238A"},
+    {"endpoint_id": "P48-R04-E04", "measurement_status": "ESTIMATE", "bbox_px": [1044, 1335, 1249, 1375], "binding": "2in-D-3204232-AA51"},
+    {"endpoint_id": "P48-R04-E05", "measurement_status": "ESTIMATE", "bbox_px": [998, 1425, 1036, 1502], "binding": "26"},
+    {"endpoint_id": "P48-R04-E06", "measurement_status": "ESTIMATE", "bbox_px": [1344, 1335, 1394, 1385], "binding": "PSV-238A"},
+    {"endpoint_id": "P48-R04-E07", "measurement_status": "ESTIMATE", "bbox_px": [1398, 1408, 1444, 1436], "binding": "3/4in"},
+    {"endpoint_id": "P48-R04-E08", "measurement_status": "ESTIMATE", "bbox_px": [1366, 1440, 1394, 1475], "binding": "CS FP"},
+    {"endpoint_id": "P48-R04-E09", "measurement_status": "ESTIMATE", "bbox_px": [654, 1450, 716, 1512], "binding": "FI-232"},
+    {"endpoint_id": "P48-R04-E10", "measurement_status": "ESTIMATE", "bbox_px": [654, 1570, 716, 1632], "binding": "FT-232"},
+    {"endpoint_id": "P48-R04-E11", "measurement_status": "ESTIMATE", "bbox_px": [592, 1610, 654, 1672], "binding": "FE-232"},
+    {"endpoint_id": "P48-R04-E12", "measurement_status": "ESTIMATE", "bbox_px": [748, 1450, 810, 1512], "binding": "PI-224"},
+    {"endpoint_id": "P48-R04-E13", "measurement_status": "ESTIMATE", "bbox_px": [748, 1570, 810, 1632], "binding": "PT-224"},
+    {"endpoint_id": "P48-R04-E14", "measurement_status": "ESTIMATE", "bbox_px": [1174, 1670, 1389, 1722], "binding": "3in-PL-3204203-BA21"},
+    {"endpoint_id": "P48-R04-E15", "measurement_status": "ESTIMATE", "bbox_px": [1114, 1760, 1339, 1810], "binding": "14in-BD-3204217-AA52"},
+    {"endpoint_id": "P48-R04-E16", "measurement_status": "ESTIMATE", "bbox_px": [917, 1766, 954, 1802], "binding": "34"},
+    {"endpoint_id": "P48-R04-E17", "measurement_status": "ESTIMATE", "bbox_px": [1301, 1920, 1344, 1942], "binding": "3/4in"},
+    {"endpoint_id": "P48-R04-E18", "measurement_status": "ESTIMATE", "bbox_px": [1352, 1850, 1394, 1892], "binding": "CS FP"},
+    {"endpoint_id": "P48-R04-E19", "measurement_status": "ESTIMATE", "bbox_px": [1482, 1800, 1500, 2000], "binding": "PSV (box text clipped)"},
+    {"endpoint_id": "P48-R04-E20", "measurement_status": "ESTIMATE", "bbox_px": [1405, 2135, 1450, 2162], "binding": "3/4in"},
+    {"endpoint_id": "P48-R04-E21", "measurement_status": "ESTIMATE", "bbox_px": [1360, 2000, 1372, 2176], "binding": "FREE DRAINING (unlabelled)"},
+    {"endpoint_id": "P48-R04-E22", "measurement_status": "ESTIMATE", "bbox_px": [294, 1700, 302, 2176], "binding": "3in-PL-3204203-BA21 continuation"},
+    {"endpoint_id": "P48-R04-E23", "measurement_status": "ESTIMATE", "bbox_px": [679, 1685, 694, 1705], "binding": "instrument tap"}
+  ],
+  "edge_checks": {
+    "left_x104_ink_runs": "frame line full height y 1170-2175",
+    "top_y1170_ink_runs": "frame corner x 104-105 only; no ink on row 1170 for x 106-1499",
+    "top_x1374_column": "ink 1150-1155 and 1171-1181 with 1156-1158 and 1170 blank; boundary contact, not a handoff",
+    "right_x1500_ink_runs_used": [[1487, 1487], [1694, 1694], [1783, 1783]],
+    "right_x1500_box_bands": [[1188, 1337], [1860, 1990]],
+    "bottom_y2176_ink_runs_used": [[298, 298], [1366, 1367]],
+    "bottom_y2176_text_glyph": [1378, 1378]
+  }
+}

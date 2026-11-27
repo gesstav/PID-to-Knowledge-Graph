@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 4,
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [500, 4578, 3829, 6043],
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native crop review of region 4 (crop scale 0.4806). Bboxes are VISUAL_GRID_ESTIMATE, not pixel-measured. Region is dense; junctions and spec breaks not confirmed at native resolution are recorded as unresolved.",
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R04-E01", "kind": "OFF_SHEET_FLAG", "label": "flag 54 (2-inch PP/ST header end)", "bbox_px": [1840, 5400, 1910, 5460]},
+    {"endpoint_id": "P47-R04-E02", "kind": "OFF_SHEET_FLAG", "label": "flag 59 (2-inch CD-3204117 header end)", "bbox_px": [2385, 5005, 2480, 5085]},
+    {"endpoint_id": "P47-R04-E03", "kind": "OFF_SHEET_FLAG", "label": "flag 13", "bbox_px": [2880, 5600, 2950, 5668]},
+    {"endpoint_id": "P47-R04-E04", "kind": "OFF_SHEET_FLAG", "label": "flag 19 (top-right)", "bbox_px": [3750, 4990, 3825, 5060]},
+    {"endpoint_id": "P47-R04-E05", "kind": "CONTINUATION_FLAG", "label": "BF51 / BA51 continuation flag beside 4-PL-3204105", "bbox_px": [1015, 5690, 1130, 5780]},
+    {"endpoint_id": "P47-R04-I01", "kind": "INSTRUMENT_GROUP", "label": "left instrument group PI/PT/FE/FI/FT/TI/TT 222 and 229 and 246", "bbox_px": [781, 4578, 1166, 5046]},
+    {"endpoint_id": "P47-R04-I02", "kind": "PRESSURE_GAUGE", "label": "PG 865", "bbox_px": [1400, 5525, 1515, 5640]},
+    {"endpoint_id": "P47-R04-I03", "kind": "PRESSURE_GAUGE", "label": "PG 866", "bbox_px": [2180, 5815, 2295, 5935]},
+    {"endpoint_id": "P47-R04-I04", "kind": "PRESSURE_GAUGE", "label": "PG 867", "bbox_px": [3275, 5440, 3385, 5550]},
+    {"endpoint_id": "P47-R04-V01", "kind": "GOVERNOR_VALVE", "label": "FV 106 with GOVERNOR SPEED CONTROL", "bbox_px": [3476, 5425, 3611, 5573]},
+    {"endpoint_id": "P47-R04-D01", "kind": "DRAIN_STUB", "label": "1-inch steam out drain on 2-PL-3204154 header", "bbox_px": [2549, 5764, 2622, 5910]},
+    {"endpoint_id": "P47-R04-D02", "kind": "DEVICE_GROUP", "label": "upper-right IS 716/763, XY 020A/B, XZLH/XZLL/HSPS/XZSH/XZSL 020, XV 020 vent", "bbox_px": [2851, 4578, 3829, 5119]},
+    {"endpoint_id": "P47-R04-J01", "kind": "JUNCTION_UNCONFIRMED", "label": "10-PL-3204108 vertical at header 10-NOTE2 crossing/tee point", "bbox_px": [1610, 5666, 1670, 5726]},
+    {"endpoint_id": "P47-R04-SB01", "kind": "SPEC_BREAK", "label": "2-HDD-3204132-AA21 PP to 2-PL-3204154-BF51 ST label change", "bbox_px": [1950, 5500, 2150, 5580]}
+  ],
+  "routes": [
+    {"route_id": "P47-R04-RT01", "lines": ["10-PL-3204108-BF51 vertical"], "from": "H_TOP_1640", "to": "P47-R04-I02 tap (PG 865) and terminal reducer to 6-CL300 at native (1640, 5931)", "status": "CONTINUOUS_IN_REGION", "flow_evidence": "UNVERIFIED in region 4; upward arrow at region 3 corner is the only direction evidence"},
+    {"route_id": "P47-R04-RT02", "lines": ["2-CD-3204117-AA51 header with 3/4-inch vent/drain stubs"], "from": "P47-R04-J01 side at native x 1640", "to": "P47-R04-E02 (flag 59)", "status": "OFF_SHEET_REFERENCE", "flow_evidence": "NONE"},
+    {"route_id": "P47-R04-RT03", "lines": ["2-HDD-3204132-AA21 (PP) and 2-PL-3204154-BF51 (ST) header with 3/4-inch drain stubs"], "from": "P47-R04-E01 (flag 54)", "to": "east to native x 2737 and stub to P47-R04-D01", "status": "OFF_SHEET_REFERENCE_AT_WEST_END", "flow_evidence": "NONE; spec break at P47-R04-SB01 is a line-class change, not a junction"},
+    {"route_id": "P47-R04-RT04", "lines": ["10-NOTE2 header (dashed double-line)"], "from": "native x 1640 at P47-R04-J01", "to": "H_RIGHT_3829_5696", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "NONE"},
+    {"route_id": "P47-R04-RT05", "lines": ["4-PL-3204105-BF51 vertical"], "from": "H_TOP_1187", "to": "H_BOTTOM_1187", "status": "CONTINUOUS_TO_BOUNDARY_WITH_CONTINUATION_FLAG", "flow_evidence": "UNVERIFIED; orientation mark near native (1187, 5690) not resolved"},
+    {"route_id": "P47-R04-RT06", "lines": ["10-CL300 steam loop horizontal near native y 6013"], "from": "native x 1748", "to": "native x 2748 then up the dashed vertical toward top-right device group", "status": "INTERNAL_UNRESOLVED_END", "flow_evidence": "NONE"},
+    {"route_id": "P47-R04-RT07", "lines": ["4-HS-3204137-DA22 (400 C-HC) spec line"], "from": "P47-R04-D02 vent area", "to": "FO label near native (3403, 5129)", "status": "OFF_SHEET_OR_LABEL_END_UNRESOLVED", "flow_evidence": "NONE"}
+  ],
+  "handoff_records": [
+    {"handoff_id": "P47-R04-H_TOP_1640", "line": "10-PL-3204108-BF51", "boundary": "top", "boundary_px": [1640, 4578], "from_region": 3, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R04-H_TOP_1187", "line": "4-PL-3204105-BF51 (via branch through V01 in region 3)", "boundary": "top", "boundary_px": [1187, 4578], "from_region": 3, "status": "PROBABLE_CONTINUOUS"},
+    {"handoff_id": "P47-R04-H_BOTTOM_1187", "line": "4-PL-3204105-BF51", "boundary": "bottom", "boundary_px": [1187, 6043], "to_region": 5, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R04-H_RIGHT_3829_5696", "line": "10-NOTE2 header", "boundary": "right", "boundary_px": [3829, 5696], "to_region": 9, "status": "CONTINUOUS"}
+  ],
+  "unresolved_routes": [
+    {"id": "P47-R04-U01", "item": "Orientation mark on 4-PL-3204105 near native (1187, 5690): direction not established; not bound to flow."},
+    {"id": "P47-R04-U02", "item": "Junction type at native (1640, 5696) where 10-PL-3204108 meets the 10-NOTE2 header (tee vs crossing) is not confirmed at native resolution."},
+    {"id": "P47-R04-U03", "item": "BF51/BA51 continuation flag beside 4-PL-3204105 is a reference only; not merged with flag 54 or any other BF51 identity."},
+    {"id": "P47-R04-U04", "item": "10-CL300 steam loop end at native x 2748 does not connect to a confirmed endpoint; dashed vertical continuation not resolved."},
+    {"id": "P47-R04-U05", "item": "2-HDD-3204132-AA21 PP / 2-PL-3204154-BF51 ST spec change at native (2040, 5536): treated as line-class change, not a route break or merge."}
+  ],
+  "annotations_not_routes": [
+    "NOTE 2, NOTE 5, NOTE 6 and MIN. dimension callouts are annotations.",
+    "Dimension leader lines (MIN. and 359 C-ST, 197 C-ST) are text.",
+    "Large revision/cloud outlines are annotations.",
+    "Governor speed control box is a control note."
+  ],
+  "restart_point": "Region 4 persisted with unresolved junction, orientation and continuation items. Continue with region 5."
+}

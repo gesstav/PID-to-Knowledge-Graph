@@ -1,0 +1,48 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 46,
+ "region": 2,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 46 Region 2. Provisional source evidence for page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-040",
+  "native_image": "work/U-32/rebuild/pages/page_46/page.png"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [2450, 0, 4200, 1350],
+ "measurement_method": "Long horizontal and vertical dark runs (gray<110, length>=120 px) scanned in the region. Instrument bubble bboxes from HoughCircles (radius 15-35) and accepted only after visual overlay on the tiles for the five listed bubbles. The 32-50-049 flag bbox is the chevron-to-box extent from the dark-run scan.",
+ "endpoints": [
+  {"id": "P46R2-TT-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3519, 335, 3581, 397]},
+  {"id": "P46R2-TI-215", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3622, 339, 3677, 394], "note": "Circle only; square outline excluded."},
+  {"id": "P46R2-TV-236", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2744, 890, 2800, 946]},
+  {"id": "P46R2-TC-236", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2916, 947, 2971, 1002], "note": "Circle only; square outline excluded."},
+  {"id": "P46R2-TT-236", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2915, 1114, 2970, 1169]},
+  {"id": "P46R2-FLAG-32-50-049-LKGD", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3946, 887, 4161, 945]}
+ ],
+ "connector_measurements": [
+  {"id": "P46R2-FLAG-32-50-049-LKGD", "tag_bbox_px": [3946, 887, 4161, 945], "measurement_status": "NATIVE_MEASURED"}
+ ],
+ "route_geometry": [
+  {"id": "R2-LINE-4PL3204004-BYPASS", "row_y_px": 715, "x_span_px": [2719, 3474], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R2-LINE-6PL3204907-HDR", "row_y_px": 903, "x_span_px": [3474, 3952], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R2-LOOP-2IN-CL300", "col_x_px": 2527, "y_span_px": [802, 1156], "row_y_px": 1156, "x_span_px": [2527, 2719], "measurement_status": "NATIVE_MEASURED_PARTIAL"},
+  {"id": "R2-VERT-3474", "col_x_px": 3474, "y_span_px": [199, 903], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R2-LINE-6PL3204001-CONT", "row_y_px": 1219, "x_span_px": [2450, 3818], "gap_px": [2605, 2637], "measurement_status": "NATIVE_MEASURED"},
+  {"id": "R2-VERT-3818-DROP", "col_x_px": 3818, "y_span_px": [1218, 1349], "measurement_status": "NATIVE_MEASURED"}
+ ],
+ "off_sheet_partners": [
+  {"id": "P46R2-FLAG-32-50-049-LKGD", "tag": "32-50-049", "text": "LKGD FROM 32-E-040", "expected_destination": "32-E-040 (equipment reference)", "status": "DEFERRED_CROSS_SHEET"}
+ ],
+ "unresolved_in_region": [
+  "Gap 2605-2637 on row 1219: not classified.",
+  "Valve symbols along x=2719 and the 2527 loop: attachments not measured as endpoints.",
+  "Arrow at (3474,199): destination not measured.",
+  "Wavy break at y~800 (x 2515-2719): continuation not measured.",
+  "Square outlines of TI 215, TC 236: not separated from circle ink."
+ ]
+}

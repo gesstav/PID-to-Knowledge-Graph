@@ -1,0 +1,37 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 49,
+  "region": 2,
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [2806, 382, 5420, 2103],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN",
+  "measurement_basis": "VISUAL_GRID_ESTIMATE from a native crop (2614x1721, offset 2806,382, displayed at 2000 px wide with scale 1.307). Edge ink checked by script (threshold <128). Native zoom crops used for FE/FT 234 and the 6-in PL tap/drop. Endpoint bboxes are visual estimates and are not measured to the pixel.",
+  "edge_checks": [
+    {"edge": "left x=2806", "ink_rows": [[1432, 1436], [1693, 1696], [1953, 1956], [2007, 2011]], "used_as": "handoffs at 1433 (3-in PW), 1694 (dashed FT 234 signal), 1955 (FE 234 leader, column trace), 2009 (6-in PL). Rows 421-749 are title/grid text, not handoffs."},
+    {"edge": "right x=5420", "ink_rows": [[1402, 1406]], "used_as": "handoff at 1404 only (3-in PW). Rows 391-494 are grid letters."},
+    {"edge": "bottom y=2103", "ink_cols": [[3018, 3020], [3023, 3027], [3037, 3040]], "used_as": "handoff at 3038 only (6-in PL south drop). 3018-3027 is the '52' text."},
+    {"edge": "top y=382", "ink": "none", "used_as": "no handoff"}
+  ],
+  "endpoints": [
+    {"endpoint_id": "P49-R02-E01", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3714, 650, 4146, 761], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E02", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [4270, 650, 4688, 761], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E03", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [4786, 643, 5219, 755], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E04", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3692, 1192, 3799, 1303], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E05", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3577, 1273, 3688, 1382], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E06", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3437, 1195, 3548, 1307], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E07", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3035, 1260, 3148, 1371], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E08", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3161, 1405, 3227, 1447], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E09", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3172, 1333, 3222, 1365], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E10", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3720, 1405, 3770, 1440], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E11", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2996, 1408, 3057, 1447], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E12", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3374, 1408, 3436, 1447], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E13", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3161, 1578, 3227, 1617], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E14", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3067, 1464, 3109, 1543], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E15", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3293, 1464, 3335, 1543], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E16", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2810, 1774, 2921, 1892], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E17", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2846, 1995, 2886, 2020], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E18", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3020, 1995, 3056, 2103], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E19", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [2930, 1410, 2958, 1442], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R02-E20", "measurement_status": "VISUAL_GRID_ESTIMATE", "bbox_px": [3472, 1410, 3500, 1442], "binding": "UNIQUE"}
+  ]
+}

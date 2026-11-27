@@ -1,0 +1,31 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 48,
+ "region": 9,
+ "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+ "native_region_px": [2826, 2176, 4175, 2891],
+ "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; BOTTOM_EDGE_CONTACT_X_VALUES_FROM_SCAN_ENDPOINT_BBOXES_ESTIMATE",
+ "measurement_basis": "Bounds confirmed by single-column ink scans of page.png on all four region edges (threshold <128). Endpoint bboxes are visual estimates from the 1:1 crop plus origin offset (2826,2176). Estimate only; not pixel-measured per endpoint. The 8x zoom at x 3100-3160 is a check only.",
+ "endpoints": [
+  {"endpoint_id": "P48-R09-E01", "measurement_status": "ESTIMATE", "bbox_px": [2862, 2176, 2890, 2300], "binding": "24-PZ vertical (identity conflict with Region 6 '24-PG')"},
+  {"endpoint_id": "P48-R09-E02", "measurement_status": "ESTIMATE", "bbox_px": [2826, 2252, 2880, 2268], "binding": "20-PG main (from Region 8 H_RIGHT_2826_2260)"},
+  {"endpoint_id": "P48-R09-E03", "measurement_status": "ESTIMATE", "bbox_px": [2826, 2370, 2880, 2384], "binding": "V-008 shell"},
+  {"endpoint_id": "P48-R09-E04", "measurement_status": "ESTIMATE", "bbox_px": [2826, 2606, 2880, 2618], "binding": "V-008 shell"},
+  {"endpoint_id": "P48-R09-E05", "measurement_status": "ESTIMATE", "bbox_px": [2826, 2727, 2880, 2739], "binding": "3/4-PW-3204254"},
+  {"endpoint_id": "P48-R09-E06", "measurement_status": "ESTIMATE", "bbox_px": [2826, 2782, 2880, 2794], "binding": "EBV-203 drain"},
+  {"endpoint_id": "P48-R09-E07", "measurement_status": "ESTIMATE", "bbox_px": [3122, 2850, 3136, 2891], "binding": "3/4-PW-3204248"},
+  {"endpoint_id": "P48-R09-E08", "measurement_status": "ESTIMATE", "bbox_px": [3256, 2850, 3270, 2891], "binding": "2-PW-3204258"},
+  {"endpoint_id": "P48-R09-E09", "measurement_status": "ESTIMATE", "bbox_px": [3324, 2850, 3338, 2891], "binding": "2-PW-3204258"},
+  {"endpoint_id": "P48-R09-E10", "measurement_status": "ESTIMATE", "bbox_px": [3575, 2850, 3589, 2891], "binding": "LOW POINT drain"},
+  {"endpoint_id": "P48-R09-E11", "measurement_status": "ESTIMATE", "bbox_px": [3791, 2850, 3805, 2891], "binding": "2-PL-3204260"},
+  {"endpoint_id": "P48-R09-E12", "measurement_status": "ESTIMATE", "bbox_px": [4023, 2850, 4037, 2891], "binding": "2-PL-3204260"},
+  {"endpoint_id": "P48-R09-E13", "measurement_status": "ESTIMATE", "bbox_px": [4160, 2360, 4175, 2510], "binding": "annotation only"}
+ ],
+ "edge_checks": {
+  "left_x2826_ink_runs_y": [2259, 2377, 2393, 2402, 2423, 2508, 2511, 2542, 2548, 2554, 2567, 2571, 2612, 2733, 2788, 2855],
+  "right_x4175_ink_runs_y": [2367, 2505],
+  "top_y2176_ink_x": [2888, 2928, 2931, 2990, 3112, 3118, 3126, 3130, 3298, 3335, 3366, 3598, 3632],
+  "bottom_y2890_ink_x": [3129, 3263, 3331, 3420, 3430, 3435, 3445, 3462, 3474, 3487, 3491, 3495, 3501, 3512, 3582, 3591, 3798, 4030, 4044],
+  "top_note": "Dashed run at x~3139 is below the <128 threshold; confirmed by 8x zoom only (estimate)."
+ }
+}

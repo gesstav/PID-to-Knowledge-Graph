@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "region": 3,
+  "region_label": "Top-right: 32-P-019A/B FRACT. SOUR WATER PUMP title, 3204305-AA52 (43C-NI) elbow/crossing with 3204303-AA52 (43C-HC) 1-in line to off-sheet connector 32-50-043 2/2 POLYSULFIDE FROM 32-PK-006",
+  "drawing_number": "01990-32-50-043",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [5420, 382, 8097, 2103],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN (left x=5420 ink rows 1402-1406 = 3204305 line only, matches Region 2 right handoff at 1404; right x=8097 only ruler tick marks; bottom y=2103 ink cols 5464-5468 (1-in south leg) and 6068-6072 (3204305 south leg), with label glyphs at 6028-6056 and 6112; top y=382 drawing border only). Region bounds themselves are VISUAL_GRID_ESTIMATE, confirmed only as to edge content.",
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native review of page.png crop (2677x1721, offset 5420,382; displayed at 2000 px wide, scale 1.3385). Edge ink checked by script (threshold <128). Native zoom crops checked the 3204305 corner/arrowhead, the crossing gap at about (6062,1560), the 1-in elbow at about (5460,1562), the off-sheet connector, and the bottom-edge legs. Endpoint bboxes are VISUAL_GRID_ESTIMATE (see sidecar). Connectivity is drawn connectivity only. No junction is inferred at the crossing or at touching runs. Flow direction is recorded only where an explicit arrowhead is drawn on a segment.",
+  "plan_corrections": [
+    "Region 3 bounds accepted on native raster. Left-edge handoff at y 1404 is the 3204305-AA52 line recorded in Region 2 (H_RIGHT_5420_1404). The 1-in 3204303-AA52 line does not reach the left edge; it starts at an elbow at about x 5460 inside this region.",
+    "Region 3 right edge contains only the margin ruler tick marks, not topology."
+  ],
+  "process_metadata": {
+    "page_process_area_text_printed": "'32-P-019A/B FRACT. SOUR WATER PUMP' title only. No pump symbol, nozzle or equipment outline is drawn in this region. Candidate classification only; not a final section assignment.",
+    "service_codes_printed": ["3204305-AA52 (43C-NI) on the vertical and on the Region 2 3-in line (suffix NI printed, meaning not defined on this region)", "1'-CH-3204303-AA52 (43C-HC) on the horizontal 1-in line (suffix HC printed, meaning not defined on this region)"],
+    "service_text_printed": ["'POLYSULFIDE FROM 32-PK-006' on the off-sheet connector 32-50-043 2/2"],
+    "medium_service_classification": "UNKNOWN for 3204305-AA52 and 3204303-AA52. The printed suffixes NI and HC are recorded as printed text only. The connector text names polysulfide as the origin service of the connector, but it is not a confirmed service classification for the 1-in line beyond the connector.",
+    "package_system_membership": "NOT_ESTABLISHED. 32-PK-006 appears only in connector text. The pump title is not tied to any drawn line here.",
+    "utility_offsite_battery_limit_evidence": ["None printed in this region."],
+    "instrument_control_signal_classes": ["NONE_IN_REGION"],
+    "apc_evidence": "NONE_IN_REGION",
+    "interlock_c_and_e_evidence": "NONE_IN_REGION",
+    "off_page_cross_pid_evidence": [
+      "3204305-AA52 continues west through left-edge handoff at y 1404 to Region 2 (H_LEFT_5420_1404)",
+      "1-in 3204303-AA52 leaves the region at the bottom edge at x 5466 (H_BOTTOM_5466_2103) to Region 6",
+      "3204305-AA52 leaves the region at the bottom edge at x 6070 (H_BOTTOM_6070_2103) to Region 6",
+      "Off-sheet connector 32-50-043 2/2 POLYSULFIDE FROM 32-PK-006 terminates the 1-in line on the right side of the region. Target sheet not established."
+    ],
+    "direction_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT only: the 3204305-AA52 vertical segment between the corner and the crossing has an upward arrowhead at the corner end (pointing toward the corner). This is recorded for that segment only. Direction for the westward run and for the full line is NOT_ESTABLISHED. No direction is taken from the connector shape or from the 1-in line."
+  },
+  "discovered_endpoints": [
+    {"endpoint_id": "P49-R03-E01", "kind": "OFFSHEET_CONNECTOR", "label": "32-50-043 2/2 / POLYSULFIDE FROM 32-PK-006", "bbox_px": [7680, 1505, 8075, 1648], "binding": "UNIQUE", "note": "Off-sheet connector receiving the 1-in 3204303-AA52 line. Target sheet not established."},
+    {"endpoint_id": "P49-R03-E02", "kind": "LINE_ELBOW", "label": "1-in 3204303-AA52 elbow at the bottom-left bend", "bbox_px": [5440, 1530, 5500, 1590], "binding": "UNIQUE", "note": "Drawn elbow from the south leg into the eastward horizontal run."},
+    {"endpoint_id": "P49-R03-E03", "kind": "LINE_ELBOW", "label": "3204305-AA52 corner at top-centre", "bbox_px": [6030, 1380, 6090, 1420], "binding": "UNIQUE", "note": "Drawn elbow joining the westward run to the vertical segment."},
+    {"endpoint_id": "P49-R03-E04", "kind": "ARROWHEAD", "label": "Upward arrowhead on 3204305-AA52 vertical", "bbox_px": [6040, 1400, 6085, 1450], "binding": "UNIQUE", "note": "Explicit arrowhead on the vertical segment only. Recorded as segment direction evidence (U03)."},
+    {"endpoint_id": "P49-R03-E05", "kind": "CROSSING_GAP", "label": "Crossing of 3204305 vertical with 1-in horizontal", "bbox_px": [6030, 1535, 6095, 1585], "binding": "UNIQUE", "note": "The vertical has a gap where it crosses the continuous 1-in horizontal. Not a junction (U01)."},
+    {"endpoint_id": "P49-R03-E06", "kind": "LINE_LABEL", "label": "1'-CH-3204303-AA52 (43C-HC)", "bbox_px": [6440, 1495, 6870, 1600], "binding": "UNIQUE", "note": "Line identity label above the 1-in horizontal run."},
+    {"endpoint_id": "P49-R03-E07", "kind": "LINE_LABEL", "label": "3204305-AA52 (43C-NI) vertical text", "bbox_px": [6020, 1830, 6120, 2103], "binding": "UNIQUE", "note": "Rotated label beside the vertical. The label is cut at the bottom edge (U07)."},
+    {"endpoint_id": "P49-R03-E08", "kind": "EQUIPMENT_TITLE", "label": "32-P-019A/B FRACT. SOUR WATER PUMP", "bbox_px": [6220, 605, 6835, 730], "binding": "UNIQUE", "note": "Title text only. No pump symbol in region. Not a route endpoint."},
+    {"endpoint_id": "P49-R03-E09", "kind": "LINE_TERMINUS_BOTTOM", "label": "1-in 3204303-AA52 south leg to bottom edge", "bbox_px": [5440, 1590, 5495, 2103], "binding": "UNIQUE", "note": "South leg leaves the region at H_BOTTOM_5466_2103."},
+    {"endpoint_id": "P49-R03-E10", "kind": "LINE_TERMINUS_BOTTOM", "label": "3204305-AA52 south leg to bottom edge", "bbox_px": [6040, 1590, 6100, 2103], "binding": "UNIQUE", "note": "South leg leaves the region at H_BOTTOM_6070_2103."}
+  ],
+  "routes": [
+    {
+      "route_id": "P49-R03-R01",
+      "lines": ["3204305-AA52 (43C-NI) westward run (printed on Region 2 side of this line)"],
+      "from": "H_LEFT_5420_1404 (from Region 2)",
+      "to": "P49-R03-E03 corner",
+      "status": "CONTINUOUS_IN_REGION",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "NOT_ESTABLISHED for this run. Arrowhead E04 is on the vertical segment only.",
+      "service_metadata": {"printed_service_code": "NI suffix printed on the vertical label; not repeated on this run", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R03-R02",
+      "lines": ["3204305-AA52 (43C-NI) vertical segment"],
+      "from": "P49-R03-E03 corner",
+      "to": "P49-R03-E10 south leg to H_BOTTOM_6070_2103",
+      "status": "CONTINUOUS_TO_BOTTOM_EDGE_WITH_CROSSING_GAP",
+      "semantic_relationship": "PROCESS_LINE_OFF_PAGE_CONTINUATION",
+      "flow_evidence": "EXPLICIT_ARROWHEAD_ON_SEGMENT: upward at E04, pointing toward the corner. Route-level direction NOT_ESTABLISHED.",
+      "passes": ["crossing E05 with the 1-in horizontal, drawn with a gap in this vertical and no junction"],
+      "service_metadata": {"printed_service_code": "3204305-AA52 (43C-NI) at E07", "service_classification": "UNKNOWN"}
+    },
+    {
+      "route_id": "P49-R03-R03",
+      "lines": ["1'-CH-3204303-AA52 (43C-HC) horizontal and south leg"],
+      "from": "P49-R03-E09 south leg (H_BOTTOM_5466_2103)",
+      "to": "P49-R03-E01 off-sheet connector 32-50-043 2/2",
+      "status": "CONTINUOUS_THROUGH_REGION_TO_OFFSHEET_CONNECTOR",
+      "semantic_relationship": "PROCESS_LINE_OFF_SHEET_CONNECTOR",
+      "flow_evidence": "NOT_ESTABLISHED. No arrowhead on this line. The connector arrow shape is not used as direction evidence.",
+      "passes": ["elbow E02 at about (5460,1562)", "crossing E05 (continuous; the vertical is the segment with the gap)"],
+      "service_metadata": {"printed_service_code": "HC suffix printed on E06; connector text 'POLYSULFIDE FROM 32-PK-006' on E01", "service_classification": "UNKNOWN (connector text is a candidate only)"}
+    }
+  ],
+  "handoff_records": [
+    {
+      "handoff_id": "H_LEFT_5420_1404",
+      "line": "3204305-AA52 (43C-NI)",
+      "boundary": "left",
+      "boundary_px": [5420, 1404],
+      "to_region": "2",
+      "status": "CONTINUOUS_FROM_REGION_2",
+      "evidence": "Scripted ink at x=5420 rows 1402-1406 (single line). Pairs with Region 2 H_RIGHT_5420_1404 (line 3-in-PW-3204305-AA52)."
+    },
+    {
+      "handoff_id": "H_BOTTOM_5466_2103",
+      "line": "1'-CH-3204303-AA52 (43C-HC)",
+      "boundary": "bottom",
+      "boundary_px": [5466, 2103],
+      "to_region": "6",
+      "status": "SOUTH_LEG_LEAVES_REGION_CONTINUITY_NOT_TRACED_BELOW",
+      "evidence": "Scripted ink at y=2102 cols 5464-5468 (single pipe). Region 6 is the region directly below (not yet reviewed)."
+    },
+    {
+      "handoff_id": "H_BOTTOM_6070_2103",
+      "line": "3204305-AA52 (43C-NI)",
+      "boundary": "bottom",
+      "boundary_px": [6070, 2103],
+      "to_region": "6",
+      "status": "CONTINUOUS_SOUTH_LEG_LEAVES_REGION",
+      "evidence": "Scripted ink at y=2102 cols 6068-6072 (pipe). Glyph runs 6028-6056 and 6112 are the rotated label, not pipe. Zoom confirms the pipe runs to the bottom edge."
+    }
+  ],
+  "not_handoffs": [
+    {"at": "left x=5420 rows 392-494", "reason": "Drawing border and grid header text only."},
+    {"at": "right x=8097 rows 412-1481", "reason": "Margin ruler tick marks only. Not topology."},
+    {"at": "bottom y=2103 cols 6028-6056 and 6112", "reason": "Glyphs of the rotated 3204305-AA52 label, not pipe."},
+    {"at": "top y=382", "reason": "Drawing border only. No pipe."}
+  ],
+  "unresolved_routes": [
+    {"id": "P49-R03-U01", "item": "Crossing at about (6062,1560). The 3204305 vertical has a gap where it meets the continuous 1-in 3204303 horizontal. No junction symbol. Drawn crossing only; no connectivity is inferred from touch.", "severity": "MEDIUM"},
+    {"id": "P49-R03-U02", "item": "Corner at E03 (about 6060,1400). The 3204305 westward run and the vertical meet at a drawn elbow. Continuity is drawn, and no junction symbol is printed. Connection is recorded as drawn continuity only.", "severity": "LOW"},
+    {"id": "P49-R03-U03", "item": "Upward arrowhead E04 on the 3204305 vertical. It is explicit for that segment only. Whether it applies to the whole 3204305 line, including the westward run into Region 2, is not established and is carried to page reconciliation.", "severity": "MEDIUM"},
+    {"id": "P49-R03-U04", "item": "Line identities: 3204305-AA52 (NI) and 3204303-AA52 (HC) differ in number and suffix. The meaning of the NI and HC suffixes is not printed in this region and is UNKNOWN.", "severity": "LOW"},
+    {"id": "P49-R03-U05", "item": "Off-sheet connector 32-50-043 2/2 POLYSULFIDE FROM 32-PK-006. The target sheet and whether '2/2' refers to another sheet of the same drawing are not established. Deferred to cross-sheet reconciliation.", "severity": "HIGH"},
+    {"id": "P49-R03-U06", "item": "32-P-019A/B FRACT. SOUR WATER PUMP title is printed, but no pump symbol, nozzle or line from the pump is drawn in this region. Whether these lines belong to the pump is not established. Candidate title only.", "severity": "HIGH"},
+    {"id": "P49-R03-U07", "item": "Rotated label 3204305-AA52 (43C-NI) is cut at the bottom edge. The remainder is in Region 6 and must be checked there.", "severity": "LOW"}
+  ],
+  "annotations_not_routes": [
+    "Grid letters N-T in the top header bar",
+    "Drawing border lines at the top",
+    "Margin ruler ticks at the right edge",
+    "Title 32-P-019A/B and subtitle",
+    "Line labels and suffix text"
+  ],
+  "restart_point": "Region 3 persisted (after validate, rename, readback). Next: Region 4 triage per page_049_region_plan.json (bounds [446,2103,2806,3697]), confirm bounds on native raster, then trace."
+}

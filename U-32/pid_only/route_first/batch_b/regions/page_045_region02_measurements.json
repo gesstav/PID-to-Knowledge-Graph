@@ -1,0 +1,59 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 45,
+ "region": 2,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 45 Region 2 (top-centre FC/FV 225, FE/FT/FI 292, LT/LI 202A/B). Provisional evidence for later page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-039",
+  "native_image": "work/U-32/rebuild/pages/page_45/page.png",
+  "extraction": "title block identifies 222-32-50-039 as P&ID (BPA steam generator piping & instrument diagram)"
+ },
+ "native_raster": {
+  "width_px": 5000,
+  "height_px": 3532,
+  "coordinate_space": "native_px",
+  "coordinate_order": "[x0, y0, x1, y1]"
+ },
+ "region_crop_px": [2400, 0, 3800, 1400],
+ "measurement_method": "Interior-hole contour detection (cv2 RETR_CCOMP) in narrow native windows, expanded by measured ring thickness. Bounds are native-measured from the raster. Objects whose outline was not separable from adjacent pipe ink are left unmeasured.",
+ "endpoints": [
+  {"id": "P45R2-FC-225", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3177, 325, 3234, 382], "note": "Flow controller bubble outline with horizontal divider."},
+  {"id": "P45R2-FV-225", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3223, 382, 3280, 439], "note": "Control valve bubble outline. Diagonal leader not measured."},
+  {"id": "P45R2-FE-292", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3583, 770, 3640, 827], "note": "Flow element bubble outline. Diagonal leader not measured."},
+  {"id": "P45R2-FT-292", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3539, 811, 3596, 868], "note": "Transmitter bubble outline. Dashed outer ring not separately measured."},
+  {"id": "P45R2-FI-292", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3539, 912, 3596, 969], "note": "Indicator box outline."},
+  {"id": "P45R2-LT-202A", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2941, 1184, 2997, 1241], "note": "Level transmitter circle outline."},
+  {"id": "P45R2-LI-202A", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3026, 1184, 3083, 1241], "note": "Level indicator square outline."},
+  {"id": "P45R2-LT-202B", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3154, 1184, 3211, 1241], "note": "Level transmitter circle outline."},
+  {"id": "P45R2-LI-202B", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3091, 1120, 3148, 1177], "note": "Level indicator square outline."},
+  {"id": "P45R2-OPC-34", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2857, 811, 2891, 845], "note": "Connector box outline. Arrowhead near the bottom not pixel-measured."},
+  {"id": "P45R2-OPC-54", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [2667, 1077, 2700, 1110], "note": "Connector box outline."},
+  {"id": "P45R2-OPC-59", "measurement_status": "NATIVE_MEASURED", "binding": "UNIQUE", "object_bbox_px": [3000, 695, 3033, 728], "note": "Connector box outline."}
+ ],
+ "route_geometry": [
+  {"id": "RG-P45R2-6IN-WALLS", "line": "PL-3204103 6-inch", "wall_rows_px": [[462, 463], [470, 471]], "region_edge_crossings_px": [{"edge": "left", "x": 2402}, {"edge": "right", "x": 3797}], "status": "EDGE_CROSSING_ONLY"},
+  {"id": "RG-P45R2-4IN-WALLS", "line": "PL-3204102 4-inch", "wall_rows_px": [[747, 748], [755, 757]], "region_edge_crossings_px": [{"edge": "left", "x": 2402}, {"edge": "right", "x": 3797}], "status": "EDGE_CROSSING_ONLY"},
+  {"id": "RG-P45R2-2IN-HD-3203927", "line": "HD-3203927 2-inch", "wall_rows_px": [[1092, 1094]], "region_edge_crossings_px": [{"edge": "left", "x": 2400}], "terminates_at": "P45R2-OPC-54", "status": "EDGE_CROSSING_AND_TERMINUS"},
+  {"id": "RG-P45R2-SIG-FT-FI", "line": "signal FT 292 to FI 292", "signal_x_px": 3567, "signal_runs_px": [[870, 887], [896, 913]], "status": "SEGMENT_MEASURED"},
+  {"id": "RG-P45R2-SIG-FC-VALVE", "line": "signal FC 225 toward valve body", "signal_x_px": 3205, "signal_runs_px": [[381, 394], [404, 418]], "status": "SEGMENT_MEASURED_PARTIAL"},
+  {"id": "RG-P45R2-CHAIN", "line": "circle-chain line", "row_px": [799, 800], "x_range_px": [2400, 3487], "turns_down_at_x_px": 3487, "status": "SEGMENT_MEASURED_UNRESOLVED"}
+ ],
+ "connector_measurements": [
+  {"id": "P45R2-OPC-34", "measurement_status": "NATIVE_MEASURED", "object_bbox_px": [2857, 811, 2891, 845]},
+  {"id": "P45R2-OPC-54", "measurement_status": "NATIVE_MEASURED", "object_bbox_px": [2667, 1077, 2700, 1110]},
+  {"id": "P45R2-OPC-59", "measurement_status": "NATIVE_MEASURED", "object_bbox_px": [3000, 695, 3033, 728]}
+ ],
+ "off_sheet_partners": [
+  {"id": "P45R2-OPC-34", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R2-OPC-54", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"},
+  {"id": "P45R2-OPC-59", "partner_sheet": "UNRESOLVED", "status": "PARTNER_UNRESOLVED"}
+ ],
+ "unresolved_in_region": [
+  "FV 225 and FE 292 diagonal leaders: not separately measured.",
+  "LT 202A to LI 202A link: not asserted (gap in row 1212 profile at x 3008-3015).",
+  "FI 292 downstream below y 1400 and LI 202B stub at x 3119 downstream: unresolved.",
+  "Valve-body attachment of FC 225 signal and 3/4-inch CD-3203917 valve stack at x 3313: unresolved.",
+  "6-inch and 4-inch wall continuations beyond region edges: unresolved."
+ ]
+}

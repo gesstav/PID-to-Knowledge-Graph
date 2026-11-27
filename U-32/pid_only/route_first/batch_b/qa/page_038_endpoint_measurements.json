@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "page": 38,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 38 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-032.pdf",
+    "title_block_drawing_number": "01990-32-50-032",
+    "title_block_evidence": "Visual reading of the title block at overview scale; not OCR-confirmed. Recorded as a conflicting identifier only.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_38/page.png",
+    "width_px": 18818,
+    "height_px": 13244,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "connector_flags": "Flag outline snapped to the strong ink edges of the flag body (min edge fraction 0.997), then checked visually against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance.",
+    "not_measured": "P38-C-50-033-RIGHT snapped to the 'AIR TO 32-VR-005' text block (min edge fraction 0.006) and is rejected. Tank, filter and valve-regulator boxes were not accepted."
+  },
+  "endpoints": [
+    {
+      "id": "P38-E-F-002A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [3873, 6286, 4624, 8921],
+      "tag_bbox": null,
+      "note": "Filter housing outline: left/right solid walls, horizontal top edge at y 6286-6293, cone tip at y about 8921. Verified by native pixel runs."
+    },
+    {
+      "id": "P38-E-VR-004A",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [4135, 9613, 4345, 9823],
+      "tag_bbox": null,
+      "note": "Rotary feeder circle with X, ring fit centre (4240, 9718), r 105, ring fraction 1.0."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P38-C-50-030-LEFT",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [430, 4241, 1295, 4351],
+      "tag_bbox": null
+    }
+  ]
+}

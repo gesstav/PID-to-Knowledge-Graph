@@ -1,0 +1,42 @@
+{
+  "checkpoint": "Batch B pages 36-40",
+  "graph_approved": false,
+  "batch_b_started": true,
+  "stopped_after_page": 40,
+  "gate_output": "batch_b/gate_batch_b_036_040.json",
+  "pages": {
+    "36": {"topology_state": "TOPOLOGY_PARTIAL", "gate_page_state": "NOT_ADMITTED", "review": "batch_b/reviews/page_036.json", "readback": "verified", "validate_review": "passed", "routes_complete": 0, "unresolved_routes": 5, "signals_unresolved": 1, "endpoints_discovered": 2, "endpoints_native_measured": 0, "connectors_found": 0, "connectors_native_measured": 0, "connectors_paired": 0, "candidate_edges": 0, "admitted_edges": 0, "unresolved_edges": 0, "rejected_edges": 0, "identifier_note": "title block not read at native resolution"},
+    "37": {"topology_state": "TOPOLOGY_PARTIAL", "gate_page_state": "NOT_ADMITTED", "review": "batch_b/reviews/page_037.json", "readback": "verified", "validate_review": "passed", "routes_complete": 0, "unresolved_routes": 5, "signals_unresolved": 1, "endpoints_discovered": 5, "endpoints_native_measured": 0, "connectors_found": 3, "connectors_native_measured": 0, "connectors_paired": 0, "candidate_edges": 0, "admitted_edges": 0, "unresolved_edges": 0, "rejected_edges": 0, "identifier_note": "title block 01990-32-50-031 recorded separately from 222-32-50-031"},
+    "38": {"topology_state": "TOPOLOGY_PARTIAL", "gate_page_state": "NOT_ADMITTED", "review": "batch_b/reviews/page_038.json", "readback": "verified", "validate_review": "passed", "routes_complete": 0, "unresolved_routes": 5, "signals_unresolved": 1, "endpoints_discovered": 9, "endpoints_native_measured": 0, "connectors_found": 2, "connectors_native_measured": 0, "connectors_paired": 0, "candidate_edges": 0, "admitted_edges": 0, "unresolved_edges": 0, "rejected_edges": 0, "identifier_note": "title block 01990-32-50-032 recorded separately from 222-32-50-032"},
+    "39": {"topology_state": "TOPOLOGY_PARTIAL", "gate_page_state": "NOT_ADMITTED", "review": "batch_b/reviews/page_039.json", "readback": "verified", "validate_review": "passed", "routes_complete": 0, "unresolved_routes": 6, "signals_unresolved": 1, "endpoints_discovered": 9, "endpoints_native_measured": 0, "connectors_found": 4, "connectors_native_measured": 0, "connectors_paired": 0, "candidate_edges": 0, "admitted_edges": 0, "unresolved_edges": 0, "rejected_edges": 0, "identifier_note": "title block 01990-32-50-033 recorded separately from 222-32-50-033"},
+    "40": {"topology_state": "TOPOLOGY_PARTIAL", "gate_page_state": "NOT_ADMITTED", "review": "batch_b/reviews/page_040.json", "readback": "verified", "validate_review": "passed", "routes_complete": 0, "unresolved_routes": 6, "signals_unresolved": 1, "endpoints_discovered": 16, "endpoints_native_measured": 0, "connectors_found": 2, "connectors_native_measured": 0, "connectors_paired": 0, "candidate_edges": 0, "admitted_edges": 0, "unresolved_edges": 0, "rejected_edges": 0, "identifier_note": "title block 01990-32-50-034 recorded separately from 222-32-50-034"}
+  },
+  "totals": {
+    "routes_complete": 0,
+    "unresolved_routes": 27,
+    "signals_unresolved": 5,
+    "connectors_found": 11,
+    "connectors_native_measured": 0,
+    "connectors_paired": 0,
+    "endpoints_discovered": 41,
+    "endpoints_native_measured": 0,
+    "candidate_edges": 0,
+    "admitted_edges": 0,
+    "unresolved_edges": 0,
+    "rejected_edges": 0
+  },
+  "unresolved_blockers_by_category": {
+    "process_route_continuity_or_junction": 17,
+    "signal_direction_or_unmeasured_tags": 5,
+    "identifier_title_block_conflict_or_unread": 5,
+    "spatial_no_native_object_bbox": "all 41 endpoints and 11 connectors",
+    "connector_pairing_unresolved_offpage_partner": "all 11 connectors"
+  },
+  "identifier_policy": "Canonical identity from source_map.csv (222-32-50-030..034). Title-block readings 01990-32-50-031..034 recorded separately. No equivalence asserted.",
+  "validation": {
+    "test_route_review_workflow_and_route_first_gate": "55 passed",
+    "validate_review_pages_36_40": "passed",
+    "readback_pages_36_40": "verified"
+  },
+  "not_measured": ["elapsed time", "AI credits"]
+}

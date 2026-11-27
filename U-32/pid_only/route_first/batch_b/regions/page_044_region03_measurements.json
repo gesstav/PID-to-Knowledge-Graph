@@ -1,0 +1,38 @@
+{
+ "schema_version": "region-measurement-sidecar-v1",
+ "page": 44,
+ "region": 3,
+ "artifact_scope": "REGION_PROVISIONAL",
+ "purpose": "Native measurement sidecar for page 44 Region 3 (32-P-015A/B pump block). Provisional evidence for later page reconciliation; not a page-level approval.",
+ "source_identity": {
+  "drawing_number": "222-32-50-038",
+  "native_image": "work/U-32/rebuild/pages/page_44/page.png",
+  "extraction": "U-32/pid_only/extract/page_044.json (IDs and labels only)"
+ },
+ "native_raster": {"width_px": 5000, "height_px": 3538, "coordinate_space": "native_px", "coordinate_order": "[x0, y0, x1, y1]"},
+ "region_crop_px": [1900, 2330, 3850, 3250],
+ "measurement_method": "Native-pixel measurement on work/U-32/rebuild/pages/page_44/page.png (5000 x 3538). Pump casings: Hough circle fit (r 30 and 33 px). PG gauges and motor boxes: contour fit on thresholded ink inside a 90 px window around the seed, selected by closest centre. Vent valves and nozzle flanges: 20 px manual seed boxes, marked review_approximate. Tag boxes are stored separately in tag_bbox_px.",
+ "endpoints": [
+  {"id": "32-P-015A#R3", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [2159, 2962, 2219, 3022], "tag_bbox_px": [2245, 2965, 2415, 3005], "tag_bbox_provenance": "tag_or_label", "note": "Pump casing circle, Hough fit. Base triangle and motor excluded."},
+  {"id": "32-P-015B#R3", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [3112, 2958, 3178, 3024], "tag_bbox_px": [3218, 2965, 3388, 3005], "tag_bbox_provenance": "tag_or_label", "note": "Pump casing circle, Hough fit. Base triangle and motor excluded."},
+  {"id": "PG-642A#R3", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [2025, 2860, 2083, 2918], "note": "Gauge circle, contour fit 58 x 58 px. Tag text is inside the circle."},
+  {"id": "PG-643A#R3", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [2965, 2889, 3023, 2947], "note": "Gauge circle, contour fit 58 x 58 px. Tag text is inside the circle."},
+  {"id": "P44R3-M-015A", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [2172, 3064, 2206, 3098], "note": "Motor box, contour fit 34 x 34 px."},
+  {"id": "P44R3-M-015B", "bbox_provenance": "native_object", "binding": "UNIQUE", "object_bbox_px": [3128, 3064, 3162, 3098], "note": "Motor box, contour fit 34 x 34 px."},
+  {"id": "P44R3-V-015A", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [2112, 3047, 2132, 3067], "note": "Vent valve. Only a 15 x 16 px contour fragment was found. The 20 px box is a manual seed and is not admissible for semantic use. Retained as unresolved."},
+  {"id": "P44R3-V-015B", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [3068, 3047, 3088, 3067], "note": "Vent valve. Manual seed box, not a native object measurement."},
+  {"id": "P44R3-NOZ-015A-SUC4", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [2130, 2980, 2150, 3000], "note": "4-inch CL300 suction flange. Manual seed box, not native-measured."},
+  {"id": "P44R3-NOZ-015A-DIS2", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [2210, 2895, 2230, 2915], "note": "2-inch CL300 discharge flange. Manual seed box, not native-measured."},
+  {"id": "P44R3-NOZ-015B-SUC4", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [3095, 2980, 3115, 3000], "note": "4-inch CL300 suction flange. Manual seed box, not native-measured."},
+  {"id": "P44R3-NOZ-015B-DIS2", "bbox_provenance": "review_approximate", "binding": "UNIQUE", "object_bbox_px": [3165, 2935, 3185, 2955], "note": "2-inch CL300 discharge flange. Manual seed box, not native-measured."}
+ ],
+ "demoted_records": [],
+ "route_geometry": [],
+ "connector_measurements": [],
+ "off_sheet_partners": [],
+ "unresolved_in_region": [
+  "UR-R3-01 to UR-R3-06: all six pump-linked process routes (15A/15B suction, discharge, and vent) leave the crop or meet an unresolved junction. None is a complete route.",
+  "Process line at y about 2998 that carries the PG 642A/643A taps has no line identifier inside this crop.",
+  "Vent valves and nozzle flanges are review_approximate, so they cannot support semantic admission until native-measured."
+ ]
+}

@@ -1,0 +1,822 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 10,
+  "drawing_number": "222-32-50-008",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_010.json",
+  "candidate_extraction_sha256": "ffa629da31c1e1d7e8c689ce77f58001dd456f20a1d58aff788311ce7f69462d",
+  "native_image_sha256": "d5742f5f6ccf1c3f9749171d4486b10d0354987ef0949f9ad145925eb0bf3ccc",
+  "summary": {
+    "page": 10,
+    "drawing_number": "222-32-50-008",
+    "targeted_source_regions_created": 4,
+    "process_utility_routes_traced": 1,
+    "junctions_branches_reviewed": 1,
+    "new_source_reviewed_endpoints_discovered": 13,
+    "lines_populated": 1,
+    "signals_populated": 6,
+    "off_page_connectors_populated": 10,
+    "unresolved_routes": 8,
+    "semantic_edge_candidates": 7,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 1,
+      "signals": 6,
+      "off_page_connectors": 10,
+      "topology_total": 17
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P10_TL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_10/01_P10_TL.jpg",
+      "sha256": "125fd59b2d532fdf8a1bbea5ad9b56c41a0d3509e2000ae29bf1617a8d8cefc6"
+    },
+    {
+      "id": "P10_TR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_10/02_P10_TR.jpg",
+      "sha256": "64e1baa06fc6e754b59fbbe37c64bf3fd517ce147595e874436cb0775f8703b7"
+    },
+    {
+      "id": "P10_BL",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.0,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_10/03_P10_BL.jpg",
+      "sha256": "2a996c98684022e4aaedf8e0db7b44a5c772089874500cf8272e5aacfe9db61a"
+    },
+    {
+      "id": "P10_BR",
+      "purpose": "full_quadrant_route_survey",
+      "bbox": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_10/04_P10_BR.jpg",
+      "sha256": "ffac4e0f2be89bc7ca6f850c6ee034204b18d521ce7c13e87ddf44f3ad0486d3"
+    }
+  ],
+  "lines": [
+    {
+      "id": "P10-R001-PDI-CONNECTION-HEADER",
+      "kind": "process",
+      "source_endpoint": "P10-C001-32-50-006-PDI-CONNECTION",
+      "target_endpoint": "PDT-026",
+      "intermediate_components": [
+        "PDT-023",
+        "PDT-024",
+        "PDI-024",
+        "PDI-026"
+      ],
+      "ordered_path_evidence": [
+        "off-page flag 32-50-006 PDI CONNECTION TO REACTOR DILUTE PHASE at the top-left",
+        "horizontal line runs right and drops down the vertical header at about x 0.29 of the sheet",
+        "PDT 023, PDT 024 and PDI 026 tap points hang off the same header"
+      ],
+      "branch_decisions": [
+        {
+          "location": "vertical instrument header",
+          "decision": "treat PDT-023, PDT-024 and PDI-026 as shared-manifold taps on one header, not as serial flow",
+          "evidence_note": "The taps branch off a single vertical run with no reducing or isolating element between them."
+        }
+      ],
+      "source_regions": [
+        "P10_TL"
+      ],
+      "line_identifier": "32-50-006 PDI CONNECTION",
+      "service": "PROCESS_TAP",
+      "direction": "unknown",
+      "direction_evidence": "No arrowhead on the header; direction is retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Continuous header from the 32-50-006 flag to the PDT 026 tap; intermediate taps are on the same manifold.",
+      "semantic_edge_candidate": {
+        "type": "SHARES_MANIFOLD_WITH",
+        "from": "PDT-024",
+        "to": "PDT-026",
+        "confidence": 0.65
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    }
+  ],
+  "signals": [
+    {
+      "id": "P10-S001-PDT023-PDI023",
+      "kind": "signal",
+      "source_endpoint": "PDT-023",
+      "target_endpoint": "PDI-023",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal line between PDT 023 and PDI 023"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_TL"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Direct dashed link between the transmitter and indicator pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-023",
+        "to": "PDI-023",
+        "confidence": 0.8
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    },
+    {
+      "id": "P10-S002-PDT024-PDI024",
+      "kind": "signal",
+      "source_endpoint": "PDT-024",
+      "target_endpoint": "PDI-024",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal line between PDT 024 and PDI 024"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_TL"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Direct dashed link between the transmitter and indicator pair.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-024",
+        "to": "PDI-024",
+        "confidence": 0.8
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    },
+    {
+      "id": "P10-S003-PDI026-PDT026",
+      "kind": "signal",
+      "source_endpoint": "PDT-026",
+      "target_endpoint": "PDI-026",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal line between PDT 026 and PDI 026"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_TL"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed link pairs PDT 026 with PDI 026 on the same header.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-026",
+        "to": "PDI-026",
+        "confidence": 0.75
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    },
+    {
+      "id": "P10-S004-PDT025-PDI025",
+      "kind": "signal",
+      "source_endpoint": "PDT-025",
+      "target_endpoint": "PDI-025",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal line between PDT 025 and PDI 025"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_BL"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed link pairs PDT 025 with PDI 025.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-025",
+        "to": "PDI-025",
+        "confidence": 0.75
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    },
+    {
+      "id": "P10-S005-PDT027-PDI027",
+      "kind": "signal",
+      "source_endpoint": "PDT-027",
+      "target_endpoint": "PDI-027",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal line between PDT 027 and PDI 027"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_BR"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Dashed line with no arrowhead.",
+      "off_page_flag": null,
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed link pairs PDT 027 with PDI 027.",
+      "semantic_edge_candidate": {
+        "type": "CONNECTED_TO",
+        "from": "PDT-027",
+        "to": "PDI-027",
+        "confidence": 0.75
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    },
+    {
+      "id": "P10-S006-LC020-SIGNAL-TO-LV020",
+      "kind": "signal",
+      "source_endpoint": "P10-C005-32-50-011-SIGNAL-FROM-LC-020",
+      "target_endpoint": "LV-020",
+      "intermediate_components": [],
+      "ordered_path_evidence": [
+        "dashed signal from the 32-50-011 SIGNAL FROM LC-020 flag runs left along the bottom of the quench-vessel boundary",
+        "dashed boundary encloses the 32-V-002 instrument group that contains LV 020"
+      ],
+      "branch_decisions": [],
+      "source_regions": [
+        "P10_BR"
+      ],
+      "line_identifier": "signal",
+      "service": "SIGNAL",
+      "direction": "unknown",
+      "direction_evidence": "Flag text reads SIGNAL FROM LC-020, but no arrowhead on the dashed line; route direction is retained as unknown.",
+      "off_page_flag": null,
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Dashed signal reaches the quench-vessel group boundary; the final termination on LV 020 is not separable from the adjacent ZI/ZL instruments at this scale.",
+      "semantic_edge_candidate": {
+        "type": "CONTROLS",
+        "from": "P10-C005-32-50-011-SIGNAL-FROM-LC-020",
+        "to": "LV-020",
+        "confidence": 0.6
+      },
+      "page": 10,
+      "drawing_number": "222-32-50-008"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "P10-C001-32-50-006-PDI-CONNECTION",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "PDI CONNECTION TO REACTOR DILUTE PHASE",
+      "line_identifier": "32-50-006 PDI CONNECTION",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.07,
+        0.082,
+        0.115,
+        0.096
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Top-left flag 32-50-006 labelled PDI CONNECTION TO REACTOR DILUTE PHASE."
+    },
+    {
+      "id": "P10-C002-32-50-006-SCOURING-COKE-R001",
+      "direction": "out",
+      "other_drawing": "32-50-006",
+      "other_item": "32-R-001",
+      "line_identifier": "32-50-006 SCOURING COKE TO REACTOR 32-R-001",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.07,
+        0.284,
+        0.115,
+        0.298
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 SCOURING COKE TO REACTOR 32-R-001 at the lower-left of the scouring line."
+    },
+    {
+      "id": "P10-C003-32-50-006-FROM-PS-004",
+      "direction": "in",
+      "other_drawing": "32-50-006",
+      "other_item": "PS-004",
+      "line_identifier": "32-50-006 FROM PS-004",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.07,
+        0.406,
+        0.115,
+        0.418
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-006 FROM PS-004 with a dashed line running right toward the 1-inch MS-3200802 region."
+    },
+    {
+      "id": "P10-C004-14-MEDIUM-PRESSURE-STEAM-TL",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "14 flag",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.055,
+        0.37,
+        0.065,
+        0.378
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the left end of the 2-inch MS-3200801 steam run."
+    },
+    {
+      "id": "P10-C005-32-50-011-SIGNAL-FROM-LC-020",
+      "direction": "in",
+      "other_drawing": "32-50-011",
+      "other_item": "LC-020",
+      "line_identifier": "32-50-011 SIGNAL FROM LC-020",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.786,
+        0.776,
+        0.829,
+        0.788
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-011 SIGNAL FROM LC-020 at the lower-middle right."
+    },
+    {
+      "id": "P10-C006-32-50-009-SCOURING-COKE-FROM-R002",
+      "direction": "in",
+      "other_drawing": "32-50-009",
+      "other_item": "32-R-002",
+      "line_identifier": "32-50-009 SCOURING COKE FROM 32-R-002",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.786,
+        0.619,
+        0.829,
+        0.631
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-009 SCOURING COKE FROM 32-R-002 at the upper-right of the BR quadrant."
+    },
+    {
+      "id": "P10-C007-32-50-009-BLAST-BYPASS-TO-21N",
+      "direction": "out",
+      "other_drawing": "32-50-009",
+      "other_item": "21N",
+      "line_identifier": "32-50-009 BLAST BYPASS TO 21N",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.786,
+        0.682,
+        0.829,
+        0.694
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-009 BLAST BYPASS TO 21N."
+    },
+    {
+      "id": "P10-C008-32-50-009-NORMAL-STEAM-TO-21N",
+      "direction": "out",
+      "other_drawing": "32-50-009",
+      "other_item": "21N",
+      "line_identifier": "32-50-009 NORMAL STEAM TO 21N",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.786,
+        0.705,
+        0.829,
+        0.717
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-009 NORMAL STEAM TO 21N."
+    },
+    {
+      "id": "P10-C009-32-50-009-HOT-COKE-FROM-R002",
+      "direction": "in",
+      "other_drawing": "32-50-009",
+      "other_item": "32-R-002",
+      "line_identifier": "32-50-009 HOT COKE FROM 32-R-002",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.786,
+        0.728,
+        0.829,
+        0.74
+      ],
+      "confidence": 0.9,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag 32-50-009 HOT COKE FROM 32-R-002 at the lower part of the flag stack."
+    },
+    {
+      "id": "P10-C010-14-MEDIUM-PRESSURE-STEAM-BL",
+      "direction": "in",
+      "other_drawing": "14",
+      "other_item": "MEDIUM PRESSURE STEAM",
+      "line_identifier": "14 flag",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "bbox": [
+        0.195,
+        0.906,
+        0.205,
+        0.919
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Boxed flag 14 at the end of the 1-inch MS-3200807 BLAST BYPASS run in the lower-left."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "PDT-023",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-023",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.287,
+        0.21,
+        0.2965,
+        0.2215
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 023 circle on the left of the header at the 20-inch scouring-line tap; NOTE 2 applies."
+    },
+    {
+      "id": "PDI-023",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-023",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.3085,
+        0.21,
+        0.318,
+        0.2215
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 023 square box paired with PDT 023 by a dashed signal line."
+    },
+    {
+      "id": "PDT-024",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-024",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.287,
+        0.365,
+        0.2965,
+        0.3765
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 024 circle on the vertical header below PDT 023."
+    },
+    {
+      "id": "PDI-024",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-024",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.3085,
+        0.365,
+        0.318,
+        0.3765
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 024 square box paired with PDT 024 by a dashed signal line."
+    },
+    {
+      "id": "PDI-026",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-026",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.3255,
+        0.365,
+        0.3345,
+        0.3765
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 026 circle on the same header as PDT 024, marked NOTE 2."
+    },
+    {
+      "id": "PDT-026",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-026",
+      "source_regions": [
+        "P10_TL"
+      ],
+      "bbox": [
+        0.344,
+        0.365,
+        0.3535,
+        0.3765
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 026 circle on the right side of the header, paired with PDI 026 by a dashed signal line."
+    },
+    {
+      "id": "PDT-025",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-025",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "bbox": [
+        0.293,
+        0.58,
+        0.303,
+        0.5925
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 025 circle in the reactor-stripping/vent group, with PDI 025 beside it."
+    },
+    {
+      "id": "PDI-025",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-025",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "bbox": [
+        0.311,
+        0.58,
+        0.321,
+        0.5925
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 025 square box paired with PDT 025 by a dashed signal line."
+    },
+    {
+      "id": "PDT-027",
+      "category": "instrument",
+      "kind": "pressure_transmitter",
+      "tag": "PDT-027",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.6485,
+        0.575,
+        0.6585,
+        0.5875
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDT 027 circle on the quench-vessel tap line, NOTE 10 applies."
+    },
+    {
+      "id": "PDI-027",
+      "category": "instrument",
+      "kind": "pressure_indicator",
+      "tag": "PDI-027",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.6905,
+        0.575,
+        0.7005,
+        0.5875
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "PDI 027 square box paired with PDT 027 by a dashed signal line."
+    },
+    {
+      "id": "LV-020",
+      "category": "instrument",
+      "kind": "level_transmitter",
+      "tag": "LV-020",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.618,
+        0.562,
+        0.628,
+        0.5735
+      ],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "LV 020 circle inside the 32-V-002 quench-vessel group; the dashed SIGNAL FROM LC-020 line ends at the group boundary."
+    },
+    {
+      "id": "RD-018",
+      "category": "component",
+      "kind": "restriction_orifice",
+      "tag": "RD-018",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "bbox": [
+        0.188,
+        0.799,
+        0.1995,
+        0.812
+      ],
+      "confidence": 0.8,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "RD 018 circle on the 1.5-inch MS-3200807 BLAST BYPASS line, with a 3/4-inch drain valve below."
+    },
+    {
+      "id": "V-002-QUENCH-VESSEL",
+      "category": "equipment",
+      "kind": "vessel",
+      "tag": "32-V-002",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "bbox": [
+        0.56,
+        0.648,
+        0.615,
+        0.665
+      ],
+      "confidence": 0.85,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-V-002 QUENCH VESSEL label and the hot-coke-to-quench-vessel line in the lower-middle area."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P10-U001-20IN-SCOURING-COKE-R001",
+      "kind": "process",
+      "visible_path_evidence": "32-50-006 SCOURING COKE TO REACTOR 32-R-001 line rises to the 20-inch ID-lined scouring line and curves down the sheet toward the N1A-N1E nozzle group",
+      "source_regions": [
+        "P10_TL",
+        "P10_BL"
+      ],
+      "blocking_reason": "The curved 20-inch lining crosses several nozzle tags and does not terminate on a single defensible endpoint at this scale."
+    },
+    {
+      "id": "P10-U002-14IN-PC-3200902-QUENCH-FEED",
+      "kind": "process",
+      "visible_path_evidence": "14-inch PC-3200902 line labelled 593 C NI runs diagonally to the 32-V-002 quench vessel and HOT COKE TO QUENCH VESSEL DWG 01990-32-50-011",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "blocking_reason": "Diagonal run crosses the quench-vessel nozzle group; the connection into the vessel nozzle is not uniquely resolved."
+    },
+    {
+      "id": "P10-U003-BLAST-BYPASS-TO-RD018",
+      "kind": "process",
+      "visible_path_evidence": "1.5-inch MS-3200807 BLAST BYPASS line runs right from RD 018 toward the 32-50-009 BLAST BYPASS TO 21N flag",
+      "source_regions": [
+        "P10_BL",
+        "P10_BR"
+      ],
+      "blocking_reason": "The route crosses the quadrant boundary and is not continuous at quadrant scale; the RD 018 and flag connection is not confirmed."
+    },
+    {
+      "id": "P10-U004-1IN-MS-3200807-FROM-FLAG14",
+      "kind": "process",
+      "visible_path_evidence": "1.5-inch MS-3200807 from flag 14 runs right through the FE/FT 104 tap, then up the left vertical 3200803 line",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "blocking_reason": "The vertical 3200803 run and the 3200807 horizontal branch share the left edge; the split point is not resolvable at this scale."
+    },
+    {
+      "id": "P10-U005-VENT-STEAM-NETWORK-ZS-ZSL-004",
+      "kind": "signal",
+      "visible_path_evidence": "Dashed lines from ZL/ZLL/ZS/ZSL 004, HC 004 and HV 004 cross the VET-00806..00816 vent-valve group",
+      "source_regions": [
+        "P10_BL"
+      ],
+      "blocking_reason": "Several dashed signal paths cross one another; the destination of each instrument is not uniquely separable here."
+    },
+    {
+      "id": "P10-U006-NORMAL-STEAM-AND-HOT-COKE-TO-21N",
+      "kind": "process",
+      "visible_path_evidence": "32-50-009 NORMAL STEAM TO 21N and HOT COKE FROM 32-R-002 flags sit beside the vertical lines in the lower-right group",
+      "source_regions": [
+        "P10_BR"
+      ],
+      "blocking_reason": "The vertical lines leave the sheet top and bottom; their continuation beyond the quadrant is not traced."
+    },
+    {
+      "id": "P10-U007-AA21-BREAKOUT-SPOOL-TO-32",
+      "kind": "process",
+      "visible_path_evidence": "1-inch N-3200821-AA21 and 1.5-inch N-3200820-AA21 lines run from the breakout spools down to flag 32 in the lower-left group",
+      "source_regions": [
+        "P10_BL",
+        "P10_BR"
+      ],
+      "blocking_reason": "The lines run to the bottom edge; the flag 32 connection is not traced at quadrant scale."
+    },
+    {
+      "id": "P10-U008-VET-00801-00805-VENT-VALVES",
+      "kind": "process",
+      "visible_path_evidence": "VET-00801, VET-00802 and VET-00803 vent valves on the scouring line near N1A-N1B",
+      "source_regions": [
+        "P10_TL",
+        "P10_TR"
+      ],
+      "blocking_reason": "The vent-valve tubing and drain branches are not separately traced; no endpoint is recorded."
+    }
+  ]
+}

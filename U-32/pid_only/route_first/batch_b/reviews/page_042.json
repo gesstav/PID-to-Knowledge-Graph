@@ -1,0 +1,26 @@
+{
+  "page": 42,
+  "drawing_number": "222-32-50-036",
+  "native_image": "work/U-32/rebuild/pages/page_42/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "222-32-50-036",
+    "evidence": "Canonical identity is the source_map stem 222-32-50-036 (work/U-32/source_map.csv, page 42). The title block was read visually on the native crop; no equivalence to any other number is asserted."
+  },
+  "targeted_regions": [
+    {"id": "P42_ST_SI_LINK", "purpose": "instrument_loop_ST201_to_SI201_dashed_link", "bbox": [0.6000, 0.7440, 0.6400, 0.7710]},
+    {"id": "P42_PUMP_32-P-013B", "purpose": "pump_32-P-013B_suction_and_discharge_region", "bbox": [0.5500, 0.7000, 0.6500, 0.8000]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P42-E-ST201", "category": "instrument", "kind": "instrument", "tag": "ST 201", "source_regions": ["P42_ST_SI_LINK"], "bbox": [0.6042, 0.7531, 0.6142, 0.7672], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Speed transmitter circle ST 201 on the left of the dashed link, with a vertical leader down to the 32-PT-013B turbine drive. The bbox is the native ring measured in the QA sidecar (ring ink 1.0, radius 25 px); the tag text is not the object."},
+    {"id": "P42-E-SI201", "category": "instrument", "kind": "instrument", "tag": "SI 201", "source_regions": ["P42_ST_SI_LINK"], "bbox": [0.6262, 0.7520, 0.6360, 0.7659], "confidence": 0.9, "review_status": "SOURCE_REVIEWED", "evidence_note": "Speed indicator SI 201 drawn as a circle inside a square panel-style outline on the right of the dashed link. The bbox is the outer square measured in the QA sidecar (edge ink 1.0 on all four sides)."}
+  ],
+  "routes": [
+    {"id": "P42-R001-ST201-SI201-LINK", "kind": "signal", "source_endpoint": "P42-E-ST201", "target_endpoint": "P42-E-SI201", "intermediate_components": [], "ordered_path_evidence": ["Dashed line leaves the right edge of the ST 201 circle at native y about 2684.", "It runs horizontally to the left edge of the SI 201 square, passing the SI 201 circle at its centre line.", "Dashes are visible with gaps along the link; ink is present in 40 of 57 columns across the gap band (native check, y 2680-2688, x 3072-3128)."], "branch_decisions": [], "source_regions": ["P42_ST_SI_LINK"], "line_identifier": "not labelled on this sheet", "service": "instrument signal link between ST 201 and SI 201 (no label on the link)", "direction": "unknown", "direction_evidence": "No arrowhead on the dashed link at either end.", "off_page_flag": false, "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "Non-directional instrument-loop link between two instruments. Recorded as CONNECTED_TO; no direction and no signal function are inferred from the sheet.", "semantic_edge_candidate": {"type": "CONNECTED_TO", "from": "P42-E-ST201", "to": "P42-E-SI201", "confidence": 0.7}}
+  ],
+  "off_page_connectors": [],
+  "unresolved_routes": [
+    {"id": "P42-U001-PUMP-SUCTION-3IN-CL300", "kind": "process", "visible_path_evidence": "A 3-inch CL300 suction line is drawn into pump 32-P-013B on this sheet. Its upstream run is not traced to a measured endpoint on this pass.", "source_regions": ["P42_PUMP_32-P-013B"], "blocking_reason": "unresolved: the suction line is not traced to a measured endpoint or connector on this sheet; the upstream partner is not identified, so no edge is admitted."},
+    {"id": "P42-U002-PUMP-DISCHARGE-6IN-CL300", "kind": "process", "visible_path_evidence": "A 6-inch CL300 discharge line leaves pump 32-P-013B on this sheet. Its downstream run is not traced to a measured endpoint or connector on this pass.", "source_regions": ["P42_PUMP_32-P-013B"], "blocking_reason": "unresolved: the discharge line is not traced to a measured endpoint or connector; no edge is admitted."},
+    {"id": "P42-U003-ST201-TURBINE-DRIVE-LEADER", "kind": "signal", "visible_path_evidence": "A vertical leader runs from the bottom of the ST 201 circle to the 32-PT-013B steam turbine drive above the 32-P-013B tag.", "source_regions": ["P42_ST_SI_LINK", "P42_PUMP_32-P-013B"], "blocking_reason": "unresolved: the turbine drive 32-PT-013B is not an endpoint discovered and measured in this pass, so the leader cannot be bound to a measured object."}
+  ]
+}

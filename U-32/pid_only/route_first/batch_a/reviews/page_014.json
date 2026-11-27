@@ -1,0 +1,162 @@
+{
+  "page": 14,
+  "drawing_number": "222-32-50-012-01",
+  "native_image": "work/U-32/rebuild/pages/page_14/page.png",
+  "targeted_regions": [
+    {"id": "P14_HOPPER", "purpose": "coke_addition_hopper_32-BN-002", "bbox": [0.2444, 0.4795, 0.2832, 0.4938]},
+    {"id": "P14_R002_LEFT", "purpose": "32-R-002_left_nozzle_flags", "bbox": [0.0351, 0.4047, 0.0584, 0.4153]},
+    {"id": "P14_LEFT_FLAGS", "purpose": "left_signal_and_pressure_flags", "bbox": [0.0213, 0.336, 0.0664, 0.5474]},
+    {"id": "P14_COKE_BL", "purpose": "bottom_left_coke_to_32-R-002_flag", "bbox": [0.0228, 0.8849, 0.0425, 0.9008]},
+    {"id": "P14_SHT2", "purpose": "32-50-012_SHT_2_reference", "bbox": [0.7905, 0.262, 0.8134, 0.2696]},
+    {"id": "P14_LP", "purpose": "local_panel_32-LP-H-002", "bbox": [0.6365, 0.0846, 0.6651, 0.0921]},
+    {"id": "P14_XV_GROUP", "purpose": "valves_XV-012_and_XV-013", "bbox": [0.5761, 0.7224, 0.6851, 0.83]},
+    {"id": "P14_FINES", "purpose": "air_coke_fines_flag", "bbox": [0.0248, 0.1483, 0.0433, 0.153]},
+    {"id": "P14_BALANCE", "purpose": "balance_line_label", "bbox": [0.1732, 0.2677, 0.1899, 0.2724]},
+    {"id": "P14_PC3218", "purpose": "PC-3201218_line_label", "bbox": [0.1756, 0.4436, 0.1978, 0.4482]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P14-E-BN002", "category": "equipment", "kind": "coke_addition_hopper", "tag": "32-BN-002", "source_regions": ["P14_HOPPER"], "bbox": [0.2468, 0.482, 0.2813, 0.4917], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "32-BN-002 tag; OCR box [4646,6383,5295,6512] native px. Its connected lines are not traced."},
+    {"id": "P14-E-R002", "category": "equipment", "kind": "reactor", "tag": "32-R-002", "source_regions": ["P14_R002_LEFT"], "bbox": [0.0376, 0.4077, 0.056, 0.4123], "confidence": 0.85, "review_status": "SOURCE_REVIEWED", "evidence_note": "32-R-002 tag; OCR box [708,5400,1055,5461] native px. The pressure-instrument flags reference this equipment."},
+    {"id": "P14-E-LP002", "category": "instrument", "kind": "local_panel", "tag": "32-LP-H-002", "source_regions": ["P14_LP"], "bbox": [0.638, 0.0862, 0.664, 0.0908], "confidence": 0.8, "review_status": "SOURCE_REVIEWED", "evidence_note": "32-LP-H-002 local panel tag; OCR box [12009,1142,12498,1203] native px."},
+    {"id": "P14-E-XV012", "category": "component", "kind": "valve", "tag": "XV-012", "source_regions": ["P14_XV_GROUP"], "bbox": [0.6707, 0.7224, 0.6851, 0.8004], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "XV-012 valve label; bbox is the OCR union of VALVE and XV-012 words at [12624,9568,12894,10599] native px. The valve is not traced to a line."},
+    {"id": "P14-E-XV013", "category": "component", "kind": "valve", "tag": "XV-013", "source_regions": ["P14_XV_GROUP"], "bbox": [0.5761, 0.8176, 0.59, 0.83], "confidence": 0.75, "review_status": "SOURCE_REVIEWED", "evidence_note": "XV-013 valve label; OCR box [10844,10829,11106,10992] native px. The valve is not traced to a line."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {
+      "id": "P14-C-PRESS-PV002C",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "PRESSURE SIGNAL TO PV-002C",
+      "line_identifier": "signal",
+      "source_regions": ["P14_LEFT_FLAGS"],
+      "bbox": [0.0251, 0.3414, 0.061, 0.3519],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag text PRESSURE SIGNAL TO PV- at [473,4521,1148,4661] native px. The PV tag is only partly OCR-readable ('PV-'), and the flag number 32-50-032 is not confirmed."
+    },
+    {
+      "id": "P14-C-PI-R002-1",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "PRESSURE INSTRUMENT LINE FROM 32-R-002",
+      "line_identifier": "pressure instrument line",
+      "source_regions": ["P14_LEFT_FLAGS"],
+      "bbox": [0.0241, 0.485, 0.0434, 0.4896],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag text PRESSURE at [454,6424,817,6484] native px, with FROM 32-R-002 below it. The flag number 32-50-009 is not OCR-confirmed."
+    },
+    {
+      "id": "P14-C-PI-R002-2",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "PRESSURE INSTRUMENT LINE FROM 32-R-002",
+      "line_identifier": "pressure instrument line",
+      "source_regions": ["P14_LEFT_FLAGS"],
+      "bbox": [0.0241, 0.5099, 0.0434, 0.5145],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag text PRESSURE at [454,6753,817,6814] native px, with FROM 32-R-002 on the same flag. The flag number 32-50-009 is not OCR-confirmed."
+    },
+    {
+      "id": "P14-C-PI-R002-3",
+      "direction": "in",
+      "other_drawing": "unresolved",
+      "other_item": "PRESSURE INSTRUMENT LINE FROM 32-R-002",
+      "line_identifier": "pressure instrument line",
+      "source_regions": ["P14_LEFT_FLAGS"],
+      "bbox": [0.024, 0.534, 0.0434, 0.5385],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Flag text PRESSURE at [452,7072,816,7132] native px, with FROM at [452,7151,628,7212] native px below it. The flag number 32-50-009 is not OCR-confirmed."
+    },
+    {
+      "id": "P14-C-COKE-TO-R002",
+      "direction": "out",
+      "other_drawing": "unresolved",
+      "other_item": "COKE TO 32-R-002",
+      "line_identifier": "coke line",
+      "source_regions": ["P14_COKE_BL"],
+      "bbox": [0.0244, 0.8877, 0.0404, 0.8984],
+      "confidence": 0.75,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "COKE TO 32-R-002 flag at [459,11757,760,11899] native px."
+    },
+    {
+      "id": "P14-C-SHT2-32-50-012",
+      "direction": "unknown",
+      "other_drawing": "222-32-50-012-02",
+      "other_item": "32-50-012 SHT 2 continuation",
+      "line_identifier": "sheet continuation",
+      "source_regions": ["P14_SHT2"],
+      "bbox": [0.7918, 0.2634, 0.812, 0.2681],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "32-50-012 SHT 2 reference at [14904,3489,15285,3551] native px. The source_map entry for page 15 is 222-32-50-012-02. The 01990-32-50-012 form is not mapped and is not assumed equivalent."
+    },
+    {
+      "id": "P14-C-FINES-AIR",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "AIR/COKE FINES",
+      "line_identifier": "unresolved",
+      "source_regions": ["P14_FINES"],
+      "bbox": [0.0248, 0.1483, 0.0433, 0.153],
+      "confidence": 0.6,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "AIR/COKE FINES text at [466,1964,815,2026] native px. The associated flag number is not confirmed, so direction is unknown."
+    }
+  ],
+  "unresolved_routes": [
+    {
+      "id": "P14-U001-BN002-HOPPER-LINES",
+      "kind": "process",
+      "visible_path_evidence": "The 32-BN-002 coke addition hopper is visible at the centre-left. Its inlet and outlet lines are not traced.",
+      "source_regions": ["P14_HOPPER"],
+      "blocking_reason": "needs-coordinate-review: connected line endpoints and nozzle tags are not OCR-located, so no route is stored and no bbox is approximated."
+    },
+    {
+      "id": "P14-U002-R002-PI-SIGNAL-PATH",
+      "kind": "signal",
+      "visible_path_evidence": "Three PRESSURE INSTRUMENT LINE flags reference FROM 32-R-002 at the left edge. The nozzles and instrument tags they connect to are not located.",
+      "source_regions": ["P14_LEFT_FLAGS", "P14_R002_LEFT"],
+      "blocking_reason": "needs-coordinate-review: the 32-R-002 nozzle tags and the path from each flag to its instrument are not OCR-located. Signal continuity is not inferred."
+    },
+    {
+      "id": "P14-U003-PV002C-SIGNAL-SOURCE",
+      "kind": "signal",
+      "visible_path_evidence": "The PRESSURE SIGNAL TO PV- flag is on the left. Its source instrument and the full PV tag are not confirmed.",
+      "source_regions": ["P14_LEFT_FLAGS"],
+      "blocking_reason": "needs-coordinate-review: PV-002C is only partly OCR-readable. The originating instrument and the flag number 32-50-032 are unconfirmed."
+    },
+    {
+      "id": "P14-U004-BALANCE-PC3218-LINES",
+      "kind": "process",
+      "visible_path_evidence": "The BALANCE label and the PC-3201218 line label are visible mid-left, and neither line is traced to an endpoint.",
+      "source_regions": ["P14_BALANCE", "P14_PC3218"],
+      "blocking_reason": "needs-coordinate-review: the line paths and termination points are not established, so shared-manifold or serial-flow status cannot be decided."
+    },
+    {
+      "id": "P14-U005-LP-H-002-SIGNALS",
+      "kind": "signal",
+      "visible_path_evidence": "Local panel 32-LP-H-002 is at the top centre, with signal lines leaving it.",
+      "source_regions": ["P14_LP"],
+      "blocking_reason": "needs-coordinate-review: the signal legs and their instrument endpoints are not located, so no linkage is stored."
+    },
+    {
+      "id": "P14-U006-VALVE-XV012-XV013-PATH",
+      "kind": "process",
+      "visible_path_evidence": "Valves XV-012 and XV-013 sit in the mid-right valve group, and their lines are not traced.",
+      "source_regions": ["P14_XV_GROUP"],
+      "blocking_reason": "needs-coordinate-review: the upstream and downstream connections of the two valves cannot be established from the crop, so direction stays unknown and no edge is stored."
+    },
+    {
+      "id": "P14-U007-COKE-FROM-R003-BR",
+      "kind": "process",
+      "visible_path_evidence": "A COKE FROM 32-R-003 flag and a bottom-right SHT reference are visible. The COKE line runs across the lower-right area.",
+      "source_regions": ["P14_COKE_BL"],
+      "blocking_reason": "needs-coordinate-review: the flag and line were not separately OCR-located, so no bbox is stored and the route is held unresolved."
+    }
+  ]
+}

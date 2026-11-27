@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "page": 40,
+  "purpose": "Native-raster object measurements for Batch B enrichment, consumed by route_first_gate.py. The page 40 route-first review is not modified.",
+  "source_identity": {
+    "canonical_source": "work/U-32/incoming/pids-process/222-32-50-034.pdf",
+    "title_block_drawing_number": "01990-32-50-034",
+    "title_block_evidence": "Visual reading of the title block at overview scale; not OCR-confirmed. Recorded as a conflicting identifier only.",
+    "equivalence_asserted": false
+  },
+  "native_raster": {
+    "path": "work/U-32/rebuild/pages/page_40/page.png",
+    "width_px": 5000,
+    "height_px": 3532,
+    "coordinate_space": "native_px",
+    "coordinate_order": "[x0, y0, x1, y1]"
+  },
+  "measurement_method": {
+    "connector_flags": "Flag outline snapped to the strong ink edges of the flag body, then checked visually against a native crop with the box overlaid.",
+    "tag_text_bboxes": "Not measured. tag_bbox is null; object_bbox is the only spatial provenance.",
+    "not_measured": "Silencer, vessel, valve-regulator and PSV boxes were not accepted; snapped boxes were loose or captured nameplates."
+  },
+  "endpoints": [
+    {
+      "id": "P40-E-VR-009",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [959, 1430, 1011, 1482],
+      "tag_bbox": null,
+      "note": "32-VR-009 rotary feeder circle, ring fit r=26 with 720/720 dark samples on the native raster."
+    },
+    {
+      "id": "P40-E-VR-010",
+      "measurement_status": "NATIVE_MEASURED",
+      "binding": "UNIQUE",
+      "object_bbox": [966, 1669, 1246, 1698],
+      "tag_bbox": null,
+      "note": "32-VR-010 screw conveyor housing, top and bottom runs measured by pixel scan and checked by overlay."
+    }
+  ],
+  "connector_measurements": [
+    {
+      "id": "P40-C-50-029-RED-COKE",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [134, 386, 352, 415],
+      "tag_bbox": null
+    },
+    {
+      "id": "P40-C-50-029-COKE-FINES",
+      "measurement_status": "NATIVE_MEASURED",
+      "object_bbox": [146, 515, 352, 544],
+      "tag_bbox": null
+    }
+  ]
+}

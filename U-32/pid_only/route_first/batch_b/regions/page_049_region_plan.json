@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "page": 49,
+  "drawing_number": "01990-32-50-043",
+  "sheet": "1/2 (title block and DWG No. strip read as 1/2 on crop)",
+  "title_candidate": "Fractionator distillate & sour water pump - piping & instrument diagram (sheet 1/2)",
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_size_px": [9996, 7016],
+  "page_class": "VERY_DENSE",
+  "page_class_basis": "Native raster is 9996x7016 (about 4x the Page 48 pixel count). Treated as VERY_DENSE per the instruction. Regions are split on a 3x4 grid plus one annotation region.",
+  "raster_route": "Vector render at native resolution, same route as Page 48 (no higher-resolution source used).",
+  "artifact_scope": "REGION_PLAN",
+  "graph_approved": false,
+  "topology_approved": false,
+  "measurement_method": "Grid cuts at nominal positions from the full-page overview (overview scale 9996/1568 = 6.376 horizontally, 7016/1101 = 6.372 vertically). Cut positions are NOT measured with ink scores on this page. Every bound is a VISUAL_GRID_ESTIMATE and must be confirmed per region.",
+  "cuts": {
+    "x_px": [446, 2806, 5420, 8097],
+    "y_px": [382, 2103, 3697, 5291, 7012],
+    "status": "VISUAL_GRID_ESTIMATE_NOT_MEASURED"
+  },
+  "regions": [
+    {"region": 1, "bounds_px": [446, 382, 2806, 2103], "name_candidate": "Top-left: 32-P-018A/B fractionator distillate pump title; 2-in WS water wash line with FT/FE/FI 112 instruments; 3-in PW line to 32-E-011; 6-in PL reflux line to 32-C-005; TC-202 temp signal to FC 234 S.P.; FV/FE/FC 234", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 2, "bounds_px": [2806, 382, 5420, 2103], "name_candidate": "Top-centre: polysulfide pump / skid / tank labels (32-P-056A/B, 32-PK-006, 32-TK-011) and upper line routing", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 3, "bounds_px": [5420, 382, 8097, 2103], "name_candidate": "Top-right: 32-P-019A/B fractionator sour water pump title; 1-in CH line; 32-50-043 2/2 box to 32-PK-006; FC/FT 235 region", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 4, "bounds_px": [446, 2103, 2806, 3697], "name_candidate": "Mid-left: 32-50-042 LEVEL SIGNAL FROM LC-214; 32-50-043 DISTILLATE FROM 32-V-008; SOUR WATER FROM DRUM 32-V-008; 32-50-042 FROM EBV-202 / EBV-203 box regions", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 5, "bounds_px": [2806, 2103, 5420, 3697], "name_candidate": "Mid-centre: 32-PK-006 polysulfide skid piping and tank/pump interconnections", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 6, "bounds_px": [5420, 2103, 8097, 3697], "name_candidate": "Mid-right: 32-P-019A/B suction/discharge and sour water header box (32-50-043 3/2 region)", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 7, "bounds_px": [446, 3697, 2806, 5291], "name_candidate": "Lower-left: 32-50-042 distillate and sour water drum (32-V-008) box regions; 3/4-in drains", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 8, "bounds_px": [2806, 3697, 5420, 5291], "name_candidate": "Lower-centre: 32-P-018A/B and 32-P-018A/B pump runs; tag strips", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 9, "bounds_px": [5420, 3697, 8097, 5291], "name_candidate": "Lower-right: 32-P-019A/B pump package and suction lines", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 10, "bounds_px": [446, 5291, 2806, 7012], "name_candidate": "Bottom-left: 32-P-018A/B pump title area; 32-50-042 FROM EBV-202/203 boxes; sour water drum lines", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 11, "bounds_px": [2806, 5291, 5420, 7012], "name_candidate": "Bottom-centre: 32-P-018B pump and discharge routes", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 12, "bounds_px": [5420, 5291, 8097, 7012], "name_candidate": "Bottom-right: 32-P-019A/B and SOUR WATER TO SOUR WATER HEADER box (32-50-046)", "bounds_status": "VISUAL_GRID_ESTIMATE"},
+    {"region": 13, "bounds_px": [8097, 0, 9996, 7016], "name_candidate": "Right margin: nomenclature, design data, general and special notes, title block (ANNOTATION_ONLY)", "bounds_status": "VISUAL_GRID_ESTIMATE", "annotation_only": true}
+  ],
+  "restart_point": "Region 1 is the first region. Confirm its bbox on crop, trace, persist, validate, then proceed."
+}

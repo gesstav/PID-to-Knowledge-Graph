@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "page": 47,
+  "region": 2,
+  "drawing_number": "01990-32-50-041",
+  "native_image": "work/U-32/rebuild/pages/page_47/page.png",
+  "native_region_px": [500, 1363, 3829, 3311],
+  "artifact_scope": "REGION_PROVISIONAL",
+  "graph_approved": false,
+  "topology_approved": false,
+  "review_method": "Route-first native crop review of region 2 (crop scale 0.4806, labelled ticks every 250 px). Bboxes are VISUAL_GRID_ESTIMATE from the labelled crop and are not pixel-measured. Dimensions, notes, revision clouds and flags are recorded as annotations, not routes.",
+  "discovered_endpoints": [
+    {"endpoint_id": "P47-R02-E01", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-039 BPA BYPASS AROUND 32-E-009", "bbox_px": [558, 1692, 947, 1748]},
+    {"endpoint_id": "P47-R02-E02", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-039 BPA TO 32-E-009", "bbox_px": [558, 1990, 947, 2056]},
+    {"endpoint_id": "P47-R02-E03", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-036 START-UP WASH OIL FROM 32-P-013A/B", "bbox_px": [558, 2200, 947, 2254]},
+    {"endpoint_id": "P47-R02-E04", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-001 BPA TO 32-E-001", "bbox_px": [558, 2657, 947, 2710]},
+    {"endpoint_id": "P47-R02-E05", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-035 BPA TO 32-C-005", "bbox_px": [558, 3039, 947, 3095]},
+    {"endpoint_id": "P47-R02-E06", "kind": "OFF_PAGE_CONNECTOR", "label": "32-50-037 BPA TO 32-C-007", "bbox_px": [558, 3159, 947, 3212]},
+    {"endpoint_id": "P47-R02-N01", "kind": "REDUCER_10x6", "label": "10 x 6 inch reducer on tap from 10-PL-3204102", "bbox_px": [2340, 1860, 2410, 1940]},
+    {"endpoint_id": "P47-R02-N02", "kind": "REDUCER_4x10", "label": "10 x 4 inch reducer, 4-PL-3204102 to 10-PL-3204102", "bbox_px": [2170, 1990, 2240, 2060]},
+    {"endpoint_id": "P47-R02-N03", "kind": "CHECK_VALVE", "label": "check valve on 4-PL-3204102", "bbox_px": [1610, 1985, 1690, 2060]},
+    {"endpoint_id": "P47-R02-N04", "kind": "GATE_VALVE", "label": "gate valve on 4-PL-3203660-BF51", "bbox_px": [1400, 2190, 1465, 2250]},
+    {"endpoint_id": "P47-R02-N05", "kind": "CHECK_VALVE", "label": "check valve on riser from 4-PL-3203660 into 4-PL-3204102", "bbox_px": [1520, 2080, 1585, 2170]},
+    {"endpoint_id": "P47-R02-N06", "kind": "VALVE_NOTE3", "label": "valve on stub between 6-PL-3204116 and 4-PL-3204101 (NOTE 3)", "bbox_px": [2170, 3085, 2245, 3180]},
+    {"endpoint_id": "P47-R02-X01", "kind": "CROSSING_NO_JUNCTION", "label": "6-PL-3204104 riser crosses 4-PL-3204102 with no junction symbol", "bbox_px": [1980, 2000, 2040, 2060]}
+  ],
+  "routes": [
+    {"route_id": "P47-R02-RT01", "lines": ["6-PL-3204103-BF51"], "from": "P47-R02-N01", "to": "P47-R02-E01", "status": "CONTINUOUS", "flow_evidence": "ARROWHEAD_OBSERVED at native (2019, 1717) pointing toward E01"},
+    {"route_id": "P47-R02-RT02", "lines": ["6-PL-3204103-BF51 riser"], "from": "10-PL-3204102 header at native (2373, 2029)", "to": "P47-R02-N01", "status": "PROBABLE_TEE", "flow_evidence": "NONE", "note": "Vertical tap ends on the 10-inch header; no junction dot drawn. Not confirmed as a connection until the header is checked in region 7."},
+    {"route_id": "P47-R02-RT03", "lines": ["4-PL-3204102-BF51"], "from": "P47-R02-E02", "to": "P47-R02-N02", "status": "CONTINUOUS", "flow_evidence": "UNVERIFIED", "note": "Passes check valve N03; check valve orientation does not establish flow direction without a clear arrowhead."},
+    {"route_id": "P47-R02-RT04", "lines": ["10-PL-3204102-BF51"], "from": "P47-R02-N02", "to": "H1", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "UNVERIFIED"},
+    {"route_id": "P47-R02-RT05", "lines": ["4-PL-3203660-BF51", "riser to 4-PL-3204102"], "from": "P47-R02-E03", "to": "P47-R02-N03", "status": "PROBABLE_TIE", "flow_evidence": "CHECK_VALVE_ORIENTATION (N05 triangle points up toward 4-PL-3204102); not an arrowhead"},
+    {"route_id": "P47-R02-RT06", "lines": ["6-PL-3204104-BF51"], "from": "P47-R02-E04", "to": "P47-R02-X01", "status": "UNRESOLVED_ROUTE", "flow_evidence": "CONFLICT: arrowhead at native (2009, 2674) points down; E04 flag shape does not match", "note": "Do not bind 6-PL-3204104 to 6-PL-3204103 by proximity."},
+    {"route_id": "P47-R02-RT07", "lines": ["6-PL-3204116-BJ22"], "from": "P47-R02-E05", "to": "H2", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "UNVERIFIED"},
+    {"route_id": "P47-R02-RT08", "lines": ["6-PL-3204116 to 4-PL-3204101 stub"], "from": "P47-R02-N06", "to": "P47-R02-N06", "status": "PROBABLE_VALVED_TIE", "flow_evidence": "NONE", "note": "Stub from 6-inch line down through valve to 4-inch line; NOTE 3 applies. Direction not inferred."},
+    {"route_id": "P47-R02-RT09", "lines": ["4-PL-3204101-BF51"], "from": "P47-R02-E06", "to": "H3", "status": "CONTINUOUS_TO_BOUNDARY", "flow_evidence": "UNVERIFIED"}
+  ],
+  "handoff_records": [
+    {"handoff_id": "P47-R02-H1", "line": "10-PL-3204102-BF51", "boundary": "right", "boundary_px": [3829, 2029], "to_region": 7, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R02-H2", "line": "6-PL-3204116-BJ22", "boundary": "right", "boundary_px": [3829, 3070], "to_region": 7, "status": "CONTINUOUS"},
+    {"handoff_id": "P47-R02-H3", "line": "4-PL-3204101-BF51", "boundary": "right", "boundary_px": [3829, 3187], "to_region": 7, "status": "CONTINUOUS"}
+  ],
+  "unresolved_routes": [
+    {"id": "P47-R02-U01", "item": "6-PL-3204104 riser at native x 2009 versus 6-PL-3204103 corner; arrowhead conflict; no connection bound"},
+    {"id": "P47-R02-U02", "item": "Flow direction on 4-PL-3204102 and 10-PL-3204102 not established by arrowheads"},
+    {"id": "P47-R02-U03", "item": "NOTE 3 valve stub between 6-PL-3204116 and 4-PL-3204101 — endpoints measured, direction and service unknown"}
+  ],
+  "annotations_not_routes": ["Revision clouds at approx native (1400-1700, 2030-2300) are annotations.", "Dashed and solid parallel lines are double-line representations of the same pipe.", "Dimension and pipe-class labels (359 C-ST, 281 C-HC, 360 C-ST) are text."],
+  "restart_point": "Region 2 persisted; continue with region 3 review."
+}

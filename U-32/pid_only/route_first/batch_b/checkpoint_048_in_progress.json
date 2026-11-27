@@ -1,0 +1,60 @@
+{
+  "checkpoint": "048_in_progress",
+  "status": "SUPERSEDED_BY_checkpoint_048_complete.json",
+  "batch": "batch_b",
+  "route": "pid_only_route_first",
+  "graph_approved": false,
+  "topology_approved": false,
+  "regions_modified": false,
+  "current_page": {
+    "page": 48,
+    "drawing_number": "01990-32-50-042",
+    "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+    "raster_route": "vector render 5000x3537 (same route as page 46)",
+    "region_plan": "regions/page_048_region_plan.json (13 provisional regions; cuts measured; x 1500 and 2176/2891 crossings recorded as crossings)",
+    "regions_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "regions_persisted_validated": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "amendments_after_persistence": [
+      "Region 8: added H_RIGHT_2826_2260 (20-PG main crossing x=2826, y~2260), found during Region 9 boundary check. Validates (12 handoffs).",
+      "Region 6: added H_BOTTOM_3131_2176 (solid vertical) and H_BOTTOM_3139_2176 (dashed companion); annotated H_BOTTOM_3126_2176 as a text-band value. Validates (12 handoffs). Sidecar note added for the sub-threshold dashed run."
+    ],
+    "state": "IN_PROGRESS_REGIONAL_REVIEW",
+    "next_step": "Review Region 10 [104,2891,1500,3508] after confirming bounds by edge scan and 1:1 crop. Region 9 bottom contacts (x 3129, 3263, 3331, 3582, 3798, 4030) go to Region 12 and must be checked there. Region 6 bottom candidates H_BOTTOM_3126/3131/3139/3298 are matched to Region 9 top handoffs; identities are still unresolved."
+  },
+  "carry_forward": [
+    "Page 47 Flag 59 identity conflict (unresolved; not chosen).",
+    "Page 47 H_TOP_2165 mismatch (Region 4 frozen; no bottom counterpart).",
+    "Page 47 Region-5 J01-J04 unresolved.",
+    "Page 47 4-inch orientation mark unresolved.",
+    "Page 47 H_TOP_4459 region 9 bottom omission.",
+    "Page 48 Region 4/5 left-edge x=1500 boundary reconcile (UNRESOLVED_BOUNDARY_RECONCILE; Region 4 frozen).",
+    "Page 48 Region 2 top-edge '18in/58 riser' vs 14-CR-3204220-AA58 label at x=1737 (UNRESOLVED_IDENTITY)."
+  ],
+  "restart_point": "Page 48 in progress. Regions 1-12 persisted and validated (Region 6 and Region 8 amended as recorded above; Region 13 is annotation only). Next: Page 48 full-page reconciliation persisted as a separate file, then cross-sheet queue, unresolved evidence, gate, and checkpoint_048_complete.json."
+}

@@ -1,0 +1,37 @@
+{
+  "page": 19,
+  "drawing_number": "222-32-50-015",
+  "native_image": "work/U-32/rebuild/pages/page_19/page.png",
+  "title_block_identifiers": {
+    "title_block_drawing_number": "222-32-50-015",
+    "dwg_replacement_reference": "01990-32-50-015",
+    "evidence": "OCR title-block boxes: 222-32-50-015 at [0.8894,0.9850,0.9094,0.9878] (c=75, low confidence) and 01990-32-50-015 at [0.9458,0.9844,0.9774,0.9884] (c=70). Not treated as equivalent (unresolved identifier conflict)."
+  },
+  "targeted_regions": [
+    {"id": "P19_PL_3200302_6IN", "purpose": "6in_PL-3200302-BG51_line_label", "bbox": [0.5524, 0.3580, 0.5938, 0.3625]},
+    {"id": "P19_PL_3200302_4IN", "purpose": "4in_PL-3200302-BG51_line_label", "bbox": [0.5072, 0.3973, 0.5484, 0.4021]},
+    {"id": "P19_PL_3200302_8IN", "purpose": "8in_PL-3200302-BG51_line_label", "bbox": [0.3220, 0.8175, 0.3634, 0.8220]},
+    {"id": "P19_MS_3200645", "purpose": "4in_MS-3200645_line_label", "bbox": [0.2626, 0.7869, 0.3052, 0.7915]},
+    {"id": "P19_SEE_DETAIL_A", "purpose": "SEE_DETAIL_flag_left", "bbox": [0.0868, 0.1672, 0.1102, 0.1718]},
+    {"id": "P19_SEE_DETAIL_B", "purpose": "SEE_DETAIL_flag_centre", "bbox": [0.3442, 0.1672, 0.3676, 0.1718]},
+    {"id": "P19_SEE_DETAIL_C", "purpose": "SEE_DETAIL_flag_right", "bbox": [0.4818, 0.1766, 0.5050, 0.1811]}
+  ],
+  "discovered_endpoints": [
+    {"id": "P19-E-LN-PL-3200302-6IN", "category": "component", "kind": "line_number", "tag": "6in-PL-3200302-BG51", "source_regions": ["P19_PL_3200302_6IN"], "bbox": [0.5524, 0.3580, 0.5938, 0.3625], "confidence": 0.4, "review_status": "SOURCE_REVIEWED", "evidence_note": "6in-PL-3200302-BG51 OCR box [2762,1265,2969,1281] native px, low OCR confidence (41) and a garbled separator. The line is not traced."},
+    {"id": "P19-E-LN-PL-3200302-4IN", "category": "component", "kind": "line_number", "tag": "4in-PL-3200302-BG51", "source_regions": ["P19_PL_3200302_4IN"], "bbox": [0.5072, 0.3973, 0.5484, 0.4021], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "4in-PL-3200302-BG51 OCR box [2536,1404,2742,1421] native px. The line is not traced."},
+    {"id": "P19-E-LN-PL-3200302-8IN", "category": "component", "kind": "line_number", "tag": "8in-PL-3200302-BG51", "source_regions": ["P19_PL_3200302_8IN"], "bbox": [0.3220, 0.8175, 0.3634, 0.8220], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "8in-PL-3200302-BG51 OCR box [1610,2889,1817,2905] native px. The line is not traced."},
+    {"id": "P19-E-LN-MS-3200645", "category": "component", "kind": "line_number", "tag": "4in-MS-3200645-BD22", "source_regions": ["P19_MS_3200645"], "bbox": [0.2626, 0.7869, 0.3052, 0.7915], "confidence": 0.4, "review_status": "SOURCE_REVIEWED", "evidence_note": "4in-MS-3200645 OCR box [1313,2781,1526,2797] native px; the BD suffix is garbled in OCR and is not confirmed. The line is not traced."}
+  ],
+  "routes": [],
+  "off_page_connectors": [
+    {"id": "P19-C-SEE-DETAIL-A", "direction": "unknown", "other_drawing": "unresolved", "other_item": "SEE DETAIL flag (left)", "line_identifier": "unresolved", "source_regions": ["P19_SEE_DETAIL_A"], "bbox": [0.0868, 0.1672, 0.1102, 0.1718], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "SEE_DETAIL OCR box [434,591,551,607] native px. The referenced detail sheet and line number are not identified in the drawing evidence."},
+    {"id": "P19-C-SEE-DETAIL-B", "direction": "unknown", "other_drawing": "unresolved", "other_item": "SEE DETAIL flag (centre)", "line_identifier": "unresolved", "source_regions": ["P19_SEE_DETAIL_B"], "bbox": [0.3442, 0.1672, 0.3676, 0.1718], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "SEE_DETAIL OCR box [1721,591,1838,607] native px. The referenced detail sheet and line number are not identified in the drawing evidence."},
+    {"id": "P19-C-SEE-DETAIL-C", "direction": "unknown", "other_drawing": "unresolved", "other_item": "SEE DETAIL flag (right)", "line_identifier": "unresolved", "source_regions": ["P19_SEE_DETAIL_C"], "bbox": [0.4818, 0.1766, 0.5050, 0.1811], "confidence": 0.7, "review_status": "SOURCE_REVIEWED", "evidence_note": "SEE_DETAIL OCR box [2409,624,2525,640] native px. The referenced detail sheet and line number are not identified in the drawing evidence."}
+  ],
+  "unresolved_routes": [
+    {"id": "P19-U001-STEAM-RING-FEED-PIPING", "kind": "utility", "visible_path_evidence": "STEAM, NITROGEN and TEMPERED labelled piping and the 6in/4in/8in PL-3200302-BG51 line labels run across the sheet to ring and nozzle details.", "source_regions": ["P19_PL_3200302_6IN", "P19_PL_3200302_4IN", "P19_PL_3200302_8IN"], "blocking_reason": "needs-coordinate-review: the continuity of each 3200302 line through its nozzles, valves and branches is not traced at native resolution; whether the ring branches are a shared manifold or serial flow is not decided."},
+    {"id": "P19-U002-SEE-DETAIL-REFERENCES", "kind": "process", "visible_path_evidence": "Three SEE_DETAIL flags point to detail sheets; the detail-sheet numbers are not OCR-confirmed on this page.", "source_regions": ["P19_SEE_DETAIL_A", "P19_SEE_DETAIL_B", "P19_SEE_DETAIL_C"], "blocking_reason": "needs-coordinate-review: the target detail sheet and line for each flag are unresolved; no off-page continuity is inferred."},
+    {"id": "P19-U003-MS-3200645-BRANCH", "kind": "utility", "visible_path_evidence": "A 4in MS line label (3200645) is visible in the lower left of the sheet.", "source_regions": ["P19_MS_3200645"], "blocking_reason": "needs-coordinate-review: the BD suffix is garbled in OCR, the route is not traced, and its service and direction are not confirmed."},
+    {"id": "P19-U004-SIGNAL-PATHS", "kind": "signal", "visible_path_evidence": "No instrument or control signal tags were OCR-confirmed on this detail sheet.", "source_regions": [], "blocking_reason": "needs-coordinate-review: signal paths were not measured; no signal connectivity is inferred."}
+  ]
+}

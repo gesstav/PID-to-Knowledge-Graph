@@ -1,0 +1,4442 @@
+{
+  "schema_version": "1.0",
+  "scope": "Batch A QA bbox re-measurement, pages 8-12 and 18-22",
+  "method": "Tesseract 5.3.4 --psm 11 TSV on native rasters; word conf>=70; centre distance <= 0.03",
+  "graph_approved": false,
+  "pages": [
+    {
+      "page": 8,
+      "drawing_number": "222-32-50-006",
+      "ocr_words": 2710,
+      "elements": [
+        {
+          "id": "P8_TL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P8_TR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P8_BL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P8_BR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "XV-001",
+          "kind": "endpoint",
+          "label": "XV-001",
+          "approx_bbox": [
+            0.2611,
+            0.1883,
+            0.275,
+            0.2079
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "XV-002",
+          "kind": "endpoint",
+          "label": "XV-002",
+          "approx_bbox": [
+            0.1194,
+            0.7374,
+            0.1333,
+            0.757
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-005A",
+          "kind": "endpoint",
+          "label": "RD-005A",
+          "approx_bbox": [
+            0.5806,
+            0.1962,
+            0.5911,
+            0.2139
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-005B",
+          "kind": "endpoint",
+          "label": "RD-005B",
+          "approx_bbox": [
+            0.555,
+            0.2355,
+            0.5661,
+            0.2543
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PV-014A",
+          "kind": "endpoint",
+          "label": "PV-014A",
+          "approx_bbox": [
+            0.25,
+            0.1432,
+            0.2625,
+            0.1609
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PV-014B",
+          "kind": "endpoint",
+          "label": "PV-014B",
+          "approx_bbox": [
+            0.2069,
+            0.3276,
+            0.2194,
+            0.3446
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P8-C001-32-50-005-FROM-IS-001",
+          "kind": "off_page_connector",
+          "label": "IS-001",
+          "approx_bbox": [
+            0.025,
+            0.244,
+            0.068,
+            0.256
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0368,
+            0.2538,
+            0.0486,
+            0.2583
+          ],
+          "centre_distance": 0.0071,
+          "reason": "measured"
+        },
+        {
+          "id": "P8-C002-32-50-003-REACTOR-FEED",
+          "kind": "off_page_connector",
+          "label": "P-002A",
+          "approx_bbox": [
+            0.025,
+            0.265,
+            0.092,
+            0.279
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P8-C003-32-50-005-UNCAPTIONED",
+          "kind": "off_page_connector",
+          "label": null,
+          "approx_bbox": [
+            0.025,
+            0.3,
+            0.068,
+            0.312
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "no-label"
+        },
+        {
+          "id": "P8-C004-32-50-005-FROM-PS-001",
+          "kind": "off_page_connector",
+          "label": "PS-001",
+          "approx_bbox": [
+            0.025,
+            0.404,
+            0.068,
+            0.416
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0366,
+            0.4118,
+            0.0494,
+            0.4163
+          ],
+          "centre_distance": 0.0054,
+          "reason": "measured"
+        },
+        {
+          "id": "P8-C005-32-50-014-FROM-PS-011",
+          "kind": "off_page_connector",
+          "label": "PS-011",
+          "approx_bbox": [
+            0.025,
+            0.446,
+            0.068,
+            0.458
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P8-C006-32-50-003-BOTTOM-LEFT",
+          "kind": "off_page_connector",
+          "label": null,
+          "approx_bbox": [
+            0.025,
+            0.49,
+            0.068,
+            0.502
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "no-label"
+        },
+        {
+          "id": "P8-C007-36-FLAG",
+          "kind": "off_page_connector",
+          "label": null,
+          "approx_bbox": [
+            0.0278,
+            0.2,
+            0.0347,
+            0.208
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "no-label"
+        },
+        {
+          "id": "P8-C008-35-PSV-OUTLET",
+          "kind": "off_page_connector",
+          "label": "TO ATMOSPHERE AT SAFE LOCATION",
+          "approx_bbox": [
+            0.3333,
+            0.1353,
+            0.3383,
+            0.1432
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P8-C009-14-FLAG",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.6847,
+            0.2276,
+            0.6917,
+            0.2355
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.2585,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P8-C010-19-INSTRUMENT-AIR",
+          "kind": "off_page_connector",
+          "label": "INSTRUMENT AIR SUPPLY",
+          "approx_bbox": [
+            0.0985,
+            0.1315,
+            0.1072,
+            0.1395
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "drawing_number": "222-32-50-007",
+      "ocr_words": 1829,
+      "elements": [
+        {
+          "id": "P9_TL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P9_TR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P9_BL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P9_BR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "PDI-015",
+          "kind": "endpoint",
+          "label": "PDI 015",
+          "approx_bbox": [
+            0.1978,
+            0.2044,
+            0.2133,
+            0.2202
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-015",
+          "kind": "endpoint",
+          "label": "PDT 015",
+          "approx_bbox": [
+            0.1978,
+            0.2358,
+            0.2133,
+            0.2516
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-016",
+          "kind": "endpoint",
+          "label": "PDI 016",
+          "approx_bbox": [
+            0.1978,
+            0.2732,
+            0.2133,
+            0.289
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-016",
+          "kind": "endpoint",
+          "label": "PDT 016",
+          "approx_bbox": [
+            0.2269,
+            0.2732,
+            0.2425,
+            0.289
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-017",
+          "kind": "endpoint",
+          "label": "PDT 017",
+          "approx_bbox": [
+            0.1839,
+            0.8794,
+            0.1994,
+            0.8952
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-017",
+          "kind": "endpoint",
+          "label": "PDI 017",
+          "approx_bbox": [
+            0.2053,
+            0.8794,
+            0.2208,
+            0.8952
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-018",
+          "kind": "endpoint",
+          "label": "PDT 018",
+          "approx_bbox": [
+            0.1944,
+            0.6316,
+            0.21,
+            0.6474
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-018",
+          "kind": "endpoint",
+          "label": "PDI 018",
+          "approx_bbox": [
+            0.2166,
+            0.6316,
+            0.2322,
+            0.6474
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "LV-019",
+          "kind": "endpoint",
+          "label": "LV 019",
+          "approx_bbox": [
+            0.1678,
+            0.6434,
+            0.1833,
+            0.6592
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-019",
+          "kind": "endpoint",
+          "label": "PDT 019",
+          "approx_bbox": [
+            0.6569,
+            0.2353,
+            0.6725,
+            0.2511
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-019",
+          "kind": "endpoint",
+          "label": "PDI 019",
+          "approx_bbox": [
+            0.6569,
+            0.2643,
+            0.6725,
+            0.2801
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-020",
+          "kind": "endpoint",
+          "label": "PDT 020",
+          "approx_bbox": [
+            0.6164,
+            0.2693,
+            0.632,
+            0.2851
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-020",
+          "kind": "endpoint",
+          "label": "PDI 020",
+          "approx_bbox": [
+            0.5928,
+            0.2693,
+            0.6084,
+            0.2851
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P9-C001-32-50-006-HOT-COKE-TO-REACTOR",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0555,
+            0.1685,
+            0.0945,
+            0.1775
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P9-C002-32-50-006-PDI-CONNECTION-TO-REACTOR",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0555,
+            0.1085,
+            0.0945,
+            0.1215
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P9-C003-32-50-006-COLD-COKE-FROM-REACTOR",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0555,
+            0.3805,
+            0.0945,
+            0.389
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P9-C004-32-50-006-SIGNAL-FROM-TC-028-031",
+          "kind": "off_page_connector",
+          "label": null,
+          "approx_bbox": [
+            0.0555,
+            0.3455,
+            0.0945,
+            0.354
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "no-label"
+        },
+        {
+          "id": "P9-C005-32-50-006-SIGNAL-FROM-HS-003",
+          "kind": "off_page_connector",
+          "label": "HS-003",
+          "approx_bbox": [
+            0.0555,
+            0.4469,
+            0.0945,
+            0.4548
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0679,
+            0.4614,
+            0.0808,
+            0.4661
+          ],
+          "centre_distance": 0.0129,
+          "reason": "measured"
+        },
+        {
+          "id": "P9-C006-32-50-006-PDI-CONNECTION-TO-STRIPPER",
+          "kind": "off_page_connector",
+          "label": "PDI CONNECTION TO REACTOR STRIPPER SECTION",
+          "approx_bbox": [
+            0.0569,
+            0.9353,
+            0.0972,
+            0.9451
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P9-C007-14-BOTTOM-LEFT",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.0708,
+            0.9245,
+            0.0764,
+            0.9333
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 1.1435,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P9-C008-14-BOTTOM-CENTRE",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.4097,
+            0.9455,
+            0.4153,
+            0.9545
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.9657,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P9-C009-14-BOTTOM-RIGHT",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.4686,
+            0.9455,
+            0.4742,
+            0.9545
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.9405,
+          "reason": "ocr-hit-far-from-approx"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "drawing_number": "222-32-50-008",
+      "ocr_words": 1420,
+      "elements": [
+        {
+          "id": "P10_TL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P10_TR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P10_BL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P10_BR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "PDT-023",
+          "kind": "endpoint",
+          "label": "PDT-023",
+          "approx_bbox": [
+            0.287,
+            0.21,
+            0.2965,
+            0.2215
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-023",
+          "kind": "endpoint",
+          "label": "PDI-023",
+          "approx_bbox": [
+            0.3085,
+            0.21,
+            0.318,
+            0.2215
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-024",
+          "kind": "endpoint",
+          "label": "PDT-024",
+          "approx_bbox": [
+            0.287,
+            0.365,
+            0.2965,
+            0.3765
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-024",
+          "kind": "endpoint",
+          "label": "PDI-024",
+          "approx_bbox": [
+            0.3085,
+            0.365,
+            0.318,
+            0.3765
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-026",
+          "kind": "endpoint",
+          "label": "PDI-026",
+          "approx_bbox": [
+            0.3255,
+            0.365,
+            0.3345,
+            0.3765
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-026",
+          "kind": "endpoint",
+          "label": "PDT-026",
+          "approx_bbox": [
+            0.344,
+            0.365,
+            0.3535,
+            0.3765
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-025",
+          "kind": "endpoint",
+          "label": "PDT-025",
+          "approx_bbox": [
+            0.293,
+            0.58,
+            0.303,
+            0.5925
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-025",
+          "kind": "endpoint",
+          "label": "PDI-025",
+          "approx_bbox": [
+            0.311,
+            0.58,
+            0.321,
+            0.5925
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-027",
+          "kind": "endpoint",
+          "label": "PDT-027",
+          "approx_bbox": [
+            0.6485,
+            0.575,
+            0.6585,
+            0.5875
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-027",
+          "kind": "endpoint",
+          "label": "PDI-027",
+          "approx_bbox": [
+            0.6905,
+            0.575,
+            0.7005,
+            0.5875
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "LV-020",
+          "kind": "endpoint",
+          "label": "LV-020",
+          "approx_bbox": [
+            0.618,
+            0.562,
+            0.628,
+            0.5735
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-018",
+          "kind": "endpoint",
+          "label": "RD-018",
+          "approx_bbox": [
+            0.188,
+            0.799,
+            0.1995,
+            0.812
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "V-002-QUENCH-VESSEL",
+          "kind": "endpoint",
+          "label": "32-V-002",
+          "approx_bbox": [
+            0.56,
+            0.648,
+            0.615,
+            0.665
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.5496,
+            0.6693,
+            0.5803,
+            0.6759
+          ],
+          "centre_distance": 0.0277,
+          "reason": "measured"
+        },
+        {
+          "id": "P10-C001-32-50-006-PDI-CONNECTION",
+          "kind": "off_page_connector",
+          "label": "PDI CONNECTION TO REACTOR DILUTE PHASE",
+          "approx_bbox": [
+            0.07,
+            0.082,
+            0.115,
+            0.096
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C002-32-50-006-SCOURING-COKE-R001",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.07,
+            0.284,
+            0.115,
+            0.298
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C003-32-50-006-FROM-PS-004",
+          "kind": "off_page_connector",
+          "label": "PS-004",
+          "approx_bbox": [
+            0.07,
+            0.406,
+            0.115,
+            0.418
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0675,
+            0.4218,
+            0.0804,
+            0.4265
+          ],
+          "centre_distance": 0.0222,
+          "reason": "measured"
+        },
+        {
+          "id": "P10-C004-14-MEDIUM-PRESSURE-STEAM-TL",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.055,
+            0.37,
+            0.065,
+            0.378
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.842,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P10-C005-32-50-011-SIGNAL-FROM-LC-020",
+          "kind": "off_page_connector",
+          "label": "LC-020",
+          "approx_bbox": [
+            0.786,
+            0.776,
+            0.829,
+            0.788
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.7995,
+            0.7923,
+            0.8124,
+            0.7969
+          ],
+          "centre_distance": 0.0127,
+          "reason": "measured"
+        },
+        {
+          "id": "P10-C006-32-50-009-SCOURING-COKE-FROM-R002",
+          "kind": "off_page_connector",
+          "label": "R-002",
+          "approx_bbox": [
+            0.786,
+            0.619,
+            0.829,
+            0.631
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C007-32-50-009-BLAST-BYPASS-TO-21N",
+          "kind": "off_page_connector",
+          "label": "21N",
+          "approx_bbox": [
+            0.786,
+            0.682,
+            0.829,
+            0.694
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C008-32-50-009-NORMAL-STEAM-TO-21N",
+          "kind": "off_page_connector",
+          "label": "21N",
+          "approx_bbox": [
+            0.786,
+            0.705,
+            0.829,
+            0.717
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C009-32-50-009-HOT-COKE-FROM-R002",
+          "kind": "off_page_connector",
+          "label": "R-002",
+          "approx_bbox": [
+            0.786,
+            0.728,
+            0.829,
+            0.74
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P10-C010-14-MEDIUM-PRESSURE-STEAM-BL",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.195,
+            0.906,
+            0.205,
+            0.919
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 1.0528,
+          "reason": "ocr-hit-far-from-approx"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "drawing_number": "222-32-50-009",
+      "ocr_words": 2108,
+      "elements": [
+        {
+          "id": "P11_TL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P11_TR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P11_BL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P11_BR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "32-R-002-HEATER",
+          "kind": "endpoint",
+          "label": "32-R-002",
+          "approx_bbox": [
+            0.185,
+            0.037,
+            0.235,
+            0.053
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.1944,
+            0.0424,
+            0.2248,
+            0.0489
+          ],
+          "centre_distance": 0.0008,
+          "reason": "measured"
+        },
+        {
+          "id": "XV-008",
+          "kind": "endpoint",
+          "label": "XV-008",
+          "approx_bbox": [
+            0.15,
+            0.33,
+            0.159,
+            0.344
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "XV-009",
+          "kind": "endpoint",
+          "label": "XV-009",
+          "approx_bbox": [
+            0.143,
+            0.434,
+            0.151,
+            0.448
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FV-024A",
+          "kind": "endpoint",
+          "label": "FV-024A",
+          "approx_bbox": [
+            0.16,
+            0.264,
+            0.172,
+            0.279
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FV-024B",
+          "kind": "endpoint",
+          "label": "FV-024B",
+          "approx_bbox": [
+            0.162,
+            0.39,
+            0.17,
+            0.404
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FC-024",
+          "kind": "endpoint",
+          "label": "FC-024",
+          "approx_bbox": [
+            0.136,
+            0.384,
+            0.145,
+            0.396
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FT-024",
+          "kind": "endpoint",
+          "label": "FT-024",
+          "approx_bbox": [
+            0.116,
+            0.384,
+            0.126,
+            0.396
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FE-024",
+          "kind": "endpoint",
+          "label": "FE-024",
+          "approx_bbox": [
+            0.122,
+            0.398,
+            0.135,
+            0.413
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-021E",
+          "kind": "endpoint",
+          "label": "RD-021E",
+          "approx_bbox": [
+            0.17,
+            0.295,
+            0.179,
+            0.306
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-029",
+          "kind": "endpoint",
+          "label": "PDT-029",
+          "approx_bbox": [
+            0.327,
+            0.146,
+            0.337,
+            0.158
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-029",
+          "kind": "endpoint",
+          "label": "PDI-029",
+          "approx_bbox": [
+            0.302,
+            0.145,
+            0.311,
+            0.158
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-030",
+          "kind": "endpoint",
+          "label": "PDT-030",
+          "approx_bbox": [
+            0.247,
+            0.479,
+            0.26,
+            0.493
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "IS-651",
+          "kind": "endpoint",
+          "label": "IS-651",
+          "approx_bbox": [
+            0.218,
+            0.464,
+            0.233,
+            0.479
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PT-039",
+          "kind": "endpoint",
+          "label": "PT-039",
+          "approx_bbox": [
+            0.566,
+            0.228,
+            0.575,
+            0.239
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PI-039",
+          "kind": "endpoint",
+          "label": "PI-039",
+          "approx_bbox": [
+            0.589,
+            0.229,
+            0.5975,
+            0.2395
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PSV-012",
+          "kind": "endpoint",
+          "label": "PSV-012",
+          "approx_bbox": [
+            0.56,
+            0.338,
+            0.62,
+            0.378
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDT-038",
+          "kind": "endpoint",
+          "label": "PDT-038",
+          "approx_bbox": [
+            0.674,
+            0.297,
+            0.684,
+            0.3085
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PDI-038",
+          "kind": "endpoint",
+          "label": "PDI-038",
+          "approx_bbox": [
+            0.69,
+            0.311,
+            0.699,
+            0.324
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "HS-008",
+          "kind": "endpoint",
+          "label": "HS-008",
+          "approx_bbox": [
+            0.6,
+            0.11,
+            0.615,
+            0.129
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C001-32-50-007-COLD-COKE",
+          "kind": "off_page_connector",
+          "label": "COLD COKE TRANSFER LINE",
+          "approx_bbox": [
+            0.0375,
+            0.059,
+            0.079,
+            0.069
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C002-32-50-007-HOT-COKE",
+          "kind": "off_page_connector",
+          "label": "HOT COKE TRANSFER LINE",
+          "approx_bbox": [
+            0.0375,
+            0.088,
+            0.079,
+            0.098
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0376,
+            0.0989,
+            0.0896,
+            0.1034
+          ],
+          "centre_distance": 0.0097,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C003-32-50-007-TO-COLD-COKE",
+          "kind": "off_page_connector",
+          "label": "TO COLD COKE LINE",
+          "approx_bbox": [
+            0.0375,
+            0.106,
+            0.079,
+            0.116
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C004-32-50-006-PDI-CONN-1",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0375,
+            0.116,
+            0.079,
+            0.126
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C005-32-50-006-PDI-CONN-2",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0375,
+            0.129,
+            0.079,
+            0.139
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C006-32-50-006-PDI-CONN-3",
+          "kind": "off_page_connector",
+          "label": "R-001",
+          "approx_bbox": [
+            0.0375,
+            0.17,
+            0.079,
+            0.179
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C007-14-MEDIUM-PRESSURE-STEAM",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.0355,
+            0.2215,
+            0.047,
+            0.2315
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.8385,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P11-C008-14-HEATER-EMERGENCY-STEAM",
+          "kind": "off_page_connector",
+          "label": "MEDIUM PRESSURE STEAM",
+          "approx_bbox": [
+            0.0355,
+            0.2855,
+            0.047,
+            0.2955
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.8531,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P11-C009-46-BFW",
+          "kind": "off_page_connector",
+          "label": "MP BOILER FEED WATER",
+          "approx_bbox": [
+            0.0355,
+            0.412,
+            0.047,
+            0.4225
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.962,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P11-C010-32-50-013-SHT2-GASIFIER-FEED",
+          "kind": "off_page_connector",
+          "label": "GASIFIER FEED COKE LINE",
+          "approx_bbox": [
+            0.7825,
+            0.053,
+            0.8229,
+            0.063
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.7706,
+            0.0639,
+            0.8234,
+            0.0684
+          ],
+          "centre_distance": 0.0099,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C011-32-50-019-HEATER-OVERHEAD-GAS",
+          "kind": "off_page_connector",
+          "label": "E-003",
+          "approx_bbox": [
+            0.7825,
+            0.07,
+            0.8229,
+            0.08
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C012-32-50-013-SHT1-COKE-RETURN",
+          "kind": "off_page_connector",
+          "label": "R-003",
+          "approx_bbox": [
+            0.7825,
+            0.093,
+            0.8229,
+            0.103
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C013-32-50-020-IS301-A",
+          "kind": "off_page_connector",
+          "label": "IS-301",
+          "approx_bbox": [
+            0.7825,
+            0.119,
+            0.8229,
+            0.129
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8116,
+            0.1297,
+            0.8234,
+            0.1343
+          ],
+          "centre_distance": 0.0168,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C014-32-50-012-HEATED-AIR",
+          "kind": "off_page_connector",
+          "label": "H-002",
+          "approx_bbox": [
+            0.7825,
+            0.143,
+            0.8229,
+            0.153
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C015-32-50-020-IS301-B",
+          "kind": "off_page_connector",
+          "label": "IS-301",
+          "approx_bbox": [
+            0.7825,
+            0.184,
+            0.8229,
+            0.194
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8116,
+            0.195,
+            0.8234,
+            0.1995
+          ],
+          "centre_distance": 0.0169,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C016-32-50-013-PDT-062",
+          "kind": "off_page_connector",
+          "label": "PDT-062",
+          "approx_bbox": [
+            0.7825,
+            0.22,
+            0.8229,
+            0.23
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8074,
+            0.2369,
+            0.8234,
+            0.2411
+          ],
+          "centre_distance": 0.0189,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C017-32-50-014-DILUTE-PHASE",
+          "kind": "off_page_connector",
+          "label": "R-003",
+          "approx_bbox": [
+            0.7825,
+            0.344,
+            0.8229,
+            0.353
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C018-32-50-012-PDT-052",
+          "kind": "off_page_connector",
+          "label": "PDT-052",
+          "approx_bbox": [
+            0.7825,
+            0.384,
+            0.8229,
+            0.393
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C019-32-50-013-HV-008",
+          "kind": "off_page_connector",
+          "label": "HV-008",
+          "approx_bbox": [
+            0.7825,
+            0.409,
+            0.8229,
+            0.418
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8094,
+            0.4192,
+            0.823,
+            0.4234
+          ],
+          "centre_distance": 0.0156,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C020-32-50-011-OVERHEAD-RETURN",
+          "kind": "off_page_connector",
+          "label": "V-002",
+          "approx_bbox": [
+            0.7825,
+            0.442,
+            0.8229,
+            0.452
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C021-32-50-012-PDT-058A",
+          "kind": "off_page_connector",
+          "label": "PDT-058A",
+          "approx_bbox": [
+            0.7825,
+            0.477,
+            0.8229,
+            0.486
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C022-32-50-010-QUENCH-CIRCULATION",
+          "kind": "off_page_connector",
+          "label": "HEATER QUENCH SECTION CIRCULATION LINE",
+          "approx_bbox": [
+            0.7825,
+            0.658,
+            0.8229,
+            0.67
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C023-32-50-010-TO-TV063",
+          "kind": "off_page_connector",
+          "label": "TV-063",
+          "approx_bbox": [
+            0.7825,
+            0.931,
+            0.8229,
+            0.942
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.809,
+            0.9483,
+            0.8234,
+            0.9528
+          ],
+          "centre_distance": 0.0195,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C024-32-50-012-FROM-FC-034",
+          "kind": "off_page_connector",
+          "label": "FC-034",
+          "approx_bbox": [
+            0.7825,
+            0.96,
+            0.8229,
+            0.971
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.81,
+            0.9635,
+            0.8234,
+            0.9678
+          ],
+          "centre_distance": 0.014,
+          "reason": "measured"
+        },
+        {
+          "id": "P11-C025-32-50-012-COKE-FROM-BN002",
+          "kind": "off_page_connector",
+          "label": "BN-002",
+          "approx_bbox": [
+            0.7825,
+            0.851,
+            0.8229,
+            0.861
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P11-C026-32-50-062-PRESSURE-SIGNAL",
+          "kind": "off_page_connector",
+          "label": "PC-324A",
+          "approx_bbox": [
+            0.7825,
+            0.548,
+            0.8229,
+            0.56
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "drawing_number": "222-32-50-010",
+      "ocr_words": 0,
+      "elements": [
+        {
+          "id": "P12_TL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.0,
+            0.5,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P12_TR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.0,
+            1.0,
+            0.5
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P12_BL",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0,
+            0.5,
+            0.5,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P12_BR",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "note": "quadrant of the native raster; defined by image size, not estimated"
+        },
+        {
+          "id": "P12-E-VR032-UNLOAD-LABEL",
+          "kind": "endpoint",
+          "label": "32-VR-032",
+          "approx_bbox": [
+            0.258,
+            0.022,
+            0.28,
+            0.034
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-E-BLAST-HDR-428",
+          "kind": "endpoint",
+          "label": "BLAST BYPASS",
+          "approx_bbox": [
+            0.112,
+            0.262,
+            0.126,
+            0.29
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-E-MANIFOLD-530",
+          "kind": "endpoint",
+          "label": "VR-032 MANIFOLD",
+          "approx_bbox": [
+            0.141,
+            0.262,
+            0.154,
+            0.29
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-026A",
+          "kind": "endpoint",
+          "label": "RD-026A",
+          "approx_bbox": [
+            0.181,
+            0.094,
+            0.196,
+            0.113
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-026B",
+          "kind": "endpoint",
+          "label": "RD-026B",
+          "approx_bbox": [
+            0.181,
+            0.134,
+            0.196,
+            0.154
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-026C",
+          "kind": "endpoint",
+          "label": "RD-026C",
+          "approx_bbox": [
+            0.187,
+            0.189,
+            0.202,
+            0.209
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-026D",
+          "kind": "endpoint",
+          "label": "RD-026D",
+          "approx_bbox": [
+            0.186,
+            0.259,
+            0.2,
+            0.279
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-026E",
+          "kind": "endpoint",
+          "label": "RD-026E",
+          "approx_bbox": [
+            0.186,
+            0.312,
+            0.2,
+            0.332
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PG-749",
+          "kind": "endpoint",
+          "label": "PG-749",
+          "approx_bbox": [
+            0.211,
+            0.319,
+            0.225,
+            0.339
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PG-750",
+          "kind": "endpoint",
+          "label": "PG-750",
+          "approx_bbox": [
+            0.217,
+            0.271,
+            0.231,
+            0.291
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PG-751",
+          "kind": "endpoint",
+          "label": "PG-751",
+          "approx_bbox": [
+            0.207,
+            0.198,
+            0.221,
+            0.218
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PG-752",
+          "kind": "endpoint",
+          "label": "PG-752",
+          "approx_bbox": [
+            0.123,
+            0.22,
+            0.137,
+            0.24
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "PG-753",
+          "kind": "endpoint",
+          "label": "PG-753",
+          "approx_bbox": [
+            0.211,
+            0.15,
+            0.225,
+            0.17
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "HV-005",
+          "kind": "endpoint",
+          "label": "HV-005",
+          "approx_bbox": [
+            0.281,
+            0.292,
+            0.295,
+            0.312
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "ZLL-005",
+          "kind": "endpoint",
+          "label": "ZLL-005",
+          "approx_bbox": [
+            0.308,
+            0.263,
+            0.322,
+            0.283
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "ZI-005",
+          "kind": "endpoint",
+          "label": "ZI-005",
+          "approx_bbox": [
+            0.257,
+            0.329,
+            0.271,
+            0.349
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "HC-005",
+          "kind": "endpoint",
+          "label": "HC-005",
+          "approx_bbox": [
+            0.308,
+            0.318,
+            0.322,
+            0.338
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FC-005",
+          "kind": "endpoint",
+          "label": "FC-005",
+          "approx_bbox": [
+            0.274,
+            0.306,
+            0.288,
+            0.326
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "TT-067",
+          "kind": "endpoint",
+          "label": "TT-067",
+          "approx_bbox": [
+            0.303,
+            0.15,
+            0.317,
+            0.17
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "TI-067",
+          "kind": "endpoint",
+          "label": "TI-067",
+          "approx_bbox": [
+            0.303,
+            0.172,
+            0.317,
+            0.192
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FY-052A",
+          "kind": "endpoint",
+          "label": "FY-052A",
+          "approx_bbox": [
+            0.685,
+            0.355,
+            0.699,
+            0.375
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FV-052A",
+          "kind": "endpoint",
+          "label": "FV-052A",
+          "approx_bbox": [
+            0.619,
+            0.361,
+            0.633,
+            0.381
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FV-052B",
+          "kind": "endpoint",
+          "label": "FV-052B",
+          "approx_bbox": [
+            0.661,
+            0.448,
+            0.675,
+            0.468
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FY-052B",
+          "kind": "endpoint",
+          "label": "FY-052B",
+          "approx_bbox": [
+            0.67,
+            0.424,
+            0.684,
+            0.444
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FT-052",
+          "kind": "endpoint",
+          "label": "FT-052",
+          "approx_bbox": [
+            0.707,
+            0.44,
+            0.721,
+            0.46
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FE-052",
+          "kind": "endpoint",
+          "label": "FE-052",
+          "approx_bbox": [
+            0.696,
+            0.452,
+            0.71,
+            0.472
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "FC-052",
+          "kind": "endpoint",
+          "label": "FC-052",
+          "approx_bbox": [
+            0.731,
+            0.44,
+            0.745,
+            0.46
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-E-HDR-565",
+          "kind": "endpoint",
+          "label": "1-INCH HEADER",
+          "approx_bbox": [
+            0.15,
+            0.82,
+            0.164,
+            0.848
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-030B",
+          "kind": "endpoint",
+          "label": "RD-030B",
+          "approx_bbox": [
+            0.202,
+            0.812,
+            0.215,
+            0.832
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-030C",
+          "kind": "endpoint",
+          "label": "RD-030C",
+          "approx_bbox": [
+            0.195,
+            0.834,
+            0.209,
+            0.854
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-061",
+          "kind": "endpoint",
+          "label": "RD-061",
+          "approx_bbox": [
+            0.15,
+            0.895,
+            0.163,
+            0.915
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "RD-064",
+          "kind": "endpoint",
+          "label": "RD-064",
+          "approx_bbox": [
+            0.1,
+            0.778,
+            0.114,
+            0.798
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-TL-TOP",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.017,
+            0.06,
+            0.039,
+            0.084
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-TL-MID",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.032,
+            0.319,
+            0.054,
+            0.343
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-TL-AA21",
+          "kind": "off_page_connector",
+          "label": "N supply",
+          "approx_bbox": [
+            0.017,
+            0.144,
+            0.039,
+            0.168
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-TL-BOTTOM",
+          "kind": "off_page_connector",
+          "label": "N supply",
+          "approx_bbox": [
+            0.017,
+            0.467,
+            0.04,
+            0.491
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-030-TO-IS-403",
+          "kind": "off_page_connector",
+          "label": "IS-403",
+          "approx_bbox": [
+            0.035,
+            0.412,
+            0.058,
+            0.436
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-BL-1",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.017,
+            0.555,
+            0.04,
+            0.571
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-BL-2",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.017,
+            0.572,
+            0.04,
+            0.588
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-BL-3",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.017,
+            0.808,
+            0.04,
+            0.832
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-009-FROM-IS-006",
+          "kind": "off_page_connector",
+          "label": "IS-006",
+          "approx_bbox": [
+            0.035,
+            0.944,
+            0.058,
+            0.964
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-014-OVERHEAD-IN",
+          "kind": "off_page_connector",
+          "label": "R-003",
+          "approx_bbox": [
+            0.801,
+            0.1,
+            0.816,
+            0.12
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-014-IS-011-IN",
+          "kind": "off_page_connector",
+          "label": "IS-011",
+          "approx_bbox": [
+            0.801,
+            0.148,
+            0.816,
+            0.168
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-020-IS-302-IN",
+          "kind": "off_page_connector",
+          "label": "IS-302",
+          "approx_bbox": [
+            0.801,
+            0.19,
+            0.816,
+            0.21
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-014-FV-046-OUT",
+          "kind": "off_page_connector",
+          "label": null,
+          "approx_bbox": [
+            0.801,
+            0.237,
+            0.816,
+            0.257
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "no-label"
+        },
+        {
+          "id": "P12-C009-14-TR-2IN",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.818,
+            0.18,
+            0.833,
+            0.2
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-TR-3IN",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.818,
+            0.3,
+            0.833,
+            0.321
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-TR-BREAKOUT",
+          "kind": "off_page_connector",
+          "label": "N supply",
+          "approx_bbox": [
+            0.819,
+            0.322,
+            0.834,
+            0.343
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-TR-SHROUD",
+          "kind": "off_page_connector",
+          "label": "MS supply",
+          "approx_bbox": [
+            0.818,
+            0.342,
+            0.833,
+            0.362
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-TR-ATOM",
+          "kind": "off_page_connector",
+          "label": "ATOMIZATION STEAM",
+          "approx_bbox": [
+            0.818,
+            0.385,
+            0.833,
+            0.405
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-46-TR",
+          "kind": "off_page_connector",
+          "label": "MP boiler feed water",
+          "approx_bbox": [
+            0.819,
+            0.463,
+            0.834,
+            0.483
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-14-BR-FLUID",
+          "kind": "off_page_connector",
+          "label": "FLUIDIZATION STEAM",
+          "approx_bbox": [
+            0.818,
+            0.497,
+            0.833,
+            0.517
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-030-SIGNAL-IS-403",
+          "kind": "off_page_connector",
+          "label": "IS-403",
+          "approx_bbox": [
+            0.801,
+            0.843,
+            0.816,
+            0.863
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-014-SIGNAL-PS-011",
+          "kind": "off_page_connector",
+          "label": "PS-011",
+          "approx_bbox": [
+            0.801,
+            0.9,
+            0.816,
+            0.92
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-070-CARRIER-AIR",
+          "kind": "off_page_connector",
+          "label": "K-001",
+          "approx_bbox": [
+            0.801,
+            0.934,
+            0.816,
+            0.954
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P12-C009-32-50-030-COKE-SILO",
+          "kind": "off_page_connector",
+          "label": "V-007",
+          "approx_bbox": [
+            0.801,
+            0.958,
+            0.816,
+            0.978
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "drawing_number": "222-32-50-014",
+      "ocr_words": 1894,
+      "elements": [
+        {
+          "id": "P18_R003_HEADING",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.25,
+            0.0492,
+            0.2802,
+            0.0554
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.25,
+            0.0492,
+            0.2802,
+            0.0554
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_VR029",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.2216,
+            0.1043,
+            0.2578,
+            0.1105
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.2216,
+            0.1043,
+            0.2578,
+            0.1105
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_VET01405",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.157,
+            0.0978,
+            0.1776,
+            0.1023
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.157,
+            0.0978,
+            0.1776,
+            0.1023
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_010_TOP",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0486,
+            0.0777,
+            0.0678,
+            0.082
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0486,
+            0.0777,
+            0.0678,
+            0.082
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_010_MID",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0486,
+            0.1198,
+            0.0678,
+            0.1241
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0486,
+            0.1198,
+            0.0678,
+            0.1241
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_010_LOW",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0486,
+            0.1642,
+            0.0678,
+            0.1687
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0486,
+            0.1642,
+            0.0678,
+            0.1687
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_VR027",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.1148,
+            0.3934,
+            0.1512,
+            0.3997
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.1148,
+            0.3934,
+            0.1512,
+            0.3997
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_009",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0482,
+            0.3471,
+            0.0682,
+            0.3513
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0482,
+            0.3471,
+            0.0682,
+            0.3513
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_013",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0484,
+            0.37,
+            0.068,
+            0.3745
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0484,
+            0.37,
+            0.068,
+            0.3745
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_VR026",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.1148,
+            0.4635,
+            0.1512,
+            0.4698
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.1148,
+            0.4635,
+            0.1512,
+            0.4698
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_013_LOW",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.041,
+            0.4347,
+            0.0606,
+            0.4389
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.041,
+            0.4347,
+            0.0606,
+            0.4389
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_FV044",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.8802,
+            0.6882,
+            0.9018,
+            0.6928
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.8802,
+            0.6882,
+            0.9018,
+            0.6928
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_020",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.793,
+            0.4946,
+            0.813,
+            0.4992
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.793,
+            0.4946,
+            0.813,
+            0.4992
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_XV404",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.8092,
+            0.7332,
+            0.8234,
+            0.7377
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.8092,
+            0.7332,
+            0.8234,
+            0.7377
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_FV054",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.9112,
+            0.8086,
+            0.9294,
+            0.8118
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.9112,
+            0.8086,
+            0.9294,
+            0.8118
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_PV047",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.8092,
+            0.8584,
+            0.8236,
+            0.8629
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.8092,
+            0.8584,
+            0.8236,
+            0.8629
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_PV344",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.804,
+            0.8816,
+            0.8236,
+            0.8861
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.804,
+            0.8816,
+            0.8236,
+            0.8861
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_PV403",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.8092,
+            0.9045,
+            0.8236,
+            0.9087
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.8092,
+            0.9045,
+            0.8236,
+            0.9087
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_XV302",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.7832,
+            0.9446,
+            0.7976,
+            0.9491
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.7832,
+            0.9446,
+            0.7976,
+            0.9491
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_VET01403",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.2906,
+            0.7821,
+            0.311,
+            0.7866
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.2906,
+            0.7821,
+            0.311,
+            0.7866
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_CNIB",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.258,
+            0.7852,
+            0.2662,
+            0.7897
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.258,
+            0.7852,
+            0.2662,
+            0.7897
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_PV014",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.7836,
+            0.7538,
+            0.7972,
+            0.7581
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.7836,
+            0.7538,
+            0.7972,
+            0.7581
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18_LINE_32_50_070",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.793,
+            0.7024,
+            0.813,
+            0.7066
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.793,
+            0.7024,
+            0.813,
+            0.7066
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P18-E-R003-HEADING",
+          "kind": "endpoint",
+          "label": "32-R-003",
+          "approx_bbox": [
+            0.25,
+            0.0492,
+            0.2802,
+            0.0554
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.25,
+            0.0492,
+            0.2802,
+            0.0554
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-VR029",
+          "kind": "endpoint",
+          "label": "32-VR-029",
+          "approx_bbox": [
+            0.2216,
+            0.1043,
+            0.2578,
+            0.1105
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.2216,
+            0.1043,
+            0.2578,
+            0.1105
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-VET01405",
+          "kind": "endpoint",
+          "label": "VET-01405",
+          "approx_bbox": [
+            0.157,
+            0.0978,
+            0.1776,
+            0.1023
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.157,
+            0.0978,
+            0.1776,
+            0.1023
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-VR027",
+          "kind": "endpoint",
+          "label": "32-VR-027",
+          "approx_bbox": [
+            0.1148,
+            0.3934,
+            0.1512,
+            0.3997
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P18-E-VR026",
+          "kind": "endpoint",
+          "label": "32-VR-026",
+          "approx_bbox": [
+            0.1148,
+            0.4635,
+            0.1512,
+            0.4698
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.1148,
+            0.4635,
+            0.1512,
+            0.4698
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-VET01403",
+          "kind": "endpoint",
+          "label": "VET-01403",
+          "approx_bbox": [
+            0.2906,
+            0.7821,
+            0.311,
+            0.7866
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.2906,
+            0.7821,
+            0.311,
+            0.7866
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-CNIB",
+          "kind": "endpoint",
+          "label": "CNIB",
+          "approx_bbox": [
+            0.258,
+            0.7852,
+            0.2662,
+            0.7897
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.258,
+            0.7852,
+            0.2662,
+            0.7897
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-FV044",
+          "kind": "endpoint",
+          "label": "32-FV-044",
+          "approx_bbox": [
+            0.8802,
+            0.6882,
+            0.9018,
+            0.6928
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8802,
+            0.6882,
+            0.9018,
+            0.6928
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-FV054",
+          "kind": "endpoint",
+          "label": "32-FV-054",
+          "approx_bbox": [
+            0.9112,
+            0.8086,
+            0.9294,
+            0.8118
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.9112,
+            0.8086,
+            0.9294,
+            0.8118
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-XV404",
+          "kind": "endpoint",
+          "label": "XV-404",
+          "approx_bbox": [
+            0.8092,
+            0.7332,
+            0.8234,
+            0.7377
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8092,
+            0.7332,
+            0.8234,
+            0.7377
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-XV302",
+          "kind": "endpoint",
+          "label": "XV-302",
+          "approx_bbox": [
+            0.7832,
+            0.9446,
+            0.7976,
+            0.9491
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P18-E-PV047",
+          "kind": "endpoint",
+          "label": "PV-047",
+          "approx_bbox": [
+            0.8092,
+            0.8584,
+            0.8236,
+            0.8629
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8092,
+            0.8584,
+            0.8236,
+            0.8629
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-PV344",
+          "kind": "endpoint",
+          "label": "PV-344A/B",
+          "approx_bbox": [
+            0.804,
+            0.8816,
+            0.8236,
+            0.8861
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.804,
+            0.8816,
+            0.8236,
+            0.8861
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-PV403",
+          "kind": "endpoint",
+          "label": "PV-403",
+          "approx_bbox": [
+            0.8092,
+            0.9045,
+            0.8236,
+            0.9087
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.8092,
+            0.9045,
+            0.8236,
+            0.9087
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-PV014",
+          "kind": "endpoint",
+          "label": "PV-014",
+          "approx_bbox": [
+            0.7836,
+            0.7538,
+            0.7972,
+            0.7581
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.7836,
+            0.7538,
+            0.7972,
+            0.7581
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-010-A",
+          "kind": "endpoint",
+          "label": "32-50-010",
+          "approx_bbox": [
+            0.0486,
+            0.0777,
+            0.0678,
+            0.082
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0486,
+            0.0777,
+            0.0678,
+            0.082
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-010-B",
+          "kind": "endpoint",
+          "label": "32-50-010",
+          "approx_bbox": [
+            0.0486,
+            0.1198,
+            0.0678,
+            0.1241
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0486,
+            0.1198,
+            0.0678,
+            0.1241
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-010-C",
+          "kind": "endpoint",
+          "label": "32-50-010",
+          "approx_bbox": [
+            0.0486,
+            0.1642,
+            0.0678,
+            0.1687
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0486,
+            0.1642,
+            0.0678,
+            0.1687
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-009",
+          "kind": "endpoint",
+          "label": "32-50-009",
+          "approx_bbox": [
+            0.0482,
+            0.3471,
+            0.0682,
+            0.3513
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0482,
+            0.3471,
+            0.0682,
+            0.3513
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-013-A",
+          "kind": "endpoint",
+          "label": "32-50-013",
+          "approx_bbox": [
+            0.0484,
+            0.37,
+            0.068,
+            0.3745
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.0484,
+            0.37,
+            0.068,
+            0.3745
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-013-B",
+          "kind": "endpoint",
+          "label": "32-50-013",
+          "approx_bbox": [
+            0.041,
+            0.4347,
+            0.0606,
+            0.4389
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.065,
+          "reason": "ocr-hit-far-from-approx"
+        },
+        {
+          "id": "P18-E-LN-32-50-020",
+          "kind": "endpoint",
+          "label": "32-50-020",
+          "approx_bbox": [
+            0.793,
+            0.4946,
+            0.813,
+            0.4992
+          ],
+          "bbox_status": "verified",
+          "measured_bbox": [
+            0.793,
+            0.4946,
+            0.813,
+            0.4992
+          ],
+          "centre_distance": 0.0,
+          "reason": "measured"
+        },
+        {
+          "id": "P18-E-LN-32-50-070",
+          "kind": "endpoint",
+          "label": "32-50-070",
+          "approx_bbox": [
+            0.793,
+            0.7024,
+            0.813,
+            0.7066
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": 0.0,
+          "reason": "ambiguous-ocr-hits"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "drawing_number": "222-32-50-015",
+      "ocr_words": 1500,
+      "elements": [
+        {
+          "id": "P19_PL_3200302_6IN",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5524,
+            0.358,
+            0.5938,
+            0.3625
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5524,
+            0.358,
+            0.5938,
+            0.3625
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_PL_3200302_4IN",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.5072,
+            0.3973,
+            0.5484,
+            0.4021
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.5072,
+            0.3973,
+            0.5484,
+            0.4021
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_PL_3200302_8IN",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.322,
+            0.8175,
+            0.3634,
+            0.822
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.322,
+            0.8175,
+            0.3634,
+            0.822
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_MS_3200645",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.2626,
+            0.7869,
+            0.3052,
+            0.7915
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.2626,
+            0.7869,
+            0.3052,
+            0.7915
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_SEE_DETAIL_A",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.0868,
+            0.1672,
+            0.1102,
+            0.1718
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.0868,
+            0.1672,
+            0.1102,
+            0.1718
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_SEE_DETAIL_B",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.3442,
+            0.1672,
+            0.3676,
+            0.1718
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.3442,
+            0.1672,
+            0.3676,
+            0.1718
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19_SEE_DETAIL_C",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.4818,
+            0.1766,
+            0.505,
+            0.1811
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.4818,
+            0.1766,
+            0.505,
+            0.1811
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P19-E-LN-PL-3200302-6IN",
+          "kind": "endpoint",
+          "label": "6in-PL-3200302-BG51",
+          "approx_bbox": [
+            0.5524,
+            0.358,
+            0.5938,
+            0.3625
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-E-LN-PL-3200302-4IN",
+          "kind": "endpoint",
+          "label": "4in-PL-3200302-BG51",
+          "approx_bbox": [
+            0.5072,
+            0.3973,
+            0.5484,
+            0.4021
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-E-LN-PL-3200302-8IN",
+          "kind": "endpoint",
+          "label": "8in-PL-3200302-BG51",
+          "approx_bbox": [
+            0.322,
+            0.8175,
+            0.3634,
+            0.822
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-E-LN-MS-3200645",
+          "kind": "endpoint",
+          "label": "4in-MS-3200645-BD22",
+          "approx_bbox": [
+            0.2626,
+            0.7869,
+            0.3052,
+            0.7915
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-C-SEE-DETAIL-A",
+          "kind": "off_page_connector",
+          "label": "SEE DETAIL flag (left)",
+          "approx_bbox": [
+            0.0868,
+            0.1672,
+            0.1102,
+            0.1718
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-C-SEE-DETAIL-B",
+          "kind": "off_page_connector",
+          "label": "SEE DETAIL flag (centre)",
+          "approx_bbox": [
+            0.3442,
+            0.1672,
+            0.3676,
+            0.1718
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P19-C-SEE-DETAIL-C",
+          "kind": "off_page_connector",
+          "label": "SEE DETAIL flag (right)",
+          "approx_bbox": [
+            0.4818,
+            0.1766,
+            0.505,
+            0.1811
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "drawing_number": "222-32-50-016",
+      "ocr_words": 1515,
+      "elements": [
+        {
+          "id": "P20_MS_3200622",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.4517,
+            0.3357,
+            0.4918,
+            0.3402
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.4517,
+            0.3357,
+            0.4918,
+            0.3402
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P20_MS_3200621",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.4304,
+            0.6519,
+            0.4697,
+            0.6566
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.4304,
+            0.6519,
+            0.4697,
+            0.6566
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P20_DETAIL_A",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.3855,
+            0.0965,
+            0.4046,
+            0.1022
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.3855,
+            0.0965,
+            0.4046,
+            0.1022
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P20_DETAIL_B",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.6672,
+            0.0827,
+            0.6862,
+            0.0885
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.6672,
+            0.0827,
+            0.6862,
+            0.0885
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P20_DETAIL_C",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.1286,
+            0.1492,
+            0.1477,
+            0.1549
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.1286,
+            0.1492,
+            0.1477,
+            0.1549
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P20-E-LN-MS-3200622",
+          "kind": "endpoint",
+          "label": "6in-MS-3200622-BD22",
+          "approx_bbox": [
+            0.4517,
+            0.3357,
+            0.4918,
+            0.3402
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P20-E-LN-MS-3200621",
+          "kind": "endpoint",
+          "label": "6in-MS-3200621-BD22",
+          "approx_bbox": [
+            0.4304,
+            0.6519,
+            0.4697,
+            0.6566
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P20-C-DETAIL-A",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (upper centre)",
+          "approx_bbox": [
+            0.3855,
+            0.0965,
+            0.4046,
+            0.1022
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P20-C-DETAIL-B",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (upper right)",
+          "approx_bbox": [
+            0.6672,
+            0.0827,
+            0.6862,
+            0.0885
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P20-C-DETAIL-C",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (left)",
+          "approx_bbox": [
+            0.1286,
+            0.1492,
+            0.1477,
+            0.1549
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "drawing_number": "222-32-50-017",
+      "ocr_words": 1205,
+      "elements": [
+        {
+          "id": "P21_PURGE_NOZZLE",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.1618,
+            0.1368,
+            0.173,
+            0.1415
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.1618,
+            0.1368,
+            0.173,
+            0.1415
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P21_DETAIL_A",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.3964,
+            0.0831,
+            0.4155,
+            0.0889
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.3964,
+            0.0831,
+            0.4155,
+            0.0889
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P21_DETAIL_B",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.4293,
+            0.0959,
+            0.4419,
+            0.1005
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.4293,
+            0.0959,
+            0.4419,
+            0.1005
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P21_DETAIL_C",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.158,
+            0.1213,
+            0.1771,
+            0.1271
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.158,
+            0.1213,
+            0.1771,
+            0.1271
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P21-C-DETAIL-A",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (upper right)",
+          "approx_bbox": [
+            0.3964,
+            0.0831,
+            0.4155,
+            0.0889
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P21-C-DETAIL-B",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (centre)",
+          "approx_bbox": [
+            0.4293,
+            0.0959,
+            0.4419,
+            0.1005
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P21-C-DETAIL-C",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (left)",
+          "approx_bbox": [
+            0.158,
+            0.1213,
+            0.1771,
+            0.1271
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "drawing_number": "222-32-50-018",
+      "ocr_words": 1734,
+      "elements": [
+        {
+          "id": "P22_MS_3200645",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.9437,
+            0.4934,
+            0.9842,
+            0.4981
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.9437,
+            0.4934,
+            0.9842,
+            0.4981
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P22_DETAIL_A",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.7023,
+            0.0833,
+            0.7226,
+            0.0891
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.7023,
+            0.0833,
+            0.7226,
+            0.0891
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P22_DETAIL_B",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.7379,
+            0.0988,
+            0.7539,
+            0.1034
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.7379,
+            0.0988,
+            0.7539,
+            0.1034
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P22_DETAIL_C",
+          "kind": "targeted_region",
+          "approx_bbox": [
+            0.7874,
+            0.1868,
+            0.8008,
+            0.1914
+          ],
+          "bbox_status": "exact-grid-cell",
+          "measured_bbox": [
+            0.7874,
+            0.1868,
+            0.8008,
+            0.1914
+          ],
+          "note": "not re-measured"
+        },
+        {
+          "id": "P22-E-LN-MS-3200645",
+          "kind": "endpoint",
+          "label": "2in-MS-3200645-BD",
+          "approx_bbox": [
+            0.9437,
+            0.4934,
+            0.9842,
+            0.4981
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P22-C-DETAIL-A",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (upper right)",
+          "approx_bbox": [
+            0.7023,
+            0.0833,
+            0.7226,
+            0.0891
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P22-C-DETAIL-B",
+          "kind": "off_page_connector",
+          "label": "DETAILS flag (centre right)",
+          "approx_bbox": [
+            0.7379,
+            0.0988,
+            0.7539,
+            0.1034
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        },
+        {
+          "id": "P22-C-DETAIL-C",
+          "kind": "off_page_connector",
+          "label": "DETAIL flag (lower right)",
+          "approx_bbox": [
+            0.7874,
+            0.1868,
+            0.8008,
+            0.1914
+          ],
+          "bbox_status": "needs-coordinate-review",
+          "measured_bbox": null,
+          "centre_distance": null,
+          "reason": "not-measured-by-ocr"
+        }
+      ]
+    }
+  ]
+}

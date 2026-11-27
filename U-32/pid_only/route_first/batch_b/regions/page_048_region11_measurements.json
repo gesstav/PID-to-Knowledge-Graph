@@ -1,0 +1,36 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 48,
+  "region": 11,
+  "native_image": "work/U-32/rebuild/pages/page_48/page.png",
+  "native_region_px": [1500, 2891, 2826, 3508],
+  "bounds_status": "CONFIRMED_EDGE_SCAN_AND_1TO1_CROP; endpoint bboxes are visual ESTIMATES",
+  "measurement_basis": "Edge ink-run scans on native grayscale (threshold <128) for the four region edges. Endpoint bboxes are visual estimates from a 1:1 crop (ESTIMATE). Coordinates are absolute page pixels.",
+  "endpoints": [
+    {"endpoint_id": "P48-R11-E01", "measurement_status": "ESTIMATE", "bbox_px": [1508, 2949, 1568, 3009], "binding": "IS-201 (voting block)"},
+    {"endpoint_id": "P48-R11-E02", "measurement_status": "ESTIMATE", "bbox_px": [1808, 2970, 1822, 3335], "binding": "IS-201 signal"},
+    {"endpoint_id": "P48-R11-E03", "measurement_status": "ESTIMATE", "bbox_px": [1635, 3151, 1695, 3211], "binding": "LI-216A"},
+    {"endpoint_id": "P48-R11-E04", "measurement_status": "ESTIMATE", "bbox_px": [1635, 3256, 1695, 3316], "binding": "LI-216B"},
+    {"endpoint_id": "P48-R11-E05", "measurement_status": "ESTIMATE", "bbox_px": [1635, 3378, 1695, 3438], "binding": "LI-216C"},
+    {"endpoint_id": "P48-R11-E06", "measurement_status": "ESTIMATE", "bbox_px": [1530, 2980, 1550, 3400], "binding": "LI-216 tap chain"},
+    {"endpoint_id": "P48-R11-E07", "measurement_status": "ESTIMATE", "bbox_px": [2168, 3111, 2228, 3171], "binding": "IS-759"},
+    {"endpoint_id": "P48-R11-E08", "measurement_status": "ESTIMATE", "bbox_px": [2587, 3219, 2647, 3279], "binding": "IS-761"},
+    {"endpoint_id": "P48-R11-E09", "measurement_status": "ESTIMATE", "bbox_px": [2495, 2891, 2505, 3221], "binding": "3/4\"-CD-3204262-AA51"},
+    {"endpoint_id": "P48-R11-E10", "measurement_status": "ESTIMATE", "bbox_px": [2481, 3191, 2515, 3224], "binding": "page-48 flag 59 (local)"},
+    {"endpoint_id": "P48-R11-E11", "measurement_status": "ESTIMATE", "bbox_px": [2520, 3001, 2560, 3021], "binding": "3/4 inch branch"},
+    {"endpoint_id": "P48-R11-E12", "measurement_status": "ESTIMATE", "bbox_px": [2520, 3046, 2560, 3066], "binding": "3/4 inch branch"},
+    {"endpoint_id": "P48-R11-E13", "measurement_status": "ESTIMATE", "bbox_px": [2515, 3091, 2585, 3136], "binding": "AA52/AA51 (text)"},
+    {"endpoint_id": "P48-R11-E14", "measurement_status": "ESTIMATE", "bbox_px": [1500, 3480, 2826, 3508], "binding": "frame (annotation only)"}
+  ],
+  "edge_checks": {
+    "left_x1500_runs_y": [2896, 2962, 2977, 2992, 3120, 3128, 3482, 3506],
+    "right_x2825_runs_y": [2892, 3332, 3482, 3506],
+    "top_y2891_runs_x": [1638, 2497, 2506, 2816],
+    "bottom_y3507_runs_x": [1500],
+    "notes": [
+      "Right-edge scan misses the dashed IS-759 (~y3141) and IS-761 (~y3248) signals; they are visual candidates only.",
+      "Left-edge runs 3120 and 3128 are recorded as one candidate line (Region 10 H_RIGHT_1500_3124).",
+      "Bottom-edge run at x 1500 is the frame corner (not a process contact)."
+    ]
+  }
+}

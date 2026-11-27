@@ -1,0 +1,35 @@
+{
+  "schema_version": "region-measurement-sidecar-v1",
+  "page": 49,
+  "region": 6,
+  "native_image": "work/U-32/rebuild/pages/page_49/page.png",
+  "native_region_px": [5420, 2103, 8097, 3697],
+  "bounds_status": "CONFIRMED_ON_NATIVE_RASTER_EDGE_SCAN_AND_ZOOM",
+  "measurement_basis": "Endpoint bboxes are VISUAL_GRID_ESTIMATE from display-crop readings (scale about 0.489, error up to about 10 px), confirmed only for FI 243, flag 59, and the top and bottom handoff x values by native zoom. Not a measured native bbox for every endpoint.",
+  "edge_checks": {
+    "top_y2103": "Ink at x 5465-5468 (H_TOP_5466) and continuous vertical at x 6070-6072 (H_TOP_6071). Matches Region 3 bottom handoffs.",
+    "left_x5420": "Ink runs at y 2474-2477, 2560-2584, 2757-2762, 2975-2979, 3121-3135, 3228-3230, 3584-3588, and unattached 3640-3644. Matches Region 5 right-edge handoffs.",
+    "right_x8097": "Ruler and grid tick marks only. No route handoffs.",
+    "bottom_y3697": "Verticals reach the boundary at x 6030 (up-arrow above) and x 6450. Wavy hatch outline at x 6535-7149 is not a handoff."
+  },
+  "endpoints": [
+    {"endpoint_id": "P49-R06-E01", "measurement_status": "ESTIMATE", "bbox_px": [6650, 2500, 6790, 2640], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E02", "measurement_status": "ESTIMATE", "bbox_px": [6306, 2519, 6413, 2622], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E03", "measurement_status": "ESTIMATE", "bbox_px": [6177, 2608, 6285, 2716], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E04", "measurement_status": "ESTIMATE", "bbox_px": [6940, 2602, 7050, 2706], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E05", "measurement_status": "NATIVE_CROP_CONFIRMED", "bbox_px": [5420, 2530, 5530, 2620], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E06", "measurement_status": "ESTIMATE", "bbox_px": [6525, 3276, 6648, 3400], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E07", "measurement_status": "ESTIMATE", "bbox_px": [6306, 3297, 6423, 3411], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E08", "measurement_status": "ESTIMATE", "bbox_px": [6173, 3352, 6285, 3467], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E09", "measurement_status": "ESTIMATE", "bbox_px": [6893, 3339, 6995, 3453], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E10", "measurement_status": "NATIVE_ZOOM_CONFIRMED_APPROXIMATE", "bbox_px": [6733, 3243, 6797, 3308], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E11", "measurement_status": "ESTIMATE", "bbox_px": [6600, 3151, 7270, 3235], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E12", "measurement_status": "ESTIMATE", "bbox_px": [7700, 2695, 8097, 2788], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E13", "measurement_status": "ESTIMATE", "bbox_px": [7700, 3473, 8097, 3587], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E14", "measurement_status": "ESTIMATE", "bbox_px": [6055, 2735, 6090, 2760], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E15", "measurement_status": "ESTIMATE", "bbox_px": [6058, 3305, 6082, 3330], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E16", "measurement_status": "ESTIMATE", "bbox_px": [6018, 3530, 6042, 3570], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E17", "measurement_status": "ESTIMATE", "bbox_px": [6535, 3505, 7149, 3697], "binding": "UNIQUE"},
+    {"endpoint_id": "P49-R06-E18", "measurement_status": "ESTIMATE", "bbox_px": [6500, 2780, 6600, 2880], "binding": "UNIQUE"}
+  ]
+}

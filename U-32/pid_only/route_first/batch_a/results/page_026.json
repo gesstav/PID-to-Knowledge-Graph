@@ -1,0 +1,397 @@
+{
+  "schema_version": "1.0",
+  "mode": "route_first_batch_a",
+  "page": 26,
+  "drawing_number": "222-32-50-022",
+  "pfd_inputs_used": false,
+  "graph_approved": false,
+  "topology_state": "TOPOLOGY_PARTIAL",
+  "review_file": "U-32/pid_only/route_first/batch_a/reviews/page_026.json",
+  "candidate_extraction_sha256": "6b38b65564c126211d7e8e708263946f1256617d47ffc8e3a735cb4b29d5d24c",
+  "native_image_sha256": "22e17487068f66bbfbbad0a3b236d18e62edbb1d850d9e583ca2a6debcc6d5c3",
+  "summary": {
+    "page": 26,
+    "drawing_number": "222-32-50-022",
+    "targeted_source_regions_created": 11,
+    "process_utility_routes_traced": 0,
+    "junctions_branches_reviewed": 0,
+    "new_source_reviewed_endpoints_discovered": 8,
+    "lines_populated": 0,
+    "signals_populated": 0,
+    "off_page_connectors_populated": 2,
+    "unresolved_routes": 4,
+    "semantic_edge_candidates": 0,
+    "candidate_first_baseline": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 0,
+      "topology_total": 0
+    },
+    "route_first_result": {
+      "lines": 0,
+      "signals": 0,
+      "off_page_connectors": 2,
+      "topology_total": 2
+    },
+    "material_recovery": true
+  },
+  "created_regions": [
+    {
+      "id": "P26_VR_002",
+      "purpose": "equipment_tag_32-VR-002_top_left",
+      "bbox": [
+        0.2031,
+        0.0656,
+        0.2377,
+        0.0721
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/01_P26_VR_002.jpg",
+      "sha256": "99e3a49c8af578407a4b976d476d5c2eb0519e83ecbb97a05b6be9998b65a1cc"
+    },
+    {
+      "id": "P26_C_003_A",
+      "purpose": "equipment_tag_32-C-003_top",
+      "bbox": [
+        0.5437,
+        0.0653,
+        0.573,
+        0.072
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/02_P26_C_003_A.jpg",
+      "sha256": "0f0bee3a9be2b5bbf12e223c8d96da5fe53880dc5aa17499c55194aec649890d"
+    },
+    {
+      "id": "P26_C_003_B",
+      "purpose": "equipment_tag_32-C-003_mid",
+      "bbox": [
+        0.5413,
+        0.3818,
+        0.5705,
+        0.3885
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/03_P26_C_003_B.jpg",
+      "sha256": "c8666a0734ce39460d7c4ad9cfee9406a2b969fe71d9c8e5053364e3c9dcb129"
+    },
+    {
+      "id": "P26_C_002",
+      "purpose": "equipment_tag_32-C-002_right_top",
+      "bbox": [
+        0.795,
+        0.1093,
+        0.8124,
+        0.1142
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/04_P26_C_002.jpg",
+      "sha256": "b47da0d4bea8fb9734fdc08dce5840993becdfa3c2b2b5effe430135b66d3f6a"
+    },
+    {
+      "id": "P26_F_022",
+      "purpose": "equipment_tag_32-F-022A/B_top",
+      "bbox": [
+        0.6386,
+        0.0653,
+        0.6803,
+        0.072
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/05_P26_F_022.jpg",
+      "sha256": "3d10c2d0f9943080b21c0eb2fd8790c9f2e026af017a46d7c569e101e399949f"
+    },
+    {
+      "id": "P26_DS_003",
+      "purpose": "equipment_tag_32-DS-003_top",
+      "bbox": [
+        0.743,
+        0.0651,
+        0.7764,
+        0.0717
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/06_P26_DS_003.jpg",
+      "sha256": "03c4dd9c0afc213af5cca9eb6dcb20864b52379ce5ace10c0782fd9c3ab095b6"
+    },
+    {
+      "id": "P26_V_006",
+      "purpose": "equipment_tag_32-V-006_mid",
+      "bbox": [
+        0.4061,
+        0.23,
+        0.4367,
+        0.2365
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/07_P26_V_006.jpg",
+      "sha256": "d1c512624dad3fbfbfbe3bd1247d7c6c1bade0f09975cd24da45ef15392a81be"
+    },
+    {
+      "id": "P26_PSV_308A",
+      "purpose": "equipment_tag_32-PSV-308A_right",
+      "bbox": [
+        0.7869,
+        0.2057,
+        0.8125,
+        0.2104
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/08_P26_PSV_308A.jpg",
+      "sha256": "3da8f47f11732ae8ad7e431b6b956f5c30840ef4b6adb79cd0c43d4baa3c6920"
+    },
+    {
+      "id": "P26_INCINERATOR",
+      "purpose": "callout_INCINERATOR",
+      "bbox": [
+        0.9082,
+        0.3019,
+        0.9262,
+        0.3056
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/09_P26_INCINERATOR.jpg",
+      "sha256": "3fc079a72d619c8b0fb957ebbbedf7f197c5d97feeafcb05c31c39324fbdfb0e"
+    },
+    {
+      "id": "P26_SEE_DWG_001",
+      "purpose": "SEE_DWG_reference_01990-00-50-001",
+      "bbox": [
+        0.8644,
+        0.4765,
+        0.8946,
+        0.4812
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/10_P26_SEE_DWG_001.jpg",
+      "sha256": "e058939eb605cdb6c0f7192065c3ced790c6372d91cef2a4a138f14da6f5aace"
+    },
+    {
+      "id": "P26_P_004",
+      "purpose": "equipment_tag_32-P-004A/B_evidence_low_conf",
+      "bbox": [
+        0.1079,
+        0.0656,
+        0.149,
+        0.0721
+      ],
+      "path": "U-32/pid_only/route_first/batch_a/regions/page_26/11_P26_P_004.jpg",
+      "sha256": "33cae76529819ae362cdc0c1561d40ba5e6526649642ffbf3f0ef1d22e15688b"
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "connectors": [
+    {
+      "id": "P26-C-TO-INCINERATOR",
+      "direction": "unknown",
+      "other_drawing": "unresolved",
+      "other_item": "INCINERATOR callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P26_INCINERATOR"
+      ],
+      "bbox": [
+        0.9082,
+        0.3019,
+        0.9262,
+        0.3056
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Callout 'INCINERATOR' (OCR conf 93) with a 'TO' label. The line and far end are not traced."
+    },
+    {
+      "id": "P26-C-SEE-DWG-01990-00-50-001",
+      "direction": "unknown",
+      "other_drawing": "01990-00-50-001 (as printed on this sheet)",
+      "other_item": "DETAILS and SEE DWG callout",
+      "line_identifier": "unresolved",
+      "source_regions": [
+        "P26_SEE_DWG_001"
+      ],
+      "bbox": [
+        0.8644,
+        0.4765,
+        0.8946,
+        0.4812
+      ],
+      "confidence": 0.65,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Printed reference '01990-00-50-001' (OCR conf 78). It is recorded as printed and is not mapped to a source_map identity."
+    }
+  ],
+  "discovered_endpoints": [
+    {
+      "id": "P26-E-VR-002",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-VR-002",
+      "source_regions": [
+        "P26_VR_002"
+      ],
+      "bbox": [
+        0.2031,
+        0.0656,
+        0.2377,
+        0.0721
+      ],
+      "confidence": 0.79,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-VR-002' top left, OCR conf 79."
+    },
+    {
+      "id": "P26-E-C-003-A",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-C-003",
+      "source_regions": [
+        "P26_C_003_A"
+      ],
+      "bbox": [
+        0.5437,
+        0.0653,
+        0.573,
+        0.072
+      ],
+      "confidence": 0.78,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-C-003' top, OCR conf 78."
+    },
+    {
+      "id": "P26-E-C-003-B",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-C-003",
+      "source_regions": [
+        "P26_C_003_B"
+      ],
+      "bbox": [
+        0.5413,
+        0.3818,
+        0.5705,
+        0.3885
+      ],
+      "confidence": 0.81,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-C-003' mid, OCR conf 81. Identity with P26-E-C-003-A is not established."
+    },
+    {
+      "id": "P26-E-C-002",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-C-002",
+      "source_regions": [
+        "P26_C_002"
+      ],
+      "bbox": [
+        0.795,
+        0.1093,
+        0.8124,
+        0.1142
+      ],
+      "confidence": 0.79,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-C-002' right, OCR conf 79."
+    },
+    {
+      "id": "P26-E-F-022",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-F-022A/B",
+      "source_regions": [
+        "P26_F_022"
+      ],
+      "bbox": [
+        0.6386,
+        0.0653,
+        0.6803,
+        0.072
+      ],
+      "confidence": 0.74,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-F-022A/B' top, OCR conf 74."
+    },
+    {
+      "id": "P26-E-DS-003",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-DS-003",
+      "source_regions": [
+        "P26_DS_003"
+      ],
+      "bbox": [
+        0.743,
+        0.0651,
+        0.7764,
+        0.0717
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-DS-003' top, OCR conf 70."
+    },
+    {
+      "id": "P26-E-V-006",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-V-006",
+      "source_regions": [
+        "P26_V_006"
+      ],
+      "bbox": [
+        0.4061,
+        0.23,
+        0.4367,
+        0.2365
+      ],
+      "confidence": 0.7,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Equipment tag '32-V-006' mid, OCR conf 70."
+    },
+    {
+      "id": "P26-E-PSV-308A",
+      "category": "equipment",
+      "kind": "equipment_tag",
+      "tag": "32-PSV-308A",
+      "source_regions": [
+        "P26_PSV_308A"
+      ],
+      "bbox": [
+        0.7869,
+        0.2057,
+        0.8125,
+        0.2104
+      ],
+      "confidence": 0.88,
+      "review_status": "SOURCE_REVIEWED",
+      "evidence_note": "Safety valve tag '32-PSV-308A' right, OCR conf 88."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P26-U001-PROCESS-ROUTES",
+      "kind": "process",
+      "visible_path_evidence": "Equipment tags 32-VR-002, 32-C-003, 32-C-002, 32-F-022A/B, 32-DS-003, 32-V-006 and 32-PSV-308A are OCR-visible. Route connections between them were not traced to defensible endpoints. TOWER and SEPARATOR labels (for example at 0.5862,0.0745 and 0.3433,0.0747) are visible without a confirmed nozzle.",
+      "source_regions": [
+        "P26_VR_002",
+        "P26_C_003_A",
+        "P26_V_006",
+        "P26_PSV_308A"
+      ],
+      "blocking_reason": "needs-coordinate-review: route continuity, manifold versus serial flow, and direction are not established. No bbox was estimated for the routes."
+    },
+    {
+      "id": "P26-U002-LOW-CONFIDENCE-TAGS",
+      "kind": "process",
+      "visible_path_evidence": "32-P-004A/B (OCR conf 66), 32-P-004A (conf 57), 32-P-005A/B (conf 49), 32-E-005A/B (conf 50), 32-E-006A/B/C/D/E/F (conf 60), 32-PSV (conf 91, partial tag), 32-PSV~-355 (conf 37) and 32-VR (conf 91, partial tag) are below the endpoint threshold or are partial readings. They are not used as endpoints.",
+      "source_regions": [
+        "P26_P_004"
+      ],
+      "blocking_reason": "needs-coordinate-review: low-confidence or partial tag readings are not confirmed, so their identity and connectivity are unresolved."
+    },
+    {
+      "id": "P26-U003-SIGNAL-PATHS",
+      "kind": "signal",
+      "visible_path_evidence": "No instrument tag was confidently OCR-confirmed on this sheet. Signal paths were not traced.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: signal connectivity is not established."
+    },
+    {
+      "id": "P26-U004-TITLE-BLOCK-IDENTIFIER",
+      "kind": "process",
+      "visible_path_evidence": "The title-block drawing number is OCR-unreadable (conf 35), so neither the 222-* nor the 01990-* form is confirmed on this page.",
+      "source_regions": [],
+      "blocking_reason": "needs-coordinate-review: the identifier conflict cannot be assessed until the title block is re-read at native resolution."
+    }
+  ]
+}
