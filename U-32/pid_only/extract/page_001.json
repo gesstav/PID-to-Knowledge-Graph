@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "page": 1,
+  "sheet": {
+    "drawing_number": "03-EXISTING-012A",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "03-TK-303",
+      "tag": "03-TK-303",
+      "kind": "tank",
+      "name": "03-TK-303 tank",
+      "status": "existing",
+      "confidence": 0.85,
+      "bbox": [
+        0.2,
+        0.23,
+        0.37,
+        0.5
+      ],
+      "notes": "Approved from the native 300 DPI P&ID raster. Bounding box encloses the equipment symbol, not merely its tag text; outlet nozzle and continuous run to 03-P-314A are visible in the reviewed crop.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012A",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p01_pumps_tanks.png",
+        "tag_bbox": [
+          0.2999,
+          0.2731,
+          0.3307,
+          0.2929
+        ]
+      }
+    },
+    {
+      "id": "03-P-314A",
+      "tag": "03-P-314A",
+      "kind": "centrifugal_pump",
+      "name": "03-P-314A pump",
+      "status": "existing",
+      "confidence": 0.85,
+      "bbox": [
+        0.59,
+        0.35,
+        0.67,
+        0.44
+      ],
+      "notes": "Approved from the native 300 DPI P&ID raster. Bounding box encloses the pump symbol and inlet association; tag text was checked separately.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012A",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p01_pumps_tanks.png",
+        "tag_bbox": [
+          0.6207,
+          0.4076,
+          0.6507,
+          0.4134
+        ]
+      }
+    },
+    {
+      "id": "03-TK-302",
+      "tag": "03-TK-302",
+      "kind": "tank",
+      "name": "03-TK-302 tank",
+      "status": "existing",
+      "confidence": 0.85,
+      "bbox": [
+        0.2,
+        0.62,
+        0.37,
+        0.87
+      ],
+      "notes": "Approved from the native 300 DPI P&ID raster. Bounding box encloses the equipment symbol; outlet nozzle and continuous run to 03-P-313A are visible in the reviewed crop.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012A",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p01_tank302_pump313.png"
+      }
+    },
+    {
+      "id": "03-P-313A",
+      "tag": "03-P-313A",
+      "kind": "centrifugal_pump",
+      "name": "03-P-313A pump",
+      "status": "existing",
+      "confidence": 0.85,
+      "bbox": [
+        0.59,
+        0.73,
+        0.68,
+        0.84
+      ],
+      "notes": "Approved from the native 300 DPI P&ID raster. Bounding box encloses the pump symbol and suction association; tag text was checked separately.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012A",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p01_tank302_pump313.png",
+        "tag_bbox": [
+          0.6202,
+          0.7763,
+          0.6503,
+          0.7823
+        ]
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "L_TK303_TO_P314A",
+      "size": "1-1/2 in",
+      "service": "CH",
+      "from": "03-TK-303",
+      "to": "03-P-314A",
+      "path": [],
+      "flow_direction": "shown",
+      "status": "existing",
+      "confidence": 0.9,
+      "notes": "APPROVED; drawing 03-EXISTING-012A PDF page 1. Native 300 DPI crop U-32/pid_only/pilot/overlays/p01_pumps_tanks.png shows the tank outlet nozzle, continuous 1-1/2 in line, flow direction, and pump inlet attachment. Full line suffix is not retained because it is not reliably legible at checkpoint scope."
+    },
+    {
+      "id": "L_TK302_TO_P313A",
+      "size": "1-1/2 in",
+      "service": "CH",
+      "from": "03-TK-302",
+      "to": "03-P-313A",
+      "path": [],
+      "flow_direction": "shown",
+      "status": "existing",
+      "confidence": 0.9,
+      "notes": "APPROVED; drawing 03-EXISTING-012A PDF page 1. Native 300 DPI crop U-32/pid_only/pilot/overlays/p01_tank302_pump313.png shows the tank outlet nozzle, continuous 1-1/2 in line, flow direction, and pump inlet attachment. Full line suffix is not retained because it is not reliably legible at checkpoint scope."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-page-crop:p01_pumps_tanks",
+    "native-page-crop:p01_tank302_pump313"
+  ],
+  "unreadable": [
+    "No additional page-1 relationships are retained in this checkpoint. The remaining dense linework, bypasses, auxiliaries, instruments, and continuations were not used."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "page": 115,
+  "sheet": {
+    "drawing_number": "222-32-50-201",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-C-005",
+      "tag": "32-C-005",
+      "name": "32-C-005 symbol",
+      "kind": "column",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-201, PDF page 2: the US-35 column symbol and visible right-side nozzle/valved continuation were checked against the native crop; far endpoint unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-201",
+        "pdf_page": 2,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_115.jpg",
+        "evidence_note": "Drawing 222-32-50-201, PDF page 2: the US-35 column symbol and visible right-side nozzle/valved continuation were checked against the native crop; far endpoint unresolved."
+      }
+    },
+    {
+      "id": "32-R-001",
+      "tag": "32-R-001",
+      "name": "32-R-001 symbol",
+      "kind": "reactor",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-201, PDF page 2: the US-58 reactor symbol and inlet nozzle were visually checked; far source unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-201",
+        "pdf_page": 2,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_115.jpg",
+        "evidence_note": "Drawing 222-32-50-201, PDF page 2: the US-58 reactor symbol and inlet nozzle were visually checked; far source unresolved."
+      }
+    },
+    {
+      "id": "32-V-017",
+      "tag": "32-V-017",
+      "name": "32-V-017 symbol",
+      "kind": "vessel",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-201, PDF page 2: the US-91 vessel symbol and inlet nozzle were visually checked; far source unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-201",
+        "pdf_page": 2,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_115.jpg",
+        "evidence_note": "Drawing 222-32-50-201, PDF page 2: the US-91 vessel symbol and inlet nozzle were visually checked; far source unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_115.jpg",
+    "original-pdf:work/U-32/incoming/pids-utilities/222-32-50-201.pdf#page=2"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-utilities/222-32-50-201.pdf PDF page 2 and native crop U-32/pid_only/.review_crops/page_115.jpg were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "page": 135,
+  "sheet": {
+    "drawing_number": "222-32-50-221",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-C-001",
+      "tag": "32-C-001",
+      "name": "32-C-001 symbol",
+      "kind": "column",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-221, PDF page 1: column/reactor internals symbol and tag were checked on the native source crop; connected routing is not emitted from cropped evidence.",
+      "attributes": {
+        "drawing_number": "222-32-50-221",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_135/tiles/r3c1.png",
+        "evidence_note": "Drawing 222-32-50-221, PDF page 1: column/reactor internals symbol and tag were checked on the native source crop; connected routing is not emitted from cropped evidence."
+      }
+    },
+    {
+      "id": "32-R-001",
+      "tag": "32-R-001",
+      "name": "32-R-001 symbol",
+      "kind": "reactor",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-221, PDF page 1: 32-R-001 reactor symbol/nozzle area is visible in the native crop; uncertain continuations remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-221",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_135/tiles/r3c1.png",
+        "evidence_note": "Drawing 222-32-50-221, PDF page 1: 32-R-001 reactor symbol/nozzle area is visible in the native crop; uncertain continuations remain unresolved."
+      }
+    },
+    {
+      "id": "32-R-002",
+      "tag": "32-R-002",
+      "name": "32-R-002 symbol",
+      "kind": "reactor",
+      "confidence": 0.89,
+      "notes": "APPROVED; drawing 222-32-50-221 PDF page 1. Native full-page P&ID review verifies the 32-R-002 vessel symbol and its visible nozzle region; uncertain continuations are not promoted to topology.",
+      "attributes": {
+        "drawing_number": "222-32-50-221",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_135/page.png",
+        "evidence_note": "Actual 32-R-002 vessel/nozzle association on the original P&ID."
+      }
+    },
+    {
+      "id": "32-R-003",
+      "tag": "32-R-003",
+      "name": "32-R-003 symbol",
+      "kind": "reactor",
+      "confidence": 0.89,
+      "notes": "APPROVED; drawing 222-32-50-221 PDF page 1. Native full-page P&ID review verifies the 32-R-003 vessel symbol and its visible nozzle region; uncertain continuations are not promoted to topology.",
+      "attributes": {
+        "drawing_number": "222-32-50-221",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_135/page.png",
+        "evidence_note": "Actual 32-R-003 vessel/nozzle association on the original P&ID."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:work/U-32/rebuild/pages/page_135/page.png",
+    "native-pid-source:work/U-32/rebuild/pages/page_135/tiles/r3c1.png",
+    "original-pdf:work/U-32/incoming/pids-utilities/222-32-50-221.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-utilities/222-32-50-221.pdf PDF page 1 and native crop work/U-32/rebuild/pages/page_135/tiles/r3c1.png were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}

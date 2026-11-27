@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "page": 2,
+  "sheet": {
+    "drawing_number": "03-EXISTING-012B",
+    "title": null,
+    "revision": null,
+    "drawing_type": "pid",
+    "issue_status": null,
+    "rotation": null,
+    "legend_notes": []
+  },
+  "equipment": [
+    {
+      "id": "03-P-313A/B",
+      "tag": "03-P-313A/B",
+      "name": "centrifugal pump",
+      "status": "existing",
+      "confidence": 0.9,
+      "bbox": [
+        0.036,
+        0.5553,
+        0.0712,
+        0.5596
+      ],
+      "notes": "Native P&ID symbol review on drawing 03-EXISTING-012B PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012B",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_002.jpg"
+      },
+      "kind": "centrifugal_pump",
+      "part_of": null
+    },
+    {
+      "id": "03-P-314A/B",
+      "tag": "03-P-314A/B",
+      "name": "centrifugal pump",
+      "status": "existing",
+      "confidence": 0.9,
+      "bbox": [
+        0.0386,
+        0.3088,
+        0.0691,
+        0.3132
+      ],
+      "notes": "Native P&ID symbol review on drawing 03-EXISTING-012B PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "03-EXISTING-012B",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_002.jpg"
+      },
+      "kind": "centrifugal_pump",
+      "part_of": null
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [
+    {
+      "id": "OPC_P314_NITROGEN",
+      "direction": "in",
+      "name": "NITROGEN",
+      "other_drawing": "32-50-007",
+      "other_item": null,
+      "line_number": "1\"-N-3207247-AA21",
+      "status": "existing",
+      "confidence": 0.95,
+      "bbox": [
+        0.018,
+        0.25,
+        0.12,
+        0.29
+      ],
+      "notes": "Native render review: the NITROGEN service, 32-50-007 flag, and continuous 1-inch line are explicit. The connector is retained without assigning an unprinted far-end equipment item or inferring a local nozzle-to-pump path."
+    },
+    {
+      "id": "OPC_P314_STROKE",
+      "direction": "in",
+      "name": "VARIABLE STROKE / TO 03-P-314A/B",
+      "other_drawing": "32-50-007",
+      "other_item": "03-P-314A/B",
+      "line_number": null,
+      "status": "existing",
+      "confidence": 0.9,
+      "bbox": [
+        0.018,
+        0.3,
+        0.13,
+        0.34
+      ],
+      "notes": "Native render review: the dashed VARIABLE STROKE continuation and 32-50-007 off-page flag explicitly read TO 03-P-314A/B. It is recorded only as a connector because no signal source or complete instrument path is visible in the retained page inventory."
+    },
+    {
+      "id": "OPC_P314_SULFURIC_ACID",
+      "direction": "in",
+      "name": "SULFURIC ACID / FROM 03-P-314A/B",
+      "other_drawing": "32-50-007",
+      "other_item": "03-P-314A/B",
+      "line_number": "1 1/2\"-CH-3207177-AA21",
+      "status": "existing",
+      "confidence": 0.95,
+      "bbox": [
+        0.018,
+        0.44,
+        0.13,
+        0.48
+      ],
+      "notes": "Native render review: the SULFURIC ACID line and 32-50-007 off-page flag explicitly read FROM 03-P-314A/B. The visible sheet-edge continuation is captured; the local line run beyond the connector is not assigned to a nozzle without adding new inventory."
+    },
+    {
+      "id": "OPC_P313_CAUSTIC",
+      "direction": "in",
+      "name": "UNTREATED CAUSTIC / FROM 03-P-313A/B",
+      "other_drawing": "32-50-007",
+      "other_item": "03-P-313A/B",
+      "line_number": "1 1/2\"-CU-3206198-AA57",
+      "status": "existing",
+      "confidence": 0.95,
+      "bbox": [
+        0.018,
+        0.54,
+        0.14,
+        0.58
+      ],
+      "notes": "Native render review: the UNTREATED CAUSTIC line and 32-50-007 off-page flag explicitly read FROM 03-P-313A/B. The connector relationship is captured; the complete local valve/nozzle path is left unresolved under the inventory-preservation constraint."
+    }
+  ],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "work/U-32/rebuild/pages/page_02/page.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c1.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c2.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c3.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c4.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c5.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r1c6.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c1.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c2.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c3.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c4.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c5.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r2c6.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c1.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c2.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c3.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c4.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c5.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r3c6.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c1.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c2.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c3.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c4.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c5.png",
+    "work/U-32/rebuild/pages/page_02/tiles/r4c6.png"
+  ],
+  "unreadable": [
+    "Unapproved OCR-only table, title, reference, and callout occurrences were rejected. Far-end line continuations and terminal destinations that are not explicitly endpoint-backed in the reviewed native crop remain unresolved.",
+    "Overview, native page, all 24 nonblank tiles, and enlarged pump-region crops were reviewed. Four pump-related 32-50-007 continuations are explicit and were added as off-page connectors; existing equipment inventory was preserved.",
+    "Complete on-sheet nozzle-to-endpoint traces for 03-P-313A/B and 03-P-314A/B remain unresolved in the retained inventory. Nearby 03-T-310 nozzles, valves, mixers, instruments, and vessel connections were not promoted to endpoints or added as lines/signals because that would require new inventory or inferred path ownership."
+  ]
+}

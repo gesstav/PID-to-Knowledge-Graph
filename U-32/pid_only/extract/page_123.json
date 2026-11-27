@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "page": 123,
+  "sheet": {
+    "drawing_number": "222-32-50-209",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-C-008",
+      "tag": "32-C-008",
+      "name": "32-C-008 symbol",
+      "kind": "column",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-209, PDF page 1: US-004 column symbol and several nozzle attachments are visible. No line is retained where a far endpoint is not both named and traced.",
+      "attributes": {
+        "drawing_number": "222-32-50-209",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_123/tiles/r3c1.png",
+        "evidence_note": "Drawing 222-32-50-209, PDF page 1: US-004 column symbol and several nozzle attachments are visible. No line is retained where a far endpoint is not both named and traced."
+      }
+    },
+    {
+      "id": "32-C-009",
+      "tag": "32-C-009",
+      "name": "32-C-009 symbol",
+      "kind": "column",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-209, PDF page 1: US-007 column symbol and its nozzle region are visible; far line endpoints remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-209",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_123/tiles/r3c1.png",
+        "evidence_note": "Drawing 222-32-50-209, PDF page 1: US-007 column symbol and its nozzle region are visible; far line endpoints remain unresolved."
+      }
+    },
+    {
+      "id": "32-C-010",
+      "tag": "32-C-010",
+      "name": "32-C-010 symbol",
+      "kind": "column",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-209, PDF page 1: US-010/US-011 column symbol and nozzle region are visible; topology beyond the symbol is not asserted.",
+      "attributes": {
+        "drawing_number": "222-32-50-209",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_123/tiles/r3c1.png",
+        "evidence_note": "Drawing 222-32-50-209, PDF page 1: US-010/US-011 column symbol and nozzle region are visible; topology beyond the symbol is not asserted."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:work/U-32/rebuild/pages/page_123/tiles/r3c1.png",
+    "original-pdf:work/U-32/incoming/pids-utilities/222-32-50-209.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-utilities/222-32-50-209.pdf PDF page 1 and native crop work/U-32/rebuild/pages/page_123/tiles/r3c1.png were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}

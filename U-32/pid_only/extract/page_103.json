@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "page": 103,
+  "sheet": {
+    "drawing_number": "222-32-50-093",
+    "title": null,
+    "revision": null,
+    "drawing_type": "pid",
+    "legend_notes": [
+      "Source evidence: original P&ID work/U-32/incoming/pids-process/222-32-50-093.pdf, PDF page 1.",
+      "Native review crop: U-32/pid_only/.review_crops_070_103/page_103.jpg.",
+      "Evidence class: native P&ID page crop visual review.",
+      "Extraction method: original P&ID PDF/native crop visual verification; OCR used only as a rejected hint."
+    ]
+  },
+  "equipment": [],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops_070_103/page_103.jpg"
+  ],
+  "unreadable": [
+    "No nozzle attachment or process-line endpoint is asserted unless both its symbol and physical connection were traceable in the native page crop.",
+    "Table, reference, title-block, nomenclature, and vendor-note text were rejected as topology evidence.",
+    "The page contains control/reference/table material or detail diagrams whose complete physical P&ID topology is not established; only explicit native symbol evidence may be retained.",
+    "No equipment tag was retained at this review pass because a symbol/tag pair could not be verified with sufficient confidence.",
+    "Lines, signals, and off-page connectors remain unresolved unless explicitly populated with verified endpoints.",
+    "Page metadata (page_evidence): {\"crop\":\"U-32/pid_only/.review_crops_070_103/page_103.jpg\",\"drawing_number\":\"222-32-50-093\",\"source_pdf\":\"work/U-32/incoming/pids-process/222-32-50-093.pdf\",\"source_pdf_page\":1,\"evidence_class\":\"native P&ID page crop visual review\",\"extraction_method\":\"original P&ID PDF/native crop visual verification; OCR used only as a rejected hint\",\"confidence\":0.7}",
+    "Page metadata (review): {\"reviewed_pages\":[103],\"pfd_inputs_used\":false,\"symbol_reviewed\":true,\"nozzle_attachments_reviewed\":true,\"endpoints_reviewed\":true,\"table_reference_title_ocr_rejected\":true}",
+    "Page metadata (review_status): \"reviewed_reference_or_partial\"",
+    "Page metadata (disposition): \"NO_TOPOLOGY_RETAINED\"",
+    "Page metadata (page_confidence): 0.7"
+  ]
+}

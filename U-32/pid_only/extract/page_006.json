@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "page": 6,
+  "sheet": {
+    "drawing_number": "222-32-50-004",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-E-002",
+      "tag": "32-E-002",
+      "kind": "heat_exchanger",
+      "name": "32-E-002 exchanger",
+      "confidence": 0.85,
+      "bbox": [
+        0.44,
+        0.2,
+        0.7,
+        0.31
+      ],
+      "notes": "Approved from the native 300 DPI P&ID raster. Bounding box encloses the exchanger symbol and both reviewed nozzle regions; the OCR tag bounding box is retained separately only as text evidence.",
+      "attributes": {
+        "drawing_number": "222-32-50-004",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p06_E002.png",
+        "tag_bbox": [
+          0.521,
+          0.275,
+          0.5514,
+          0.2815
+        ],
+        "left_nozzle_bbox": [
+          0.438,
+          0.265,
+          0.447,
+          0.285
+        ],
+        "right_nozzle_bbox": [
+          0.694,
+          0.265,
+          0.704,
+          0.285
+        ]
+      }
+    }
+  ],
+  "components": [
+    {
+      "id": "P6-E002-left-valve",
+      "kind": "manual_valve",
+      "name": "untagged inline valve on 6 in MS-3200452 line",
+      "confidence": 0.85,
+      "bbox": [
+        0.405,
+        0.26,
+        0.42,
+        0.29
+      ],
+      "notes": "Approved untagged manual-valve symbol immediately upstream of the reviewed left nozzle of 32-E-002 on the MS-3200452 line. The symbol location, not an OCR tag box, is retained.",
+      "attributes": {
+        "drawing_number": "222-32-50-004",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": "U-32/pid_only/pilot/overlays/p06_E002.png"
+      }
+    }
+  ],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "P6-MS3200452",
+      "line_number": "6\"-MS-3200452-DA22",
+      "size": "6 in",
+      "service": "MS",
+      "from": "P6-E002-left-valve",
+      "to": "32-E-002",
+      "path": [],
+      "flow_direction": "shown",
+      "confidence": 0.88,
+      "notes": "APPROVED attachment only; drawing 222-32-50-004 PDF page 1. Native 300 DPI crop U-32/pid_only/pilot/overlays/p06_E002.png shows the 6 in MS-3200452-DA22 line from the explicit inline valve to the left exchanger nozzle. This checkpoint records physical attachment, not the unresolved right-side continuation or a guessed far endpoint."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-page-crop:p06_E002"
+  ],
+  "unreadable": [
+    "The opposite endpoint/continuation of 32-E-002 is visible but its destination, referenced drawing, direction, and complete terminal attachment are unresolved and are not retained as topology."
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "page": 37,
+  "sheet": {
+    "drawing_number": "222-32-50-031",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-E-030",
+      "tag": "32-E-030",
+      "kind": "heat_exchanger",
+      "name": "heat exchanger",
+      "status": null,
+      "confidence": 0.8742,
+      "bbox": [
+        0.5151,
+        0.3824,
+        0.5445,
+        0.3891
+      ],
+      "notes": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-E-030 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-031",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_037.jpg",
+        "evidence_note": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-E-030 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-V-00",
+      "tag": "32-V-00",
+      "kind": "pressure_vessel",
+      "name": "pressure vessel",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": [
+        0.0581,
+        0.4782,
+        0.081,
+        0.4829
+      ],
+      "notes": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-V-00 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-031",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_037.jpg",
+        "evidence_note": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-V-00 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-V-015",
+      "tag": "32-V-015",
+      "kind": "pressure_vessel",
+      "name": "pressure vessel",
+      "status": null,
+      "confidence": 0.8513,
+      "bbox": [
+        0.3053,
+        0.6156,
+        0.3353,
+        0.6221
+      ],
+      "notes": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-V-015 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-031",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_037.jpg",
+        "evidence_note": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-V-015 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [
+    {
+      "id": "32-ST-008",
+      "tag": "32-ST-008",
+      "location": "unknown",
+      "confidence": 0.8,
+      "bbox": [
+        0.4347,
+        0.7356,
+        0.468,
+        0.7424
+      ],
+      "notes": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-ST-008 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-ST-008 symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-031",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_037.jpg",
+        "evidence_note": "Drawing 222-32-50-031, PDF page 1: the assigned native P&ID crop shows the 32-ST-008 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_037.jpg",
+    "assigned-render:work/U-32/rebuild/pages/page_37/page.png",
+    "original-pdf:work/U-32/incoming/pids-process/222-32-50-031.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-process/222-32-50-031.pdf PDF page 1, the assigned high-resolution render, and native drawing crop U-32/pid_only/.review_crops/page_037.jpg were reviewed. OCR from table/title/reference regions was rejected. Only assigned candidates whose visible symbol/nozzle area is in the drawing crop are retained. No line, signal, or off-page connector is emitted without explicit endpoint backing.",
+    "Preserved unresolved: 0 assigned OCR candidates were rejected or left unapproved; process routes, signal endpoints, and off-page continuations are not inferred. Connectivity was not invented."
+  ]
+}

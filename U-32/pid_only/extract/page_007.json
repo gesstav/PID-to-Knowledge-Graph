@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "page": 7,
+  "sheet": {
+    "drawing_number": "222-32-50-005",
+    "title": null,
+    "revision": null,
+    "drawing_type": "pid",
+    "issue_status": null,
+    "rotation": null,
+    "legend_notes": []
+  },
+  "equipment": [
+    {
+      "id": "32-F-003A",
+      "tag": "32-F-003A",
+      "name": "filter",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": [
+        0.056,
+        0.7993,
+        0.1033,
+        0.8039
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-005 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-005",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_007.jpg"
+      },
+      "kind": "filter",
+      "part_of": null
+    }
+  ],
+  "components": [
+    {
+      "id": "MOV-009",
+      "tag": "MOV-009",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.0555,
+        0.5215,
+        0.0901,
+        0.5262
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-005 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-005",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_007.jpg"
+      },
+      "kind": "motor_operated_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "PV-014",
+      "tag": "PV-014",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.7761,
+        0.4322,
+        0.8121,
+        0.4369
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-005 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-005",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_007.jpg"
+      },
+      "kind": "control_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "XV-001",
+      "tag": "XV-001",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.7924,
+        0.2842,
+        0.812,
+        0.2888
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-005 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-005",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_007.jpg"
+      },
+      "kind": "on_off_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "XV-002",
+      "tag": "XV-002",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.7916,
+        0.3036,
+        0.812,
+        0.3083
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-005 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-005",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_007.jpg"
+      },
+      "kind": "on_off_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "work/U-32/rebuild/pages/page_07/page.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r1c9.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r2c9.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r3c9.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r4c9.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r5c9.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c1.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c2.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c3.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c4.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c5.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c6.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c7.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c8.png",
+    "work/U-32/rebuild/pages/page_07/tiles/r6c9.png"
+  ],
+  "unreadable": [
+    "Unapproved OCR-only table, title, reference, and callout occurrences were rejected. Far-end line continuations and terminal destinations that are not explicitly endpoint-backed in the reviewed native crop remain unresolved.",
+    "No line, signal, or off-page connector was retained without visible symbol/nozzle/end-point association.",
+    "Batch A opened and decoded the native page plus all 54 nonblank tiles. Retained entity symbols are preserved, but a complete source-backed symbol/nozzle/valve/terminal trace was not established for any new line, signal, or off-page connector; topology remains unapproved rather than inferred."
+  ]
+}

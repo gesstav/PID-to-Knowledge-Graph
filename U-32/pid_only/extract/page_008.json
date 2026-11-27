@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "page": 8,
+  "sheet": {
+    "drawing_number": "222-32-50-006",
+    "title": null,
+    "revision": null,
+    "drawing_type": "pid",
+    "issue_status": null,
+    "rotation": null,
+    "legend_notes": []
+  },
+  "equipment": [
+    {
+      "id": "32-H-001",
+      "tag": "32-H-001",
+      "name": "heater",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": [
+        0.8028,
+        0.8103,
+        0.8328,
+        0.8149
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "heater",
+      "part_of": null
+    },
+    {
+      "id": "32-P-002A/B",
+      "tag": "32-P-002A/B",
+      "name": "centrifugal pump",
+      "status": null,
+      "confidence": 0.88,
+      "bbox": [
+        0.0242,
+        0.2841,
+        0.0502,
+        0.2886
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "centrifugal_pump",
+      "part_of": null
+    },
+    {
+      "id": "32-P-0078/B",
+      "tag": "32-P-0078/B",
+      "name": "centrifugal pump",
+      "status": null,
+      "confidence": 0.82,
+      "bbox": [
+        0.807,
+        0.4129,
+        0.833,
+        0.4175
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "centrifugal_pump",
+      "part_of": null
+    },
+    {
+      "id": "32-R-001",
+      "tag": "32-R-001",
+      "name": "reactor",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": [
+        0.8476,
+        0.3171,
+        0.8626,
+        0.3211
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "reactor",
+      "part_of": null
+    },
+    {
+      "id": "32-R-002",
+      "tag": "32-R-002",
+      "name": "reactor",
+      "status": null,
+      "confidence": 0.9,
+      "bbox": [
+        0.8144,
+        0.3898,
+        0.833,
+        0.3943
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible equipment symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "equipment_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "reactor",
+      "part_of": null
+    }
+  ],
+  "components": [
+    {
+      "id": "HV-004",
+      "tag": "HV-004",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.811,
+        0.3626,
+        0.833,
+        0.3672
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "on_off_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "LV-019",
+      "tag": "LV-019",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.78,
+        0.4421,
+        0.843,
+        0.4508
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "control_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "MOV-003",
+      "tag": "MOV-003",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.9226,
+        0.4754,
+        0.9872,
+        0.4788
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "motor_operated_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "MOV-005",
+      "tag": "MOV-005",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.8508,
+        0.4811,
+        0.9082,
+        0.4845
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "motor_operated_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "PSV-011B",
+      "tag": "PSV-011B",
+      "name": null,
+      "status": null,
+      "confidence": 0.82,
+      "bbox": [
+        0.3496,
+        0.141,
+        0.366,
+        0.145
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "relief_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "TV-028",
+      "tag": "TV-028",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.789,
+        0.3423,
+        0.833,
+        0.3471
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "control_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "VE-00603",
+      "tag": "VE-00603",
+      "name": null,
+      "status": null,
+      "confidence": 0.82,
+      "bbox": [
+        0.177,
+        0.1995,
+        0.1934,
+        0.2035
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "manual_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "VE-00606",
+      "tag": "VE-00606",
+      "name": null,
+      "status": null,
+      "confidence": 0.82,
+      "bbox": [
+        0.2776,
+        0.2154,
+        0.2938,
+        0.2193
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "manual_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "VE-00607",
+      "tag": "VE-00607",
+      "name": null,
+      "status": null,
+      "confidence": 0.85,
+      "bbox": [
+        0.1458,
+        0.5297,
+        0.162,
+        0.5336
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "manual_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    },
+    {
+      "id": "YE-14",
+      "tag": "YE-14",
+      "name": null,
+      "status": null,
+      "confidence": 0.82,
+      "bbox": [
+        0.652,
+        0.7213,
+        0.6898,
+        0.7493
+      ],
+      "notes": "Native P&ID symbol review on drawing 222-32-50-006 PDF page 1; the tag is accepted only with its associated visible component symbol. No far-end or connector topology is inferred.",
+      "attributes": {
+        "drawing_number": "222-32-50-006",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "component_symbol",
+        "source_crop": ".review_pid_002_035/native/page_008.jpg"
+      },
+      "kind": "manual_valve",
+      "actuator": null,
+      "fail_position": null,
+      "normal_position": null,
+      "size": null,
+      "loop": null
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "work/U-32/rebuild/pages/page_08/page.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r1c1.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r1c2.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r1c3.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r1c4.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r2c1.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r2c2.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r2c3.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r2c4.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r3c1.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r3c2.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r3c3.png",
+    "work/U-32/rebuild/pages/page_08/tiles/r3c4.png"
+  ],
+  "unreadable": [
+    "Unapproved OCR-only table, title, reference, and callout occurrences were rejected. Far-end line continuations and terminal destinations that are not explicitly endpoint-backed in the reviewed native crop remain unresolved.",
+    "No line, signal, or off-page connector was retained without visible symbol/nozzle/end-point association.",
+    "Batch A opened and decoded the native page plus all 12 nonblank tiles. Retained entity symbols are preserved, but a complete source-backed symbol/nozzle/valve/terminal trace was not established for any new line, signal, or off-page connector; topology remains unapproved rather than inferred."
+  ]
+}

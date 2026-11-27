@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "page": 42,
+  "sheet": {
+    "drawing_number": "222-32-50-036",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-P-0132",
+      "tag": "32-P-0132",
+      "kind": "centrifugal_pump",
+      "confidence": 0.74,
+      "bbox": [
+        0.60778,
+        0.76534,
+        0.64349,
+        0.77978
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-0132 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-P-0132 symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-036",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_042.jpg",
+        "evidence_note": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-0132 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-P-013A",
+      "tag": "32-P-013A",
+      "kind": "centrifugal_pump",
+      "confidence": 0.76,
+      "bbox": [
+        0.40242,
+        0.76264,
+        0.43686,
+        0.77617
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-013A item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-P-013A symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-036",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_042.jpg",
+        "evidence_note": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-013A item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-P-013C",
+      "tag": "32-P-013C",
+      "kind": "centrifugal_pump",
+      "confidence": 0.84,
+      "bbox": [
+        0.74426,
+        0.76715,
+        0.77742,
+        0.77888
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-013C item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-P-013C symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-036",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_042.jpg",
+        "evidence_note": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the 32-P-013C item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [
+    {
+      "id": "VT-03645",
+      "tag": "VT-03645",
+      "confidence": 0.78,
+      "bbox": [
+        0.75,
+        0.6435,
+        0.76977,
+        0.65253
+      ],
+      "location": "unknown",
+      "name": "VT-03645 symbol",
+      "notes": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the VT-03645 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-036",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_042.jpg",
+        "evidence_note": "Drawing 222-32-50-036, PDF page 1: the assigned native P&ID crop shows the VT-03645 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_042.jpg",
+    "assigned-render:work/U-32/rebuild/pages/page_42/page.png",
+    "original-pdf:work/U-32/incoming/pids-process/222-32-50-036.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-process/222-32-50-036.pdf PDF page 1, the assigned high-resolution render, and native drawing crop U-32/pid_only/.review_crops/page_042.jpg were reviewed. OCR from table/title/reference regions was rejected. Only assigned candidates whose visible symbol/nozzle area is in the drawing crop are retained. No line, signal, or off-page connector is emitted without explicit endpoint backing.",
+    "Preserved unresolved: 0 assigned OCR candidates were rejected or left unapproved; process routes, signal endpoints, and off-page continuations are not inferred. Connectivity was not invented."
+  ]
+}

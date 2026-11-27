@@ -1,0 +1,684 @@
+{
+  "schema_version": "1.0",
+  "plant_id": "u-32",
+  "plant_name": "U-32",
+  "scope": "pid_only_pages_002_035_excluding_approved_page_006",
+  "pfd_inputs_used": false,
+  "page_count": 33,
+  "page_range": {
+    "start": 2,
+    "end": 35
+  },
+  "excluded_pages": [
+    6
+  ],
+  "excluded_reason": {
+    "6": "already approved in U-32/pid_only/checkpoint1"
+  },
+  "approved_graph_dispositions": [
+    "APPROVED"
+  ],
+  "missing_pages": [],
+  "queue": [
+    {
+      "page_number": 2,
+      "source_pdf_path": "work/U-32/incoming/pids-process/03-EXISTING-012B.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "03-EXISTING-012B",
+      "render_path": "work/U-32/rebuild/pages/page_02/page.png",
+      "source_crop": ".review_pid_002_035/native/page_002.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_002.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/03-EXISTING-012B.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_002.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 2,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 3,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-001.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-001",
+      "render_path": "work/U-32/rebuild/pages/page_03/page.png",
+      "source_crop": ".review_pid_002_035/native/page_003.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_003.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-001.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_003.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 8,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 4,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-002.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-002",
+      "render_path": "work/U-32/rebuild/pages/page_04/page.png",
+      "source_crop": ".review_pid_002_035/native/page_004.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_004.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-002.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_004.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 12,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 5,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-003.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-003",
+      "render_path": "work/U-32/rebuild/pages/page_05/page.png",
+      "source_crop": ".review_pid_002_035/native/page_005.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_005.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-003.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_005.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 21,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 7,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-005.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-005",
+      "render_path": "work/U-32/rebuild/pages/page_07/page.png",
+      "source_crop": ".review_pid_002_035/native/page_007.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_007.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-005.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_007.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 5,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 8,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-006.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-006",
+      "render_path": "work/U-32/rebuild/pages/page_08/page.png",
+      "source_crop": ".review_pid_002_035/native/page_008.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_008.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-006.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_008.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 15,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 9,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-007.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-007",
+      "render_path": "work/U-32/rebuild/pages/page_09/page.png",
+      "source_crop": ".review_pid_002_035/native/page_009.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_009.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-007.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_009.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 3,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 10,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-008.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-008",
+      "render_path": "work/U-32/rebuild/pages/page_10/page.png",
+      "source_crop": ".review_pid_002_035/native/page_010.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_010.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-008.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_010.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 11,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-009.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-009",
+      "render_path": "work/U-32/rebuild/pages/page_11/page.png",
+      "source_crop": ".review_pid_002_035/native/page_011.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_011.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-009.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_011.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 11,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 12,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-010.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-010",
+      "render_path": "work/U-32/rebuild/pages/page_12/page.png",
+      "source_crop": ".review_pid_002_035/native/page_012.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_012.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-010.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_012.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 11,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 13,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-011.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-011",
+      "render_path": "work/U-32/rebuild/pages/page_13/page.png",
+      "source_crop": ".review_pid_002_035/native/page_013.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_013.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-011.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_013.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 4,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 14,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-012-01.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-012-01",
+      "render_path": "work/U-32/rebuild/pages/page_14/page.png",
+      "source_crop": ".review_pid_002_035/native/page_014.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_014.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-012-01.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_014.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 4,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 15,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-012-02.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-012-02",
+      "render_path": "work/U-32/rebuild/pages/page_15/page.png",
+      "source_crop": ".review_pid_002_035/native/page_015.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_015.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-012-02.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_015.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 16,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-013.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-013",
+      "render_path": "work/U-32/rebuild/pages/page_16/page.png",
+      "source_crop": ".review_pid_002_035/native/page_016.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_016.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-013.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_016.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 17,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-013.pdf",
+      "source_pdf_page": 2,
+      "drawing_number": "222-32-50-013",
+      "render_path": "work/U-32/rebuild/pages/page_17/page.png",
+      "source_crop": ".review_pid_002_035/native/page_017.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_017.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-013.pdf PDF page 2 and reviewed native crop .review_pid_002_035/native/page_017.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 18,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-014.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-014",
+      "render_path": "work/U-32/rebuild/pages/page_18/page.png",
+      "source_crop": ".review_pid_002_035/native/page_018.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_018.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-014.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_018.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 11,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 19,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-015.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-015",
+      "render_path": "work/U-32/rebuild/pages/page_19/page.png",
+      "source_crop": ".review_pid_002_035/native/page_019.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_019.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-015.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_019.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 20,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-016.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-016",
+      "render_path": "work/U-32/rebuild/pages/page_20/page.png",
+      "source_crop": ".review_pid_002_035/native/page_020.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_020.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-016.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_020.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 21,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-017.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-017",
+      "render_path": "work/U-32/rebuild/pages/page_21/page.png",
+      "source_crop": ".review_pid_002_035/native/page_021.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_021.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-017.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_021.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 22,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-018.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-018",
+      "render_path": "work/U-32/rebuild/pages/page_22/page.png",
+      "source_crop": ".review_pid_002_035/native/page_022.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_022.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-018.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_022.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 23,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-019.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-019",
+      "render_path": "work/U-32/rebuild/pages/page_23/page.png",
+      "source_crop": ".review_pid_002_035/native/page_023.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_023.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-019.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_023.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 3,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 24,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-020.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-020",
+      "render_path": "work/U-32/rebuild/pages/page_24/page.png",
+      "source_crop": ".review_pid_002_035/native/page_024.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_024.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-020.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_024.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 25,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-021.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-021",
+      "render_path": "work/U-32/rebuild/pages/page_25/page.png",
+      "source_crop": ".review_pid_002_035/native/page_025.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_025.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-021.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_025.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.8,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 0,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 26,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-022.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-022",
+      "render_path": "work/U-32/rebuild/pages/page_26/page.png",
+      "source_crop": ".review_pid_002_035/native/page_026.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_026.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-022.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_026.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 2,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 27,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-023.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-023",
+      "render_path": "work/U-32/rebuild/pages/page_27/page.png",
+      "source_crop": ".review_pid_002_035/native/page_027.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_027.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-023.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_027.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 28,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-023.pdf",
+      "source_pdf_page": 2,
+      "drawing_number": "222-32-50-023",
+      "render_path": "work/U-32/rebuild/pages/page_28/page.png",
+      "source_crop": ".review_pid_002_035/native/page_028.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_028.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-023.pdf PDF page 2 and reviewed native crop .review_pid_002_035/native/page_028.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 29,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-023.pdf",
+      "source_pdf_page": 3,
+      "drawing_number": "222-32-50-023",
+      "render_path": "work/U-32/rebuild/pages/page_29/page.png",
+      "source_crop": ".review_pid_002_035/native/page_029.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_029.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-023.pdf PDF page 3 and reviewed native crop .review_pid_002_035/native/page_029.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 30,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-024.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-024",
+      "render_path": "work/U-32/rebuild/pages/page_30/page.png",
+      "source_crop": ".review_pid_002_035/native/page_030.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_030.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-024.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_030.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 13,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 31,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-025.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-025",
+      "render_path": "work/U-32/rebuild/pages/page_31/page.png",
+      "source_crop": ".review_pid_002_035/native/page_031.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_031.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-025.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_031.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 1,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 32,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-026.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-026",
+      "render_path": "work/U-32/rebuild/pages/page_32/page.png",
+      "source_crop": ".review_pid_002_035/native/page_032.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_032.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-026.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_032.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 13,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 33,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-027.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-027",
+      "render_path": "work/U-32/rebuild/pages/page_33/page.png",
+      "source_crop": ".review_pid_002_035/native/page_033.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_033.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-027.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_033.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 16,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 34,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-028.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-028",
+      "render_path": "work/U-32/rebuild/pages/page_34/page.png",
+      "source_crop": ".review_pid_002_035/native/page_034.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_034.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-028.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_034.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 3,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    },
+    {
+      "page_number": 35,
+      "source_pdf_path": "work/U-32/incoming/pids-process/222-32-50-029.pdf",
+      "source_pdf_page": 1,
+      "drawing_number": "222-32-50-029",
+      "render_path": "work/U-32/rebuild/pages/page_35/page.png",
+      "source_crop": ".review_pid_002_035/native/page_035.jpg",
+      "extraction_json_path": "U-32/pid_only/extract/page_035.json",
+      "evidence_note": "Original P&ID work/U-32/incoming/pids-process/222-32-50-029.pdf PDF page 1 and reviewed native crop .review_pid_002_035/native/page_035.jpg were checked. OCR-only table/title/reference occurrences were rejected. Only visible symbol associations are retained; all line, signal, connector, far-end, and nozzle-endpoint uncertainty remains unresolved.",
+      "confidence": 0.84,
+      "review_status": "approved",
+      "disposition": "APPROVED",
+      "approved_entity_count": 5,
+      "approved_relationship_count": 0,
+      "last_validation_result": {
+        "schema_valid": true,
+        "source_reviewed": true,
+        "explicit_topology_only": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "page": 111,
+  "sheet": {
+    "drawing_number": "222-32-50-127",
+    "drawing_type": "pid"
+  },
+  "equipment": [],
+  "components": [
+    {
+      "id": "MV-2",
+      "tag": "MV-2",
+      "name": "MV-2 symbol",
+      "kind": "manual_valve",
+      "confidence": 0.9,
+      "notes": "Drawing 222-32-50-127, PDF page 1: manual-valve symbol verified in the reviewed valve train; only the actual inline symbol is retained.",
+      "attributes": {
+        "drawing_number": "222-32-50-127",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_111.jpg",
+        "evidence_note": "Drawing 222-32-50-127, PDF page 1: manual-valve symbol verified in the reviewed valve train; only the actual inline symbol is retained."
+      }
+    },
+    {
+      "id": "CV-2",
+      "tag": "CV-2",
+      "name": "CV-2 symbol",
+      "kind": "check_valve",
+      "confidence": 0.9,
+      "notes": "Drawing 222-32-50-127, PDF page 1: check-valve symbol is visibly installed in the same inline train; a line relationship is not retained because its two process endpoints are not both verified in the crop.",
+      "attributes": {
+        "drawing_number": "222-32-50-127",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_111.jpg",
+        "evidence_note": "Drawing 222-32-50-127, PDF page 1: check-valve symbol is visibly installed in the same inline train; a line relationship is not retained because its two process endpoints are not both verified in the crop."
+      }
+    }
+  ],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_111.jpg",
+    "original-pdf:work/U-32/incoming/pids-process/222-32-50-127.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-process/222-32-50-127.pdf PDF page 1 and native crop U-32/pid_only/.review_crops/page_111.jpg were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}

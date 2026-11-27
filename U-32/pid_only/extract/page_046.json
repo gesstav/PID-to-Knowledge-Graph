@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "page": 46,
+  "sheet": {
+    "drawing_number": "222-32-50-040",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-E-018A/B#2",
+      "tag": "32-E-018A/B",
+      "kind": "heat_exchanger",
+      "confidence": 0.82,
+      "bbox": [
+        0.4088,
+        0.45668,
+        0.45536,
+        0.46751
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-E-018A/B item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-E-018A/B symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-040",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_046.jpg",
+        "evidence_note": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-E-018A/B item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-E-04D",
+      "tag": "32-E-04D",
+      "kind": "heat_exchanger",
+      "confidence": 0.86,
+      "bbox": [
+        0.78763,
+        0.25903,
+        0.83482,
+        0.26986
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-E-04D item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-E-04D symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-040",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_046.jpg",
+        "evidence_note": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-E-04D item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    },
+    {
+      "id": "32-EA-001#2",
+      "tag": "32-EA-001",
+      "kind": "heat_exchanger",
+      "confidence": 0.81,
+      "bbox": [
+        0.2398,
+        0.12635,
+        0.27742,
+        0.14079
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-EA-001 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-EA-001 symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-040",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_046.jpg",
+        "evidence_note": "Drawing 222-32-50-040, PDF page 1: the assigned native P&ID crop shows the 32-EA-001 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_046.jpg",
+    "assigned-render:work/U-32/rebuild/pages/page_46/page.png",
+    "original-pdf:work/U-32/incoming/pids-process/222-32-50-040.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-process/222-32-50-040.pdf PDF page 1, the assigned high-resolution render, and native drawing crop U-32/pid_only/.review_crops/page_046.jpg were reviewed. OCR from table/title/reference regions was rejected. Only assigned candidates whose visible symbol/nozzle area is in the drawing crop are retained. No line, signal, or off-page connector is emitted without explicit endpoint backing.",
+    "Preserved unresolved: 7 assigned OCR candidates were rejected or left unapproved; process routes, signal endpoints, and off-page continuations are not inferred. Connectivity was not invented."
+  ]
+}

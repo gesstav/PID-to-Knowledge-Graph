@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "plant_id": "u-32",
+  "batch": "A",
+  "scope": "pid_only_pages_002_035_excluding_page_006",
+  "pfd_inputs_used": false,
+  "source_review_complete": true,
+  "page_count": 33,
+  "excluded_pages": [
+    6
+  ],
+  "source_review_basis": {
+    "preserved_completed_native_pages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "resumed_native_pages": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "native_evidence_root": "work/U-32/rebuild/pages",
+    "extraction_root": "U-32/pid_only/extract",
+    "previous_checkpoint": "U-32/pid_only/reconcile/batch_a_manifest.json"
+  },
+  "pages_by_approval_state": {
+    "TOPOLOGY_PARTIAL": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "ENTITY_REVIEWED": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      21,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "TOPOLOGY_UNRESOLVED": [
+      15,
+      16,
+      17,
+      19,
+      20,
+      22,
+      24,
+      25
+    ]
+  },
+  "state_counts": {
+    "TOPOLOGY_PARTIAL": 4,
+    "ENTITY_REVIEWED": 21,
+    "TOPOLOGY_UNRESOLVED": 8
+  },
+  "reviewed_topology": {
+    "line_count": 7,
+    "lines": [
+      {
+        "page": 3,
+        "id": "L1",
+        "from": "32-P-001A",
+        "to": "32-P-001B"
+      },
+      {
+        "page": 4,
+        "id": "L1",
+        "from": "32-P-003A/C",
+        "to": "OPC1"
+      },
+      {
+        "page": 4,
+        "id": "L2",
+        "from": "OPC2",
+        "to": "32-P-002A/B"
+      },
+      {
+        "page": 5,
+        "id": "P5-OPC-32-50-002-TO-P002A",
+        "from": "P5-OPC-32-50-002",
+        "to": "32-P-002A"
+      },
+      {
+        "page": 5,
+        "id": "P5-OPC-32-50-002-TO-P002B",
+        "from": "P5-OPC-32-50-002",
+        "to": "32-P-002B"
+      },
+      {
+        "page": 5,
+        "id": "P5-VE-00312-TO-VE-00313",
+        "from": "VE-00312",
+        "to": "VE-00313"
+      },
+      {
+        "page": 5,
+        "id": "P5-MOV-009-TO-OPC-32-50-004",
+        "from": "MOV-009",
+        "to": "P5-OPC-32-50-004-MOV009"
+      }
+    ],
+    "signal_count": 0,
+    "signals": [],
+    "off_page_connector_count": 8,
+    "off_page_connectors": [
+      {
+        "page": 2,
+        "id": "OPC_P314_NITROGEN",
+        "direction": "in",
+        "other_drawing": "32-50-007"
+      },
+      {
+        "page": 2,
+        "id": "OPC_P314_STROKE",
+        "direction": "in",
+        "other_drawing": "32-50-007"
+      },
+      {
+        "page": 2,
+        "id": "OPC_P314_SULFURIC_ACID",
+        "direction": "in",
+        "other_drawing": "32-50-007"
+      },
+      {
+        "page": 2,
+        "id": "OPC_P313_CAUSTIC",
+        "direction": "in",
+        "other_drawing": "32-50-007"
+      },
+      {
+        "page": 4,
+        "id": "OPC1",
+        "direction": "out",
+        "other_drawing": "32-50-004"
+      },
+      {
+        "page": 4,
+        "id": "OPC2",
+        "direction": "in",
+        "other_drawing": "32-50-003"
+      },
+      {
+        "page": 5,
+        "id": "P5-OPC-32-50-002",
+        "direction": "in",
+        "other_drawing": "32-50-002"
+      },
+      {
+        "page": 5,
+        "id": "P5-OPC-32-50-004-MOV009",
+        "direction": "out",
+        "other_drawing": "32-50-004"
+      }
+    ]
+  },
+  "page_review_results": [
+    {
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "result": "Preserved completed native-page reviews and retained only their explicitly source-backed topology; no graph promotion."
+    },
+    {
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        21,
+        23
+      ],
+      "result": "Native page and tile review completed; approved entity inventory preserved, but no complete line, signal, or connector trace was defensible to exact retained endpoint IDs."
+    },
+    {
+      "pages": [
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        24,
+        25
+      ],
+      "result": "Native page and tile review completed; no approved entity-and-topology inventory was established for a topology record."
+    },
+    {
+      "pages": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "result": "Native page and tile review completed; approved entity inventory preserved, but exact endpoint pairings for visible process/control piping remain unresolved."
+    }
+  ],
+  "unresolved_evidence": [
+    "Pages 2-5: additional local nozzle, valve, instrument, signal, dense-route, rotated-label, and far-end paths remain unresolved; retained topology is only the explicitly traced subset.",
+    "Pages 7-14: visible piping and continuations do not establish a complete trace between exact retained endpoint IDs.",
+    "Pages 15-17, 19-20, 22, and 24-25: no defensible entity-and-topology subset was retained from the native detail/process evidence.",
+    "Pages 18, 21, and 23: preserved entities are not joined by a complete endpoint-backed connection.",
+    "Pages 26-35: process/control/package piping is visible, but exact traced endpoint pairs, signals, and off-page continuations remain unresolved."
+  ],
+  "graph_approval": {
+    "approved_graph_dispositions": [
+      "TOPOLOGY_APPROVED"
+    ],
+    "graph_approved_page_count": 0,
+    "graph_approved_pages": [],
+    "promotion_performed": false
+  },
+  "validation": {
+    "manifest_extraction_integrity": "passed",
+    "source_regions_missing_page_count": 0,
+    "approval_contract_command": "pytest -q U-32/pid_only/test_approval_contract.py",
+    "approval_contract_tests_passed": 8,
+    "approval_contract_tests_failed": 0,
+    "evidence_and_contract_command": "pytest -q tests/test_evidence.py U-32/pid_only/test_approval_contract.py",
+    "evidence_and_contract_tests_passed": 12,
+    "evidence_and_contract_tests_failed": 0,
+    "persisted_claim_check": "The persisted contract test file contains 8 collected cases, not 17; no persisted 17-pass record was found in U-32/pid_only."
+  },
+  "output_gates": {
+    "graph_json_generated": false,
+    "duckdb_generated": false,
+    "explorer_html_generated": false,
+    "batch_b_started": false,
+    "provenance_only_reconciliation_accepted": false
+  }
+}

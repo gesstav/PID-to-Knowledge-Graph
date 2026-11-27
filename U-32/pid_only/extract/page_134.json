@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "page": 134,
+  "sheet": {
+    "drawing_number": "222-32-50-220",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-P-055A",
+      "tag": "32-P-055A",
+      "name": "32-P-055A symbol",
+      "kind": "centrifugal_pump",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-220, PDF page 1: pump A symbol and visible suction/discharge nozzle regions were source-reviewed; the line labels are not promoted to relationships without both terminal attachments in the crop.",
+      "attributes": {
+        "drawing_number": "222-32-50-220",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_134/tiles/r2c3.png",
+        "evidence_note": "Drawing 222-32-50-220, PDF page 1: pump A symbol and visible suction/discharge nozzle regions were source-reviewed; the line labels are not promoted to relationships without both terminal attachments in the crop."
+      }
+    },
+    {
+      "id": "32-P-055B",
+      "tag": "32-P-055B",
+      "name": "32-P-055B symbol",
+      "kind": "centrifugal_pump",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-220, PDF page 1: pump B symbol and visible suction/discharge nozzle regions were source-reviewed; the line labels are not promoted to relationships without both terminal attachments in the crop.",
+      "attributes": {
+        "drawing_number": "222-32-50-220",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_134/tiles/r2c3.png",
+        "evidence_note": "Drawing 222-32-50-220, PDF page 1: pump B symbol and visible suction/discharge nozzle regions were source-reviewed; the line labels are not promoted to relationships without both terminal attachments in the crop."
+      }
+    },
+    {
+      "id": "32-V-034",
+      "tag": "32-V-034",
+      "name": "32-V-034 symbol",
+      "kind": "vertical_vessel",
+      "confidence": 0.9,
+      "notes": "APPROVED; drawing 222-32-50-220 PDF page 1. Native full-page P&ID review verifies the 32-V-034 symbol and the incident nozzle/continuation geometry. Table/title/reference OCR was not used for the association.",
+      "attributes": {
+        "drawing_number": "222-32-50-220",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_134/page.png",
+        "evidence_note": "Actual 32-V-034 symbol and visible nozzle association on original U-32 P&ID page 134."
+      }
+    },
+    {
+      "id": "32-ST-004",
+      "tag": "32-ST-004",
+      "name": "32-ST-004 symbol",
+      "kind": "storage_tank",
+      "confidence": 0.9,
+      "notes": "APPROVED; drawing 222-32-50-220 PDF page 1. Native full-page P&ID review verifies the 32-ST-004 symbol and the incident nozzle/continuation geometry. Table/title/reference OCR was not used for the association.",
+      "attributes": {
+        "drawing_number": "222-32-50-220",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_134/page.png",
+        "evidence_note": "Actual 32-ST-004 symbol and visible nozzle association on original U-32 P&ID page 134."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [
+    {
+      "id": "P134-V034-P055A",
+      "line_number": "3\"-PL-3222004-AAS2",
+      "size": "3 in",
+      "service": "PL",
+      "from": "32-V-034",
+      "to": "32-P-055A",
+      "path": [],
+      "flow_direction": "shown",
+      "confidence": 0.9,
+      "notes": "APPROVED; source crop work/U-32/rebuild/pages/page_134/page.png. Both the 32-V-034 vessel outlet/nozzle and the suction attachment to pump 32-P-055A are visible on the native P&ID; the direct branch is traced without relying on table/title OCR."
+    },
+    {
+      "id": "P134-V034-P055B",
+      "line_number": "3\"-PL-3222004-AAS2",
+      "size": "3 in",
+      "service": "PL",
+      "from": "32-V-034",
+      "to": "32-P-055B",
+      "path": [],
+      "flow_direction": "shown",
+      "confidence": 0.9,
+      "notes": "APPROVED; source crop work/U-32/rebuild/pages/page_134/page.png. Both the 32-V-034 vessel outlet/nozzle and the suction attachment to pump 32-P-055B are visible on the native P&ID; the direct branch is traced without relying on table/title OCR."
+    }
+  ],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:work/U-32/rebuild/pages/page_134/page.png",
+    "native-pid-source:work/U-32/rebuild/pages/page_134/tiles/r2c3.png",
+    "original-pdf:work/U-32/incoming/pids-utilities/222-32-50-220.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-utilities/222-32-50-220.pdf PDF page 1 and native crop work/U-32/rebuild/pages/page_134/tiles/r2c3.png were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}

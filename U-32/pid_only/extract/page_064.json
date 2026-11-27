@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "page": 64,
+  "sheet": {
+    "drawing_number": "222-32-50-055",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-PK-012",
+      "tag": "32-PK-012",
+      "kind": "package_unit",
+      "confidence": 0.87,
+      "bbox": [
+        0.36161,
+        0.70541,
+        0.3986,
+        0.71712
+      ],
+      "status": null,
+      "notes": "Drawing 222-32-50-055, PDF page 1: the assigned native P&ID crop shows the 32-PK-012 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved.",
+      "name": "32-PK-012 symbol",
+      "attributes": {
+        "drawing_number": "222-32-50-055",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "U-32/pid_only/.review_crops/page_064.jpg",
+        "evidence_note": "Drawing 222-32-50-055, PDF page 1: the assigned native P&ID crop shows the 32-PK-012 item at the depicted symbol/nozzle area; table, title, and reference text were not used as evidence. Connectivity and the far endpoint remain unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:U-32/pid_only/.review_crops/page_064.jpg",
+    "assigned-render:work/U-32/rebuild/pages/page_64/page.png",
+    "original-pdf:work/U-32/incoming/pids-process/222-32-50-055.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-process/222-32-50-055.pdf PDF page 1, the assigned high-resolution render, and native drawing crop U-32/pid_only/.review_crops/page_064.jpg were reviewed. OCR from table/title/reference regions was rejected. Only assigned candidates whose visible symbol/nozzle area is in the drawing crop are retained. No line, signal, or off-page connector is emitted without explicit endpoint backing.",
+    "Preserved unresolved: 4 assigned OCR candidates were rejected or left unapproved; process routes, signal endpoints, and off-page continuations are not inferred. Connectivity was not invented."
+  ]
+}

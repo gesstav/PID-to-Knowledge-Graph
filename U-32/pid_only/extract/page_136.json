@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "page": 136,
+  "sheet": {
+    "drawing_number": "222-32-50-222",
+    "drawing_type": "pid"
+  },
+  "equipment": [
+    {
+      "id": "32-R-001",
+      "tag": "32-R-001",
+      "name": "32-R-001 symbol",
+      "kind": "reactor",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-222, PDF page 1: reactor symbol and tray/nozzle association are visible on the native page render; no untraced line is asserted.",
+      "attributes": {
+        "drawing_number": "222-32-50-222",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_136/page.png",
+        "evidence_note": "Drawing 222-32-50-222, PDF page 1: reactor symbol and tray/nozzle association are visible on the native page render; no untraced line is asserted."
+      }
+    },
+    {
+      "id": "32-R-002",
+      "tag": "32-R-002",
+      "name": "32-R-002 symbol",
+      "kind": "reactor",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-222, PDF page 1: reactor symbol and nozzle region are visible on the native page render; line continuations remain unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-222",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_136/page.png",
+        "evidence_note": "Drawing 222-32-50-222, PDF page 1: reactor symbol and nozzle region are visible on the native page render; line continuations remain unresolved."
+      }
+    },
+    {
+      "id": "32-R-003",
+      "tag": "32-R-003",
+      "name": "32-R-003 symbol",
+      "kind": "reactor",
+      "confidence": 0.88,
+      "notes": "Drawing 222-32-50-222, PDF page 1: reactor symbol and connected nozzle region are visible on the native page render; far endpoint is unresolved.",
+      "attributes": {
+        "drawing_number": "222-32-50-222",
+        "pdf_page": 1,
+        "review_status": "approved",
+        "disposition": "APPROVED",
+        "evidence_class": "native_pid_symbol",
+        "source_crop": "work/U-32/rebuild/pages/page_136/page.png",
+        "evidence_note": "Drawing 222-32-50-222, PDF page 1: reactor symbol and connected nozzle region are visible on the native page render; far endpoint is unresolved."
+      }
+    }
+  ],
+  "components": [],
+  "instruments": [],
+  "lines": [],
+  "signals": [],
+  "off_page_connectors": [],
+  "boundaries": [],
+  "tiles_reviewed": [
+    "native-pid-source:work/U-32/rebuild/pages/page_136/page.png",
+    "original-pdf:work/U-32/incoming/pids-utilities/222-32-50-222.pdf#page=1"
+  ],
+  "unreadable": [
+    "Original P&ID work/U-32/incoming/pids-utilities/222-32-50-222.pdf PDF page 1 and native crop work/U-32/rebuild/pages/page_136/page.png were source-reviewed. Table/title/reference-box OCR was rejected as item or topology evidence. Only actual symbols/nozzle associations are retained; no line, signal, or connector is emitted without explicit endpoint backing.",
+    "Unverified table rows, title-block text, reference callouts, and far-end continuations are deliberately unresolved."
+  ]
+}
